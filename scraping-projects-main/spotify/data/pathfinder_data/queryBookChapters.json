@@ -1,0 +1,2584 @@
+{
+ "data": {
+  "podcastUnionV2": {
+   "__typename": "Audiobook",
+   "chaptersV2": {
+    "__typename": "ContextChapterPage",
+    "items": [
+     {
+      "__typename": "ContextChapterV2",
+      "entity": {
+       "__typename": "ChapterResponseWrapper",
+       "_uri": "spotify:episode:4FJmyJeU3wRFkwRGqvMZjQ",
+       "data": {
+        "__typename": "Chapter",
+        "audio": {
+         "items": [
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          }
+         ]
+        },
+        "audioPreview": null,
+        "audiobookV2": {
+         "__typename": "AudiobookResponseWrapper",
+         "data": {
+          "__typename": "Audiobook",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+             "width": 640
+            }
+           ]
+          },
+          "name": "The Love Hypothesis",
+          "showTypes": [],
+          "trailerV2": {
+           "data": {
+            "__typename": "Chapter",
+            "uri": "spotify:episode:76YKIojUAIgHG76cceTKRM"
+           }
+          },
+          "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+         }
+        },
+        "availableMarkets": {
+         "items": [
+          {
+           "countryCode": "AD"
+          },
+          {
+           "countryCode": "AE"
+          },
+          {
+           "countryCode": "AL"
+          },
+          {
+           "countryCode": "AM"
+          },
+          {
+           "countryCode": "AO"
+          },
+          {
+           "countryCode": "AR"
+          },
+          {
+           "countryCode": "AT"
+          },
+          {
+           "countryCode": "AZ"
+          },
+          {
+           "countryCode": "BA"
+          },
+          {
+           "countryCode": "BE"
+          },
+          {
+           "countryCode": "BF"
+          },
+          {
+           "countryCode": "BG"
+          },
+          {
+           "countryCode": "BH"
+          },
+          {
+           "countryCode": "BI"
+          },
+          {
+           "countryCode": "BJ"
+          },
+          {
+           "countryCode": "BO"
+          },
+          {
+           "countryCode": "BR"
+          },
+          {
+           "countryCode": "BT"
+          },
+          {
+           "countryCode": "CA"
+          },
+          {
+           "countryCode": "CD"
+          },
+          {
+           "countryCode": "CG"
+          },
+          {
+           "countryCode": "CH"
+          },
+          {
+           "countryCode": "CI"
+          },
+          {
+           "countryCode": "CL"
+          },
+          {
+           "countryCode": "CM"
+          },
+          {
+           "countryCode": "CO"
+          },
+          {
+           "countryCode": "CR"
+          },
+          {
+           "countryCode": "CV"
+          },
+          {
+           "countryCode": "CW"
+          },
+          {
+           "countryCode": "CZ"
+          },
+          {
+           "countryCode": "DE"
+          },
+          {
+           "countryCode": "DJ"
+          },
+          {
+           "countryCode": "DK"
+          },
+          {
+           "countryCode": "DO"
+          },
+          {
+           "countryCode": "DZ"
+          },
+          {
+           "countryCode": "EC"
+          },
+          {
+           "countryCode": "EE"
+          },
+          {
+           "countryCode": "EG"
+          },
+          {
+           "countryCode": "ES"
+          },
+          {
+           "countryCode": "ET"
+          },
+          {
+           "countryCode": "FI"
+          },
+          {
+           "countryCode": "FM"
+          },
+          {
+           "countryCode": "FR"
+          },
+          {
+           "countryCode": "GA"
+          },
+          {
+           "countryCode": "GE"
+          },
+          {
+           "countryCode": "GN"
+          },
+          {
+           "countryCode": "GQ"
+          },
+          {
+           "countryCode": "GR"
+          },
+          {
+           "countryCode": "GT"
+          },
+          {
+           "countryCode": "GW"
+          },
+          {
+           "countryCode": "HK"
+          },
+          {
+           "countryCode": "HN"
+          },
+          {
+           "countryCode": "HR"
+          },
+          {
+           "countryCode": "HT"
+          },
+          {
+           "countryCode": "HU"
+          },
+          {
+           "countryCode": "ID"
+          },
+          {
+           "countryCode": "IL"
+          },
+          {
+           "countryCode": "IS"
+          },
+          {
+           "countryCode": "IT"
+          },
+          {
+           "countryCode": "JO"
+          },
+          {
+           "countryCode": "JP"
+          },
+          {
+           "countryCode": "KG"
+          },
+          {
+           "countryCode": "KH"
+          },
+          {
+           "countryCode": "KM"
+          },
+          {
+           "countryCode": "KR"
+          },
+          {
+           "countryCode": "KW"
+          },
+          {
+           "countryCode": "KZ"
+          },
+          {
+           "countryCode": "LA"
+          },
+          {
+           "countryCode": "LB"
+          },
+          {
+           "countryCode": "LI"
+          },
+          {
+           "countryCode": "LR"
+          },
+          {
+           "countryCode": "LT"
+          },
+          {
+           "countryCode": "LU"
+          },
+          {
+           "countryCode": "LV"
+          },
+          {
+           "countryCode": "LY"
+          },
+          {
+           "countryCode": "MA"
+          },
+          {
+           "countryCode": "MC"
+          },
+          {
+           "countryCode": "MD"
+          },
+          {
+           "countryCode": "ME"
+          },
+          {
+           "countryCode": "MG"
+          },
+          {
+           "countryCode": "MH"
+          },
+          {
+           "countryCode": "MK"
+          },
+          {
+           "countryCode": "ML"
+          },
+          {
+           "countryCode": "MN"
+          },
+          {
+           "countryCode": "MO"
+          },
+          {
+           "countryCode": "MR"
+          },
+          {
+           "countryCode": "MV"
+          },
+          {
+           "countryCode": "MX"
+          },
+          {
+           "countryCode": "MY"
+          },
+          {
+           "countryCode": "NE"
+          },
+          {
+           "countryCode": "NI"
+          },
+          {
+           "countryCode": "NL"
+          },
+          {
+           "countryCode": "NO"
+          },
+          {
+           "countryCode": "NP"
+          },
+          {
+           "countryCode": "OM"
+          },
+          {
+           "countryCode": "PA"
+          },
+          {
+           "countryCode": "PE"
+          },
+          {
+           "countryCode": "PH"
+          },
+          {
+           "countryCode": "PL"
+          },
+          {
+           "countryCode": "PS"
+          },
+          {
+           "countryCode": "PT"
+          },
+          {
+           "countryCode": "PW"
+          },
+          {
+           "countryCode": "PY"
+          },
+          {
+           "countryCode": "QA"
+          },
+          {
+           "countryCode": "RO"
+          },
+          {
+           "countryCode": "RS"
+          },
+          {
+           "countryCode": "RW"
+          },
+          {
+           "countryCode": "SA"
+          },
+          {
+           "countryCode": "SE"
+          },
+          {
+           "countryCode": "SG"
+          },
+          {
+           "countryCode": "SI"
+          },
+          {
+           "countryCode": "SK"
+          },
+          {
+           "countryCode": "SM"
+          },
+          {
+           "countryCode": "SN"
+          },
+          {
+           "countryCode": "SR"
+          },
+          {
+           "countryCode": "ST"
+          },
+          {
+           "countryCode": "SV"
+          },
+          {
+           "countryCode": "TD"
+          },
+          {
+           "countryCode": "TG"
+          },
+          {
+           "countryCode": "TH"
+          },
+          {
+           "countryCode": "TJ"
+          },
+          {
+           "countryCode": "TL"
+          },
+          {
+           "countryCode": "TN"
+          },
+          {
+           "countryCode": "TR"
+          },
+          {
+           "countryCode": "TW"
+          },
+          {
+           "countryCode": "UA"
+          },
+          {
+           "countryCode": "US"
+          },
+          {
+           "countryCode": "UY"
+          },
+          {
+           "countryCode": "UZ"
+          },
+          {
+           "countryCode": "VN"
+          },
+          {
+           "countryCode": "WS"
+          }
+         ]
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+           "width": 640
+          }
+         ]
+        },
+        "description": "",
+        "duration": {
+         "totalMilliseconds": 16373
+        },
+        "htmlDescription": "",
+        "id": "4FJmyJeU3wRFkwRGqvMZjQ",
+        "mediaTypes": [
+         "AUDIO"
+        ],
+        "name": "Opening Credits",
+        "playability": {
+         "playable": false,
+         "reason": "PAYMENT_REQUIRED",
+         "unplayabilityReasons": [
+          "PAYMENT_REQUIRED"
+         ]
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "restrictions": {
+         "paywallContent": true
+        },
+        "sharingInfo": {
+         "shareId": "IK_ruak0SbS_CmGMUrPFWQ",
+         "shareUrl": "https://open.spotify.com/episode/4FJmyJeU3wRFkwRGqvMZjQ?si=IK_ruak0SbS_CmGMUrPFWQ"
+        },
+        "uri": "spotify:episode:4FJmyJeU3wRFkwRGqvMZjQ"
+       }
+      },
+      "uid": "2e1fa989ee1e4909e388"
+     },
+     {
+      "__typename": "ContextChapterV2",
+      "entity": {
+       "__typename": "ChapterResponseWrapper",
+       "_uri": "spotify:episode:5lUL6tcgf2sfv51NllBODK",
+       "data": {
+        "__typename": "Chapter",
+        "audio": {
+         "items": [
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          }
+         ]
+        },
+        "audioPreview": null,
+        "audiobookV2": {
+         "__typename": "AudiobookResponseWrapper",
+         "data": {
+          "__typename": "Audiobook",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+             "width": 640
+            }
+           ]
+          },
+          "name": "The Love Hypothesis",
+          "showTypes": [],
+          "trailerV2": {
+           "data": {
+            "__typename": "Chapter",
+            "uri": "spotify:episode:76YKIojUAIgHG76cceTKRM"
+           }
+          },
+          "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+         }
+        },
+        "availableMarkets": {
+         "items": [
+          {
+           "countryCode": "AD"
+          },
+          {
+           "countryCode": "AE"
+          },
+          {
+           "countryCode": "AL"
+          },
+          {
+           "countryCode": "AM"
+          },
+          {
+           "countryCode": "AO"
+          },
+          {
+           "countryCode": "AR"
+          },
+          {
+           "countryCode": "AT"
+          },
+          {
+           "countryCode": "AZ"
+          },
+          {
+           "countryCode": "BA"
+          },
+          {
+           "countryCode": "BE"
+          },
+          {
+           "countryCode": "BF"
+          },
+          {
+           "countryCode": "BG"
+          },
+          {
+           "countryCode": "BH"
+          },
+          {
+           "countryCode": "BI"
+          },
+          {
+           "countryCode": "BJ"
+          },
+          {
+           "countryCode": "BO"
+          },
+          {
+           "countryCode": "BR"
+          },
+          {
+           "countryCode": "BT"
+          },
+          {
+           "countryCode": "CA"
+          },
+          {
+           "countryCode": "CD"
+          },
+          {
+           "countryCode": "CG"
+          },
+          {
+           "countryCode": "CH"
+          },
+          {
+           "countryCode": "CI"
+          },
+          {
+           "countryCode": "CL"
+          },
+          {
+           "countryCode": "CM"
+          },
+          {
+           "countryCode": "CO"
+          },
+          {
+           "countryCode": "CR"
+          },
+          {
+           "countryCode": "CV"
+          },
+          {
+           "countryCode": "CW"
+          },
+          {
+           "countryCode": "CZ"
+          },
+          {
+           "countryCode": "DE"
+          },
+          {
+           "countryCode": "DJ"
+          },
+          {
+           "countryCode": "DK"
+          },
+          {
+           "countryCode": "DO"
+          },
+          {
+           "countryCode": "DZ"
+          },
+          {
+           "countryCode": "EC"
+          },
+          {
+           "countryCode": "EE"
+          },
+          {
+           "countryCode": "EG"
+          },
+          {
+           "countryCode": "ES"
+          },
+          {
+           "countryCode": "ET"
+          },
+          {
+           "countryCode": "FI"
+          },
+          {
+           "countryCode": "FM"
+          },
+          {
+           "countryCode": "FR"
+          },
+          {
+           "countryCode": "GA"
+          },
+          {
+           "countryCode": "GE"
+          },
+          {
+           "countryCode": "GN"
+          },
+          {
+           "countryCode": "GQ"
+          },
+          {
+           "countryCode": "GR"
+          },
+          {
+           "countryCode": "GT"
+          },
+          {
+           "countryCode": "GW"
+          },
+          {
+           "countryCode": "HK"
+          },
+          {
+           "countryCode": "HN"
+          },
+          {
+           "countryCode": "HR"
+          },
+          {
+           "countryCode": "HT"
+          },
+          {
+           "countryCode": "HU"
+          },
+          {
+           "countryCode": "ID"
+          },
+          {
+           "countryCode": "IL"
+          },
+          {
+           "countryCode": "IS"
+          },
+          {
+           "countryCode": "IT"
+          },
+          {
+           "countryCode": "JO"
+          },
+          {
+           "countryCode": "JP"
+          },
+          {
+           "countryCode": "KG"
+          },
+          {
+           "countryCode": "KH"
+          },
+          {
+           "countryCode": "KM"
+          },
+          {
+           "countryCode": "KR"
+          },
+          {
+           "countryCode": "KW"
+          },
+          {
+           "countryCode": "KZ"
+          },
+          {
+           "countryCode": "LA"
+          },
+          {
+           "countryCode": "LB"
+          },
+          {
+           "countryCode": "LI"
+          },
+          {
+           "countryCode": "LR"
+          },
+          {
+           "countryCode": "LT"
+          },
+          {
+           "countryCode": "LU"
+          },
+          {
+           "countryCode": "LV"
+          },
+          {
+           "countryCode": "LY"
+          },
+          {
+           "countryCode": "MA"
+          },
+          {
+           "countryCode": "MC"
+          },
+          {
+           "countryCode": "MD"
+          },
+          {
+           "countryCode": "ME"
+          },
+          {
+           "countryCode": "MG"
+          },
+          {
+           "countryCode": "MH"
+          },
+          {
+           "countryCode": "MK"
+          },
+          {
+           "countryCode": "ML"
+          },
+          {
+           "countryCode": "MN"
+          },
+          {
+           "countryCode": "MO"
+          },
+          {
+           "countryCode": "MR"
+          },
+          {
+           "countryCode": "MV"
+          },
+          {
+           "countryCode": "MX"
+          },
+          {
+           "countryCode": "MY"
+          },
+          {
+           "countryCode": "NE"
+          },
+          {
+           "countryCode": "NI"
+          },
+          {
+           "countryCode": "NL"
+          },
+          {
+           "countryCode": "NO"
+          },
+          {
+           "countryCode": "NP"
+          },
+          {
+           "countryCode": "OM"
+          },
+          {
+           "countryCode": "PA"
+          },
+          {
+           "countryCode": "PE"
+          },
+          {
+           "countryCode": "PH"
+          },
+          {
+           "countryCode": "PL"
+          },
+          {
+           "countryCode": "PS"
+          },
+          {
+           "countryCode": "PT"
+          },
+          {
+           "countryCode": "PW"
+          },
+          {
+           "countryCode": "PY"
+          },
+          {
+           "countryCode": "QA"
+          },
+          {
+           "countryCode": "RO"
+          },
+          {
+           "countryCode": "RS"
+          },
+          {
+           "countryCode": "RW"
+          },
+          {
+           "countryCode": "SA"
+          },
+          {
+           "countryCode": "SE"
+          },
+          {
+           "countryCode": "SG"
+          },
+          {
+           "countryCode": "SI"
+          },
+          {
+           "countryCode": "SK"
+          },
+          {
+           "countryCode": "SM"
+          },
+          {
+           "countryCode": "SN"
+          },
+          {
+           "countryCode": "SR"
+          },
+          {
+           "countryCode": "ST"
+          },
+          {
+           "countryCode": "SV"
+          },
+          {
+           "countryCode": "TD"
+          },
+          {
+           "countryCode": "TG"
+          },
+          {
+           "countryCode": "TH"
+          },
+          {
+           "countryCode": "TJ"
+          },
+          {
+           "countryCode": "TL"
+          },
+          {
+           "countryCode": "TN"
+          },
+          {
+           "countryCode": "TR"
+          },
+          {
+           "countryCode": "TW"
+          },
+          {
+           "countryCode": "UA"
+          },
+          {
+           "countryCode": "US"
+          },
+          {
+           "countryCode": "UY"
+          },
+          {
+           "countryCode": "UZ"
+          },
+          {
+           "countryCode": "VN"
+          },
+          {
+           "countryCode": "WS"
+          }
+         ]
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+           "width": 640
+          }
+         ]
+        },
+        "description": "",
+        "duration": {
+         "totalMilliseconds": 26427
+        },
+        "htmlDescription": "",
+        "id": "5lUL6tcgf2sfv51NllBODK",
+        "mediaTypes": [
+         "AUDIO"
+        ],
+        "name": "Epigraph",
+        "playability": {
+         "playable": false,
+         "reason": "PAYMENT_REQUIRED",
+         "unplayabilityReasons": [
+          "PAYMENT_REQUIRED"
+         ]
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "restrictions": {
+         "paywallContent": true
+        },
+        "sharingInfo": {
+         "shareId": "ze35ne8CQyaeGFSJGp5OBg",
+         "shareUrl": "https://open.spotify.com/episode/5lUL6tcgf2sfv51NllBODK?si=ze35ne8CQyaeGFSJGp5OBg"
+        },
+        "uri": "spotify:episode:5lUL6tcgf2sfv51NllBODK"
+       }
+      },
+      "uid": "69c2fab7d1f39043271d"
+     },
+     {
+      "__typename": "ContextChapterV2",
+      "entity": {
+       "__typename": "ChapterResponseWrapper",
+       "_uri": "spotify:episode:4Rn5fJPOsKiC6udIjeULr9",
+       "data": {
+        "__typename": "Chapter",
+        "audio": {
+         "items": [
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          }
+         ]
+        },
+        "audioPreview": null,
+        "audiobookV2": {
+         "__typename": "AudiobookResponseWrapper",
+         "data": {
+          "__typename": "Audiobook",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+             "width": 640
+            }
+           ]
+          },
+          "name": "The Love Hypothesis",
+          "showTypes": [],
+          "trailerV2": {
+           "data": {
+            "__typename": "Chapter",
+            "uri": "spotify:episode:76YKIojUAIgHG76cceTKRM"
+           }
+          },
+          "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+         }
+        },
+        "availableMarkets": {
+         "items": [
+          {
+           "countryCode": "AD"
+          },
+          {
+           "countryCode": "AE"
+          },
+          {
+           "countryCode": "AL"
+          },
+          {
+           "countryCode": "AM"
+          },
+          {
+           "countryCode": "AO"
+          },
+          {
+           "countryCode": "AR"
+          },
+          {
+           "countryCode": "AT"
+          },
+          {
+           "countryCode": "AZ"
+          },
+          {
+           "countryCode": "BA"
+          },
+          {
+           "countryCode": "BE"
+          },
+          {
+           "countryCode": "BF"
+          },
+          {
+           "countryCode": "BG"
+          },
+          {
+           "countryCode": "BH"
+          },
+          {
+           "countryCode": "BI"
+          },
+          {
+           "countryCode": "BJ"
+          },
+          {
+           "countryCode": "BO"
+          },
+          {
+           "countryCode": "BR"
+          },
+          {
+           "countryCode": "BT"
+          },
+          {
+           "countryCode": "CA"
+          },
+          {
+           "countryCode": "CD"
+          },
+          {
+           "countryCode": "CG"
+          },
+          {
+           "countryCode": "CH"
+          },
+          {
+           "countryCode": "CI"
+          },
+          {
+           "countryCode": "CL"
+          },
+          {
+           "countryCode": "CM"
+          },
+          {
+           "countryCode": "CO"
+          },
+          {
+           "countryCode": "CR"
+          },
+          {
+           "countryCode": "CV"
+          },
+          {
+           "countryCode": "CW"
+          },
+          {
+           "countryCode": "CZ"
+          },
+          {
+           "countryCode": "DE"
+          },
+          {
+           "countryCode": "DJ"
+          },
+          {
+           "countryCode": "DK"
+          },
+          {
+           "countryCode": "DO"
+          },
+          {
+           "countryCode": "DZ"
+          },
+          {
+           "countryCode": "EC"
+          },
+          {
+           "countryCode": "EE"
+          },
+          {
+           "countryCode": "EG"
+          },
+          {
+           "countryCode": "ES"
+          },
+          {
+           "countryCode": "ET"
+          },
+          {
+           "countryCode": "FI"
+          },
+          {
+           "countryCode": "FM"
+          },
+          {
+           "countryCode": "FR"
+          },
+          {
+           "countryCode": "GA"
+          },
+          {
+           "countryCode": "GE"
+          },
+          {
+           "countryCode": "GN"
+          },
+          {
+           "countryCode": "GQ"
+          },
+          {
+           "countryCode": "GR"
+          },
+          {
+           "countryCode": "GT"
+          },
+          {
+           "countryCode": "GW"
+          },
+          {
+           "countryCode": "HK"
+          },
+          {
+           "countryCode": "HN"
+          },
+          {
+           "countryCode": "HR"
+          },
+          {
+           "countryCode": "HT"
+          },
+          {
+           "countryCode": "HU"
+          },
+          {
+           "countryCode": "ID"
+          },
+          {
+           "countryCode": "IL"
+          },
+          {
+           "countryCode": "IS"
+          },
+          {
+           "countryCode": "IT"
+          },
+          {
+           "countryCode": "JO"
+          },
+          {
+           "countryCode": "JP"
+          },
+          {
+           "countryCode": "KG"
+          },
+          {
+           "countryCode": "KH"
+          },
+          {
+           "countryCode": "KM"
+          },
+          {
+           "countryCode": "KR"
+          },
+          {
+           "countryCode": "KW"
+          },
+          {
+           "countryCode": "KZ"
+          },
+          {
+           "countryCode": "LA"
+          },
+          {
+           "countryCode": "LB"
+          },
+          {
+           "countryCode": "LI"
+          },
+          {
+           "countryCode": "LR"
+          },
+          {
+           "countryCode": "LT"
+          },
+          {
+           "countryCode": "LU"
+          },
+          {
+           "countryCode": "LV"
+          },
+          {
+           "countryCode": "LY"
+          },
+          {
+           "countryCode": "MA"
+          },
+          {
+           "countryCode": "MC"
+          },
+          {
+           "countryCode": "MD"
+          },
+          {
+           "countryCode": "ME"
+          },
+          {
+           "countryCode": "MG"
+          },
+          {
+           "countryCode": "MH"
+          },
+          {
+           "countryCode": "MK"
+          },
+          {
+           "countryCode": "ML"
+          },
+          {
+           "countryCode": "MN"
+          },
+          {
+           "countryCode": "MO"
+          },
+          {
+           "countryCode": "MR"
+          },
+          {
+           "countryCode": "MV"
+          },
+          {
+           "countryCode": "MX"
+          },
+          {
+           "countryCode": "MY"
+          },
+          {
+           "countryCode": "NE"
+          },
+          {
+           "countryCode": "NI"
+          },
+          {
+           "countryCode": "NL"
+          },
+          {
+           "countryCode": "NO"
+          },
+          {
+           "countryCode": "NP"
+          },
+          {
+           "countryCode": "OM"
+          },
+          {
+           "countryCode": "PA"
+          },
+          {
+           "countryCode": "PE"
+          },
+          {
+           "countryCode": "PH"
+          },
+          {
+           "countryCode": "PL"
+          },
+          {
+           "countryCode": "PS"
+          },
+          {
+           "countryCode": "PT"
+          },
+          {
+           "countryCode": "PW"
+          },
+          {
+           "countryCode": "PY"
+          },
+          {
+           "countryCode": "QA"
+          },
+          {
+           "countryCode": "RO"
+          },
+          {
+           "countryCode": "RS"
+          },
+          {
+           "countryCode": "RW"
+          },
+          {
+           "countryCode": "SA"
+          },
+          {
+           "countryCode": "SE"
+          },
+          {
+           "countryCode": "SG"
+          },
+          {
+           "countryCode": "SI"
+          },
+          {
+           "countryCode": "SK"
+          },
+          {
+           "countryCode": "SM"
+          },
+          {
+           "countryCode": "SN"
+          },
+          {
+           "countryCode": "SR"
+          },
+          {
+           "countryCode": "ST"
+          },
+          {
+           "countryCode": "SV"
+          },
+          {
+           "countryCode": "TD"
+          },
+          {
+           "countryCode": "TG"
+          },
+          {
+           "countryCode": "TH"
+          },
+          {
+           "countryCode": "TJ"
+          },
+          {
+           "countryCode": "TL"
+          },
+          {
+           "countryCode": "TN"
+          },
+          {
+           "countryCode": "TR"
+          },
+          {
+           "countryCode": "TW"
+          },
+          {
+           "countryCode": "UA"
+          },
+          {
+           "countryCode": "US"
+          },
+          {
+           "countryCode": "UY"
+          },
+          {
+           "countryCode": "UZ"
+          },
+          {
+           "countryCode": "VN"
+          },
+          {
+           "countryCode": "WS"
+          }
+         ]
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+           "width": 640
+          }
+         ]
+        },
+        "description": "",
+        "duration": {
+         "totalMilliseconds": 896470
+        },
+        "htmlDescription": "",
+        "id": "4Rn5fJPOsKiC6udIjeULr9",
+        "mediaTypes": [
+         "AUDIO"
+        ],
+        "name": "Prologue",
+        "playability": {
+         "playable": false,
+         "reason": "PAYMENT_REQUIRED",
+         "unplayabilityReasons": [
+          "PAYMENT_REQUIRED"
+         ]
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "restrictions": {
+         "paywallContent": true
+        },
+        "sharingInfo": {
+         "shareId": "7AzJ7TQBS72hKJkhRBmQ9A",
+         "shareUrl": "https://open.spotify.com/episode/4Rn5fJPOsKiC6udIjeULr9?si=7AzJ7TQBS72hKJkhRBmQ9A"
+        },
+        "uri": "spotify:episode:4Rn5fJPOsKiC6udIjeULr9"
+       }
+      },
+      "uid": "243412ac91db46ed0ab6"
+     },
+     {
+      "__typename": "ContextChapterV2",
+      "entity": {
+       "__typename": "ChapterResponseWrapper",
+       "_uri": "spotify:episode:4uM4FMLvwpPQrkCMfWPnh7",
+       "data": {
+        "__typename": "Chapter",
+        "audio": {
+         "items": [
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          }
+         ]
+        },
+        "audioPreview": null,
+        "audiobookV2": {
+         "__typename": "AudiobookResponseWrapper",
+         "data": {
+          "__typename": "Audiobook",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+             "width": 640
+            }
+           ]
+          },
+          "name": "The Love Hypothesis",
+          "showTypes": [],
+          "trailerV2": {
+           "data": {
+            "__typename": "Chapter",
+            "uri": "spotify:episode:76YKIojUAIgHG76cceTKRM"
+           }
+          },
+          "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+         }
+        },
+        "availableMarkets": {
+         "items": [
+          {
+           "countryCode": "AD"
+          },
+          {
+           "countryCode": "AE"
+          },
+          {
+           "countryCode": "AL"
+          },
+          {
+           "countryCode": "AM"
+          },
+          {
+           "countryCode": "AO"
+          },
+          {
+           "countryCode": "AR"
+          },
+          {
+           "countryCode": "AT"
+          },
+          {
+           "countryCode": "AZ"
+          },
+          {
+           "countryCode": "BA"
+          },
+          {
+           "countryCode": "BE"
+          },
+          {
+           "countryCode": "BF"
+          },
+          {
+           "countryCode": "BG"
+          },
+          {
+           "countryCode": "BH"
+          },
+          {
+           "countryCode": "BI"
+          },
+          {
+           "countryCode": "BJ"
+          },
+          {
+           "countryCode": "BO"
+          },
+          {
+           "countryCode": "BR"
+          },
+          {
+           "countryCode": "BT"
+          },
+          {
+           "countryCode": "CA"
+          },
+          {
+           "countryCode": "CD"
+          },
+          {
+           "countryCode": "CG"
+          },
+          {
+           "countryCode": "CH"
+          },
+          {
+           "countryCode": "CI"
+          },
+          {
+           "countryCode": "CL"
+          },
+          {
+           "countryCode": "CM"
+          },
+          {
+           "countryCode": "CO"
+          },
+          {
+           "countryCode": "CR"
+          },
+          {
+           "countryCode": "CV"
+          },
+          {
+           "countryCode": "CW"
+          },
+          {
+           "countryCode": "CZ"
+          },
+          {
+           "countryCode": "DE"
+          },
+          {
+           "countryCode": "DJ"
+          },
+          {
+           "countryCode": "DK"
+          },
+          {
+           "countryCode": "DO"
+          },
+          {
+           "countryCode": "DZ"
+          },
+          {
+           "countryCode": "EC"
+          },
+          {
+           "countryCode": "EE"
+          },
+          {
+           "countryCode": "EG"
+          },
+          {
+           "countryCode": "ES"
+          },
+          {
+           "countryCode": "ET"
+          },
+          {
+           "countryCode": "FI"
+          },
+          {
+           "countryCode": "FM"
+          },
+          {
+           "countryCode": "FR"
+          },
+          {
+           "countryCode": "GA"
+          },
+          {
+           "countryCode": "GE"
+          },
+          {
+           "countryCode": "GN"
+          },
+          {
+           "countryCode": "GQ"
+          },
+          {
+           "countryCode": "GR"
+          },
+          {
+           "countryCode": "GT"
+          },
+          {
+           "countryCode": "GW"
+          },
+          {
+           "countryCode": "HK"
+          },
+          {
+           "countryCode": "HN"
+          },
+          {
+           "countryCode": "HR"
+          },
+          {
+           "countryCode": "HT"
+          },
+          {
+           "countryCode": "HU"
+          },
+          {
+           "countryCode": "ID"
+          },
+          {
+           "countryCode": "IL"
+          },
+          {
+           "countryCode": "IS"
+          },
+          {
+           "countryCode": "IT"
+          },
+          {
+           "countryCode": "JO"
+          },
+          {
+           "countryCode": "JP"
+          },
+          {
+           "countryCode": "KG"
+          },
+          {
+           "countryCode": "KH"
+          },
+          {
+           "countryCode": "KM"
+          },
+          {
+           "countryCode": "KR"
+          },
+          {
+           "countryCode": "KW"
+          },
+          {
+           "countryCode": "KZ"
+          },
+          {
+           "countryCode": "LA"
+          },
+          {
+           "countryCode": "LB"
+          },
+          {
+           "countryCode": "LI"
+          },
+          {
+           "countryCode": "LR"
+          },
+          {
+           "countryCode": "LT"
+          },
+          {
+           "countryCode": "LU"
+          },
+          {
+           "countryCode": "LV"
+          },
+          {
+           "countryCode": "LY"
+          },
+          {
+           "countryCode": "MA"
+          },
+          {
+           "countryCode": "MC"
+          },
+          {
+           "countryCode": "MD"
+          },
+          {
+           "countryCode": "ME"
+          },
+          {
+           "countryCode": "MG"
+          },
+          {
+           "countryCode": "MH"
+          },
+          {
+           "countryCode": "MK"
+          },
+          {
+           "countryCode": "ML"
+          },
+          {
+           "countryCode": "MN"
+          },
+          {
+           "countryCode": "MO"
+          },
+          {
+           "countryCode": "MR"
+          },
+          {
+           "countryCode": "MV"
+          },
+          {
+           "countryCode": "MX"
+          },
+          {
+           "countryCode": "MY"
+          },
+          {
+           "countryCode": "NE"
+          },
+          {
+           "countryCode": "NI"
+          },
+          {
+           "countryCode": "NL"
+          },
+          {
+           "countryCode": "NO"
+          },
+          {
+           "countryCode": "NP"
+          },
+          {
+           "countryCode": "OM"
+          },
+          {
+           "countryCode": "PA"
+          },
+          {
+           "countryCode": "PE"
+          },
+          {
+           "countryCode": "PH"
+          },
+          {
+           "countryCode": "PL"
+          },
+          {
+           "countryCode": "PS"
+          },
+          {
+           "countryCode": "PT"
+          },
+          {
+           "countryCode": "PW"
+          },
+          {
+           "countryCode": "PY"
+          },
+          {
+           "countryCode": "QA"
+          },
+          {
+           "countryCode": "RO"
+          },
+          {
+           "countryCode": "RS"
+          },
+          {
+           "countryCode": "RW"
+          },
+          {
+           "countryCode": "SA"
+          },
+          {
+           "countryCode": "SE"
+          },
+          {
+           "countryCode": "SG"
+          },
+          {
+           "countryCode": "SI"
+          },
+          {
+           "countryCode": "SK"
+          },
+          {
+           "countryCode": "SM"
+          },
+          {
+           "countryCode": "SN"
+          },
+          {
+           "countryCode": "SR"
+          },
+          {
+           "countryCode": "ST"
+          },
+          {
+           "countryCode": "SV"
+          },
+          {
+           "countryCode": "TD"
+          },
+          {
+           "countryCode": "TG"
+          },
+          {
+           "countryCode": "TH"
+          },
+          {
+           "countryCode": "TJ"
+          },
+          {
+           "countryCode": "TL"
+          },
+          {
+           "countryCode": "TN"
+          },
+          {
+           "countryCode": "TR"
+          },
+          {
+           "countryCode": "TW"
+          },
+          {
+           "countryCode": "UA"
+          },
+          {
+           "countryCode": "US"
+          },
+          {
+           "countryCode": "UY"
+          },
+          {
+           "countryCode": "UZ"
+          },
+          {
+           "countryCode": "VN"
+          },
+          {
+           "countryCode": "WS"
+          }
+         ]
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+           "width": 640
+          }
+         ]
+        },
+        "description": "",
+        "duration": {
+         "totalMilliseconds": 1081437
+        },
+        "htmlDescription": "",
+        "id": "4uM4FMLvwpPQrkCMfWPnh7",
+        "mediaTypes": [
+         "AUDIO"
+        ],
+        "name": "Chapter 1",
+        "playability": {
+         "playable": false,
+         "reason": "PAYMENT_REQUIRED",
+         "unplayabilityReasons": [
+          "PAYMENT_REQUIRED"
+         ]
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "restrictions": {
+         "paywallContent": true
+        },
+        "sharingInfo": {
+         "shareId": "L-p-AN7TQCWrhzqEw-8peQ",
+         "shareUrl": "https://open.spotify.com/episode/4uM4FMLvwpPQrkCMfWPnh7?si=L-p-AN7TQCWrhzqEw-8peQ"
+        },
+        "uri": "spotify:episode:4uM4FMLvwpPQrkCMfWPnh7"
+       }
+      },
+      "uid": "ad9b5ae02e6f949b6e92"
+     },
+     {
+      "__typename": "ContextChapterV2",
+      "entity": {
+       "__typename": "ChapterResponseWrapper",
+       "_uri": "spotify:episode:2i0PLOKeeBNIKFUrFkdH2e",
+       "data": {
+        "__typename": "Chapter",
+        "audio": {
+         "items": [
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          },
+          {
+           "url": ""
+          }
+         ]
+        },
+        "audioPreview": null,
+        "audiobookV2": {
+         "__typename": "AudiobookResponseWrapper",
+         "data": {
+          "__typename": "Audiobook",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+             "width": 640
+            }
+           ]
+          },
+          "name": "The Love Hypothesis",
+          "showTypes": [],
+          "trailerV2": {
+           "data": {
+            "__typename": "Chapter",
+            "uri": "spotify:episode:76YKIojUAIgHG76cceTKRM"
+           }
+          },
+          "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+         }
+        },
+        "availableMarkets": {
+         "items": [
+          {
+           "countryCode": "AD"
+          },
+          {
+           "countryCode": "AE"
+          },
+          {
+           "countryCode": "AL"
+          },
+          {
+           "countryCode": "AM"
+          },
+          {
+           "countryCode": "AO"
+          },
+          {
+           "countryCode": "AR"
+          },
+          {
+           "countryCode": "AT"
+          },
+          {
+           "countryCode": "AZ"
+          },
+          {
+           "countryCode": "BA"
+          },
+          {
+           "countryCode": "BE"
+          },
+          {
+           "countryCode": "BF"
+          },
+          {
+           "countryCode": "BG"
+          },
+          {
+           "countryCode": "BH"
+          },
+          {
+           "countryCode": "BI"
+          },
+          {
+           "countryCode": "BJ"
+          },
+          {
+           "countryCode": "BO"
+          },
+          {
+           "countryCode": "BR"
+          },
+          {
+           "countryCode": "BT"
+          },
+          {
+           "countryCode": "CA"
+          },
+          {
+           "countryCode": "CD"
+          },
+          {
+           "countryCode": "CG"
+          },
+          {
+           "countryCode": "CH"
+          },
+          {
+           "countryCode": "CI"
+          },
+          {
+           "countryCode": "CL"
+          },
+          {
+           "countryCode": "CM"
+          },
+          {
+           "countryCode": "CO"
+          },
+          {
+           "countryCode": "CR"
+          },
+          {
+           "countryCode": "CV"
+          },
+          {
+           "countryCode": "CW"
+          },
+          {
+           "countryCode": "CZ"
+          },
+          {
+           "countryCode": "DE"
+          },
+          {
+           "countryCode": "DJ"
+          },
+          {
+           "countryCode": "DK"
+          },
+          {
+           "countryCode": "DO"
+          },
+          {
+           "countryCode": "DZ"
+          },
+          {
+           "countryCode": "EC"
+          },
+          {
+           "countryCode": "EE"
+          },
+          {
+           "countryCode": "EG"
+          },
+          {
+           "countryCode": "ES"
+          },
+          {
+           "countryCode": "ET"
+          },
+          {
+           "countryCode": "FI"
+          },
+          {
+           "countryCode": "FM"
+          },
+          {
+           "countryCode": "FR"
+          },
+          {
+           "countryCode": "GA"
+          },
+          {
+           "countryCode": "GE"
+          },
+          {
+           "countryCode": "GN"
+          },
+          {
+           "countryCode": "GQ"
+          },
+          {
+           "countryCode": "GR"
+          },
+          {
+           "countryCode": "GT"
+          },
+          {
+           "countryCode": "GW"
+          },
+          {
+           "countryCode": "HK"
+          },
+          {
+           "countryCode": "HN"
+          },
+          {
+           "countryCode": "HR"
+          },
+          {
+           "countryCode": "HT"
+          },
+          {
+           "countryCode": "HU"
+          },
+          {
+           "countryCode": "ID"
+          },
+          {
+           "countryCode": "IL"
+          },
+          {
+           "countryCode": "IS"
+          },
+          {
+           "countryCode": "IT"
+          },
+          {
+           "countryCode": "JO"
+          },
+          {
+           "countryCode": "JP"
+          },
+          {
+           "countryCode": "KG"
+          },
+          {
+           "countryCode": "KH"
+          },
+          {
+           "countryCode": "KM"
+          },
+          {
+           "countryCode": "KR"
+          },
+          {
+           "countryCode": "KW"
+          },
+          {
+           "countryCode": "KZ"
+          },
+          {
+           "countryCode": "LA"
+          },
+          {
+           "countryCode": "LB"
+          },
+          {
+           "countryCode": "LI"
+          },
+          {
+           "countryCode": "LR"
+          },
+          {
+           "countryCode": "LT"
+          },
+          {
+           "countryCode": "LU"
+          },
+          {
+           "countryCode": "LV"
+          },
+          {
+           "countryCode": "LY"
+          },
+          {
+           "countryCode": "MA"
+          },
+          {
+           "countryCode": "MC"
+          },
+          {
+           "countryCode": "MD"
+          },
+          {
+           "countryCode": "ME"
+          },
+          {
+           "countryCode": "MG"
+          },
+          {
+           "countryCode": "MH"
+          },
+          {
+           "countryCode": "MK"
+          },
+          {
+           "countryCode": "ML"
+          },
+          {
+           "countryCode": "MN"
+          },
+          {
+           "countryCode": "MO"
+          },
+          {
+           "countryCode": "MR"
+          },
+          {
+           "countryCode": "MV"
+          },
+          {
+           "countryCode": "MX"
+          },
+          {
+           "countryCode": "MY"
+          },
+          {
+           "countryCode": "NE"
+          },
+          {
+           "countryCode": "NI"
+          },
+          {
+           "countryCode": "NL"
+          },
+          {
+           "countryCode": "NO"
+          },
+          {
+           "countryCode": "NP"
+          },
+          {
+           "countryCode": "OM"
+          },
+          {
+           "countryCode": "PA"
+          },
+          {
+           "countryCode": "PE"
+          },
+          {
+           "countryCode": "PH"
+          },
+          {
+           "countryCode": "PL"
+          },
+          {
+           "countryCode": "PS"
+          },
+          {
+           "countryCode": "PT"
+          },
+          {
+           "countryCode": "PW"
+          },
+          {
+           "countryCode": "PY"
+          },
+          {
+           "countryCode": "QA"
+          },
+          {
+           "countryCode": "RO"
+          },
+          {
+           "countryCode": "RS"
+          },
+          {
+           "countryCode": "RW"
+          },
+          {
+           "countryCode": "SA"
+          },
+          {
+           "countryCode": "SE"
+          },
+          {
+           "countryCode": "SG"
+          },
+          {
+           "countryCode": "SI"
+          },
+          {
+           "countryCode": "SK"
+          },
+          {
+           "countryCode": "SM"
+          },
+          {
+           "countryCode": "SN"
+          },
+          {
+           "countryCode": "SR"
+          },
+          {
+           "countryCode": "ST"
+          },
+          {
+           "countryCode": "SV"
+          },
+          {
+           "countryCode": "TD"
+          },
+          {
+           "countryCode": "TG"
+          },
+          {
+           "countryCode": "TH"
+          },
+          {
+           "countryCode": "TJ"
+          },
+          {
+           "countryCode": "TL"
+          },
+          {
+           "countryCode": "TN"
+          },
+          {
+           "countryCode": "TR"
+          },
+          {
+           "countryCode": "TW"
+          },
+          {
+           "countryCode": "UA"
+          },
+          {
+           "countryCode": "US"
+          },
+          {
+           "countryCode": "UY"
+          },
+          {
+           "countryCode": "UZ"
+          },
+          {
+           "countryCode": "VN"
+          },
+          {
+           "countryCode": "WS"
+          }
+         ]
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+           "width": 640
+          }
+         ]
+        },
+        "description": "",
+        "duration": {
+         "totalMilliseconds": 3687851
+        },
+        "htmlDescription": "",
+        "id": "2i0PLOKeeBNIKFUrFkdH2e",
+        "mediaTypes": [
+         "AUDIO"
+        ],
+        "name": "Chapter 2",
+        "playability": {
+         "playable": false,
+         "reason": "PAYMENT_REQUIRED",
+         "unplayabilityReasons": [
+          "PAYMENT_REQUIRED"
+         ]
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "restrictions": {
+         "paywallContent": true
+        },
+        "sharingInfo": {
+         "shareId": "PPaQl03RTUGI2tHwIQKOaw",
+         "shareUrl": "https://open.spotify.com/episode/2i0PLOKeeBNIKFUrFkdH2e?si=PPaQl03RTUGI2tHwIQKOaw"
+        },
+        "uri": "spotify:episode:2i0PLOKeeBNIKFUrFkdH2e"
+       }
+      },
+      "uid": "ed49dc8593dc6ea8663b"
+     }
+    ],
+    "pagingInfo": {
+     "nextOffset": 5
+    },
+    "totalCount": 30
+   },
+   "id": "44dTPHiE4nqcocLpdY1NKd",
+   "name": "The Love Hypothesis",
+   "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+  }
+ }
+}

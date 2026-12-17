@@ -1,0 +1,354 @@
+{
+ "request": "GET /wp-json/wp/v2/media?per_page=3",
+ "status": 200,
+ "headers": {
+  "x-wp-total": "398747",
+  "x-wp-totalpages": "132916",
+  "content-type": "application/json; charset=UTF-8",
+  "link": "<https://cosplaytele.com/wp-json/wp/v2/media?per_page=3&page=2>; rel=\"next\""
+ },
+ "body": [
+  {
+   "id": 536123,
+   "date": "2026-12-05T21:48:52",
+   "date_gmt": "2026-12-05T13:48:52",
+   "guid": {
+    "rendered": "https://cosplaytele.com/wp-content/uploads/2026/12/Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp"
+   },
+   "modified": "2026-12-05T21:48:52",
+   "modified_gmt": "2026-12-05T13:48:52",
+   "slug": "umeko-j-cosplay-qingxiao-wuthering-waves-93_result",
+   "status": "inherit",
+   "type": "attachment",
+   "link": "https://cosplaytele.com/qingxiao-2/umeko-j-cosplay-qingxiao-wuthering-waves-93_result/#main",
+   "title": {
+    "rendered": "Umeko J cosplay Qingxiao &#8211; Wuthering Waves (93)_result"
+   },
+   "author": 1,
+   "featured_media": 0,
+   "comment_status": "closed",
+   "ping_status": "closed",
+   "template": "",
+   "meta": [],
+   "class_list": [
+    "post-536123",
+    "attachment",
+    "type-attachment",
+    "status-inherit",
+    "hentry"
+   ],
+   "description": {
+    "rendered": "<p class=\"attachment\"><a href='https://cosplaytele.com/wp-content/uploads/2026/12/Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp'><img loading=\"lazy\" decoding=\"async\" width=\"2400\" height=\"1600\" src=\"https://cosplaytele.com/wp-content/uploads/2026/12/Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+   },
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "",
+   "media_type": "image",
+   "mime_type": "image/webp",
+   "media_details": {
+    "width": 2400,
+    "height": 1600,
+    "file": "2026/12/Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp",
+    "filesize": 173024,
+    "sizes": {},
+    "image_meta": {
+     "aperture": "0",
+     "credit": "",
+     "camera": "",
+     "caption": "",
+     "created_timestamp": "0",
+     "copyright": "",
+     "focal_length": "0",
+     "iso": "0",
+     "shutter_speed": "0",
+     "title": "",
+     "orientation": "0",
+     "keywords": [],
+     "alt": ""
+    }
+   },
+   "post": 535891,
+   "source_url": "https://cosplaytele.com/wp-content/uploads/2026/12/Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp",
+   "filename": "Umeko-J-cosplay-Qingxiao-Wuthering-Waves-93_result.webp",
+   "filesize": 173024,
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media/536123",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/types/attachment"
+     }
+    ],
+    "author": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/users/1"
+     }
+    ],
+    "replies": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/comments?post=536123"
+     }
+    ],
+    "wp:attached-to": [
+     {
+      "embeddable": true,
+      "post_type": "post",
+      "id": 535891,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts/535891"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 536122,
+   "date": "2026-12-05T21:46:26",
+   "date_gmt": "2026-12-05T13:46:26",
+   "guid": {
+    "rendered": "https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp"
+   },
+   "modified": "2026-12-05T21:46:26",
+   "modified_gmt": "2026-12-05T13:46:26",
+   "slug": "tokar-cosplay-yixuan-zenless-zone-zero-27_result",
+   "status": "inherit",
+   "type": "attachment",
+   "link": "https://cosplaytele.com/yixuan-2/tokar-cosplay-yixuan-zenless-zone-zero-27_result/#main",
+   "title": {
+    "rendered": "Tokar cosplay Yixuan &#8211; Zenless Zone Zero (27)_result"
+   },
+   "author": 1,
+   "featured_media": 0,
+   "comment_status": "closed",
+   "ping_status": "closed",
+   "template": "",
+   "meta": [],
+   "class_list": [
+    "post-536122",
+    "attachment",
+    "type-attachment",
+    "status-inherit",
+    "hentry"
+   ],
+   "description": {
+    "rendered": "<p class=\"attachment\"><a href='https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp'><img loading=\"lazy\" decoding=\"async\" width=\"1067\" height=\"1600\" src=\"https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+   },
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "",
+   "media_type": "image",
+   "mime_type": "image/webp",
+   "media_details": {
+    "width": 1067,
+    "height": 1600,
+    "file": "2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp",
+    "filesize": 99980,
+    "sizes": {},
+    "image_meta": {
+     "aperture": "0",
+     "credit": "",
+     "camera": "",
+     "caption": "",
+     "created_timestamp": "0",
+     "copyright": "",
+     "focal_length": "0",
+     "iso": "0",
+     "shutter_speed": "0",
+     "title": "",
+     "orientation": "0",
+     "keywords": [],
+     "alt": ""
+    }
+   },
+   "post": 535892,
+   "source_url": "https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp",
+   "filename": "Tokar-cosplay-Yixuan-Zenless-Zone-Zero-27_result.webp",
+   "filesize": 99980,
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media/536122",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/types/attachment"
+     }
+    ],
+    "author": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/users/1"
+     }
+    ],
+    "replies": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/comments?post=536122"
+     }
+    ],
+    "wp:attached-to": [
+     {
+      "embeddable": true,
+      "post_type": "post",
+      "id": 535892,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts/535892"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 536121,
+   "date": "2026-12-05T21:46:25",
+   "date_gmt": "2026-12-05T13:46:25",
+   "guid": {
+    "rendered": "https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp"
+   },
+   "modified": "2026-12-05T21:46:25",
+   "modified_gmt": "2026-12-05T13:46:25",
+   "slug": "tokar-cosplay-yixuan-zenless-zone-zero-26_result",
+   "status": "inherit",
+   "type": "attachment",
+   "link": "https://cosplaytele.com/yixuan-2/tokar-cosplay-yixuan-zenless-zone-zero-26_result/#main",
+   "title": {
+    "rendered": "Tokar cosplay Yixuan &#8211; Zenless Zone Zero (26)_result"
+   },
+   "author": 1,
+   "featured_media": 0,
+   "comment_status": "closed",
+   "ping_status": "closed",
+   "template": "",
+   "meta": [],
+   "class_list": [
+    "post-536121",
+    "attachment",
+    "type-attachment",
+    "status-inherit",
+    "hentry"
+   ],
+   "description": {
+    "rendered": "<p class=\"attachment\"><a href='https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp'><img loading=\"lazy\" decoding=\"async\" width=\"1800\" height=\"1200\" src=\"https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+   },
+   "caption": {
+    "rendered": ""
+   },
+   "alt_text": "",
+   "media_type": "image",
+   "mime_type": "image/webp",
+   "media_details": {
+    "width": 1800,
+    "height": 1200,
+    "file": "2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp",
+    "filesize": 169188,
+    "sizes": {},
+    "image_meta": {
+     "aperture": "0",
+     "credit": "",
+     "camera": "",
+     "caption": "",
+     "created_timestamp": "0",
+     "copyright": "",
+     "focal_length": "0",
+     "iso": "0",
+     "shutter_speed": "0",
+     "title": "",
+     "orientation": "0",
+     "keywords": [],
+     "alt": ""
+    }
+   },
+   "post": 535892,
+   "source_url": "https://cosplaytele.com/wp-content/uploads/2026/12/Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp",
+   "filename": "Tokar-cosplay-Yixuan-Zenless-Zone-Zero-26_result.webp",
+   "filesize": 169188,
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media/536121",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/media"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/types/attachment"
+     }
+    ],
+    "author": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/users/1"
+     }
+    ],
+    "replies": [
+     {
+      "embeddable": true,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/comments?post=536121"
+     }
+    ],
+    "wp:attached-to": [
+     {
+      "embeddable": true,
+      "post_type": "post",
+      "id": 535892,
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts/535892"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "data": {
+  "episodeUnionV2": {
+   "__typename": "Episode",
+   "coverArt": {
+    "extractedColors": {
+     "colorDark": {
+      "hex": "#983020"
+     }
+    }
+   }
+  }
+ }
+}

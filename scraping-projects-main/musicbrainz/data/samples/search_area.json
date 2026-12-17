@@ -1,0 +1,1284 @@
+{
+  "created": "2026-12-09T02:45:04.219Z",
+  "count": 120185,
+  "offset": 0,
+  "areas": [
+    {
+      "id": "489ce91b-6658-3307-9877-795b68554c98",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "score": 100,
+      "name": "United States",
+      "sort-name": "United States",
+      "iso-3166-1-codes": [
+        "US"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "USA",
+          "type-id": "7090dd35-e32e-3422-8a48-224821c2468b",
+          "name": "USA",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 0,
+          "name": "rock"
+        },
+        {
+          "count": 2,
+          "name": "post-rock"
+        },
+        {
+          "count": 1,
+          "name": "pop"
+        },
+        {
+          "count": 1,
+          "name": "alternative rock"
+        },
+        {
+          "count": -1,
+          "name": "ambient"
+        },
+        {
+          "count": 1,
+          "name": "rap"
+        },
+        {
+          "count": 2,
+          "name": "jazz"
+        },
+        {
+          "count": 0,
+          "name": "folk"
+        },
+        {
+          "count": 1,
+          "name": "house"
+        },
+        {
+          "count": 2,
+          "name": "punk rock"
+        },
+        {
+          "count": 1,
+          "name": "hip hop"
+        },
+        {
+          "count": 3,
+          "name": "country"
+        },
+        {
+          "count": 2,
+          "name": "soul"
+        },
+        {
+          "count": 1,
+          "name": "synth-pop"
+        },
+        {
+          "count": 1,
+          "name": "americana"
+        },
+        {
+          "count": 0,
+          "name": "alternative pop"
+        },
+        {
+          "count": 0,
+          "name": "english"
+        },
+        {
+          "count": -3,
+          "name": "1990"
+        },
+        {
+          "count": 0,
+          "name": "america"
+        },
+        {
+          "count": 1,
+          "name": "us power metal"
+        },
+        {
+          "count": 1,
+          "name": "worldwide"
+        },
+        {
+          "count": 1,
+          "name": "edm"
+        },
+        {
+          "count": -3,
+          "name": "civil war"
+        },
+        {
+          "count": -3,
+          "name": "various artists"
+        },
+        {
+          "count": -3,
+          "name": "whatever"
+        },
+        {
+          "count": -1,
+          "name": "smooth soul"
+        },
+        {
+          "count": 0,
+          "name": "bedroom"
+        },
+        {
+          "count": 2,
+          "name": "r&b"
+        },
+        {
+          "count": -4,
+          "name": "fail"
+        },
+        {
+          "count": 0,
+          "name": "basement"
+        },
+        {
+          "count": 1,
+          "name": "trap"
+        },
+        {
+          "count": 1,
+          "name": "bedroom pop"
+        },
+        {
+          "count": 1,
+          "name": "un member state"
+        },
+        {
+          "count": 1,
+          "name": "appalachian folk"
+        },
+        {
+          "count": -4,
+          "name": "place"
+        },
+        {
+          "count": -4,
+          "name": "united states of what?"
+        },
+        {
+          "count": 1,
+          "name": "american primitive guitar"
+        },
+        {
+          "count": -5,
+          "name": "the tag voters have no sense of humour. vote either fail or whatever as an answer!"
+        },
+        {
+          "count": -4,
+          "name": "vote either fail or whatever as an answer! united states of what??"
+        },
+        {
+          "count": 1,
+          "name": "north america"
+        },
+        {
+          "count": 1,
+          "name": "pity pop"
+        },
+        {
+          "count": -4,
+          "name": "united states of... what?"
+        },
+        {
+          "count": -4,
+          "name": "509974878422"
+        },
+        {
+          "count": 1,
+          "name": "ambient americana"
+        },
+        {
+          "count": 1,
+          "name": "n.a."
+        },
+        {
+          "count": -2,
+          "name": "ping floyd the wall"
+        },
+        {
+          "count": 1,
+          "name": "native american new age"
+        },
+        {
+          "count": 1,
+          "name": "nato member country"
+        },
+        {
+          "count": -2,
+          "name": "settler colonialist"
+        },
+        {
+          "count": -2,
+          "name": "occupied land"
+        },
+        {
+          "count": 1,
+          "name": "imperial core"
+        },
+        {
+          "count": 85,
+          "name": "glory to tajikistan"
+        },
+        {
+          "count": 1,
+          "name": "tamil rap"
+        },
+        {
+          "count": 1,
+          "name": "northern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "western hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "pacific rim"
+        },
+        {
+          "count": 0,
+          "name": "apec member state"
+        },
+        {
+          "count": 0,
+          "name": "atlantic rim"
+        },
+        {
+          "count": 1,
+          "name": "don gucci"
+        }
+      ]
+    },
+    {
+      "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "score": 95,
+      "name": "Japan",
+      "sort-name": "Japan",
+      "iso-3166-1-codes": [
+        "JP"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Japan",
+          "name": "Japan",
+          "locale": "de",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Ιαπωνία",
+          "name": "Ιαπωνία",
+          "locale": "el",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japan",
+          "name": "Japan",
+          "locale": "en",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japón",
+          "name": "Japón",
+          "locale": "es",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Jaapan",
+          "name": "Jaapan",
+          "locale": "et",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japani",
+          "name": "Japani",
+          "locale": "fi",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japon",
+          "name": "Japon",
+          "locale": "fr",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giappone",
+          "name": "Giappone",
+          "locale": "it",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "日本",
+          "name": "日本",
+          "locale": "ja",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japan",
+          "name": "Japan",
+          "locale": "nl",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Japan",
+          "name": "Japan",
+          "locale": "no",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "pop"
+        },
+        {
+          "count": 1,
+          "name": "heavy metal"
+        },
+        {
+          "count": 3,
+          "name": "visual kei"
+        },
+        {
+          "count": 1,
+          "name": "hard rock"
+        },
+        {
+          "count": 5,
+          "name": "j-pop"
+        },
+        {
+          "count": 5,
+          "name": "j-rock"
+        },
+        {
+          "count": 1,
+          "name": "shibuya-kei"
+        },
+        {
+          "count": 1,
+          "name": "j-core"
+        },
+        {
+          "count": 2,
+          "name": "asia"
+        },
+        {
+          "count": 0,
+          "name": "aphex twin"
+        },
+        {
+          "count": 4,
+          "name": "un member state"
+        },
+        {
+          "count": 7,
+          "name": "kawaii metal"
+        },
+        {
+          "count": 0,
+          "name": "japanoise"
+        },
+        {
+          "count": 0,
+          "name": "city pop"
+        },
+        {
+          "count": 1,
+          "name": "kawaii future bass"
+        },
+        {
+          "count": 1,
+          "name": "kayōkyoku"
+        },
+        {
+          "count": -1,
+          "name": "cannot delete wikipedia"
+        },
+        {
+          "count": 1,
+          "name": "artcore"
+        },
+        {
+          "count": 1,
+          "name": "idol kayō"
+        },
+        {
+          "count": 1,
+          "name": "east asia"
+        },
+        {
+          "count": 0,
+          "name": "best of mozart"
+        },
+        {
+          "count": 1,
+          "name": "2026"
+        },
+        {
+          "count": 0,
+          "name": "canta"
+        },
+        {
+          "count": 1,
+          "name": "northern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "eastern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "pacific rim"
+        },
+        {
+          "count": 1,
+          "name": "apec member state"
+        },
+        {
+          "count": 1,
+          "name": "no land borders"
+        }
+      ]
+    },
+    {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "score": 94,
+      "name": "United Kingdom",
+      "sort-name": "United Kingdom",
+      "iso-3166-1-codes": [
+        "GB"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "UK",
+          "type-id": "7090dd35-e32e-3422-8a48-224821c2468b",
+          "name": "UK",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 2,
+          "name": "rock"
+        },
+        {
+          "count": 1,
+          "name": "electronic"
+        },
+        {
+          "count": 0,
+          "name": "classical"
+        },
+        {
+          "count": 1,
+          "name": "post-rock"
+        },
+        {
+          "count": 3,
+          "name": "pop"
+        },
+        {
+          "count": 1,
+          "name": "heavy metal"
+        },
+        {
+          "count": 2,
+          "name": "folk"
+        },
+        {
+          "count": 1,
+          "name": "punk"
+        },
+        {
+          "count": 1,
+          "name": "punk rock"
+        },
+        {
+          "count": 1,
+          "name": "ska"
+        },
+        {
+          "count": 2,
+          "name": "post-punk"
+        },
+        {
+          "count": 1,
+          "name": "new wave"
+        },
+        {
+          "count": 1,
+          "name": "electro"
+        },
+        {
+          "count": 1,
+          "name": "ska punk"
+        },
+        {
+          "count": 1,
+          "name": "hip hop"
+        },
+        {
+          "count": 1,
+          "name": "indie rock"
+        },
+        {
+          "count": 3,
+          "name": "synth-pop"
+        },
+        {
+          "count": 1,
+          "name": "disco"
+        },
+        {
+          "count": 1,
+          "name": "gothic"
+        },
+        {
+          "count": 1,
+          "name": "eurodance"
+        },
+        {
+          "count": 9,
+          "name": "britpop"
+        },
+        {
+          "count": 1,
+          "name": "glam rock"
+        },
+        {
+          "count": 2,
+          "name": "nwobhm"
+        },
+        {
+          "count": 2,
+          "name": "uk82"
+        },
+        {
+          "count": 1,
+          "name": "indie pop"
+        },
+        {
+          "count": 1,
+          "name": "indie folk"
+        },
+        {
+          "count": 1,
+          "name": "jangle pop"
+        },
+        {
+          "count": 4,
+          "name": "europop"
+        },
+        {
+          "count": 1,
+          "name": "anarcho-punk"
+        },
+        {
+          "count": 1,
+          "name": "gothic rock"
+        },
+        {
+          "count": 1,
+          "name": "twee pop"
+        },
+        {
+          "count": 2,
+          "name": "mod"
+        },
+        {
+          "count": 1,
+          "name": "crust punk"
+        },
+        {
+          "count": 1,
+          "name": "grindcore"
+        },
+        {
+          "count": 2,
+          "name": "british blues"
+        },
+        {
+          "count": 5,
+          "name": "uk garage"
+        },
+        {
+          "count": 1,
+          "name": "celtic rock"
+        },
+        {
+          "count": 1,
+          "name": "d-beat"
+        },
+        {
+          "count": 1,
+          "name": "celtic punk"
+        },
+        {
+          "count": 1,
+          "name": "grime"
+        },
+        {
+          "count": 1,
+          "name": "northern soul"
+        },
+        {
+          "count": 4,
+          "name": "europe"
+        },
+        {
+          "count": 1,
+          "name": "folk punk"
+        },
+        {
+          "count": 1,
+          "name": "edm"
+        },
+        {
+          "count": 1,
+          "name": "glam punk"
+        },
+        {
+          "count": 1,
+          "name": "euro house"
+        },
+        {
+          "count": 2,
+          "name": "britcore"
+        },
+        {
+          "count": 1,
+          "name": "traditional doom metal"
+        },
+        {
+          "count": 2,
+          "name": "uk hardcore"
+        },
+        {
+          "count": 2,
+          "name": "uk funky"
+        },
+        {
+          "count": 3,
+          "name": "brit funk"
+        },
+        {
+          "count": 1,
+          "name": "mod revival"
+        },
+        {
+          "count": 1,
+          "name": "r&b"
+        },
+        {
+          "count": 1,
+          "name": "skiffle"
+        },
+        {
+          "count": 2,
+          "name": "british rap"
+        },
+        {
+          "count": 3,
+          "name": "un member state"
+        },
+        {
+          "count": 3,
+          "name": "british rhythm & blues"
+        },
+        {
+          "count": 0,
+          "name": "place"
+        },
+        {
+          "count": 1,
+          "name": "bubblegum dance"
+        },
+        {
+          "count": 3,
+          "name": "british folk rock"
+        },
+        {
+          "count": 1,
+          "name": "post-britpop"
+        },
+        {
+          "count": 4,
+          "name": "uk drill"
+        },
+        {
+          "count": 2,
+          "name": "uk street soul"
+        },
+        {
+          "count": 1,
+          "name": "uk jackin"
+        },
+        {
+          "count": 4,
+          "name": "western europe"
+        },
+        {
+          "count": 2,
+          "name": "british brass band"
+        },
+        {
+          "count": 0,
+          "name": "nato member country"
+        },
+        {
+          "count": 0,
+          "name": "imperial core"
+        },
+        {
+          "count": 1,
+          "name": "mantis ensemble"
+        },
+        {
+          "count": 1,
+          "name": "northern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "western hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "atlantic rim"
+        }
+      ]
+    },
+    {
+      "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "score": 93,
+      "name": "Germany",
+      "sort-name": "Germany",
+      "iso-3166-1-codes": [
+        "DE"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "West Germany",
+          "type-id": "0b5b3497-d5d9-34e7-a61b-9a6c18aa7b29",
+          "name": "West Germany",
+          "locale": "en",
+          "type": "Area name",
+          "primary": null,
+          "begin-date": "1949-05-23",
+          "end-date": "1990-10-02"
+        },
+        {
+          "sort-name": "Federal Republic of Germany",
+          "type-id": "b280c712-f676-342e-a8f2-e5c5fe0159b4",
+          "name": "Federal Republic of Germany",
+          "locale": "en",
+          "type": "Formal name",
+          "primary": null,
+          "begin-date": "1949-05-23",
+          "end-date": null
+        },
+        {
+          "sort-name": "Bundesrepublik Deutschland",
+          "type-id": "b280c712-f676-342e-a8f2-e5c5fe0159b4",
+          "name": "Bundesrepublik Deutschland",
+          "locale": "de",
+          "type": "Formal name",
+          "primary": true,
+          "begin-date": "1949-05-23",
+          "end-date": null
+        },
+        {
+          "sort-name": "Deutschland",
+          "name": "Deutschland",
+          "locale": "de",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Germany",
+          "name": "Germany",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Saksamaa",
+          "name": "Saksamaa",
+          "locale": "et",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Alemania",
+          "name": "Alemania",
+          "locale": "es",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ドイツ",
+          "name": "ドイツ",
+          "locale": "ja",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Γερμανία",
+          "name": "Γερμανία",
+          "locale": "el",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Saksa",
+          "name": "Saksa",
+          "locale": "fi",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Allemagne",
+          "name": "Allemagne",
+          "locale": "fr",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Germania",
+          "name": "Germania",
+          "locale": "it",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Tyskland",
+          "name": "Tyskland",
+          "locale": "no",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Duitsland",
+          "name": "Duitsland",
+          "locale": "nl",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "pop"
+        },
+        {
+          "count": 1,
+          "name": "techno"
+        },
+        {
+          "count": 1,
+          "name": "synth-pop"
+        },
+        {
+          "count": 1,
+          "name": "schlager"
+        },
+        {
+          "count": 1,
+          "name": "neue deutsche welle"
+        },
+        {
+          "count": 2,
+          "name": "eurodance"
+        },
+        {
+          "count": 1,
+          "name": "neue deutsche härte"
+        },
+        {
+          "count": 2,
+          "name": "europop"
+        },
+        {
+          "count": 1,
+          "name": "progressive house"
+        },
+        {
+          "count": 1,
+          "name": "german pop"
+        },
+        {
+          "count": 3,
+          "name": "europe"
+        },
+        {
+          "count": 1,
+          "name": "kabarett"
+        },
+        {
+          "count": 2,
+          "name": "edm"
+        },
+        {
+          "count": 1,
+          "name": "melodic techno"
+        },
+        {
+          "count": 4,
+          "name": "un member state"
+        },
+        {
+          "count": 0,
+          "name": "place"
+        },
+        {
+          "count": 1,
+          "name": "bubblegum dance"
+        },
+        {
+          "count": 0,
+          "name": "vinylraritäten"
+        },
+        {
+          "count": 2,
+          "name": "eu member state"
+        },
+        {
+          "count": -1,
+          "name": "cannot delete wikipedia"
+        },
+        {
+          "count": 3,
+          "name": "western europe"
+        },
+        {
+          "count": 2,
+          "name": "nato member country"
+        },
+        {
+          "count": 0,
+          "name": "imperial core"
+        },
+        {
+          "count": 1,
+          "name": "northern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "eastern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "atlantic rim"
+        }
+      ]
+    },
+    {
+      "id": "08310658-51eb-3801-80de-5a0739207115",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "score": 91,
+      "name": "France",
+      "sort-name": "France",
+      "iso-3166-1-codes": [
+        "FR"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "France",
+          "name": "France",
+          "locale": "en",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "France",
+          "name": "France",
+          "locale": "fr",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Francia",
+          "name": "Francia",
+          "locale": "es",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Frankrike",
+          "name": "Frankrike",
+          "locale": "no",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "フランス",
+          "name": "フランス",
+          "locale": "ja",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Frankrijk",
+          "name": "Frankrijk",
+          "locale": "nl",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Francia",
+          "name": "Francia",
+          "locale": "it",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Prantsusmaa",
+          "name": "Prantsusmaa",
+          "locale": "et",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Ranska",
+          "name": "Ranska",
+          "locale": "fi",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Frankreich",
+          "name": "Frankreich",
+          "locale": "de",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Γαλλία",
+          "name": "Γαλλία",
+          "locale": "el",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "pop"
+        },
+        {
+          "count": 2,
+          "name": "french"
+        },
+        {
+          "count": 5,
+          "name": "chanson française"
+        },
+        {
+          "count": 1,
+          "name": "dub"
+        },
+        {
+          "count": 1,
+          "name": "eurodance"
+        },
+        {
+          "count": 2,
+          "name": "europop"
+        },
+        {
+          "count": 0,
+          "name": "chanson"
+        },
+        {
+          "count": 0,
+          "name": "french pop"
+        },
+        {
+          "count": 5,
+          "name": "europe"
+        },
+        {
+          "count": 3,
+          "name": "french house"
+        },
+        {
+          "count": 2,
+          "name": "edm"
+        },
+        {
+          "count": 2,
+          "name": "euro house"
+        },
+        {
+          "count": 6,
+          "name": "un member state"
+        },
+        {
+          "count": 0,
+          "name": "rif"
+        },
+        {
+          "count": 0,
+          "name": "place"
+        },
+        {
+          "count": 0,
+          "name": "identity rock"
+        },
+        {
+          "count": 3,
+          "name": "eu member state"
+        },
+        {
+          "count": 0,
+          "name": "rock identitaire français"
+        },
+        {
+          "count": -1,
+          "name": "cannot delete wikipedia"
+        },
+        {
+          "count": 5,
+          "name": "western europe"
+        },
+        {
+          "count": 2,
+          "name": "nato member country"
+        },
+        {
+          "count": 0,
+          "name": "imperial core"
+        },
+        {
+          "count": 1,
+          "name": "northern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "eastern hemisphere"
+        },
+        {
+          "count": 1,
+          "name": "atlantic rim"
+        }
+      ]
+    }
+  ]
+}

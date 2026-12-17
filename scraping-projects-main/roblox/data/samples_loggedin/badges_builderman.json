@@ -1,0 +1,268 @@
+{
+ "http": 200,
+ "fetched": 31,
+ "pages": 1,
+ "truncated": false,
+ "data": [
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468729,
+   "name": "5 Kills at Sword Fight on the Heights",
+   "description": "Score 5 kills at Sword Fight on the Heights to win this badge. If you can't do this, maybe you would rather play \"Tea Party on the Heights\" or \"Sword Dancing at Fat Camp With Starwars Kid\".",
+   "displayName": "5 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Raih 5 kill di Sword Fight on the Heights untuk memenangkan lencana ini. Jika Anda tidak dapat melakukan ini, mungkin Anda lebih suka bermain \"Tea Party on the Heights\" atau \"Sword Dancing at Fat Camp With Starwars Kid.\"",
+   "enabled": true,
+   "iconImageId": 14468617,
+   "displayIconImageId": 14468617,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 60,
+    "awardedCount": 4180472,
+    "winRatePercentage": 0.083
+   },
+   "created": "2009-08-14T01:27:38.913Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14469303,
+   "name": "Blademaster",
+   "description": "Masters in the art of swordplay win this badge by achieving a score of 20:0. Anyone who has this badge is very dangerous.",
+   "displayName": "Pemimpin Pisau",
+   "displayDescription": "Guru dalam seni permainan pedang memenangkan lencana ini dengan mencapai skor 20: 0. Siapa pun yang memiliki lencana ini sangat berbahaya.",
+   "enabled": true,
+   "iconImageId": 14469172,
+   "displayIconImageId": 14469172,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4,
+    "awardedCount": 74881,
+    "winRatePercentage": 0.006
+   },
+   "created": "2009-08-14T01:38:21.333Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468788,
+   "name": "20 Kills at Sword Fight on the Heights  ",
+   "description": "Score 20 kills at Sword Fight on the Heights to win this badge. If you can do this you probably know enough about sword fighting to not stick yourself.",
+   "displayName": "20 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Raih 20 kill di Sword Fight on the Heights untuk memenangkan lencana ini. Jika Anda bisa melakukan ini, Anda mungkin cukup tahu tentang pertempuran pedang agar tidak menempel pada diri sendiri.",
+   "enabled": true,
+   "iconImageId": 14468743,
+   "displayIconImageId": 14468743,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 7,
+    "awardedCount": 593910,
+    "winRatePercentage": 0.01
+   },
+   "created": "2009-08-14T01:29:01.753Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468882,
+   "name": "97 Kills at Sword Fight on the Heights ",
+   "description": "I know what you're thinking. \"Why 97?! What is Telamon's deal? That makes no sense.\" To these people, I say: \"YOU MAKE NO SENSE\". 97 is an elite number of kills. If you get that many, you rock.",
+   "displayName": "97 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Saya tahu apa yang Anda pikirkan. \"Mengapa 97?! Apa kesepakatan Telamon? Itu tidak masuk akal. \"Kepada orang-orang ini, saya berkata: \" ANDA TIDAK MEMBUAT SENYAM.\" 97 adalah angka pembunuhan elit. Jika Anda mendapatkan sebanyak itu, Anda batu.",
+   "enabled": true,
+   "iconImageId": 14468802,
+   "displayIconImageId": 14468802,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1,
+    "awardedCount": 75554,
+    "winRatePercentage": 0.001
+   },
+   "created": "2009-08-14T01:30:49.803Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 21557,
+    "name": "Games",
+    "type": "User"
+   },
+   "id": 76680134,
+   "name": "The Last Egg",
+   "description": "This the last one. It is only collectible when you have all the others. Frustrating, isn't it? I blame Sorcus.",
+   "displayName": "The Last Egg",
+   "displayDescription": "This the last one. It is only collectible when you have all the others. Frustrating, isn't it? I blame Sorcus.",
+   "enabled": true,
+   "iconImageId": 76680089,
+   "displayIconImageId": 76680089,
+   "awarder": {
+    "id": 76530952,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 469866,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-04-05T21:27:33.733Z",
+   "updated": "2012-11-02T00:08:50.313Z"
+  },
+  {
+   "creator": {
+    "id": 8849253,
+    "name": "flamingiceriver",
+    "type": "User"
+   },
+   "id": 87970555,
+   "name": "Alpha Tester",
+   "description": "You played Ro-Halo during it alpha stage. Long before we finish the game.",
+   "displayName": "Alpha Tester",
+   "displayDescription": "You played Ro-Halo during it alpha stage. Long before we finish the game.",
+   "enabled": false,
+   "iconImageId": 87970348,
+   "displayIconImageId": 87970348,
+   "awarder": {
+    "id": 29894806,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 115,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-07-26T14:57:45.127Z",
+   "updated": "2016-09-22T21:11:21.11Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 52331578,
+   "name": "You Killed the Creator. ",
+   "description": "o.o\r\n\r\nMeanie D:",
+   "displayName": "Anda Membunuh Sang Pencipta.",
+   "displayDescription": "o.o\n\r\nKerudung D:",
+   "enabled": false,
+   "iconImageId": 52331523,
+   "displayIconImageId": 52331523,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 130,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-05-22T19:31:53.303Z",
+   "updated": "2013-06-12T23:29:20.347Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54505119,
+   "name": "The Concrete Egg of Rooftop Murder",
+   "description": "Likely on a roof. Who knows.",
+   "displayName": "Telur Beton Pembunuhan di Atap",
+   "displayDescription": "Kemungkinan di atap. Siapa yang tahu.",
+   "enabled": false,
+   "iconImageId": 54505088,
+   "displayIconImageId": 54505088,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 6095,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T18:09:49.8Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54505744,
+   "name": "Cracked Egg of The Red Moon.",
+   "description": "Is it true that KOOL KILLER went to the moon? No one will know because if you ask him he will kill you before you finish asking >:)",
+   "displayName": "Telur Retak Bulan Merah.",
+   "displayDescription": "Apakah benar bahwa KOOL KILLER pergi ke bulan? Tidak ada yang akan tahu karena jika Anda bertanya padanya dia akan membunuh Anda sebelum Anda selesai bertanya >:)",
+   "enabled": false,
+   "iconImageId": 54505651,
+   "displayIconImageId": 54505651,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 1548,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T18:16:14.47Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54485571,
+   "name": "The Evil egg of Epicness",
+   "description": "The grin of his face.... It looks so.... Familiar.",
+   "displayName": "Telur Jahat dari Epicness",
+   "displayDescription": "Senyum di wajahnya.... Sepertinya begitu.... Familiar.",
+   "enabled": false,
+   "iconImageId": 54485555,
+   "displayIconImageId": 54485555,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 9181,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T13:36:14.44Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  }
+ ]
+}

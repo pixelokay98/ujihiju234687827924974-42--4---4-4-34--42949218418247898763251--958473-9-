@@ -1,0 +1,25 @@
+{
+ "data": [
+  {
+   "episode_id": 95346,
+   "likeCount": 2600,
+   "dislikeCount": 13,
+   "userLikeStatus": 0,
+   "reso": [
+    "720p"
+   ],
+   "stream": [
+    {
+     "reso": "720p",
+     "link": "https://s3.animeverse.id/ro/760f-1734519414811.mp4",
+     "provide": 871
+    },
+    {
+     "reso": "720p",
+     "link": "https://pixeldrain.com/api/file/p74eunu4?download",
+     "provide": 99
+    }
+   ]
+  }
+ ]
+}

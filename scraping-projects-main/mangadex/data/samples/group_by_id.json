@@ -1,0 +1,94 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "a4ae587f-9958-4250-a50f-45f9025dd8e0",
+  "type": "scanlation_group",
+  "attributes": {
+   "name": "Princess Alliance",
+   "altNames": [],
+   "locked": true,
+   "website": null,
+   "ircServer": null,
+   "ircChannel": null,
+   "discord": "fbbFtmnkXu",
+   "contactEmail": null,
+   "description": "﻿![](https://i.imgur.com/mqEy9Xv.png)  \n  \nHello! We're **Princess Alliance,** a ~~cult~~ group  \nmade up of very nice, very sleep deprived,  \nand overworked masos!﻿  \n  \n  \n**Our current projects**:   \n1. *The Flower That Wields a Sword*\n2. *The Saintess Is Stuck in the Wall!* (NSFW)\n\n \n  \n﻿  \n﻿**We're also recruiting for:**  \n⚔️ Korean Translators      \n﻿⚔️ Cleaner/Redrawer  \n﻿⚔️ Typesetter\n(other positions are also welcome)\n  \n  \n  \nIf you're interested in joining the alliance,  \nslide into our Discord! See you there ﻿❦",
+   "twitter": null,
+   "mangaUpdates": "https://www.mangaupdates.com/group/060j541/princess-alliance",
+   "focusedLanguages": [
+    "en"
+   ],
+   "official": false,
+   "verified": false,
+   "inactive": false,
+   "publishDelay": null,
+   "exLicensed": false,
+   "createdAt": "2021-04-19T21:45:59+00:00",
+   "updatedAt": "2026-09-21T15:04:07+00:00",
+   "version": 23
+  },
+  "relationships": [
+   {
+    "id": "a1641d05-782b-4d9b-aa1e-ff70d6fadca9",
+    "type": "leader",
+    "attributes": {
+     "username": "deeandra",
+     "roles": [
+      "ROLE_GROUP_LEADER",
+      "ROLE_GROUP_MEMBER",
+      "ROLE_MEMBER",
+      "ROLE_POWER_UPLOADER"
+     ],
+     "avatarFileName": "3d6e0161-131e-4750-8dea-ad33e67a1fed.jpg",
+     "bannerFileName": null,
+     "version": 2976
+    }
+   },
+   {
+    "id": "264d8646-5b58-4f37-bbbd-1b6b44aa3027",
+    "type": "member"
+   },
+   {
+    "id": "6ad75638-190e-450b-9c7b-2fc507e7ec21",
+    "type": "member"
+   },
+   {
+    "id": "77ffaf82-c1b2-4f3a-be28-a93de2ef308c",
+    "type": "member"
+   },
+   {
+    "id": "7f1a529b-25cb-4983-b37a-4e2e21c5c1f7",
+    "type": "member"
+   },
+   {
+    "id": "811fd8fd-3b56-4d51-ab18-3a3066b5d93b",
+    "type": "member"
+   },
+   {
+    "id": "955c11cc-8f81-4084-b347-b5aa02f6f796",
+    "type": "member"
+   },
+   {
+    "id": "a1641d05-782b-4d9b-aa1e-ff70d6fadca9",
+    "type": "member"
+   },
+   {
+    "id": "ccda5f2f-96d7-4451-bcd9-e2d1663b8e0c",
+    "type": "member"
+   },
+   {
+    "id": "deae692c-6820-43c4-8d59-2ad6801ae0ff",
+    "type": "member"
+   },
+   {
+    "id": "e4d9c8ec-5f0c-48db-b0d9-0a6de515935c",
+    "type": "member"
+   },
+   {
+    "id": "f97b649b-b614-4cae-9b17-d460412e2b7a",
+    "type": "member"
+   }
+  ]
+ }
+}

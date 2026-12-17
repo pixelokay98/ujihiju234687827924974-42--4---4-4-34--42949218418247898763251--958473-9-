@@ -1,0 +1,234 @@
+{
+ "request": "GET /comic/detail?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823874"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "id": "c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+   "title": "Return Of The Mount Hua Sect",
+   "alt_titles": [
+    "Return of the Blossoming Blade",
+    "화산귀환",
+    "Return of Sword Master",
+    "Volcanic Return",
+    "剑尊归来",
+    "劍尊歸來",
+    "Hoa Sơn Quy Hoàn",
+    "Return of the Flowery Mountain Sect",
+    "Retorno da seita do monte hua",
+    "El regreso de la secta del monte hua",
+    "Le retour du clan Hwasan",
+    "Hwasangwihwan",
+    "Die Rückkehr der Huashan-Sekte",
+    "El retorno de la hoja del Ciruelo",
+    "El retorno del Monte Hua",
+    "Hwasan Gwihwan",
+    "O retorno da seita do Monte Hua",
+    "Return of the Huashan Sect",
+    "Return of the Sword Master (LICO)",
+    "Secta de la montaña",
+    "劍尊歸來 第二季",
+    "花山歸還",
+    "華山帰還"
+   ],
+   "type": "manhwa",
+   "status": "releasing",
+   "content_rating": "safe",
+   "year": 2021,
+   "original_language": "kr",
+   "poster": "https://anime.omnifylabs.sbs/proxy/image/FnBcGt3CpCuX9ySaqouLxSxdxaQGuw_nFxP-nKxzGpvifVj6QoxWVkw_DCwueUYBbsQEo6zolALcUEPc2MGGiqkFO-OEENKZfAnY2wUEJ0nWr90bxB5V4spYe8_wZGFctOutaXFyA3lHfPYCwY7-2upgHmIJvQMIAZzOITfs2MKH6JcNKxVm22Zy.png",
+   "covers_count": 1,
+   "synopsis": "Chung Myung Murid ke- 13 dari Mount hua sect salah satu dari 3 swordsman terkuat Plum Blossom Sword Saint Mengalahkan Cheonn Ma yang membawa kehancuran pada dunia ini. Setelah pertarungan tersebut ia menghembuskan nafas terakhirnya di atas gunung tempat mount hua sect berada. dia terlahir kembali 100 tahun kemudian di dalam tubuh seorang anak kecil > Apa?, Sekte Mount Hua telah hancur? > Omong kosong macam apa itu > \\[!caution] > Badass MC",
+   "rank": 12,
+   "rating": 9.8,
+   "follows_total": 109033,
+   "latest_chapter": 191,
+   "authors": [
+    {
+     "id": 266,
+     "name": "Biga"
+    }
+   ],
+   "artists": [
+    {
+     "id": 267,
+     "name": "LICO"
+    }
+   ],
+   "genres": [
+    {
+     "id": 17,
+     "name": "Comedy",
+     "slug": "comedy"
+    },
+    {
+     "id": 25,
+     "name": "Action",
+     "slug": "action"
+    },
+    {
+     "id": 26,
+     "name": "Adventure",
+     "slug": "adventure"
+    },
+    {
+     "id": 27,
+     "name": "Fantasy",
+     "slug": "fantasy"
+    },
+    {
+     "id": 28,
+     "name": "Martial Arts",
+     "slug": "martial-arts"
+    },
+    {
+     "id": 35,
+     "name": "Drama",
+     "slug": "drama"
+    },
+    {
+     "id": 95,
+     "name": "Shounen",
+     "slug": "shounen"
+    },
+    {
+     "id": 1433,
+     "name": "Wuxia",
+     "slug": "wuxia"
+    }
+   ],
+   "tags": [
+    {
+     "id": 3317,
+     "name": "Reincarnation",
+     "slug": "reincarnation"
+    },
+    {
+     "id": 3330,
+     "name": "Cultivation",
+     "slug": "cultivation"
+    },
+    {
+     "id": 3353,
+     "name": "Time Travel",
+     "slug": "time-travel"
+    },
+    {
+     "id": 3324,
+     "name": "Long Strip",
+     "slug": "long-strip"
+    },
+    {
+     "id": 3325,
+     "name": "Web Comic",
+     "slug": "web-comic"
+    },
+    {
+     "id": 3326,
+     "name": "Adaptation",
+     "slug": "adaptation-2"
+    },
+    {
+     "id": 3327,
+     "name": "Full Color",
+     "slug": "full-color"
+    }
+   ],
+   "trackers": {},
+   "recommendations": [
+    {
+     "id": "c2-4751525f-359c-423a-9fdb-44d40ac8105d",
+     "title": "The Return Of the Crazy Demon",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 9.5,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/-gPlTs3vIAmE6E12sTA76SnB2D1MCv0DGI6nEisQrIzS_-9hF-oSn93hizukslNa4cvfT_UXXq_ePFxSw5MZv2UqUTKUI1hjnZX-Sk3YyGasmQVfoH76Zhqew5MeRRiylNxhYz2WyzgoOTkjQkP4z86spUVjqGYjD92LRNxjcC25fI-6BmEfzW-z.png"
+    },
+    {
+     "id": "c2-6b7ef493-48f9-4f53-976c-a01e4659ae03",
+     "title": "Rebuild Of Icy Mount Hua Sect",
+     "type": "manga",
+     "content_rating": "safe",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/Kzgw-K1HVBgy6ZSNhJURXoc2Nk6guo6F36pSvWatAzNZPD-UGpIeGrpoGXe-gwPG40ce76pO2rta23f5H0hTkBJhDamqNGkO_6hhLLeBmm5ZVtzd4zUYGVk029wJ7MVOozo3ewNHUMSmcJsfpPjdPqn6rQ.png"
+    },
+    {
+     "id": "c2-84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+     "title": "Records of the Demonic Path’s Return",
+     "type": "manga",
+     "content_rating": "safe",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/i4fYymm_yXOeD1ztqhXaqt0G7JVKQH2bp3cjw9YDT7E4RsJYSzmW2Pf1Q0YwJoteknn2IPrvvhccXfCmcDlHHMUIUWtJ_-JAKQluY0HSwWvzYKA7juKDC38NOr8eDIx0ftGoqxiouziIc0_Em1mEqMTV0w.png"
+    },
+    {
+     "id": "c2-7276358b-caf5-47bb-a186-f1a008897949",
+     "title": "The Heavenly Path Is Not Stupid",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 7.5,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/FmfxvraCCMQiiU7xnX5wcZeOmwpYfqz7H53XfkbwJmj4bF76v78P70UYHy43KK36UJlEZor9CHSLgP7Env7oPGVKtZddoOkc37edCt_BfBiYPQLjKqndn1_QqZKWH5sw_PZ8ajMPHEHAkjdGeA5Uf62uU8ljfw2kcizB5879s6_QAYvObZ928iMn.png"
+    },
+    {
+     "id": "c2-f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+     "title": "Keep A Low Profile, Sect Leader",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 8.4,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/pnvbo_VOGZP2avIrVqC9-q_WsuyjclMOW6axHa1W0aKvjxkXdH5RP3X55YMtvo5Pc-4fhjTmSXMGL9dnnbxTwvTYyolkFujlq66j3Aaro6fJC8e8LMcDn1NcdFBN-96fuiUWw-aHkv3LmXA-JpT8gyYCwIFxtJwBEAWVYmPPhApGBg.png"
+    },
+    {
+     "id": "c2-7eaf3a89-1dd8-4fb6-bb48-5b466d8d442a",
+     "title": "Reborn as The Heavenly Demon",
+     "type": "manga",
+     "content_rating": "safe",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/shd9pRuZaRibX_g1fVqAK9DKZXZaXCr9O-9Pt0C7Z5B5NigygG0jvfyRhSaytuKmHleQU5RQFjNmQaxbnzpPsGs_H9WkJAyEjPFxJpshfehjN-DpZfkHLcCXFFqBECbjzte4AcKTD8S0qw0AyqwnRuXoJg.png"
+    },
+    {
+     "id": "c2-bdbb6be6-3e87-4f12-a3ca-49edde7b3704",
+     "title": "The More I Die the More Invincible I Become",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 7.5,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/i0i-bytxUtloRuR3E1ahOY4f7-X-P0IvkCdgLw8MXMO7LvW_sP9AaIdo-Hhf2-lmhRY6VnS-vKHvMvie5mRJIfSiBz27SHPc2Bg48_Q80rAqclGHlu93GfxHhPlMJX149Jon12hBsRR3xrQndKCiVe3-1JfXY6j1PDCGamaz07JcehMip2iOF6lk.png"
+    },
+    {
+     "id": "c2-724e04ff-14cd-4172-9ebf-980eaf6b8510",
+     "title": "Chronicles Of The Martial God’s Return",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 8.3,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/DouCOjDv0G8xiRuonmlrctmTjkeLQQ5M2ykq7IIy7392AAskaQA3jSx5R2mw_3OWe08tavkkFkzUVbSjtU3WU_Jm6R2fyMEaTZBF-BQJznDzHoRDkAfU3abqIwDArEeOPKbqIhP4Ha8oH_wVxYKxFKJHN0ZWYnLwT7UcqKr90N35J0G3MvJkNW3K.png"
+    },
+    {
+     "id": "c2-462adeef-c8a4-4bda-9f44-add26d350a9e",
+     "title": "Reborn in a Cyber-Cultivation World: I Fight My Way to the Top",
+     "type": "manga",
+     "content_rating": "safe",
+     "rating": 7.5,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/70QoOztkqRubOKddFSLCCOvWD8wSRA369jrEyNvo49B1EyQgtCHtBuhEBkQq4qCYZ5cTtb73nx6F9hU_oZJBlTBub3Fj-6M2IZd62c1YwpYTRFS8CtzK69i1cOkw0MHURhcuma0RSxwVRTGCwe9bzc8y3JZvvjjWEZylF0y7gVksJQjNQs8TbNZ_.png"
+    },
+    {
+     "id": "c2-f56d9283-2395-4d52-b793-adc5a6cb238f",
+     "title": "Fist Demon Of Mount Hua",
+     "type": "manga",
+     "content_rating": "safe",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/rT7SuWcYUAADMt9rOgecupe5i0gisflaRyanG8UD-WV4XVfLyK9wzPFHcjHqwzReL5mstvdt96zt_KFznh-J7llvUDqtGtCwOwBImC8UlxO-oJ_D_t8tpOkPVWolQ3vEa_P4nDCHoj1wxiG_zx2KnDL-nA.png"
+    }
+   ],
+   "collections": [],
+   "translating_groups": [],
+   "languages": [
+    "en",
+    "id"
+   ]
+  }
+ }
+}

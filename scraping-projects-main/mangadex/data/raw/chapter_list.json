@@ -1,0 +1,7409 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "0aaf8b27-0013-4ae0-8935-91a089466874",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:38:24+00:00",
+    "readableAt": "2018-01-15T16:38:24+00:00",
+    "createdAt": "2018-01-15T16:38:24+00:00",
+    "updatedAt": "2024-12-30T13:12:39+00:00",
+    "version": 3,
+    "pages": 15
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "bbf176a0-ea53-4b8b-8e23-8aa192e838d5",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:38:57+00:00",
+    "readableAt": "2018-01-15T16:38:57+00:00",
+    "createdAt": "2018-01-15T16:38:57+00:00",
+    "updatedAt": "2018-01-15T16:38:57+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "aff0e720-88f2-45c5-8d9e-817f84d4c306",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:39:53+00:00",
+    "readableAt": "2018-01-15T16:39:53+00:00",
+    "createdAt": "2018-01-15T16:39:53+00:00",
+    "updatedAt": "2018-01-15T16:39:53+00:00",
+    "version": 1,
+    "pages": 12
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "dfc5a5cc-8b36-4f0c-a272-ae69802c91f8",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:41:00+00:00",
+    "readableAt": "2018-01-15T16:41:00+00:00",
+    "createdAt": "2018-01-15T16:41:00+00:00",
+    "updatedAt": "2018-01-15T16:41:00+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "7c03d00c-55f5-4370-bb00-8bc3dafee36c",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "9",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:46:56+00:00",
+    "readableAt": "2018-01-15T16:46:56+00:00",
+    "createdAt": "2018-01-15T16:46:56+00:00",
+    "updatedAt": "2018-01-15T16:46:56+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "07593c0a-663f-4eaa-acb3-4b7a030c7ec6",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "10",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:47:45+00:00",
+    "readableAt": "2018-01-15T16:47:45+00:00",
+    "createdAt": "2018-01-15T16:47:45+00:00",
+    "updatedAt": "2018-01-15T16:47:45+00:00",
+    "version": 1,
+    "pages": 16
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "127820bd-8fc5-47b8-8782-e680317bf41d",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "d186aaeb-3968-4d9f-b6f9-d49b40bda193",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T16:59:50+00:00",
+    "readableAt": "2018-01-15T16:59:50+00:00",
+    "createdAt": "2018-01-15T16:59:50+00:00",
+    "updatedAt": "2018-01-15T16:59:50+00:00",
+    "version": 1,
+    "pages": 22
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "ed7bcfac-fc7e-4c63-9809-f551cbeca429",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0c018f43-9abd-47f2-8cdd-648254247907",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T17:04:37+00:00",
+    "readableAt": "2018-01-15T17:04:37+00:00",
+    "createdAt": "2018-01-15T17:04:37+00:00",
+    "updatedAt": "2018-01-15T17:04:37+00:00",
+    "version": 1,
+    "pages": 18
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "758cf009-962e-4209-86f0-881dc4d907c9",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "a9a39c95-4f04-43d7-95f4-4973f1b7fdc4",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T18:39:14+00:00",
+    "readableAt": "2018-01-15T18:39:14+00:00",
+    "createdAt": "2018-01-15T18:39:14+00:00",
+    "updatedAt": "2018-01-15T18:39:14+00:00",
+    "version": 1,
+    "pages": 34
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c0ffc3e0-4c80-4cf7-9c2f-befb427e8cb1",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "04366fab-644c-4af2-9985-4abcb7301bbd",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T21:03:44+00:00",
+    "readableAt": "2018-01-15T21:03:44+00:00",
+    "createdAt": "2018-01-15T21:03:44+00:00",
+    "updatedAt": "2018-01-15T21:03:44+00:00",
+    "version": 1,
+    "pages": 22
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c13e0d14-dc23-452f-88d6-1024128e8735",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "037e9fbf-b442-414c-bc0d-58e4237adbaf",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T21:25:55+00:00",
+    "readableAt": "2018-01-15T21:25:55+00:00",
+    "createdAt": "2018-01-15T21:25:55+00:00",
+    "updatedAt": "2018-01-15T21:25:55+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "f567872b-48f6-4ba3-a698-f4c79049a2ef",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "381deb72-170b-4258-9243-3655d8ab6eec",
+   "type": "chapter",
+   "attributes": {
+    "volume": null,
+    "chapter": null,
+    "title": "Oneshot",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T21:34:20+00:00",
+    "readableAt": "2018-01-15T21:34:20+00:00",
+    "createdAt": "2018-01-15T21:34:20+00:00",
+    "updatedAt": "2018-01-15T21:34:20+00:00",
+    "version": 1,
+    "pages": 58
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "bbfe9259-e78e-4f28-bf0d-066e9378f393",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "13175bbd-b0dc-446c-84c5-dfd5de5d6f75",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T21:52:02+00:00",
+    "readableAt": "2018-01-15T21:52:02+00:00",
+    "createdAt": "2018-01-15T21:52:02+00:00",
+    "updatedAt": "2018-01-15T21:52:02+00:00",
+    "version": 1,
+    "pages": 13
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ccd4f00f-97b8-416a-b266-5fb0dd2981a7",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:10:11+00:00",
+    "readableAt": "2018-01-15T22:10:11+00:00",
+    "createdAt": "2018-01-15T22:10:11+00:00",
+    "updatedAt": "2018-01-15T22:10:11+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "d3df5ba6-c24e-4b87-ac27-ed127f140ea9",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:11:25+00:00",
+    "readableAt": "2018-01-15T22:11:25+00:00",
+    "createdAt": "2018-01-15T22:11:25+00:00",
+    "updatedAt": "2018-01-15T22:11:25+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "a0a87081-d2ba-469e-8d03-5693f3e66471",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:12:32+00:00",
+    "readableAt": "2018-01-15T22:12:32+00:00",
+    "createdAt": "2018-01-15T22:12:32+00:00",
+    "updatedAt": "2018-01-15T22:12:32+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "12b8716f-a166-42f7-b315-9c8c7bcd153c",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "9",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:14:53+00:00",
+    "readableAt": "2018-01-15T22:14:53+00:00",
+    "createdAt": "2018-01-15T22:14:53+00:00",
+    "updatedAt": "2018-01-15T22:14:53+00:00",
+    "version": 1,
+    "pages": 12
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "1d39cff8-f10f-473b-bcfa-f14830c8605f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "10",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:15:20+00:00",
+    "readableAt": "2018-01-15T22:15:20+00:00",
+    "createdAt": "2018-01-15T22:15:20+00:00",
+    "updatedAt": "2018-01-15T22:15:20+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "3f8b1901-1db5-4a12-bcf9-cf95e2159b3a",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "11",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:15:52+00:00",
+    "readableAt": "2018-01-15T22:15:52+00:00",
+    "createdAt": "2018-01-15T22:15:52+00:00",
+    "updatedAt": "2018-01-15T22:15:52+00:00",
+    "version": 1,
+    "pages": 18
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "cffa26e7-12da-4299-b156-dfb9a00666ff",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "e23431d4-91ae-4ad6-9bff-4c105bf8d5fb",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:42:21+00:00",
+    "readableAt": "2018-01-15T22:42:21+00:00",
+    "createdAt": "2018-01-15T22:42:21+00:00",
+    "updatedAt": "2018-01-15T22:42:21+00:00",
+    "version": 1,
+    "pages": 37
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0af32a54-833a-424d-803f-2e8ac263e4fe",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:43:01+00:00",
+    "readableAt": "2018-01-15T22:43:01+00:00",
+    "createdAt": "2018-01-15T22:43:01+00:00",
+    "updatedAt": "2018-01-15T22:43:01+00:00",
+    "version": 1,
+    "pages": 34
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "08eea437-bbb2-4555-a310-ee964fb5cb2c",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:43:43+00:00",
+    "readableAt": "2018-01-15T22:43:43+00:00",
+    "createdAt": "2018-01-15T22:43:43+00:00",
+    "updatedAt": "2018-01-15T22:43:43+00:00",
+    "version": 1,
+    "pages": 32
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "5eae089f-552c-4fc6-9c23-b843c14ac0a2",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3.1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:45:19+00:00",
+    "readableAt": "2018-01-15T22:45:19+00:00",
+    "createdAt": "2018-01-15T22:45:19+00:00",
+    "updatedAt": "2018-01-15T22:45:19+00:00",
+    "version": 1,
+    "pages": 42
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "d8a31edf-5c3a-40c7-8a72-024b5a880907",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3.2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:46:00+00:00",
+    "readableAt": "2018-01-15T22:46:00+00:00",
+    "createdAt": "2018-01-15T22:46:00+00:00",
+    "updatedAt": "2018-01-15T22:46:00+00:00",
+    "version": 1,
+    "pages": 39
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "45253b3a-05c6-48c4-a428-d00efaeadb16",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T22:47:47+00:00",
+    "readableAt": "2018-01-15T22:47:47+00:00",
+    "createdAt": "2018-01-15T22:47:47+00:00",
+    "updatedAt": "2018-01-15T22:47:47+00:00",
+    "version": 1,
+    "pages": 41
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "629f2951-b827-4413-b19d-3de91af7d611",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0200d95d-1acf-4f58-a748-d300528340bd",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:38:23+00:00",
+    "readableAt": "2018-01-15T23:38:23+00:00",
+    "createdAt": "2018-01-15T23:38:23+00:00",
+    "updatedAt": "2018-01-15T23:38:23+00:00",
+    "version": 1,
+    "pages": 18
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "bc39118c-0581-4539-9658-6c9cab1ef933",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:38:44+00:00",
+    "readableAt": "2018-01-15T23:38:44+00:00",
+    "createdAt": "2018-01-15T23:38:44+00:00",
+    "updatedAt": "2018-01-15T23:38:44+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "80fe5883-662f-4894-933a-83f88d03d115",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:39:41+00:00",
+    "readableAt": "2018-01-15T23:39:41+00:00",
+    "createdAt": "2018-01-15T23:39:41+00:00",
+    "updatedAt": "2018-01-15T23:39:41+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "348e9a3f-5b0d-421a-817a-8a93572c9e00",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:40:00+00:00",
+    "readableAt": "2018-01-15T23:40:00+00:00",
+    "createdAt": "2018-01-15T23:40:00+00:00",
+    "updatedAt": "2018-01-15T23:40:00+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "8ed20241-684c-4c28-b142-40a7e10ced57",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "9",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:43:03+00:00",
+    "readableAt": "2018-01-15T23:43:03+00:00",
+    "createdAt": "2018-01-15T23:43:03+00:00",
+    "updatedAt": "2018-01-15T23:43:03+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "2c56e5b3-c029-4015-b18c-af721f7ddf46",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "10",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:43:41+00:00",
+    "readableAt": "2018-01-15T23:43:41+00:00",
+    "createdAt": "2018-01-15T23:43:41+00:00",
+    "updatedAt": "2018-01-15T23:43:41+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "01c030ca-71e7-4696-a922-628bab069269",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "11",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:44:06+00:00",
+    "readableAt": "2018-01-15T23:44:06+00:00",
+    "createdAt": "2018-01-15T23:44:06+00:00",
+    "updatedAt": "2018-01-15T23:44:06+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "578462d3-3ddf-4f88-bdb1-eb9fefefa033",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "12",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:44:35+00:00",
+    "readableAt": "2018-01-15T23:44:35+00:00",
+    "createdAt": "2018-01-15T23:44:35+00:00",
+    "updatedAt": "2018-01-15T23:44:35+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "b4e777fc-0419-45a2-856a-ca3015a4fa09",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "13",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:45:04+00:00",
+    "readableAt": "2018-01-15T23:45:04+00:00",
+    "createdAt": "2018-01-15T23:45:04+00:00",
+    "updatedAt": "2018-01-15T23:45:04+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "abb52fcd-da01-40d0-9b46-5ef0ac6c57d2",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "14",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:46:01+00:00",
+    "readableAt": "2018-01-15T23:46:01+00:00",
+    "createdAt": "2018-01-15T23:46:01+00:00",
+    "updatedAt": "2018-01-15T23:46:01+00:00",
+    "version": 1,
+    "pages": 18
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "44c0ab2e-1823-45f8-ad0c-cadc5303aaa7",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "15",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:46:58+00:00",
+    "readableAt": "2018-01-15T23:46:58+00:00",
+    "createdAt": "2018-01-15T23:46:58+00:00",
+    "updatedAt": "2018-01-15T23:46:58+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ec418570-8900-4bb4-b592-cff83fcf981f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "16",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:50:54+00:00",
+    "readableAt": "2018-01-15T23:50:54+00:00",
+    "createdAt": "2018-01-15T23:50:54+00:00",
+    "updatedAt": "2018-01-15T23:50:54+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "6f226df6-a5f7-4969-9c61-838a8d865819",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "17",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:51:20+00:00",
+    "readableAt": "2018-01-15T23:51:20+00:00",
+    "createdAt": "2018-01-15T23:51:20+00:00",
+    "updatedAt": "2018-01-15T23:51:20+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "dbfbd5a8-d491-40c3-8304-7243ee853982",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "18",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:51:50+00:00",
+    "readableAt": "2018-01-15T23:51:50+00:00",
+    "createdAt": "2018-01-15T23:51:50+00:00",
+    "updatedAt": "2018-01-15T23:51:50+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "36fa16de-18e7-4398-89e6-60b43d7f2951",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "19",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:52:22+00:00",
+    "readableAt": "2018-01-15T23:52:22+00:00",
+    "createdAt": "2018-01-15T23:52:22+00:00",
+    "updatedAt": "2018-01-15T23:52:22+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0eb4286e-077a-4d07-b640-583d976d3b09",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "20",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:52:55+00:00",
+    "readableAt": "2018-01-15T23:52:55+00:00",
+    "createdAt": "2018-01-15T23:52:55+00:00",
+    "updatedAt": "2018-01-15T23:52:55+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "5b0cd995-fc3e-42b7-b9e1-8b9e05e60c21",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "21",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:53:20+00:00",
+    "readableAt": "2018-01-15T23:53:20+00:00",
+    "createdAt": "2018-01-15T23:53:20+00:00",
+    "updatedAt": "2018-01-15T23:53:20+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "e04f67e2-0f24-440d-8361-0a85e1ffe7f4",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "22",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:53:45+00:00",
+    "readableAt": "2018-01-15T23:53:45+00:00",
+    "createdAt": "2018-01-15T23:53:45+00:00",
+    "updatedAt": "2018-01-15T23:53:45+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "9a5e67a8-2402-4e9c-8ca4-7e4948e80554",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "23",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:54:13+00:00",
+    "readableAt": "2018-01-15T23:54:13+00:00",
+    "createdAt": "2018-01-15T23:54:13+00:00",
+    "updatedAt": "2018-01-15T23:54:13+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "d03c99fa-9626-448f-806b-7229b14d7955",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "24",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:55:00+00:00",
+    "readableAt": "2018-01-15T23:55:00+00:00",
+    "createdAt": "2018-01-15T23:55:00+00:00",
+    "updatedAt": "2018-01-15T23:55:00+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "98f08f65-8e1f-49f5-8cec-a8e0abf996a8",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "25",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:55:23+00:00",
+    "readableAt": "2018-01-15T23:55:23+00:00",
+    "createdAt": "2018-01-15T23:55:23+00:00",
+    "updatedAt": "2018-01-15T23:55:23+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "a73bbc77-dc61-4f75-8772-42d230da187a",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "26",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-15T23:55:52+00:00",
+    "readableAt": "2018-01-15T23:55:52+00:00",
+    "createdAt": "2018-01-15T23:55:52+00:00",
+    "updatedAt": "2018-01-15T23:55:52+00:00",
+    "version": 1,
+    "pages": 12
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "af6b26ab-b3dd-4e87-8a7a-7fd988482eb2",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ee4143bf-17a4-4b9f-ab5a-188e10a74b79",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:12:17+00:00",
+    "readableAt": "2018-01-16T01:12:17+00:00",
+    "createdAt": "2018-01-16T01:12:17+00:00",
+    "updatedAt": "2018-01-16T01:12:17+00:00",
+    "version": 1,
+    "pages": 26
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "dd521d6e-1185-4e2b-83b2-2a86640d2adb",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "405c52ba-2178-43fe-a6c0-523eff30e8a7",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:13:21+00:00",
+    "readableAt": "2018-01-16T01:13:21+00:00",
+    "createdAt": "2018-01-16T01:13:21+00:00",
+    "updatedAt": "2018-01-16T01:13:21+00:00",
+    "version": 1,
+    "pages": 20
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "dd521d6e-1185-4e2b-83b2-2a86640d2adb",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ed12f4bb-3335-4b65-b4da-28f3462ccc96",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:14:11+00:00",
+    "readableAt": "2018-01-16T01:14:11+00:00",
+    "createdAt": "2018-01-16T01:14:11+00:00",
+    "updatedAt": "2018-01-16T01:14:11+00:00",
+    "version": 1,
+    "pages": 24
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "dd521d6e-1185-4e2b-83b2-2a86640d2adb",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "76866eb7-c761-4f8d-b53c-05fa69da8f91",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:14:42+00:00",
+    "readableAt": "2018-01-16T01:14:42+00:00",
+    "createdAt": "2018-01-16T01:14:42+00:00",
+    "updatedAt": "2018-01-16T01:14:42+00:00",
+    "version": 1,
+    "pages": 26
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "dd521d6e-1185-4e2b-83b2-2a86640d2adb",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "9e961e4b-223b-41d3-9ef3-e533782a4d6d",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:39:12+00:00",
+    "readableAt": "2018-01-16T01:39:12+00:00",
+    "createdAt": "2018-01-16T01:39:12+00:00",
+    "updatedAt": "2018-01-16T01:39:12+00:00",
+    "version": 1,
+    "pages": 17
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "7cb2fe00-649b-4a35-b3a9-7db8c36587fb",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:39:55+00:00",
+    "readableAt": "2018-01-16T01:39:55+00:00",
+    "createdAt": "2018-01-16T01:39:55+00:00",
+    "updatedAt": "2018-01-16T01:39:55+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "36e6e7e7-31c2-4c01-a9ca-5246503b253e",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:40:09+00:00",
+    "readableAt": "2018-01-16T01:40:09+00:00",
+    "createdAt": "2018-01-16T01:40:09+00:00",
+    "updatedAt": "2018-01-16T01:40:09+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "6fb5f2be-35c4-4a66-aca6-379051f678e8",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:40:27+00:00",
+    "readableAt": "2018-01-16T01:40:27+00:00",
+    "createdAt": "2018-01-16T01:40:27+00:00",
+    "updatedAt": "2018-01-16T01:40:27+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0908fad0-30f8-4efb-9b2f-7ca8a2b6d406",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "9",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:42:17+00:00",
+    "readableAt": "2018-01-16T01:42:17+00:00",
+    "createdAt": "2018-01-16T01:42:17+00:00",
+    "updatedAt": "2018-01-16T01:42:17+00:00",
+    "version": 1,
+    "pages": 4
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "95f0a941-c647-4893-8218-1599b43c0b37",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "10",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:43:45+00:00",
+    "readableAt": "2018-01-16T01:43:45+00:00",
+    "createdAt": "2018-01-16T01:43:45+00:00",
+    "updatedAt": "2018-01-16T01:43:45+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "da8c4a69-1b76-4bdf-8974-871b6aface89",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "11",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:44:02+00:00",
+    "readableAt": "2018-01-16T01:44:02+00:00",
+    "createdAt": "2018-01-16T01:44:02+00:00",
+    "updatedAt": "2018-01-16T01:44:02+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "1d9f678c-786f-4b00-a9bb-e0d30ed9036f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "12",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:44:22+00:00",
+    "readableAt": "2018-01-16T01:44:22+00:00",
+    "createdAt": "2018-01-16T01:44:22+00:00",
+    "updatedAt": "2018-01-16T01:44:22+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "8df63fe9-9575-4c12-8963-58713e7490eb",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "13",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:45:41+00:00",
+    "readableAt": "2018-01-16T01:45:41+00:00",
+    "createdAt": "2018-01-16T01:45:41+00:00",
+    "updatedAt": "2018-01-16T01:45:41+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "54b69231-94c8-42a8-af79-95e38d72c2e2",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "14",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:46:16+00:00",
+    "readableAt": "2018-01-16T01:46:16+00:00",
+    "createdAt": "2018-01-16T01:46:16+00:00",
+    "updatedAt": "2018-01-16T01:46:16+00:00",
+    "version": 1,
+    "pages": 15
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "03f46320-e2f0-4e37-8af2-5160d9badd8c",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "15",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:46:34+00:00",
+    "readableAt": "2018-01-16T01:46:34+00:00",
+    "createdAt": "2018-01-16T01:46:34+00:00",
+    "updatedAt": "2018-01-16T01:46:34+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "5f6bbbf9-87ce-454a-89cf-4481d57f7114",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "16",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:46:59+00:00",
+    "readableAt": "2018-01-16T01:46:59+00:00",
+    "createdAt": "2018-01-16T01:46:59+00:00",
+    "updatedAt": "2018-01-16T01:46:59+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "6da3570e-913c-4802-a871-1fad824a9617",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "17",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:47:21+00:00",
+    "readableAt": "2018-01-16T01:47:21+00:00",
+    "createdAt": "2018-01-16T01:47:21+00:00",
+    "updatedAt": "2018-01-16T01:47:21+00:00",
+    "version": 1,
+    "pages": 12
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "c310d51d-b4ba-40c7-a8a0-967021646f5a",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "18",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:47:36+00:00",
+    "readableAt": "2018-01-16T01:47:36+00:00",
+    "createdAt": "2018-01-16T01:47:36+00:00",
+    "updatedAt": "2018-01-16T01:47:36+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "eec6e7c7-5447-406c-987d-f8bc3c42c385",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "19",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:48:05+00:00",
+    "readableAt": "2018-01-16T01:48:05+00:00",
+    "createdAt": "2018-01-16T01:48:05+00:00",
+    "updatedAt": "2018-01-16T01:48:05+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "009f1c14-3b0e-417d-9dbb-c97671bdb0e3",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "20",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:48:20+00:00",
+    "readableAt": "2018-01-16T01:48:20+00:00",
+    "createdAt": "2018-01-16T01:48:20+00:00",
+    "updatedAt": "2018-01-16T01:48:20+00:00",
+    "version": 1,
+    "pages": 4
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "45c56754-419d-45e5-aa9f-970d9981a11f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "21",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:48:34+00:00",
+    "readableAt": "2018-01-16T01:48:34+00:00",
+    "createdAt": "2018-01-16T01:48:34+00:00",
+    "updatedAt": "2018-01-16T01:48:34+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "a636b086-2b6c-40c8-a24a-63c1d1a211a5",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "22",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:48:50+00:00",
+    "readableAt": "2018-01-16T01:48:50+00:00",
+    "createdAt": "2018-01-16T01:48:50+00:00",
+    "updatedAt": "2018-01-16T01:48:50+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "09146790-36cc-4179-961b-911088512799",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "23",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:49:09+00:00",
+    "readableAt": "2018-01-16T01:49:09+00:00",
+    "createdAt": "2018-01-16T01:49:09+00:00",
+    "updatedAt": "2018-01-16T01:49:09+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "88f7f155-4a78-40ad-9acb-78a7677b17ee",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "24",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:49:22+00:00",
+    "readableAt": "2018-01-16T01:49:22+00:00",
+    "createdAt": "2018-01-16T01:49:22+00:00",
+    "updatedAt": "2018-01-16T01:49:22+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "0eb4e12e-5e0e-4256-867f-9dc753ae8582",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "25",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:49:41+00:00",
+    "readableAt": "2018-01-16T01:49:41+00:00",
+    "createdAt": "2018-01-16T01:49:41+00:00",
+    "updatedAt": "2018-01-16T01:49:41+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "985dc996-9832-4764-82fe-33955233d943",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "26",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:50:01+00:00",
+    "readableAt": "2018-01-16T01:50:01+00:00",
+    "createdAt": "2018-01-16T01:50:01+00:00",
+    "updatedAt": "2018-01-16T01:50:01+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "2163a830-575e-44d2-aed6-bc7d7fc1811f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "27",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:50:43+00:00",
+    "readableAt": "2018-01-16T01:50:43+00:00",
+    "createdAt": "2018-01-16T01:50:43+00:00",
+    "updatedAt": "2018-01-16T01:50:43+00:00",
+    "version": 1,
+    "pages": 13
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "db9c43b1-631f-4f2c-bbf8-25ae0e88b3ea",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "28",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:51:00+00:00",
+    "readableAt": "2018-01-16T01:51:00+00:00",
+    "createdAt": "2018-01-16T01:51:00+00:00",
+    "updatedAt": "2018-01-16T01:51:00+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "67bc20c5-6e02-468d-ad20-90fa2a5df149",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "29",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:51:17+00:00",
+    "readableAt": "2018-01-16T01:51:17+00:00",
+    "createdAt": "2018-01-16T01:51:17+00:00",
+    "updatedAt": "2018-01-16T01:51:17+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "13150128-cb2d-4574-adab-2fea1f623f98",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "30",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:51:50+00:00",
+    "readableAt": "2018-01-16T01:51:50+00:00",
+    "createdAt": "2018-01-16T01:51:50+00:00",
+    "updatedAt": "2018-01-16T01:51:50+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "b5cacfc3-8255-4d77-b9f6-1f64aa2d2ff4",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "31",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:52:08+00:00",
+    "readableAt": "2018-01-16T01:52:08+00:00",
+    "createdAt": "2018-01-16T01:52:08+00:00",
+    "updatedAt": "2018-01-16T01:52:08+00:00",
+    "version": 1,
+    "pages": 12
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "9e05a823-f82b-43ad-967a-b5ca9393720e",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "32",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:52:29+00:00",
+    "readableAt": "2018-01-16T01:52:29+00:00",
+    "createdAt": "2018-01-16T01:52:29+00:00",
+    "updatedAt": "2018-01-16T01:52:29+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "4de28df0-0981-43d5-877d-ce4714324ee4",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "33",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:52:45+00:00",
+    "readableAt": "2018-01-16T01:52:45+00:00",
+    "createdAt": "2018-01-16T01:52:45+00:00",
+    "updatedAt": "2018-01-16T01:52:45+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "70c2f6a7-54fc-4830-a6b5-6020fe5d83a3",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "34",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:53:04+00:00",
+    "readableAt": "2018-01-16T01:53:04+00:00",
+    "createdAt": "2018-01-16T01:53:04+00:00",
+    "updatedAt": "2018-01-16T01:53:04+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "7ce0508e-f41c-48f8-a70b-63e149050f68",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "35",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:53:22+00:00",
+    "readableAt": "2018-01-16T01:53:22+00:00",
+    "createdAt": "2018-01-16T01:53:22+00:00",
+    "updatedAt": "2018-01-16T01:53:22+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "60f786e6-3845-4f42-9967-c62591e9f4df",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "36",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:53:38+00:00",
+    "readableAt": "2018-01-16T01:53:38+00:00",
+    "createdAt": "2018-01-16T01:53:38+00:00",
+    "updatedAt": "2018-01-16T01:53:38+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "b4baa144-0490-42bc-b916-94ab98b787a0",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "37",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:53:59+00:00",
+    "readableAt": "2018-01-16T01:53:59+00:00",
+    "createdAt": "2018-01-16T01:53:59+00:00",
+    "updatedAt": "2018-01-16T01:53:59+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "b8784d07-25c6-4ba0-b600-b50c8bb37925",
+   "type": "chapter",
+   "attributes": {
+    "volume": "3",
+    "chapter": "38",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T01:54:18+00:00",
+    "readableAt": "2018-01-16T01:54:18+00:00",
+    "createdAt": "2018-01-16T01:54:18+00:00",
+    "updatedAt": "2018-01-16T01:54:18+00:00",
+    "version": 1,
+    "pages": 14
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "c3ef7952-fa9a-465a-8054-94243241b549",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ea4608d0-e59f-4a3c-a515-aa145601eec6",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "1",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:34:05+00:00",
+    "readableAt": "2018-01-16T02:34:05+00:00",
+    "createdAt": "2018-01-16T02:34:05+00:00",
+    "updatedAt": "2018-01-16T02:34:05+00:00",
+    "version": 1,
+    "pages": 7
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "dd636646-4db0-40d5-a623-64cd24241942",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "2",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:34:31+00:00",
+    "readableAt": "2018-01-16T02:34:31+00:00",
+    "createdAt": "2018-01-16T02:34:31+00:00",
+    "updatedAt": "2018-01-16T02:34:31+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "1e3bc4f8-c448-4881-85ed-ae1be896e3ae",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "3",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:34:48+00:00",
+    "readableAt": "2018-01-16T02:34:48+00:00",
+    "createdAt": "2018-01-16T02:34:48+00:00",
+    "updatedAt": "2018-01-16T02:34:48+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "e03c89d0-db22-4904-bc17-a8447aa1f351",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "4",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:35:14+00:00",
+    "readableAt": "2018-01-16T02:35:14+00:00",
+    "createdAt": "2018-01-16T02:35:14+00:00",
+    "updatedAt": "2018-01-16T02:35:14+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "5481ea64-ec25-4ad8-aa11-a6b789ab90f2",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "9",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:36:28+00:00",
+    "readableAt": "2018-01-16T02:36:28+00:00",
+    "createdAt": "2018-01-16T02:36:28+00:00",
+    "updatedAt": "2018-01-16T02:36:28+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "a887e1b1-267f-47cc-9f2a-c1f1ccb85640",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "10",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:36:45+00:00",
+    "readableAt": "2018-01-16T02:36:45+00:00",
+    "createdAt": "2018-01-16T02:36:45+00:00",
+    "updatedAt": "2018-01-16T02:36:45+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "8c71be03-39d8-4beb-a778-2109a8a8dda8",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "11",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:37:00+00:00",
+    "readableAt": "2018-01-16T02:37:00+00:00",
+    "createdAt": "2018-01-16T02:37:00+00:00",
+    "updatedAt": "2018-01-16T02:37:00+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "78943772-28bf-4705-a8c0-77e618cb4951",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "12",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:37:15+00:00",
+    "readableAt": "2018-01-16T02:37:15+00:00",
+    "createdAt": "2018-01-16T02:37:15+00:00",
+    "updatedAt": "2018-01-16T02:37:15+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "208e7bf0-d6ed-4c5c-b057-01f788c29a6d",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "13",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:37:37+00:00",
+    "readableAt": "2018-01-16T02:37:37+00:00",
+    "createdAt": "2018-01-16T02:37:37+00:00",
+    "updatedAt": "2018-01-16T02:37:37+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "801210bf-4bd3-4182-9898-32753b507a08",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "14",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:37:53+00:00",
+    "readableAt": "2018-01-16T02:37:53+00:00",
+    "createdAt": "2018-01-16T02:37:53+00:00",
+    "updatedAt": "2018-01-16T02:37:53+00:00",
+    "version": 1,
+    "pages": 6
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "01f4dff5-a4b6-471f-8682-98721f58d544",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "15",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:38:10+00:00",
+    "readableAt": "2018-01-16T02:38:10+00:00",
+    "createdAt": "2018-01-16T02:38:10+00:00",
+    "updatedAt": "2018-01-16T02:38:10+00:00",
+    "version": 1,
+    "pages": 6
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "79787728-20f9-4e25-b03e-9452682ac673",
+   "type": "chapter",
+   "attributes": {
+    "volume": "1",
+    "chapter": "16",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:38:28+00:00",
+    "readableAt": "2018-01-16T02:38:28+00:00",
+    "createdAt": "2018-01-16T02:38:28+00:00",
+    "updatedAt": "2018-01-16T02:38:28+00:00",
+    "version": 1,
+    "pages": 10
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "ed74df5c-e755-47fe-8972-25f70d9e233f",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "17",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:38:59+00:00",
+    "readableAt": "2018-01-16T02:38:59+00:00",
+    "createdAt": "2018-01-16T02:38:59+00:00",
+    "updatedAt": "2018-01-16T02:38:59+00:00",
+    "version": 1,
+    "pages": 7
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "757d2649-a465-43c7-83f9-8779de956ef5",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "18",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:39:12+00:00",
+    "readableAt": "2018-01-16T02:39:12+00:00",
+    "createdAt": "2018-01-16T02:39:12+00:00",
+    "updatedAt": "2018-01-16T02:39:12+00:00",
+    "version": 1,
+    "pages": 6
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  },
+  {
+   "id": "65cd3102-01a8-4ff2-92df-5785b4abf5af",
+   "type": "chapter",
+   "attributes": {
+    "volume": "2",
+    "chapter": "19",
+    "title": "",
+    "translatedLanguage": "en",
+    "externalUrl": null,
+    "isUnavailable": false,
+    "publishAt": "2018-01-16T02:39:28+00:00",
+    "readableAt": "2018-01-16T02:39:28+00:00",
+    "createdAt": "2018-01-16T02:39:28+00:00",
+    "updatedAt": "2018-01-16T02:39:28+00:00",
+    "version": 1,
+    "pages": 8
+   },
+   "relationships": [
+    {
+     "id": "caf0d1da-a790-49d0-833c-ce74d651c8a1",
+     "type": "scanlation_group",
+     "attributes": {
+      "name": "Doki Fansubs",
+      "altNames": [
+       {
+        "en": "Doki"
+       },
+       {
+        "en": "Doki Scans"
+       }
+      ],
+      "locked": true,
+      "website": "https://doki.co/",
+      "ircServer": "irc.rizon.net",
+      "ircChannel": "doki",
+      "discord": "Y2YKXUP",
+      "contactEmail": "holo@doki.co",
+      "description": "**An anime fansub group which also does manga occasionally.**  \n*Saving anime/manga since 2009!* ",
+      "twitter": null,
+      "mangaUpdates": "https://www.mangaupdates.com/group/owzmmam/doki-fansubs",
+      "focusedLanguages": [
+       "en"
+      ],
+      "official": false,
+      "verified": false,
+      "inactive": false,
+      "publishDelay": null,
+      "exLicensed": false,
+      "createdAt": "2021-04-19T21:45:59+00:00",
+      "updatedAt": "2023-02-13T18:14:23+00:00",
+      "version": 2
+     }
+    },
+    {
+     "id": "67f65415-9904-4931-9cf7-21cf766265e6",
+     "type": "manga"
+    },
+    {
+     "id": "16cf9cc6-78a4-4037-abdc-abf9145d74c8",
+     "type": "user",
+     "attributes": {
+      "username": "ixlone",
+      "roles": [
+       "ROLE_GROUP_MEMBER",
+       "ROLE_MD_AT_HOME",
+       "ROLE_STAFF",
+       "ROLE_ADMIN",
+       "ROLE_POWER_UPLOADER"
+      ],
+      "version": 94
+     }
+    }
+   ]
+  }
+ ],
+ "limit": 100,
+ "offset": 0,
+ "total": 2039679
+}

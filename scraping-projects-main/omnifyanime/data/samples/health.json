@@ -1,0 +1,19 @@
+{
+  "method": "GET",
+  "path": "/health",
+  "http_status": 200,
+  "response": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "data": {
+      "status": "ok",
+      "environment": "production",
+      "checks": {
+        "kv": true,
+        "rate_limiter_do": true
+      }
+    }
+  }
+}

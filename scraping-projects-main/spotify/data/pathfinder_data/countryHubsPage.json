@@ -1,0 +1,1295 @@
+{
+ "data": {
+  "countryHub": {
+   "__typename": "CountryHub",
+   "country": {
+    "hexColor": "#F037A5",
+    "isoCountryCode": "ID"
+   },
+   "shelves": [
+    {
+     "contentId": "CHARTS",
+     "items": {
+      "items": [
+       {
+        "_uri": "spotify:user:spotifycharts:playlist:37i9dQZEVXbIZK8aUquyx8",
+        "data": {
+         "__typename": "Playlist",
+         "attributes": [
+          {
+           "key": "last_updated",
+           "value": "2026-11-27T14:41:06Z"
+          },
+          {
+           "key": "rank_type",
+           "value": "plays"
+          },
+          {
+           "key": "new_entries_count",
+           "value": "3"
+          },
+          {
+           "key": "chart_entity_type",
+           "value": "track"
+          }
+         ],
+         "description": "Your weekly update of the most played tracks right now - Indonesia.",
+         "format": "chart",
+         "images": {
+          "items": [
+           {
+            "sources": [
+             {
+              "height": null,
+              "url": "https://charts-images.scdn.co/assets/locale_en/regional/weekly/region_id_default.jpg",
+              "width": null
+             }
+            ]
+           }
+          ]
+         },
+         "name": "Top Songs - Indonesia",
+         "ownerV2": {
+          "data": {
+           "__typename": "User",
+           "name": "Spotify",
+           "uri": "spotify:user:spotify"
+          }
+         },
+         "uri": "spotify:playlist:37i9dQZEVXbIZK8aUquyx8"
+        }
+       },
+       {
+        "_uri": "spotify:user:spotifycharts:playlist:37i9dQZEVXbObFQZ3JLcXt",
+        "data": {
+         "__typename": "Playlist",
+         "attributes": [
+          {
+           "key": "last_updated",
+           "value": "2026-12-02T18:42:57Z"
+          },
+          {
+           "key": "rank_type",
+           "value": "plays"
+          },
+          {
+           "key": "new_entries_count",
+           "value": "1"
+          },
+          {
+           "key": "chart_entity_type",
+           "value": "track"
+          }
+         ],
+         "description": "Your daily update of the most played tracks right now - Indonesia.",
+         "format": "chart",
+         "images": {
+          "items": [
+           {
+            "sources": [
+             {
+              "height": null,
+              "url": "https://charts-images.scdn.co/assets/locale_en/regional/daily/region_id_default.jpg",
+              "width": null
+             }
+            ]
+           }
+          ]
+         },
+         "name": "Top 50 - Indonesia",
+         "ownerV2": {
+          "data": {
+           "__typename": "User",
+           "name": "Spotify",
+           "uri": "spotify:user:spotify"
+          }
+         },
+         "uri": "spotify:playlist:37i9dQZEVXbObFQZ3JLcXt"
+        }
+       },
+       {
+        "_uri": "spotify:user:spotifycharts:playlist:37i9dQZEVXbNG2KDcFcKOF",
+        "data": {
+         "__typename": "Playlist",
+         "attributes": [
+          {
+           "key": "last_updated",
+           "value": "2026-11-27T14:41:08Z"
+          },
+          {
+           "key": "rank_type",
+           "value": "plays"
+          },
+          {
+           "key": "new_entries_count",
+           "value": "5"
+          },
+          {
+           "key": "chart_entity_type",
+           "value": "track"
+          }
+         ],
+         "description": "Your weekly update of the most played tracks right now - Global.",
+         "format": "chart",
+         "images": {
+          "items": [
+           {
+            "sources": [
+             {
+              "height": null,
+              "url": "https://charts-images.scdn.co/assets/locale_en/regional/weekly/region_global_default.jpg",
+              "width": null
+             }
+            ]
+           }
+          ]
+         },
+         "name": "Top Songs - Global",
+         "ownerV2": {
+          "data": {
+           "__typename": "User",
+           "name": "Spotify",
+           "uri": "spotify:user:spotify"
+          }
+         },
+         "uri": "spotify:playlist:37i9dQZEVXbNG2KDcFcKOF"
+        }
+       },
+       {
+        "_uri": "spotify:user:spotifycharts:playlist:37i9dQZEVXbMDoHDwVN2tF",
+        "data": {
+         "__typename": "Playlist",
+         "attributes": [
+          {
+           "key": "last_updated",
+           "value": "2026-12-02T18:42:58Z"
+          },
+          {
+           "key": "rank_type",
+           "value": "plays"
+          },
+          {
+           "key": "new_entries_count",
+           "value": "5"
+          },
+          {
+           "key": "chart_entity_type",
+           "value": "track"
+          }
+         ],
+         "description": "Your daily update of the most played tracks right now - Global.",
+         "format": "chart",
+         "images": {
+          "items": [
+           {
+            "sources": [
+             {
+              "height": null,
+              "url": "https://charts-images.scdn.co/assets/locale_en/regional/daily/region_global_default.jpg",
+              "width": null
+             }
+            ]
+           }
+          ]
+         },
+         "name": "Top 50 - Global",
+         "ownerV2": {
+          "data": {
+           "__typename": "User",
+           "name": "Spotify",
+           "uri": "spotify:user:spotify"
+          }
+         },
+         "uri": "spotify:playlist:37i9dQZEVXbMDoHDwVN2tF"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "contentId": "POPULAR_ALBUMS",
+     "items": {
+      "items": [
+       {
+        "_uri": "spotify:album:4FiZgqcHTC0jmfnnG2pDp0",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Raim Laode"
+            },
+            "uri": "spotify:artist:5LcNPa8f8bRmZqELgoRFkN"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02a9d1f9b5d3275b0625e13e79",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851a9d1f9b5d3275b0625e13e79",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273a9d1f9b5d3275b0625e13e79",
+            "width": 640
+           }
+          ]
+         },
+         "name": "iqro'",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:4FiZgqcHTC0jmfnnG2pDp0"
+        }
+       },
+       {
+        "_uri": "spotify:album:5uAcLj2EJLtQtKMyDYCI0Q",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Sal Priadi"
+            },
+            "uri": "spotify:artist:1NjxFrpEGZTV2Ny0OJxeWu"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02686acaaa87bfc6ebb42b3bd2",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851686acaaa87bfc6ebb42b3bd2",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273686acaaa87bfc6ebb42b3bd2",
+            "width": 640
+           }
+          ]
+         },
+         "name": "MARKERS AND SUCH PENS FLASHDISKS",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:5uAcLj2EJLtQtKMyDYCI0Q"
+        }
+       },
+       {
+        "_uri": "spotify:album:3R4IAF9ApqYeUQrv1ddyoR",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Tulus"
+            },
+            "uri": "spotify:artist:2iDVt6mFbtbDEZG5ax0dTi"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02d34a0632f6861e8875d6899b",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851d34a0632f6861e8875d6899b",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273d34a0632f6861e8875d6899b",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Manusia",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:3R4IAF9ApqYeUQrv1ddyoR"
+        }
+       },
+       {
+        "_uri": "spotify:album:5kMUjEYuu9ms8xLlk2b0V4",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Perunggu"
+            },
+            "uri": "spotify:artist:0NbKRRBuiIUwS9irPvi7wD"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e022f6309d853e9a87b7ccb08a1",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048512f6309d853e9a87b7ccb08a1",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2732f6309d853e9a87b7ccb08a1",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Memorandum",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:5kMUjEYuu9ms8xLlk2b0V4"
+        }
+       },
+       {
+        "_uri": "spotify:album:1vva4fJyjXaJ2RDsGmIbCv",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Mahalini"
+            },
+            "uri": "spotify:artist:3wOsYKZM0zcKNasi3I7fP4"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e026f713eb92ebf7ca05a562542",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048516f713eb92ebf7ca05a562542",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2736f713eb92ebf7ca05a562542",
+            "width": 640
+           }
+          ]
+         },
+         "name": "f\u00e1bula",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:1vva4fJyjXaJ2RDsGmIbCv"
+        }
+       },
+       {
+        "_uri": "spotify:album:1DAuVHMlBvIjzWZALSUXbn",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Hindia"
+            },
+            "uri": "spotify:artist:51kyrUsAVqUBcoDEMFkX12"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02d623688488865906052ef96b",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851d623688488865906052ef96b",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273d623688488865906052ef96b",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Menari Dengan Bayangan",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:1DAuVHMlBvIjzWZALSUXbn"
+        }
+       },
+       {
+        "_uri": "spotify:album:6QNFAeSYHkbEuTUtQMhlnC",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Nadhif Basalamah"
+            },
+            "uri": "spotify:artist:6UgERnTHmjk3qXM9x5vzyO"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02f3e3f888fbfcc916ecce50a9",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851f3e3f888fbfcc916ecce50a9",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273f3e3f888fbfcc916ecce50a9",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Nadhif (laman berikutnya)",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:6QNFAeSYHkbEuTUtQMhlnC"
+        }
+       },
+       {
+        "_uri": "spotify:album:0y9i2KHDYh2gKfbpUNiM86",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": ".Feast"
+            },
+            "uri": "spotify:artist:7Gy1PxqrgsiqWF6JNYPHeB"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02c800b90e2092a5328f699117",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851c800b90e2092a5328f699117",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273c800b90e2092a5328f699117",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Membangun & Menghancurkan",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:0y9i2KHDYh2gKfbpUNiM86"
+        }
+       },
+       {
+        "_uri": "spotify:album:25hlG9lEbc2ARvZXY4ZDhv",
+        "data": {
+         "__typename": "Album",
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "e\u0144au"
+            },
+            "uri": "spotify:artist:0agUNq8PH1QSgm88EuhM1u"
+           },
+           {
+            "profile": {
+             "name": "Ari Lesmana"
+            },
+            "uri": "spotify:artist:3MMDw11m6HJrXlGOE3honc"
+           }
+          ]
+         },
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02172768978c7f929803ad7e8b",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851172768978c7f929803ad7e8b",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273172768978c7f929803ad7e8b",
+            "width": 640
+           }
+          ]
+         },
+         "name": "Sesi Potret",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE"
+         },
+         "uri": "spotify:album:25hlG9lEbc2ARvZXY4ZDhv"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "contentId": "POPULAR_ARTISTS",
+     "items": {
+      "items": [
+       {
+        "_uri": "spotify:artist:5LcNPa8f8bRmZqELgoRFkN",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Raim Laode"
+         },
+         "uri": "spotify:artist:5LcNPa8f8bRmZqELgoRFkN",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5ebf0835eb9adc7cee5169194d0",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f178f0835eb9adc7cee5169194d0",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab67616100005174f0835eb9adc7cee5169194d0",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:2iDVt6mFbtbDEZG5ax0dTi",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Tulus"
+         },
+         "uri": "spotify:artist:2iDVt6mFbtbDEZG5ax0dTi",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5ebe2569eea1e32fe495d52c9a3",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f178e2569eea1e32fe495d52c9a3",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab67616100005174e2569eea1e32fe495d52c9a3",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:0agUNq8PH1QSgm88EuhM1u",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "e\u0144au"
+         },
+         "uri": "spotify:artist:0agUNq8PH1QSgm88EuhM1u",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5eb7746575387cf51aec478bcfd",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f1787746575387cf51aec478bcfd",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab676161000051747746575387cf51aec478bcfd",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:7d86ERlvO5UG44j7Va0Y0C",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Pamungkas"
+         },
+         "uri": "spotify:artist:7d86ERlvO5UG44j7Va0Y0C",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5eb8df7886de4d41f73bff9abda",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f1788df7886de4d41f73bff9abda",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab676161000051748df7886de4d41f73bff9abda",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:1NjxFrpEGZTV2Ny0OJxeWu",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Sal Priadi"
+         },
+         "uri": "spotify:artist:1NjxFrpEGZTV2Ny0OJxeWu",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5ebc8be343422f882f309e2508e",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f178c8be343422f882f309e2508e",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab67616100005174c8be343422f882f309e2508e",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:6UgERnTHmjk3qXM9x5vzyO",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Nadhif Basalamah"
+         },
+         "uri": "spotify:artist:6UgERnTHmjk3qXM9x5vzyO",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5eb61c119ec8c5fb2f77f1f7f43",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f17861c119ec8c5fb2f77f1f7f43",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab6761610000517461c119ec8c5fb2f77f1f7f43",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:574Sftrqpo7OKHWPXprSMx",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Al-Ghazali"
+         },
+         "uri": "spotify:artist:574Sftrqpo7OKHWPXprSMx",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273b0e2b5e8f68a2dc600c12478",
+             "width": 640
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851b0e2b5e8f68a2dc600c12478",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02b0e2b5e8f68a2dc600c12478",
+             "width": 300
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:2WhoMc7XqIzVXWbQqSoqe7",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Kahitna"
+         },
+         "uri": "spotify:artist:2WhoMc7XqIzVXWbQqSoqe7",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5ebe8b3eb71335b453ac794067e",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f178e8b3eb71335b453ac794067e",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab67616100005174e8b3eb71335b453ac794067e",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       },
+       {
+        "_uri": "spotify:artist:3wOsYKZM0zcKNasi3I7fP4",
+        "data": {
+         "__typename": "Artist",
+         "profile": {
+          "name": "Mahalini"
+         },
+         "uri": "spotify:artist:3wOsYKZM0zcKNasi3I7fP4",
+         "visuals": {
+          "avatarImage": {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6761610000e5eb26a4b25e52cf825e21f3d182",
+             "width": 640
+            },
+            {
+             "height": 160,
+             "url": "https://i.scdn.co/image/ab6761610000f17826a4b25e52cf825e21f3d182",
+             "width": 160
+            },
+            {
+             "height": 320,
+             "url": "https://i.scdn.co/image/ab6761610000517426a4b25e52cf825e21f3d182",
+             "width": 320
+            }
+           ]
+          }
+         }
+        }
+       }
+      ]
+     }
+    },
+    {
+     "contentId": "TRENDING_SONGS",
+     "items": {
+      "items": [
+       {
+        "_uri": "spotify:track:4oVdhvxZrKQTM9ZsUIZa3S",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02858e191c07bf2ab4b9992dd7",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851858e191c07bf2ab4b9992dd7",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Life's Not Out To Get You",
+          "uri": "spotify:album:3umOBqXWR9VnJTQoe9Qkkj"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Neck Deep"
+            },
+            "uri": "spotify:artist:2TM0qnbJH4QPhGMCdPt7fH"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "EXPLICIT"
+         },
+         "name": "December",
+         "uri": "spotify:track:4oVdhvxZrKQTM9ZsUIZa3S"
+        }
+       },
+       {
+        "_uri": "spotify:track:1824ElVTa8XiWOjOlujl81",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e026efeca949a59b3b4dc25cf8e",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048516efeca949a59b3b4dc25cf8e",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2736efeca949a59b3b4dc25cf8e",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+          "uri": "spotify:album:47lGFW58QJPb3i2pM53Qni"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "The Weeknd"
+            },
+            "uri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+         "uri": "spotify:track:1824ElVTa8XiWOjOlujl81"
+        }
+       },
+       {
+        "_uri": "spotify:track:2RfAZSlSm29lmSeg5VPgHY",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e0264dda5bdac44badfe130e762",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d0000485164dda5bdac44badfe130e762",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b27364dda5bdac44badfe130e762",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Dahlia",
+          "uri": "spotify:album:44DTBeZkTTH0FXaGmF9gdV"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Denny Caknan"
+            },
+            "uri": "spotify:artist:3Gr3opnAGpJiTowsTyJFWG"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Dahlia",
+         "uri": "spotify:track:2RfAZSlSm29lmSeg5VPgHY"
+        }
+       },
+       {
+        "_uri": "spotify:track:4rkUEE5iTzG0szS8k8QzqR",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02b5cd57e4ee19e4f85f6af5dd",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851b5cd57e4ee19e4f85f6af5dd",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273b5cd57e4ee19e4f85f6af5dd",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Flashlight (From \"Pitch Perfect 2\" Soundtrack)",
+          "uri": "spotify:album:7JsgaEeIsP8gpRxmA30ErD"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Jessie J"
+            },
+            "uri": "spotify:artist:2gsggkzM5R49q6jpPvazou"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Flashlight - From \"Pitch Perfect 2\" Soundtrack",
+         "uri": "spotify:track:4rkUEE5iTzG0szS8k8QzqR"
+        }
+       },
+       {
+        "_uri": "spotify:track:0tr6XR58KBdDYd8qvHVTs8",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02e1bc852a04501952c765d5cd",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851e1bc852a04501952c765d5cd",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273e1bc852a04501952c765d5cd",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Speak Now (Deluxe Package)",
+          "uri": "spotify:album:6S6JQWzUrJVcJLK4fi74Fw"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Taylor Swift"
+            },
+            "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Back To December",
+         "uri": "spotify:track:0tr6XR58KBdDYd8qvHVTs8"
+        }
+       },
+       {
+        "_uri": "spotify:track:3hEfpBHxgieRLz4t3kLNEg",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d0000485100702474f8e0e2b6155d48e3",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b27300702474f8e0e2b6155d48e3",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Being Funny In A Foreign Language",
+          "uri": "spotify:album:0kvoCDiWdZ7eHPW7xvdg3z"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "The 1975"
+            },
+            "uri": "spotify:artist:3mIj9lX2MWuHmhNCA7LSCW"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "About You",
+         "uri": "spotify:track:3hEfpBHxgieRLz4t3kLNEg"
+        }
+       },
+       {
+        "_uri": "spotify:track:2YjFqxQicrjoam7PavaViP",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02ab267b9c6d4c9f91d1cf4d20",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851ab267b9c6d4c9f91d1cf4d20",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273ab267b9c6d4c9f91d1cf4d20",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Birds Call Your Name",
+          "uri": "spotify:album:2d4KwrK0YOWEhcIWg3c13M"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Nicole Rossi"
+            },
+            "uri": "spotify:artist:25ZCNAXKDwkC2J93MqpvTE"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Birds Call Your Name",
+         "uri": "spotify:track:2YjFqxQicrjoam7PavaViP"
+        }
+       },
+       {
+        "_uri": "spotify:track:0mOLyv1GL4sIuzVR1I92Fb",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e0225471ac7ba19d98754e94567",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d0000485125471ac7ba19d98754e94567",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b27325471ac7ba19d98754e94567",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Adu Rayu",
+          "uri": "spotify:album:7MQvEjN92cqRdNUCMOKCPA"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Yovie Widianto"
+            },
+            "uri": "spotify:artist:7Ln5yumFjHCkeZ8bAzHUcp"
+           },
+           {
+            "profile": {
+             "name": "Tulus"
+            },
+            "uri": "spotify:artist:2iDVt6mFbtbDEZG5ax0dTi"
+           },
+           {
+            "profile": {
+             "name": "Glenn Fredly"
+            },
+            "uri": "spotify:artist:4rUYk0fV0Z4pOtwVbEAyK9"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Adu Rayu",
+         "uri": "spotify:track:0mOLyv1GL4sIuzVR1I92Fb"
+        }
+       },
+       {
+        "_uri": "spotify:track:63PvTIlMZjOM46qGhfp9B3",
+        "data": {
+         "__typename": "Track",
+         "albumOfTrack": {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e026c4e0ba5a5852585743f1558",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048516c4e0ba5a5852585743f1558",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2736c4e0ba5a5852585743f1558",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Amnesia (Akbar Chalay Remix)",
+          "uri": "spotify:album:7kpcMr9D68w1wr0ydboqmn"
+         },
+         "artists": {
+          "items": [
+           {
+            "profile": {
+             "name": "Akbar Chalay"
+            },
+            "uri": "spotify:artist:0dIJRlr9m4hUwdBYmKUTjW"
+           }
+          ]
+         },
+         "contentRating": {
+          "label": "NONE"
+         },
+         "name": "Amnesia - Akbar Chalay Remix",
+         "uri": "spotify:track:63PvTIlMZjOM46qGhfp9B3"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

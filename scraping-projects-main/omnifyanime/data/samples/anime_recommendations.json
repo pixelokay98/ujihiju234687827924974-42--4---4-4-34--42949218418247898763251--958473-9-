@@ -1,0 +1,161 @@
+{
+ "request": "GET /anime/recommendations?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823844"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 29,
+   "total_pages": 6,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "sora-wa-akai-kawa-no-hotori-sub-indo",
+    "title": "Sora wa Akai Kawa no Hotori",
+    "alt_titles": [
+     "Red River",
+     "天は赤い河のほとり",
+     "Anatolia Story"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/EoE_tyDKwpIRNhwEzBwMg8Sm80phae_0orbUBaR1IZPbBMT2YLpMTLYjDwUTlIw9xQuY_57nWYjiGODo4qt7RKA9TBYLEOsNALRK998JOrtPq28QawWI6YyXBnQy8UpMtntDmlXMGJJp9h9ySipIetL-Ny6brW7WrfHhbkeWWG9t0Hag_b2mh0oCCjBiCbdvVtK-K5qHT8Ayy9N-X8xpAEQ4WiWl3YcdIQjus1OR5fN3gtfU0Ro.png",
+    "rating": "9.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 12395,
+    "favorites": 140,
+    "current_episode": 23,
+    "available_qualities": []
+   },
+   {
+    "id": "ano-hi-mita-hana-no-namae-wo-bokutachi-wa-mada-shiranai-movie-sub-indo",
+    "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/3ibDlFXnNO5ztwWRV46hR9C_VF08yxMv78T9NnNYjddFdOYpg7AsYxvKiVI0nUML5MChytIwlnadcjd4Zf3G2WXgVaLEXV4nGmd4TO5neQYTckoUCu-Hf_aATJIJPIwgxwYZBROL2bc68_Fdek9DmGpNC_28PjOxyLOgAN3oeAL1nhqxHI5Tb8OJxWePuHwpee5qK5z7TEmSTGAC4sCZ7A.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/XLqfbKHpJYeg3d8hhuqVScozmzq1PFkCO1DBmpBmmSdHBEk560Vpi46S7ATYdbR_32yHoQu-q0lFogNrEp7M-se9ZBzMRBu3gJ_XOgaxbRzeEWnwC_MmGaUNsbbUPQCBQIlXz3ST4Xp2ariDckOPyYobVARraO5mnOTlse0I-ciu2kZa-MJgjHljz3iWcuUU0-5uPTPmjz5LfFd8mg.png",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama"
+    ],
+    "available_qualities": []
+   },
+   {
+    "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai-sub-indo",
+    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "alt_titles": [
+     "The Cold Sato-san is Only Sweet to Me",
+     "塩対応の佐藤さんが俺にだけ甘い",
+     "しおあま",
+     "ShioAma",
+     "The Salty Koharu Has a Soft Spot for Me"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/T6-HZSsgpmLE_QiOl8Ag_lqQ7-tI6C5xFJAcGkMFSHnoDTQl4xXxC66ITTudyMczzsR_ZEcSrbJVaPDf1h-Sziw99Yx3ghzA3phtPMvsVqSCNoCtQq6x3JwQ4eGZbwXwavwGR1_32ehHTt0iYk4GEm2Phm9lQj1mgr8oG_KCIfIh2Uq_AZlIk7-ob6LavrS4kJNRVZkaWXzWzU2MR9-E024Zeg2KI-hnw-rVAL1ucbYOsomExNg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/Pd8Ohh6g4A8V2yR4K66a4vcCr-nnJw_YokhXKhdN-i0wDeAylubjuSKgb0fjEHfDz_w_T44nrWjqQHzD_7Qzuukh41OyJSXIwoNP8leqDBTx8pkCksu4hJGtEH_k_Ek-zcpQk0N5oxQG55T2fgPKMJ4GsRqVBzYYB33XWbNdQp70gCuUpYdQkS23EqhRRU9cP40YudZxrl8Ow4LaTaASyOvtZ788V_Si6iDuYo2Fcw.png",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "views": 25790,
+    "favorites": 317,
+    "current_episode": 10,
+    "available_qualities": []
+   },
+   {
+    "id": "chitose-kun-wa-ramune-bin-no-naka-part-2-sub-indo",
+    "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "alt_titles": [
+     "Chitose Is in the Ramune Bottle 2nd Cour",
+     "千歳くんはラムネ瓶のなか 2クール",
+     "Chiramune",
+     "チラムネ",
+     "Chitose Is in the Ramune Bottle Part 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/u26N7kSMfvMUbepXo3hNxs5DPSOZWehTC1L-guW_CYDQDVJpRog8ej3LNRTjzk0uCeHylnWeVOkTDejUz04IxCX-ldQ9jvf0N3UmaeQntztx-AcBYd55h7PdjVb_S96Yx55dDL5wAbLDSmRCwh3F4wv4qOU6xFf4pFfFHXdqYKmccNk_hYzzfoQy5Fkfytwctq8Snp6jJP5edNaKF6TDljoR4twtavyQNWigYUyDRbs4Mg7lpRE.png",
+    "rating": "10.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "views": 18060,
+    "favorites": 260,
+    "current_episode": 9,
+    "available_qualities": []
+   },
+   {
+    "id": "chii-fuyo-sub-indo",
+    "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "alt_titles": [
+     "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+     "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+     "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons",
+     "But Also to Everything, and I Can Unlock the Effect at Any Time of My Will",
+     "But are the Rest Okay?",
+     "Chii-Fuyo",
+     "チー付与",
+     "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+     "Chii Fuyo",
+     "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku",
+     "Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi",
+     "Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo",
+     "Nokotta Hitotachi Daijoubu?",
+     "But Also to Everything",
+     "and I Can Unlock the Effect at Any Time of My Will"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/MLQu56SR0_uNcInsnhrEyG0JzuO1uXddQJxIX8C3Hpl6v1fsvI2f4EkIdaivIoXsdb76nrzkm6--VpR3_orsoKKF0O_6cp3KF7miieBwnOM8rtuZkgp1mRFaYOPLrbrD7XZBpBzg26sNYCwBip2JHAowPhn3GDoCSJ2P-VoqJcukWUgkirI9bZKzQZwI4-ltAIVBikEdVf7ro8l8N4x9rlhxtwDcuZcxObdmPwF83pvmbgNnxk8.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/DzntOyfBVZ2YooTMH2eG3PAYW9AK-zglSx4-3Q5hoBwZ7IOoE2iWhXZbz2i5zzCd-8O1O4eKg4q4r79da3sUCAZePfDZIRaWvTn9EznLFxMGpqB4-_ZRdOZPAuaqC9W1w5LnMJPSE_tUMJ8R40PPyyBGN7gCTmQL4rBsVLTBEASqwb8UUdRB4isdcu-zindItQifmgY6TCl7a7_KjpB6KROyJCXxBKNPXHPw-TKfUQ.png",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Slice of Life",
+     "Action"
+    ],
+    "views": 57754,
+    "favorites": 926,
+    "current_episode": 10,
+    "available_qualities": []
+   }
+  ]
+ }
+}

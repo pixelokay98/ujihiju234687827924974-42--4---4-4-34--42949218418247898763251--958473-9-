@@ -1,0 +1,43 @@
+{
+ "_request": "GET /api/v2/tags/ids?ids=1207,2937,6346",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": [
+  {
+   "id": 1207,
+   "type": "tag",
+   "name": "milf",
+   "slug": "milf",
+   "url": "/tag/milf/",
+   "count": 54079,
+   "description": "MILF stands for \"mother I'd like to fuck\". It implies an older woman, typically one with children, considered sexually attractive.",
+   "is_community": null,
+   "pending_describe_id": null,
+   "links": null
+  },
+  {
+   "id": 2937,
+   "type": "tag",
+   "name": "big breasts",
+   "slug": "big-breasts",
+   "url": "/tag/big-breasts/",
+   "count": 244530,
+   "description": "Female characters with notably large, heavy, or exaggerated breasts. Often the central visual focus, with emphasis on size, jiggle, cleavage, paizuri (titjobs), and breast play.",
+   "is_community": null,
+   "pending_describe_id": null,
+   "links": null
+  },
+  {
+   "id": 6346,
+   "type": "language",
+   "name": "japanese",
+   "slug": "japanese",
+   "url": "/language/japanese/",
+   "count": 349924,
+   "description": "A work made in or translated to Japanese.",
+   "is_community": null,
+   "pending_describe_id": null,
+   "links": null
+  }
+ ]
+}

@@ -1,0 +1,5109 @@
+[
+ {
+  "country": "AD",
+  "locale": "ad",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 € durante 3 meses",
+    "secondary": "Después, 11,99 €/mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "0 € durante 1 mes",
+    "secondary": "Después, 6,49 €/mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "16,99 € al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "20,99 € al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AE",
+  "locale": "ae-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "‏0 د.إ.‏ لمدة 3 أشهر",
+    "secondary": "‏23.99 د.إ.‏ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium Platinum",
+    "primary": "‏59.99 د.إ.‏/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏0 د.إ.‏ لمدة شهر واحد (1)",
+    "secondary": "‏12.99 د.إ.‏ شهرياً بعد ذلك"
+   }
+  ]
+ },
+ {
+  "country": "AG",
+  "locale": "ag",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AL",
+  "locale": "al",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.29/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AM",
+  "locale": "am",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AO",
+  "locale": "ao-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AR",
+  "locale": "ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$ 0 por 3 meses",
+    "secondary": "Después, cuesta $ 4.499*** al mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "$ 0 por 1 mes",
+    "secondary": "Después, cuesta $ 2.299*** al mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$ 5.999*** al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "$ 7.599*** al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AT",
+  "locale": "at",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 Monate für € 0",
+    "secondary": "Danach € 12,99/Monat"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 Monat für € 0",
+    "secondary": "Danach € 6,99/Monat"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€ 16,99/Monat",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€ 20,99/Monat",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "locale": "au",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 3 months",
+    "secondary": "$15.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$7.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$22.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$27.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "AZ",
+  "locale": "az-az",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Fərdi",
+    "primary": "3 ay 0 US$",
+    "secondary": "Sonra aylıq 5,49 US$"
+   },
+   {
+    "plan": "Premium Tələbə",
+    "primary": "1 ay 0 US$",
+    "secondary": "Sonra aylıq 2,99 US$"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "7,49 US$/ay",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Ailə",
+    "primary": "9,49 US$/ay",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BA",
+  "locale": "ba",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.29/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BB",
+  "locale": "bb",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BD",
+  "locale": "bd-bn",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium ইন্ডিভিজুয়াল",
+    "primary": "৩ মাসের জন্য ০৳",
+    "secondary": "তার পরে ২১৯৳টাকা/মাসে"
+   },
+   {
+    "plan": "Premium স্টুডেন্ট",
+    "primary": "২ মাসের জন্য ১০৯৳",
+    "secondary": "তার পরে ১০৯৳টাকা/মাসে"
+   },
+   {
+    "plan": "Premium ডুও",
+    "primary": "২৯৯৳ টাকা / মাস",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium ফ্যামিলি",
+    "primary": "৩৭৯৳ টাকা / মাস",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BE",
+  "locale": "be-fr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Personnel",
+    "primary": "3 mois pour 0 €",
+    "secondary": "13,99 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Étudiants",
+    "primary": "1 mois pour 0 €",
+    "secondary": "6,99 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "19,99 €/mois",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Famille",
+    "primary": "23,99 €/mois",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BF",
+  "locale": "bf-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BG",
+  "locale": "bg-bg",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 € за 3 месеца",
+    "secondary": "5,62 €/месец след това"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 € за 1 месец",
+    "secondary": "2,81 €/месец след това"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "7,92 €/месец",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "9,97 €/месец",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BH",
+  "locale": "bh-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة 3 أشهر",
+    "secondary": "‏٥٫٤٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٧٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٩٫٤٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BI",
+  "locale": "bi-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 1 month",
+    "secondary": "$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BJ",
+  "locale": "bj-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BN",
+  "locale": "bn-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$7.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$10.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$12.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BO",
+  "locale": "bo",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 6,49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3,49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 8,99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 11,49 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BR",
+  "locale": "br-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "R$0 for 3 months",
+    "secondary": "R$23.90/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "R$0 for 1 month",
+    "secondary": "R$12.90/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "R$31.90 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "R$40.90 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BS",
+  "locale": "bs",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BT",
+  "locale": "bt",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BW",
+  "locale": "bw",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BY",
+  "locale": "by-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "BZ",
+  "locale": "bz-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CA",
+  "locale": "ca-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 3 months",
+    "secondary": "$13.99 / month after. Cancel anytime."
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.39 / month after. Cancel anytime."
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$19.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$23.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CD",
+  "locale": "cd-fr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Personnel",
+    "primary": "1 mois pour 0 $US",
+    "secondary": "3,29 $US/mois ensuite"
+   },
+   {
+    "plan": "Premium Étudiants",
+    "primary": "1 mois pour 0 $US",
+    "secondary": "1,69 $US/mois ensuite"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "4,49 $US/mois",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Famille",
+    "primary": "5,79 $US/mois",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CG",
+  "locale": "cg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   }
+  ]
+ },
+ {
+  "country": "CH",
+  "locale": "ch-de",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 Monate für CHF 0",
+    "secondary": "Danach CHF 15.95/Monat"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 Monat für CHF 0",
+    "secondary": "Danach CHF 8.95/Monat"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "CHF 21.95/Monat",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "CHF 26.95/Monat",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CI",
+  "locale": "ci-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CL",
+  "locale": "cl",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 por 3 meses",
+    "secondary": "Después, $4.950 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "$0 por 1 mes",
+    "secondary": "Después, $2.700 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$6.750 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "$8.250 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CM",
+  "locale": "cm-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CO",
+  "locale": "co-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "COP 0 for 3 months",
+    "secondary": "COP 18,500/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "COP 0 for 1 month",
+    "secondary": "COP 10,100/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "COP 24,500 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "COP 30,500 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CR",
+  "locale": "cr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 6,99*** por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3,99*** por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 8,99*** al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar 4",
+    "primary": "USD 10,99*** al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar 6",
+    "primary": "USD 11,99*** al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CV",
+  "locale": "cv-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CW",
+  "locale": "cw-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CY",
+  "locale": "cy",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€8.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€4.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€11.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€14.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "CZ",
+  "locale": "cz",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 Kč na 3 měsíce",
+    "secondary": "Potom 185 Kč/měsíc"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 Kč na 1 měsíc",
+    "secondary": "Potom 97 Kč/měsíc"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "249 Kč/měsíc",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "299 Kč/měsíc",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DE",
+  "locale": "de",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 Monate für 0 €",
+    "secondary": "Danach 12,99 €/Monat"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 Monat für 0 €",
+    "secondary": "Danach 6,99 €/Monat"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "17,99 €/Monat",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "21,99 €/Monat",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DJ",
+  "locale": "dj-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DK",
+  "locale": "dk-da",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 kr. for 3 måneder",
+    "secondary": "Derefter 129 kr./måned"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 kr. for 1 måned",
+    "secondary": "Derefter 65 kr./måned"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "189 kr./måneden",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "229 kr./måneden",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DM",
+  "locale": "dm",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DO",
+  "locale": "do",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 por 3 meses",
+    "secondary": "Después, US$6.49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "US$0 por 1 mes",
+    "secondary": "Después, US$3.49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar 4",
+    "primary": "US$10.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar 6",
+    "primary": "US$11.99 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "DZ",
+  "locale": "dz-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏0 US$ لمدة شهر 1",
+    "secondary": "بتمن ‏4,99 US$/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏0 US$ لمدة شهر 1",
+    "secondary": "بتمن ‏2,49 US$/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏6,49 US$ شهرياً",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏7,99 US$ شهرياً",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "EC",
+  "locale": "ec",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 por 3 meses",
+    "secondary": "Después, $6,99*** por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "$0 por 1 mes",
+    "secondary": "Después, $3,99*** por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$8,99*** al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "$10,99*** al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "EE",
+  "locale": "ee-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€11.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€6.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€15.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€19.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "EG",
+  "locale": "eg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "EGP 0 for 3 months",
+    "secondary": "EGP 79/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "EGP 0 for 1 month",
+    "secondary": "EGP 39/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "EGP 109 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "EGP 139 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ES",
+  "locale": "es",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 € durante 3 meses",
+    "secondary": "Después, 11,99 €/mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "0 € durante 1 mes",
+    "secondary": "Después, 6,49 €/mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "16,99 € al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "20,99 € al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ET",
+  "locale": "et-am",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium ግለሰብ",
+    "primary": "US$0 ለ1 ወር",
+    "secondary": "US$3.29/በወር በኋላ"
+   },
+   {
+    "plan": "Premium ተማሪ",
+    "primary": "US$0 ለ1 ወር",
+    "secondary": "US$1.69/በወር በኋላ"
+   },
+   {
+    "plan": "Premium ጥምር",
+    "primary": "US$4.49 /ወር",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium ቤተሰብ",
+    "primary": "US$5.79 /ወር",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "FI",
+  "locale": "fi",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Yksilö-Premium",
+    "primary": "3 kuukautta hintaan 0 €",
+    "secondary": "Myöhemmin 12,99 €/kk"
+   },
+   {
+    "plan": "Opiskelija-Premium",
+    "primary": "1 kuukausi hintaan 0 €",
+    "secondary": "Myöhemmin 7,49 €/kk"
+   },
+   {
+    "plan": "Duo-Premium",
+    "primary": "18,49 € kuukaudessa",
+    "secondary": ""
+   },
+   {
+    "plan": "Perhe-Premium",
+    "primary": "21,99 € kuukaudessa",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "FJ",
+  "locale": "fj",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "FM",
+  "locale": "fm",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "FR",
+  "locale": "fr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Personnel",
+    "primary": "3 mois pour 0 €",
+    "secondary": "12,14 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Étudiants",
+    "primary": "1 mois pour 0 €",
+    "secondary": "7,07 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "17,20 €/mois",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Famille",
+    "primary": "21,24 €/mois",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GA",
+  "locale": "ga-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GD",
+  "locale": "gd",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GE",
+  "locale": "ge",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 US$ for 3 months",
+    "secondary": "5,49 US$/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 US$ for 1 month",
+    "secondary": "2,99 US$/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "7,49 US$ / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "9,49 US$ / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GH",
+  "locale": "gh",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "GH₵0 for 3 months",
+    "secondary": "GH₵24/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "GH₵0 for 1 month",
+    "secondary": "GH₵12/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "GH₵33 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "GH₵43 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GM",
+  "locale": "gm",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GN",
+  "locale": "gn-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GQ",
+  "locale": "gq-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GR",
+  "locale": "gr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 € για 3 μήνες",
+    "secondary": "8,99 €/μήνα στη συνέχεια"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 € για 1 μήνα",
+    "secondary": "4,99 €/μήνα στη συνέχεια"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "11,99 € / μήνα",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "14,99 € / μήνα",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GT",
+  "locale": "gt",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 6.49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3.49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 7.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 9.99 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GW",
+  "locale": "gw-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "GY",
+  "locale": "gy",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "HK",
+  "locale": "hk-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "HK$0 for 1 month",
+    "secondary": "HK$78/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "HK$0 for 1 month",
+    "secondary": "HK$48/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "HK$98 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "HK$128 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "HN",
+  "locale": "hn",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 6.49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3.49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 8.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 11.49 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "HR",
+  "locale": "hr-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€6.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€9.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€12.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "HT",
+  "locale": "ht-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "HU",
+  "locale": "hu",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Egyéni Premium csomag",
+    "primary": "0 Ft 3 hónapra",
+    "secondary": "Utána 2190 Ft/hó"
+   },
+   {
+    "plan": "Hallgatói Premium",
+    "primary": "0 Ft 1 hónapra",
+    "secondary": "Utána 1190 Ft/hó"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "3090 Ft/hó",
+    "secondary": ""
+   },
+   {
+    "plan": "Családi Premium 4",
+    "primary": "3690 Ft/hó",
+    "secondary": ""
+   },
+   {
+    "plan": "Családi Premium 6",
+    "primary": "4090 Ft/hó",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ID",
+  "locale": "id-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "Rp 29.900 for 3 months",
+    "secondary": "Rp 59.900/month after"
+   },
+   {
+    "plan": "Premium Platinum",
+    "primary": "Rp 59.900 for 3 months",
+    "secondary": "Rp 119.900/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "Rp 29.900 for 2 months",
+    "secondary": "Rp 29.900/month after"
+   }
+  ]
+ },
+ {
+  "country": "IE",
+  "locale": "ie",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€6.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€18.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€22.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "IL",
+  "locale": "il-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "₪0 for 3 months",
+    "secondary": "₪23.90/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₪0 for 1 month",
+    "secondary": "₪12.90/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "₪33.90 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "₪39.90 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "IN",
+  "locale": "in-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "₹99 for 3 months",
+    "secondary": "₹139/month after"
+   },
+   {
+    "plan": "Premium Platinum",
+    "primary": "₹299 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₹69 for 2 months",
+    "secondary": "₹69/month after"
+   }
+  ]
+ },
+ {
+  "country": "IQ",
+  "locale": "iq-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ د.ع.‏ لمدة 3 أشهر",
+    "secondary": "‏٤٬٩٠٠ د.ع.‏ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ د.ع.‏ لمدة شهر واحد (1)",
+    "secondary": "‏٢٬٤٥٠ د.ع.‏ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٦٬٧٠٠ د.ع.‏/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٨٬٤٠٠ د.ع.‏/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "IS",
+  "locale": "is-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€7.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€18.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€21.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "IT",
+  "locale": "it",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 € per 3 mesi",
+    "secondary": "Dopo, 11,99 € al mese"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 € per 1 mese",
+    "secondary": "Dopo, 6,49 € al mese"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "16,99 € / mese",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "20,99 € / mese",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "JM",
+  "locale": "jm",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "JO",
+  "locale": "jo-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة 3 أشهر",
+    "secondary": "‏٥٫٤٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٧٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٩٫٤٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "JP",
+  "locale": "jp",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "3ヶ月間￥0",
+    "secondary": "キャンペーン期間終了後は月額￥1,080"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1ヶ月間￥0",
+    "secondary": "キャンペーン期間終了後は月額￥580"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "月額￥1,480",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "月額￥1,880",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KE",
+  "locale": "ke-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "Ksh 0 for 3 months",
+    "secondary": "Ksh 419/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "Ksh 0 for 1 month",
+    "secondary": "Ksh 209/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "Ksh 549 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "Ksh 669 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KG",
+  "locale": "kg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KH",
+  "locale": "kh",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KI",
+  "locale": "ki",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 1 month",
+    "secondary": "$12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$17.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$22.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KM",
+  "locale": "km-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KN",
+  "locale": "kn",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KR",
+  "locale": "kr-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "₩0 for 3 months",
+    "secondary": "₩11,990 (incl. VAT)/month after"
+   },
+   {
+    "plan": "Premium Basic",
+    "primary": "₩8,690 (incl. VAT) / month",
+    "secondary": "₩6,600 (incl. VAT)/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₩0 for 1 month",
+    "secondary": "₩6,600 (incl. VAT)/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "₩17,985 (incl. VAT) / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KW",
+  "locale": "kw-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة 3 أشهر",
+    "secondary": "‏٥٫٤٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٧٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٩٫٤٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "KZ",
+  "locale": "kz-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$4.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$6.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$7.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LA",
+  "locale": "la",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LB",
+  "locale": "lb-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة 3 أشهر",
+    "secondary": "‏٥٫٤٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٧٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٩٫٤٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LC",
+  "locale": "lc",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LI",
+  "locale": "li",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 Monate für CHF 0",
+    "secondary": "Danach CHF 15.95/Monat"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 Monat für CHF 0",
+    "secondary": "Danach CHF 8.95/Monat"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "CHF 21.95/Monat",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "CHF 26.95/Monat",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LK",
+  "locale": "lk-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "LKR 0 for 1 month",
+    "secondary": "LKR 749/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "LKR 0 for 1 month",
+    "secondary": "LKR 375/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "LKR 969 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "LKR 1,269 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LR",
+  "locale": "lr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LS",
+  "locale": "ls",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LT",
+  "locale": "lt-en",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 1 month",
+    "secondary": "€8.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€4.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€11.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€14.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LU",
+  "locale": "lu-de",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "1 Monat für 0 €",
+    "secondary": "Danach 13,99 €/Monat"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 Monat für 0 €",
+    "secondary": "Danach 6,99 €/Monat"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "19,99 €/Monat",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "23,99 €/Monat",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LV",
+  "locale": "lv-en",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€11.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€6.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€15.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€19.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "LY",
+  "locale": "ly-ar",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏0 US$ لمدة شهر 1",
+    "secondary": "بتمن ‏3,29 US$/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏0 US$ لمدة شهر 1",
+    "secondary": "بتمن ‏1,69 US$/شهرياً من بعد."
+   }
+  ]
+ },
+ {
+  "country": "MA",
+  "locale": "ma-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏0 د.م.‏ لمدة 3 شهور",
+    "secondary": "بتمن ‏45 د.م.‏/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏23 د.م.‏ لمدة 2 شهور",
+    "secondary": "بتمن ‏23 د.م.‏/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏60 د.م.‏ لمدة 2 شهور",
+    "secondary": "بتمن ‏60 د.م.‏/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏75 د.م.‏ لمدة 2 شهور",
+    "secondary": "بتمن ‏75 د.م.‏/شهرياً من بعد."
+   }
+  ]
+ },
+ {
+  "country": "MC",
+  "locale": "mc",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Personnel",
+    "primary": "3 mois pour 0 €",
+    "secondary": "11,99 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Étudiants",
+    "primary": "1 mois pour 0 €",
+    "secondary": "6,99 €/mois ensuite"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "16,99 €/mois",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Famille",
+    "primary": "20,99 €/mois",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MD",
+  "locale": "md-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ME",
+  "locale": "me-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.29/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MG",
+  "locale": "mg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MH",
+  "locale": "mh",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 1 month",
+    "secondary": "$10.99 / month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$5.49 / month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$14.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$18.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MK",
+  "locale": "mk",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.29/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ML",
+  "locale": "ml-en",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MN",
+  "locale": "mn",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MO",
+  "locale": "mo-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$7.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$10.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$12.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MR",
+  "locale": "mr-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة شهر 1",
+    "secondary": "بتمن ‏٣٫٢٩ US$/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر 1",
+    "secondary": "بتمن ‏١٫٦٩ US$/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٤٫٤٩ US$ شهرياً",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٥٫٧٩ US$ شهرياً",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MT",
+  "locale": "mt",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 1 month",
+    "secondary": "€8.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€4.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€11.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€14.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MU",
+  "locale": "mu",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MV",
+  "locale": "mv-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏0 US$ لمدة 3 أشهر",
+    "secondary": "‏5.49 US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏0 US$ لمدة شهر واحد (1)",
+    "secondary": "‏2.99 US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏7.49 US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏9.49 US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MW",
+  "locale": "mw",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MX",
+  "locale": "mx",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 por 3 meses",
+    "secondary": "Después, cuesta $139 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "$0 por 1 mes",
+    "secondary": "Después, cuesta $74 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$189/mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "$239/mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MY",
+  "locale": "my-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "RM 9.50 for 3 months",
+    "secondary": "RM 17.50/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "RM 9.50 for 2 months",
+    "secondary": "RM 9.50/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "RM 24.50 for 2 months",
+    "secondary": "RM 24.50/month after"
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "RM 27.90 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "MZ",
+  "locale": "mz-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NA",
+  "locale": "na-af",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individu",
+    "primary": "USD 0 vir 3 maande",
+    "secondary": "USD 3,29/maand daarna"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "USD 0 vir 1 maand",
+    "secondary": "USD 1,69/maand daarna"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 4,49/maand",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familie",
+    "primary": "USD 5,79/maand",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NE",
+  "locale": "ne-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NG",
+  "locale": "ng",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "₦0 for 3 months",
+    "secondary": "₦1,600/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₦0 for 1 month",
+    "secondary": "₦800/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "₦2,100 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "₦2,500 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NI",
+  "locale": "ni",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 6.49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3.49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 8.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 11.49 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NL",
+  "locale": "nl",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€ 0 voor 3 maanden",
+    "secondary": "Daarna € 13,99 per maand"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€ 0 voor 1 maand",
+    "secondary": "Daarna € 6,99 per maand"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€ 19,99 per maand",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€ 23,99 per maand",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NO",
+  "locale": "no-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 kr for 3 months",
+    "secondary": "139 kr/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 kr for 1 month",
+    "secondary": "75 kr/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "189 kr / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "219 kr / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NP",
+  "locale": "np-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NR",
+  "locale": "nr",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 1 month",
+    "secondary": "$12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$17.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$22.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "NZ",
+  "locale": "nz",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 3 months",
+    "secondary": "$20.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$10.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$28.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$33.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "OM",
+  "locale": "om-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة 3 أشهر",
+    "secondary": "‏٥٫٤٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٧٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٩٫٤٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PA",
+  "locale": "pa",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 6.99 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 3.99 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 9.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 12.99 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PE",
+  "locale": "pe",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "S/ 0 por 3 meses",
+    "secondary": "Después, S/ 20.90 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "S/ 0 por 1 mes",
+    "secondary": "Después, S/ 11.90 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "S/ 26.90 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "S/ 32.90 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PG",
+  "locale": "pg",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PH",
+  "locale": "ph-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "₱85 for 3 months",
+    "secondary": "₱169 / month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₱85 for 2 months",
+    "secondary": "₱85 / month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "₱229 for 2 months",
+    "secondary": "₱229 / month after"
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "₱279 for 2 months",
+    "secondary": "₱279 / month after"
+   }
+  ]
+ },
+ {
+  "country": "PK",
+  "locale": "pk-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "Rs 0 for 3 months",
+    "secondary": "Rs 379/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "Rs 0 for 1 month",
+    "secondary": "Rs 199/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "Rs 519 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "Rs 679 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PL",
+  "locale": "pl",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 zł za 3 miesiące",
+    "secondary": "Po tym okresie 26,99 zł/miesiąc."
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 zł za 1 miesiąc",
+    "secondary": "Po tym okresie 14,49 zł/miesiąc."
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "36,99 zł miesięcznie",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "45,99 zł miesięcznie",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PS",
+  "locale": "ps-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٤٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ US$ لمدة شهر واحد (1)",
+    "secondary": "‏٢٫٩٩ US$ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٦٫٤٩ US$/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٧٫٩٩ US$/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PT",
+  "locale": "pt-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€8.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€4.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€11.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family 4",
+    "primary": "€15.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family 6",
+    "primary": "€16.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PW",
+  "locale": "pw",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$10.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$14.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$18.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "PY",
+  "locale": "py",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USD 0 por 3 meses",
+    "secondary": "Después, USD 5,99*** por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "USD 0 por 1 mes",
+    "secondary": "Después, USD 2,99*** por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USD 7,99*** al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "USD 9,99*** al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "QA",
+  "locale": "qa-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏٠ ر.ق.‏ لمدة 3 أشهر",
+    "secondary": "‏٢١٫٩٩ ر.ق.‏ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ ر.ق.‏ لمدة شهر واحد (1)",
+    "secondary": "‏١٠٫٩٩ ر.ق.‏ شهرياً بعد ذلك"
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏٢٩٫٩٩ ر.ق.‏/الشهر",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏٣٧٫٩٩ ر.ق.‏/الشهر",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "RO",
+  "locale": "ro-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 RON for 3 months",
+    "secondary": "26 RON/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 RON for 1 month",
+    "secondary": "14 RON/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "35 RON / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "42 RON / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "RS",
+  "locale": "rs-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€3.29 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "RW",
+  "locale": "rw",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SA",
+  "locale": "sa-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "‏٠ ر.س.‏ لمدة ٣ شهور",
+    "secondary": "‏٢٣٫٩٩ ر.س.‏ شهريًا بعد كذا"
+   },
+   {
+    "plan": "Premium Platinum",
+    "primary": "‏٥٩٫٩٩ ر.س.‏ شهريًا",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium للطلاب",
+    "primary": "‏٠ ر.س.‏ لمدة شهر واحد ١",
+    "secondary": "‏١٢٫٩٩ ر.س.‏ شهريًا بعد كذا"
+   }
+  ]
+ },
+ {
+  "country": "SB",
+  "locale": "sb",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SC",
+  "locale": "sc-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SE",
+  "locale": "se",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 månader för 0 kr",
+    "secondary": "149 kr/månad därefter"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 månad för 0 kr",
+    "secondary": "70 kr/månad därefter"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "199 kr/månad",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "249 kr/månad",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SG",
+  "locale": "sg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 3 months",
+    "secondary": "$11.98/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.48/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$16.98 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$20.98 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SI",
+  "locale": "si-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€6.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€9.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€12.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SK",
+  "locale": "sk-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€6.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€9.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family 4",
+    "primary": "€11.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family 6",
+    "primary": "€12.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SL",
+  "locale": "sl",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SM",
+  "locale": "sm-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 1 month",
+    "secondary": "€11.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€6.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€16.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€20.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SN",
+  "locale": "sn-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SR",
+  "locale": "sr-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ST",
+  "locale": "st-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SV",
+  "locale": "sv",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 por 3 meses",
+    "secondary": "Después, $6.49 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "$0 por 1 mes",
+    "secondary": "Después, $3.49 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$8.99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "$11.99 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "SZ",
+  "locale": "sz",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TD",
+  "locale": "td-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TG",
+  "locale": "tg-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TH",
+  "locale": "th-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "THB 79 for 3 months",
+    "secondary": "THB 149/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "THB 79 for 2 months",
+    "secondary": "THB 79/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "THB 209 for 2 months",
+    "secondary": "THB 209/month after"
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "THB 249 for 2 months",
+    "secondary": "THB 249/month after"
+   }
+  ]
+ },
+ {
+  "country": "TJ",
+  "locale": "tj-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   }
+  ]
+ },
+ {
+  "country": "TL",
+  "locale": "tl-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TN",
+  "locale": "tn-ar",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium للأفراد",
+    "primary": "‏0 د.ت.‏ لمدة 3 شهور",
+    "secondary": "بتمن ‏12,50 د.ت.‏/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للثنائي",
+    "primary": "‏16,50 د.ت.‏ لمدة 2 شهور",
+    "secondary": "بتمن ‏16,50 د.ت.‏/شهرياً من بعد."
+   },
+   {
+    "plan": "Premium للعائلة",
+    "primary": "‏19,90 د.ت.‏ لمدة 2 شهور",
+    "secondary": "بتمن ‏19,90 د.ت.‏/شهرياً من بعد."
+   }
+  ]
+ },
+ {
+  "country": "TO",
+  "locale": "to",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TR",
+  "locale": "tr-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "Free for first 3 months",
+    "secondary": "TRY 115/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "Free for first 1 month",
+    "secondary": "TRY 60/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "TRY 159 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "TRY 199 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TT",
+  "locale": "tt",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TV",
+  "locale": "tv",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 1 month",
+    "secondary": "$12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$17.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$22.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TW",
+  "locale": "tw",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "3 個月只要 $0",
+    "secondary": "後續每月只要 $168"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "1 個月只要 $0",
+    "secondary": "後續每月只要 $88"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "每月 $228",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "每月 $298",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "TZ",
+  "locale": "tz-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "TSh 0 for 3 months",
+    "secondary": "TSh 7,500/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "TSh 0 for 1 month",
+    "secondary": "TSh 4,000/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "TSh 10,000 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "TSh 13,000 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "UA",
+  "locale": "ua-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "0 US$ for 3 months",
+    "secondary": "4,99 US$/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "0 US$ for 1 month",
+    "secondary": "2,49 US$/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "6,49 US$ / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "7,99 US$ / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "UG",
+  "locale": "ug-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "USh 0 for 1 month",
+    "secondary": "USh 11,000/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "USh 0 for 1 month",
+    "secondary": "USh 5,500/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "USh 15,000 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "USh 19,000 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "UK",
+  "locale": "uk",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "£0 for 3 months",
+    "secondary": "£12.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "£0 for 1 month",
+    "secondary": "£5.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "£17.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "£21.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "US",
+  "locale": "us",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "$0 for 3 months",
+    "secondary": "$12.99 / month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "$0 for 1 month",
+    "secondary": "$6.99 / month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "$18.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "$21.99 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "UY",
+  "locale": "uy",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$ 0 por 3 meses",
+    "secondary": "Después, US$ 8,99 por mes"
+   },
+   {
+    "plan": "Premium para Estudiantes",
+    "primary": "US$ 0 por 1 mes",
+    "secondary": "Después, US$ 4,99 por mes"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$ 11,99 al mes",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Familiar",
+    "primary": "US$ 14,99 al mes",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "UZ",
+  "locale": "uz",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "VC",
+  "locale": "vc",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "VE",
+  "locale": "ve-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$6.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$3.49/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$8.99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$11.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "VN",
+  "locale": "vn-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "₫33,000 for 3 months",
+    "secondary": "₫65,000/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "₫33,000 for 2 months",
+    "secondary": "₫33,000/month after"
+   }
+  ]
+ },
+ {
+  "country": "VU",
+  "locale": "vu-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "WS",
+  "locale": "ws",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$5.49/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$2.99/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$7.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$9.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "XK",
+  "locale": "xk-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "€0 for 3 months",
+    "secondary": "€5.99/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "€0 for 1 month",
+    "secondary": "€3.29/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "€8.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "€10.49 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ZA",
+  "locale": "za-en",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Standard",
+    "primary": "R 0 for 3 months",
+    "secondary": "R 69,99/month after"
+   },
+   {
+    "plan": "Premium Platinum",
+    "primary": "R 179,99 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "R 0 for 1 month",
+    "secondary": "R 37,99/month after"
+   }
+  ]
+ },
+ {
+  "country": "ZM",
+  "locale": "zm",
+  "status": "OK",
+  "title": "Spotify",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ },
+ {
+  "country": "ZW",
+  "locale": "zw",
+  "status": "OK",
+  "title": "",
+  "plans": [
+   {
+    "plan": "Premium Individual",
+    "primary": "US$0 for 3 months",
+    "secondary": "US$3.29/month after"
+   },
+   {
+    "plan": "Premium Student",
+    "primary": "US$0 for 1 month",
+    "secondary": "US$1.69/month after"
+   },
+   {
+    "plan": "Premium Duo",
+    "primary": "US$4.49 / month",
+    "secondary": ""
+   },
+   {
+    "plan": "Premium Family",
+    "primary": "US$5.79 / month",
+    "secondary": ""
+   }
+  ]
+ }
+]

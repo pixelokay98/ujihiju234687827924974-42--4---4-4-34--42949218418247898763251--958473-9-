@@ -1,0 +1,120 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+     "spotify_url": "https://open.spotify.com/show/26DYQBOVR0qSUQAAPLq2MJ?si=qYxT5kwfTH2n30G7rvgEsQ",
+     "subtitle": "Tim and Chels",
+     "title": "Love Talk",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:6jpbkFJUJbhp7Es6BPBJio",
+     "spotify_url": "https://open.spotify.com/show/6jpbkFJUJbhp7Es6BPBJio?si=ABfgbE_sSXSAFZyMPa5XNw",
+     "subtitle": "Lovely English Stories",
+     "title": "Lovely English Stories",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:2ohboL51Q8qJUliXyKwXfo",
+     "spotify_url": "https://open.spotify.com/show/2ohboL51Q8qJUliXyKwXfo?si=-AalKyYfQ-C16K3B_MNG0g",
+     "subtitle": "Zeke Wilson",
+     "title": "We Love ASMR",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:3r6whgX5hixDUsTzTPpDpP",
+     "spotify_url": "https://open.spotify.com/show/3r6whgX5hixDUsTzTPpDpP?si=EQ5WLJetSM2fLNs6qoiZUA",
+     "subtitle": "TBS RADIO",
+     "title": "大久保佳代子とらぶぶらLOVE",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:3ZkEUjcro6scpOYFIzu5N7",
+     "spotify_url": "https://open.spotify.com/show/3ZkEUjcro6scpOYFIzu5N7?si=rzOp387GSm2lpts5FV78fQ",
+     "subtitle": "marcus",
+     "title": "love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:120DRiibMrHvWDc682cxms",
+     "spotify_url": "https://open.spotify.com/show/120DRiibMrHvWDc682cxms?si=oH9uUhUnQXOBguv6XR1uUA",
+     "subtitle": "puwaan",
+     "title": "love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:4SAKD5F0K8Dkpmk6bMWpFE",
+     "spotify_url": "https://open.spotify.com/show/4SAKD5F0K8Dkpmk6bMWpFE?si=UBj2pa86SGOMi1pIpxt_BQ",
+     "subtitle": "Dhot Design Network",
+     "title": "TIFFANY LOVERS",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:2kMROgiwSI5v9ZldDgZMl6",
+     "spotify_url": "https://open.spotify.com/show/2kMROgiwSI5v9ZldDgZMl6?si=KXPc2S_NQuiZVt6SpoQhKg",
+     "subtitle": "Angela Moses",
+     "title": "The joy of a food lover",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": true,
+     "spotify_uri": "spotify:show:5GU10MuIMTk6HVj19ZeW8Q",
+     "spotify_url": "https://open.spotify.com/show/5GU10MuIMTk6HVj19ZeW8Q?si=Na0pJ_FhR3yZuj6Z264Qmg",
+     "subtitle": "Elsa Ardelia",
+     "title": "love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:033D6Zdiq5jxp3aUCdzRbK",
+     "spotify_url": "https://open.spotify.com/show/033D6Zdiq5jxp3aUCdzRbK?si=Yi7Gqb9_T2yvZmF3jJ6hfw",
+     "subtitle": "Bala Japan",
+     "title": "バラバラ部（LOVE）",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Shows",
+   "total_items": 48
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

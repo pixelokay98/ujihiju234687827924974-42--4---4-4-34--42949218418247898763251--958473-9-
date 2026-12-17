@@ -1,0 +1,181 @@
+{
+ "request": "GET /comic/read?id=c2-adb322f2-8cb8-41b1-afe1-2b4f049ce409",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "62",
+  "x-ratelimit-reset": "1796823909"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "chapter_id": "c2-adb322f2-8cb8-41b1-afe1-2b4f049ce409",
+   "chapter_number": 191,
+   "title": "",
+   "language": "id",
+   "total_pages": 25,
+   "pages": [
+    {
+     "page": 1,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/ee4vq5H_44un7VLtx4AxCMEgZFWFYtlYyFb7zNGOqYi803tbNpAORAudtXVp67WxtwAjWOajw8V2fk_jM8UROC0e1Q1T_Ms6rPhZUzF8xVlhzvaiOZiv2BaOegUFEx_UFneUhdLtQY26l5TiNREYCvYJX5vEf-92OhU89We7jBZB1Ff7FZINTIsqqO-WGb2Z1UxXOteikBCadJMCBZO-TRZ-0p0Vzmn4SeltvO5qp4hjj6EgseOgbSwJhCsd8eMAu8b_BB55Igf1hA.png",
+     "width": 800,
+     "height": 600
+    },
+    {
+     "page": 2,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/zec7rQS2DBsG8tXDSRaWx_5aHsp3PTOGaOySfXruXJMGjfPpBtOdSXs_wDfWXbka2AwT1avttZMmFJJ5t6l-3y0YLPe4WCo3t9MVIeVsIZwMW4DWm6wyUSKpPRYs-b1Y6h6YrQify8uQCn-z8WqY4gE9ImUEvNiozA47_34cVL5qJ0SHskrkrFqllxQ5MSQ5uhT0gcwcObt2mdALttEheG4AkgPy4AhFW-82QC-AevFQ7OIrx3JiJglWrNSxDFTnmKMfyqpa5-CEiA.png",
+     "width": 800,
+     "height": 9960
+    },
+    {
+     "page": 3,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/i2Evy8akPpMiiVcTzxUM-EQJb_UNxyD1kIJPZT06IPgddJ0UIOfHVAEUrc8xY6Pzyt45h3HcWK0pDrd0mUhs-vxmuJJv8VoCnqSiquab9yBEt77JmTHyCw-_792QorLkQx9MFOw2RGi3APTU3Byg-hDkkipwo0sXKv3ZGEWG2zTzt-notF1wECScNOHXqmwylWF7zub4zyDyogafK83Ma5WRAmcjGlmgZ24x_j0vA9EvHURm26PQffBIQ3g2E9-OP7XoN3gmI1MMLA.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 4,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/rdiBaZWLKOUS0EQfmxwvEt7LMd7RWtJn7e9WNRQ-ym-cw4YU-KfXJ9NavBZiruDH4wyJOCsXZPadEoWuP6_Rcg_l078us46bk5pAVpYA4hzSeZMvMkCxAQoutvZNGw12yPuUQ24YTDHMSDohaNAsDin3X7Q92MMTIV76X0aPnfeavL1mR10qdPaaPdYnQK93gPoorvwkCsXxBKf1jrB_W5G2aPEigbhkmFYPoXKw-qDVIQWsdGHOad7AVrKLQVH5io2il4uoH50TTw.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 5,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/WdimMxzjghqG-EJswvJ8d53ATRDHA7cC0LEBS_71Zf67qcJ1cZBFWPD9845OpJK6EfvFx_qBr94Cr2eZrsGnHeVeMOWGSawEK-Zhp1PbL7tc2aRfObaUwg2zRMnCcO7heFZp_QfkxKz-mpnnFDKofxTTWvnUDqkOgAGIkFFCauPvtO9O15fxcBmL4mPrV99nC2pmmyV4XJFLq2vPDdNWe0uHrkVxdF7LbQSmRe5-4XtfqY-wj94siVa9V6LzG2q9uvzgrTR2hfh16A.png",
+     "width": 800,
+     "height": 8570
+    },
+    {
+     "page": 6,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/K84lk4orU6T4mFVRo1bnSkN9T42S00gUa6C2Di9HfADYlR6hITDMsB9pJz9vFKE30xc8HKHNiN4NO8xSupgMveqTYp5Q3ipTik8z6JySPzcLBdtxQ2jDDN52KtNmtBCnhN6WyDgc73kFthNUyp-08j1aVGsUCCI7CyMbGCJ2hK3NcW7AbWx1XlVINFCP-FgIjZDyk7uo8QLgwQel18Soe3csCHogqaizCWCa8f4mhk4YORGpNVv06AVN8F1jR15T3abeL7urXUqweg.png",
+     "width": 800,
+     "height": 8367
+    },
+    {
+     "page": 7,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/jEuds_GWXVr39Rdy6XcTIva-aXrLe-oOLJpnn8lFrSPTzJGSkQlJqaQKD4QkNuhT5rRptiaAVjREJxMtwUcs0o4O7_dZsoPVvwxAT2VrihVnm8KfSPbykp_s5gjymAuhVuI9KNoxaCYHGqd2cgzo-1swQJ_vboaAGe68ejyP6gGSB_ch8uzRgniFc8kW_ZogUEdtoZxVsQDB9YiBYYfftJhFwHWgX3IBC3mvgk04tv_z8Kf3qZyEgE18oIjwbKCai4xzzB2ZOjWFfg.png",
+     "width": 800,
+     "height": 9775
+    },
+    {
+     "page": 8,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/upKWJfgaymyXilE0RKn0RnUkn35x2HZFx_p3VYiBoFv-0EiGdF3psUbJP1b-1rbB1ijO_X4H898ec7q-lr4suQ222kcBPGzqJEem8oOzVVZzI2mwLB7NwRFHEiCifBD5FUC9brW0CHz4d5xIs9LDqY7m6ye9zbm3kjciIaDiE4Aj9-zTneucSjGoalqjeIoVJD0aZCmjixVfOy62-CFOKGHFwHp6FkvL4J6ABcJK5C2zQ0DKQoMp9D3rm08oAex-qJtkmXEe8TOTWQ.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 9,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/xKcH8CFvY0G8wfRocUL_INtB5r4YwJTFTu4xwW9nsB2NeeOqiXaAj72UTR8u0uiJJP9gT6_P6t4EJiZlekeFBkhKAvR9PrjHr-XD7z0UL_OxUoTzfN_W2j3-j5ZVeay20Bsn4rUFSugm_6J-1NE56oDT_fFnvAnczVyPex4YyU2kN7Rpv3Unse2rpUHSVDOPy7J8NplxfxlX3rPx8t8VrTtRQFynsmuSvf-MUxATHI7Sm6wrfAd4MHTruUhd_lavpULg3Leykp0fZA.png",
+     "width": 800,
+     "height": 9945
+    },
+    {
+     "page": 10,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/26kRtAH3xPry0PFqjqSCL2X68SiU87h-F24iqN0KYpGRRLLvSWFY4gYhuJcMVgJHvTPGKF4qau9Pk-9yEwnp4IAYPuW3Sp9SqqiU3HJiG-YPWsxlh0GKSK3Vbz93PVl66SUcq0bzK7QhcQKvKZiacGB4PUG5eTVJlZ-WFJgwX-spGuysZWEeDIlGp7nTg33RwFZlGZ9MasBEH6rkM9HJZU1asB_yU0Xx0GA051R3vPYPj7TUUOgMhsvfXGeIOlYkVWwlFZwwLeHs7g.png",
+     "width": 800,
+     "height": 9710
+    },
+    {
+     "page": 11,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/8_8pe-3hZ_con-KUTbybcwY-Haa3bYU4mzWro5-0X7JCrIh-V27iHEvuoCQpveEeiRn_cj27cwXMQbsTJEsyUNuEgqv_oyopDXYUVKFI1Egw2V4VD51uKbu3zRh5vHqjFE82EO7hHcPpAZsIjGyRnKX7yazJpBPDmI2VtWyR3VjmA1QNcrRpzIATNF9EAaR8CcGK3-rLOytARUQDFBy5cfpsJKj5L13Cl7-QJng37X0KHV7N8D6g3wXT0VzWOWfEJ6xolv9a7D-yKA.png",
+     "width": 800,
+     "height": 8750
+    },
+    {
+     "page": 12,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/2lKWXeLGsBmJ8a79tfgnkYLpE-M4IZat1l_nhwEU458ShMvkaUAUFEfZiuV49k6pznet5czDiJNjZKjyQTmx047av7c86hka864yMVtyTpJCJRwoC0cKsefSfjGR9lmTLkX9s8pAs67hHnbSYkoxtv4pnvCPKlmX7uoi918wZRBOJtE-U_g-2qOplRIA2Uf3mjrOPhGrtH2KjGfR6zXTUvgnsEXWrZqUXl7JqoEyMqeZJvYCEQ_aIWfGPuxPHKWOWxRFBkuqURbxCw.png",
+     "width": 800,
+     "height": 9418
+    },
+    {
+     "page": 13,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/a-_L5z60G_J_f9fkaXLpsNDyne8Ce_YSW68IAMegqGYx9FyKN02TzZxvC-isA-qKBWVhseLBcAkOkdNepvLW118cNAMaNF0ZUSz9GTXS4mUI3MTSKE0bJXdoq9ii3j3AhkJkQ5FPC15X-YkoimnKD0IY3PhjuasqWnBz-Ln3iiRNGa5Q7BMxr7uTndoOE5FVRqoFBCSP0NGvhnRX7ngKx1dfVo1dM_mk432IGDu--A0h9Qj7OhF90XVCaOj2Ak6En6t6T6EP28S4Sg.png",
+     "width": 800,
+     "height": 9690
+    },
+    {
+     "page": 14,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/PTipP0FiDx4BU0cPuwpX6XyUBQkYGr49rV0VHFPNIPHy0RPb5pDm5opMnTG1BOJdX_fZSvUtnvz_o9gLWPpVSeiIN1NUCAO6dlj6S-scImcnfGd3O3-WtNVMjRmq0IqF9qA4EHnT6OUdhiI0xd0jGpyno89iXU14yWkg7LKclwsxCY0bYuCiRNsos_rJ7OFC7owWnB3zNHp2LFrVDdzGVqCJnNQxUDxbJZ2BlAvBFjTxR0WvzHZzQZ5tGQJ7NuIZFIaV0kpEikIcyQ.png",
+     "width": 800,
+     "height": 9790
+    },
+    {
+     "page": 15,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/6kcBd7e7v7C7D75w3ompJryrb3wihAAk0n013cOs4Mc2wmaSIoGuxpmeamENpkqkiPgC1dNBuVWt-_04DHhFx0AJ2vc7Yi6PjTOyUk-wQ5IuZfqVl3e35MfJabqoAICSahdcp8p-EuKs5xClB0MaqZA-yjvtmjZ5v3qc-1GKr5MRmVAaY2YxIN48PQmmiR2fgP8vR-sjGBfjpIw_gNkQK9H9gxSgZUPaS6FSce8PlOqn56iI9ytQuLhPBrMdBHSA7T5tPYkVsrNZQQ.png",
+     "width": 800,
+     "height": 9210
+    },
+    {
+     "page": 16,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/XalZ-43uJil8rwRC4urQob_Hen0u4plf7FJeqh0GrV-yCZQ3ck7KYbbK5-xxMIQ8XOZdE_gOSHTklwznqZUB1KWmmRh8q0cbRl0D0w46ciMfRTcH7Ai7JXmgJVik4Pp2Dl8Nn87Ozmu9hV6j4HwLV4gu7Tay9xLL5Wy6PSesGvhxhw-hmdtsoHJIlZ7anB_eX2nc-oIqedK63BSjbAJpusoKxK-QgBNpNTM7OfmlUia0LWvIPQcLkgWFlFy-I-JSPnrEIGLenEE--A.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 17,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/mCCDq6NUId-Fb2eibxNpGVpormoLyIaggSEHtg5tWUY66zjjopubxP_Oss5ZlizHxIpINkcZwo-I4jZdkUrxWF74JBGJi-1QGGeXEI7g98ykPFICUvduLQV_FvVgQXpW4dwd6fzEd010_0GaL9oy77nvP_9mtwvwACuZHN4Y90iWqIOjquXEqnh-rkw1Hfj42slBAiZFxeDzeZzu5Sl_VMJ5nXYk7pmWS1EpaNrBK8LTXr7RNB88VlSXxQxO5LVKg4z9cr0O6DhCJg.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 18,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/ZoG0jmTBZzl5YxMqrYNQ_U7sHVMl5iu0z9ZjcvaTvFehrZaMrwc5BsSYfdpckxV__OuATEYZ4P1LJHJ8tC9rEdrH5zYafTkjlQZDf9kqsaWtYC806VjolKCP7be8dL1zW7GDL6vIb3bOnyRZGaUCpNsxQmuVM8EnMO0jCNhgRMkPn9uOF60OzCc8qrZzPJKgJzIbu2UXfaLOhxdKXNz_6rZ9qbkpFyYxl58bIl8_QJaTF7bXCHQOn2gIf4SsBaxT7Mwf-LzahBtjxw.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 19,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/SfAvfbGi8b_WDISrl33TyjBqjbRIcnwRgMb-sY3D_lrN0FfsgMJ2R1NA3KjR-QtDqjRxvGSM95wwwl8D8pZZypU2qC4sxeqiKJMTyfX5DkKVj2vpE7W4hdqixAAhrMARzoZ5lGNFIoV23EHz6wzkXpZD8TP7r04ZfglfZEV8Wb1fkPIB2ySJFf1cDD26JJJAGUfYHA2sEMcZ19BTUKuQ3h94kxSwW9IH_wTAnmSiFFPkhYG3WciOMc6s1QBzpSCneTMsD8gBgVfSlQ.png",
+     "width": 800,
+     "height": 9625
+    },
+    {
+     "page": 20,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/F95sv5AaeTn0z2MEKgR53LDpQDFdpyrRE2sJDKvgrQbozDhh1blONOLle6PNApanh7ZNUmfP-bXDN2LOoc8-zQDfcdXseI2mKmh-bl_VOzAfbaHuWWcUAuy-YOLvP8XRzsIuhGufhYIPo8cHsClBGjU6ownQqtrQXEDB-kLC1ZIVPuQB3qONFZlVsgQTHYmix6nl3pGs3cmh5cAjX3kh-Ij0-jKMpe1wYkzFl-qupk5eg_lsb5GGcNFXFo1aMtxsTJBuWyjE1ea8Bg.png",
+     "width": 800,
+     "height": 9140
+    },
+    {
+     "page": 21,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/kEDBZydIW7Gbposc9ekCokok_cJaZUJf9KN1W6DJHfYQGn2bk-80gQ0ri_PWmbUnR7GuuoMHw6ZdEV2meeNmPcH-g-1FGLXrYv3HP-SiPWc4uX1f6LQHrl6wqwZTHpYyNa9vDFwFCfZYCA2XA5lQfTMuGd9dwZ_MBSwOQBRnxsDT3nv0I0rD6Kp5ZnvQhyI6kOF2P3-FY62ee7D4ulNeLI8euWwq-cU4lvRLQDlNrupz6A8ZlKIg5qZpOor1K8h5FwS4h5bnx9G_iQ.png",
+     "width": 800,
+     "height": 9120
+    },
+    {
+     "page": 22,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/9tc1b4eE2ee5PrC7yuLjIkW-ZK6MOghP9AGzYamP6bCmilQkYWCVD7SVdzlJVDkvvRGdW97x5Obudd8ceWJZwzZUQ8O8knIZTw8fO-9qHM25tnw8dXGgf3ATMZ_P6kalxkDBJ-OQ5zaKlhSzUZycYJYR_3dINKDeJKRd9UXRBbrTVLGSrshQsMVawqnU-fqiDga1Yr2rkGclfjX1aT-BpLTTElbxdUWKsah88KRweYkfg9qAmPXmGgr3LdQPxIKZhx0lIOpRgmno_A.png",
+     "width": 800,
+     "height": 9725
+    },
+    {
+     "page": 23,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/lLLu-wpWpV8hd5KAQ5I4v4I3ordh_jKNVMCu2Cgfu7p91wyPo3dU4PIH2I4RaHXVR28d8z5PGdnIZz136Je3vKqaNwNOqxZXNCWa7BxeQjriYpm70SD0a-mR0CscafPEPsHOUrC7QQbryk5y8SgcnQOY1njiB1fvHZ3FfSva0Ls4PJMhyCpoKzZPlQGw_-iLnKvtsydJOrV6lrVMK0rohH9eJwHGuhvAiN-W20Pz6bnTlJaznhOYtFl3ju3p1ViUSrhilWxbQlsUZw.png",
+     "width": 800,
+     "height": 10000
+    },
+    {
+     "page": 24,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/7AKXcvP7G4ZCop8uTX1DznqFKywsBKRftiXUFSaXOoRPq39rRRsKHq2sXyv1DIKMtm4zLGHOMF_jgl-DEW8VEANMgCcUgAcWcXlw6-y5FgypFQGS1A64vT5kDw_iENc_WuF6IGEQIkMw-qD_GhFsobfM7PVrJXQRFcJLGWMojsJY_TedONfOD7cvItRQq_JSUwJuJgujyv3xI5PTmK9l8Vn88csAKsOI6gAxAmFXNJjd4MY0wGaXnfLBCiCzphay75buxi7O5y020w.png",
+     "width": 800,
+     "height": 1235
+    },
+    {
+     "page": 25,
+     "url": "https://anime.omnifylabs.sbs/proxy/image/_0OcyqL9fkFc_ymDckgXNiuXgp9LPn_-I7fqqqQv0xpPr7diERO0teL92pGFS4LqSU9o4BkAMQefCnEUb7Lscj43xfXWgdauxYial7R2hrMZQGQqM1dKKKnRX6rSZSUnh6lN8SDlRKy2HADy_W3_yt6e3T_M4VD1b6tuQfivd35DMHHwrXb16SmlgRGFP2Nr-FCfNJzCU8pTDTQeZIXhsTBHv4g_mjtJms5_GRts2OJfJu1_rcgDjtOL2rpiLn2YTKoZea9G6-N6lLQ.png",
+     "width": 1024,
+     "height": 1536
+    }
+   ],
+   "prev_chapter": {
+    "id": "c2-e698db44-29cf-4b6f-88c7-a24294e7b8c1",
+    "number": 190
+   },
+   "next_chapter": null
+  }
+ }
+}

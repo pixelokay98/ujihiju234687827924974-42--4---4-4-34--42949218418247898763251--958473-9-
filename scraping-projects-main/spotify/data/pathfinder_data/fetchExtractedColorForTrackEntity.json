@@ -1,0 +1,15 @@
+{
+ "data": {
+  "trackUnion": {
+   "albumOfTrack": {
+    "coverArt": {
+     "extractedColors": {
+      "colorDark": {
+       "hex": "#887450"
+      }
+     }
+    }
+   }
+  }
+ }
+}

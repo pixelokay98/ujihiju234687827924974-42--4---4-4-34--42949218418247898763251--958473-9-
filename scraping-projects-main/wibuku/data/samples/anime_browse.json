@@ -1,0 +1,6 @@
+{
+  "method": "POST",
+  "path": "anime/browse",
+  "http": 200,
+  "body": "{\"status\":\"failed\",\"error\":\"Invalid Auth credential.\"}"
+}

@@ -1,0 +1,127 @@
+{
+  "created": "2026-12-09T02:45:06.741Z",
+  "count": 85358,
+  "offset": 0,
+  "places": [
+    {
+      "id": "1e817490-15dd-406e-b547-ff5f77059ff5",
+      "type": "Studio",
+      "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
+      "score": 100,
+      "name": "Rockbeach Recording",
+      "address": "1328 Johnston Rd",
+      "coordinates": {
+        "latitude": "49.026307",
+        "longitude": "-122.800795"
+      },
+      "area": {
+        "id": "0e54f72e-47e6-4b14-84ad-571b774aae97",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "White Rock",
+        "sort-name": "White Rock",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "end": "2016",
+        "ended": true
+      }
+    },
+    {
+      "id": "ac6fabb8-7307-4511-8d4d-9e71da5bbc61",
+      "type": "Venue",
+      "type-id": "cd92781a-a73f-30e8-a430-55d7521338db",
+      "score": 100,
+      "name": "914",
+      "address": "914 N California Ave",
+      "area": {
+        "id": "29a709d8-0320-493e-8d0c-f2c386662b7f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Chicago",
+        "sort-name": "Chicago",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "2eec31e6-65f8-4ab5-99c3-c886c227e8fb",
+      "score": 100,
+      "name": "Satisfactory",
+      "area": {
+        "id": "e8e317a1-268c-4e46-9db1-f10af959ffca",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Amsterdam",
+        "sort-name": "Amsterdam",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "e6fb0c18-daef-4b25-9343-4b7f221c9ce2",
+      "type": "Studio",
+      "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
+      "score": 100,
+      "name": "Chung King Studios",
+      "address": "36 W 37th St, New York, NY 10018, USA",
+      "coordinates": {
+        "latitude": "40.750972",
+        "longitude": "-73.985056"
+      },
+      "area": {
+        "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "New York",
+        "sort-name": "New York",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Chung King House of Metal",
+          "type-id": "fb68f9a2-622c-319b-83b0-bbff4127cdc5",
+          "name": "Chung King House of Metal",
+          "locale": null,
+          "type": "Place name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "87a7ddc6-f07c-41eb-8b29-608433256fdf",
+      "score": 100,
+      "name": "Laika HQ",
+      "area": {
+        "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "London",
+        "sort-name": "London",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

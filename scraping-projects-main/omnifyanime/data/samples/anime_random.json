@@ -1,0 +1,162 @@
+{
+ "request": "GET /anime/random?limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823835"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "id": "the-degenerate-drawing-jianghu-5",
+    "title": "The Degenerate-Drawing Jianghu 5",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/HzjWUb7hM5sm1Eiz02PaoCTowLqQVHVpzN02_TBHR_0eFD7wdttWHzfS55WFA32gP3xANRgYcj363KZbgIU6OlygQQxymgsbKGWK97S1SfGU7KQ9K8Zq0COy7YRM7Pc--iGygazPUExzPQFp8KL8cZ3k5GV_FPEUHSWyszjnBZTzYlcvnKmHeahfQzcquLyG3yAhSE-P1525_Ba3hlJ53arPNZ-7V4giKCWahpp16-kTSDarmQznqwlzmLusl4nu.png",
+    "rating": "7.0",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "current_episode": 0,
+    "available_qualities": []
+   },
+   {
+    "id": "meitantei-conan-highway-no-datenshi",
+    "title": "Detective Conan Movie 29: Highway no Datenshi",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/PdecVrVu5CWb3irkmiatKJ1uwDEGDFqiOvs7x_kiZDZomPLXIHCwDS_CWQ_QjtmReXfCko5azDMsjN6w7mdRIsewoWh2SkXaUnYZjsMGL27OttJLDha3h3-TrHx0W_qcPhoyWWduI8mJId3IZpqq2hvhk-dvKUkTUgH1Nt0zy8j-J8EFdW2fTdX4SXnUA7dPRjXM1s5J4g76y4Fnwddlo-t0dh1lEwXF.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/9YXp0m5IzIbBdgxTFJW_2H8SM8Rz0BZ_uCZfLBfyyZfCioOUHlifOtwvxx0ctZsMkw4SnnSyCeyQpsSt0cVmpU4wHwpAnWzBQA8tqpuGNf4MYystbr_fMhxts4dta_-lXYTFF-8cjdHabQMnNNQpu5o7aYHlvWMkDIGzr8DlO9gCYdi9ZeiG5mVNFA3ju5oqVdQaWV0wQr8_VU6KaGqYMyi-2FkPb3V1zxEC8ETEjDUnyFz_YeU.png",
+    "rating": "7.2",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Mystery",
+     "Shounen",
+     "Detective"
+    ],
+    "available_qualities": []
+   },
+   {
+    "id": "chou-kaguya-hime",
+    "title": "Chou Kaguya-hime!",
+    "alt_titles": [
+     "Cosmic Princess Kaguya!",
+     "超かぐや姫！",
+     "La princesa Kaguya del cosmos",
+     "‫كاغويا أميرة الفضاء!",
+     "超时空辉耀姬！",
+     "Kaguya, princesse cosmique",
+     "Κοσμική Πριγκίπισσα Καγκούγια!",
+     "초(超) 가구야 공주!",
+     "Kaguya: A Princesa Espacial",
+     "Cosmica prințesă Kaguya!",
+     "เจ้าหญิงกระบอกไม้ไผ่ ในโลกเมตาเวิร์ส",
+     "Космическая принцесса Кагуя!",
+     "CPK",
+     "הנסיכה הקוסמית קאגויה",
+     "Kaguya – Công chúa vũ trụ!",
+     "Kaguya",
+     "princesse cosmique"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/g2qDWr3G7dQtKecUtzccDaTRx63HSU6mvXf0spd1-zcp9A-vRNtR4OooQ4unsZb_xJNHIlVjRrTAzl_U18L4KmsZTZSGvutucObCzZltJy2KN5Huawwwk0HNau24WzBtZBnN55pqfTOTgjfKdJMT7cMO8813ds5_wz9K5KxboKwzSnKG4d47iu5WrPCGAFXA4KRCBEmrwl_UUGa7iP0VsymsptfkMxvaGL6LjgiNBc94dB-0H3w.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/FGcl7LZrknJIBiUdOtF6As63HxDMK-iJCGjnwUSZIrxSRWHxqDq6vz0LAwVyRxi0abiHxwhIvQ7FCybigcCkTCT_zWPVnNAlKXDoMM-sPLohkNNhtSujTK8gyj8wi6VBfhTm3GgfB-sPkFAozuOOUKFs8zjfvGlIAIgE3iL-a6ylKPd7yyJGVGVPA7PWUu_jfKCENPNF0-cVUmYsKw6NgU31pZxMZgJjEkjpft7VT0dpQfFXng.png",
+    "rating": "8.4",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Music",
+     "Sci-Fi"
+    ],
+    "views": 67265,
+    "favorites": 4680,
+    "available_qualities": []
+   },
+   {
+    "id": "tensei-shitara-slime-datta-ken-4th-season",
+    "title": "Tensei Shitara Slime Datta Ken 4th Season Part 1 & 2",
+    "alt_titles": [
+     "That Time I Got Reincarnated as a Slime Season 4",
+     "転生したらスライムだった件 第4期 第1&2クール",
+     "Tensura 4",
+     "転スラ 4",
+     "เกิดใหม่ทั้งทีก็เป็นสไลม์ไปซะแล้ว ซีซั่น 4",
+     "О моём перерождении в слизь 4",
+     "Aquella vez que me convertí en slime - Temporada 4",
+     "Moi, quand je me réincarne en Slime Saison 4",
+     "Tensei shitara Slime Datta Ken 4th Season",
+     "quand je me réincarne en Slime Saison 4"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/qzpK_ZOKPZZLyouEgFfEblEzlznOlQTo14zk9ni7uBGEkK5Ln46IIAa9BV718W7ugU-65B6w_2j0TYPaBOuSVf2gtrYeFHsyJ-Ii6Bfugi8Yvq8tOc_REswX6cSp9aG5PMuah2ZuDlfC_OR5Euc-Km1zUCf1t4W9cWbeAhqtj5cixk2W6ThGJYtxDu4gviO_dSIPGDZc99xHOsVt1R_LCwRlPOfzYpVs4-zqnMmpSKhZ5sM4mlI.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/mpnlz1B7qHgKErLi9Y_l_HO-HNlem2FOaWuXgZjTzYJ3KpfJEu4R9GMA0J8iqx5b4lk-GUFA9ECdMyRuXvDOT_TPgOIXvhwOo-Rp3auYtYHUfI1lkXfotZ9Cw_QAbX_zwIOC777Ra4tgktm0gcelIDzpUgB9dQ6QJccJe9g6VN-1dWUWxAp_kH56zkCLVKHuA3AET2FI7yf0F8mF2YM8tO4C9mtA4befDHJ3RyoH8g.png",
+    "rating": "8.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Shounen",
+     "Isekai",
+     "Reincarnation"
+    ],
+    "views": 307325,
+    "favorites": 5809,
+    "available_qualities": []
+   },
+   {
+    "id": "yi-nian-yong-heng-season-4",
+    "title": "Yi Nian Yongheng 4",
+    "alt_titles": [
+     "一念永恒 第四季",
+     "A Will Eternal 4",
+     "一念永恒 第4季",
+     "一念永恒 完结季",
+     "Yi Nian Yong Heng: Wanjie Ji",
+     "A Will Eternal Season 4",
+     "Yi Nian Yong Heng 4",
+     "Yi Nian Yong Heng Season 4",
+     "A Will Eternal Final Season",
+     "AWE"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/6uimCsX4VkfY-8xTnULwmTSbKI1o6MJXmGTyE7lGPv1SK4eNgtbppxgFJVCo2LXqwRUy_TxCYuc-mFHYE71W0UT0JM1LwsOMY3eFVA1dYoHTzXLazkMPT-H7Jc-4-H33E1vNTt8mNQvv_D16jtNLO4ntAvgDNbHCFAgeuHsaBC-Nzp3tNXmhOYQrhOnWO4MCJDo5hgYKUauC5mKPO7DDRaDfOsfH9aV91IX6JBT_DnhIN969YYo.png",
+    "rating": "7.0",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy",
+     "Historical",
+     "Martial Arts",
+     "Adventure"
+    ],
+    "views": 824,
+    "favorites": 30,
+    "updated_at": "2026-12-09T05:04:24.000Z",
+    "uploaded_ago": "8 jam lalu",
+    "current_episode": 23,
+    "available_qualities": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "method": "GET",
+  "path": "/api/v1/posts/random",
+  "status": 200,
+  "seconds": 1.04,
+  "note": "diambil ulang 9 Desember 2026: respons disimpan apa adanya (utuh, tanpa disamarkan, tanpa potongan) sesuai aturan sampel baru 2026-12-09",
+  "sample": {
+    "service": "onlyfans",
+    "artist_id": "babybeebub",
+    "post_id": "240504258"
+  }
+}

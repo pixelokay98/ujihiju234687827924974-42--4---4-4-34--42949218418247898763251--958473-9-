@@ -1,0 +1,614 @@
+{
+ "count": 50,
+ "items": [
+  {
+   "duration_ms": 178822,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:1o9mAOmNm3wT2NdyGV1Ard",
+   "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard?si=e6z32cCYQmqY2JtulKDCMQ",
+   "subtitle": "Jamie Miller",
+   "title": "Babydoll",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 225834,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3h5T5JypYU7huFiVYhv1dr",
+   "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr?si=zFXpTxI3RpiZitYnmc-RVA",
+   "subtitle": "KAROL G, Judeline, rusowsky",
+   "title": "BbY WOW",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 224877,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4HCOHRCSQelz2GPX8iTamO",
+   "spotify_url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO?si=kCmW5SUdTP20QfNMyOe1ig",
+   "subtitle": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+   "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 181270,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:70cHKK8bHAfJrOGVnfRG9J",
+   "spotify_url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J?si=2z53nS3BR1KuEAG14Ug3cg",
+   "subtitle": "AD\u00c9LA",
+   "title": "Nicole Kidman",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 208810,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:2sFepQNyl1WjpROruP8bJ0",
+   "spotify_url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0?si=XspgEHXBTUepWYWhoai2SQ",
+   "subtitle": "Tate McRae",
+   "title": "Housewife",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 151500,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:0eAuGrXyGFYwur9ARUe7LJ",
+   "spotify_url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ?si=QuCXDHphT264SmyFDhfL6w",
+   "subtitle": "Malcolm Todd",
+   "title": "Earrings",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 198840,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3zOYmiNOuyDL0ClxJcEJ0T",
+   "spotify_url": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T?si=armqT7tRR6eGbRjtHDLJpw",
+   "subtitle": "Ashe",
+   "title": "Stop The Wedding!",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 297090,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:4EoJ151oQ5jY48z4RhSE96",
+   "spotify_url": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96?si=_2rhPIaCRuO38jPE3blJ2Q",
+   "subtitle": "Olivia Rodrigo",
+   "title": "the cure",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 173975,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7ujApz6iFP3PmKIDGcaGbe",
+   "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe?si=Em2XpltKQViweyM8AA0nvw",
+   "subtitle": "SIENNA SPIRO",
+   "title": "Great Expectation",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 223069,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:7bxaFZ1O3cHkgLKMsdC3xR",
+   "spotify_url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR?si=qpPLQL2XSsWM6Gsy2HYKOg",
+   "subtitle": "Tame Impala",
+   "title": "Loser",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 197949,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:20jbSiX29FDX4oQxBXyUEi",
+   "spotify_url": "https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi?si=r4rBeFrsS5WXZsi4znqLow",
+   "subtitle": "Ariana Grande",
+   "title": "hate that i made you love me",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 191500,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7koaKeYj2Xkw1vItkRUlX4",
+   "spotify_url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4?si=jXY8wCozQFm7UrFnvVOdUA",
+   "subtitle": "Dua Lipa, Grand Theft Auto VI",
+   "title": "Go Easy (from GTAVI: The Album)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 248866,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:0QPdjsMOUhwouq1NS3HwfQ",
+   "spotify_url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=n25CaYsxTb2tjxBeQp7j5g",
+   "subtitle": "Harry Styles",
+   "title": "Coming Up Roses",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 232226,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:65DbTqJKhbwqYbZ1Okr0rc",
+   "spotify_url": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc?si=5lJIG8A_TCiPxTlDR_dFnw",
+   "subtitle": "Ella Langley",
+   "title": "Choosin' Texas",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 184000,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX",
+   "spotify_url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX?si=_TR5KnciQIaaedebLOxeAw",
+   "subtitle": "Olivia Dean",
+   "title": "Man I Need",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 180740,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4qW3BbQAwZsrnu8a3ZRdyT",
+   "spotify_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT?si=6v5iqzCHQ8mykFNYr2N99Q",
+   "subtitle": "Temper City",
+   "title": "Self Aware",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 225868,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub",
+   "spotify_url": "https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub?si=ArK_SdZlT_K6MquQVWzMWw",
+   "subtitle": "Taylor Swift",
+   "title": "Patient Zero",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 223448,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL",
+   "spotify_url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL?si=S9bApBkuRuSB2iLOWAn0uQ",
+   "subtitle": "Shakira, Burna Boy",
+   "title": "Dai Dai",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 97960,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7yNf9YjeO5JXUE3JEBgnYc",
+   "spotify_url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc?si=Xzb27lBVT9uMjSUsTNDNzA",
+   "subtitle": "Dominic Fike",
+   "title": "Babydoll",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 223935,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3XmwAZpIMNpTJy8faw3ajD",
+   "spotify_url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD?si=QrrZYqYVTOmNlcne2lKkyw",
+   "subtitle": "Olivia Rodrigo, Chappell Roan",
+   "title": "expectations (feat. Chappell Roan)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 184927,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:02HyFYmpzt02VJ8k0CqxKj",
+   "spotify_url": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj?si=9_Zy1RPwRtWCDo7AA-filQ",
+   "subtitle": "AD\u00c9LA",
+   "title": "Ain't In LA",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 238505,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:3FZoov0ORtnr8TznSNI1y2",
+   "spotify_url": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2?si=FxRoI3HMSeyWHPvuwISxLg",
+   "subtitle": "Slayyyter",
+   "title": "brand new chanel$",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 161219,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:4h3tY2zV4easaHEAbHVmgj",
+   "spotify_url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj?si=qQrCiH_ERg2Wn5h_DT2fog",
+   "subtitle": "Tove Lo, Grand Theft Auto VI",
+   "title": "Blood In Your Eyes (from GTAVI: The Album)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 158494,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3ouNEk0tv5TTi8VWMe1xbX",
+   "spotify_url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX?si=6xR223WRRce37JdDAaE_jw",
+   "subtitle": "KATSEYE",
+   "title": "Animal",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 339410,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:7MZHqgTVTnN6xZGYAcEEAf",
+   "spotify_url": "https://open.spotify.com/track/7MZHqgTVTnN6xZGYAcEEAf?si=JlQC9UjDR1mQ6QGg7Ak9vw",
+   "subtitle": "Sam Fender, Olivia Dean",
+   "title": "Rein Me In (with Olivia Dean)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 197142,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:55lijDD6OAjLFFUHU9tcDm",
+   "spotify_url": "https://open.spotify.com/track/55lijDD6OAjLFFUHU9tcDm?si=xA2BgoIkRWiB5MyK1OzDiQ",
+   "subtitle": "RAYE",
+   "title": "WHERE IS MY HUSBAND!",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 204068,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:5y2ijHECwFYWqcAHKTZgzD",
+   "spotify_url": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD?si=0TjRBsR_T_6wZGoZ56rV7g",
+   "subtitle": "Bruno Mars",
+   "title": "Risk It All",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 219864,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:6QKpHmO41jkd9pTp0FfmHs",
+   "spotify_url": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs?si=uGi5_qhfRwKabm5IywR2Jg",
+   "subtitle": "Faouzia",
+   "title": "UNETHICAL",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 286967,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4W6yulge3h7FSy0zGFrNKs",
+   "spotify_url": "https://open.spotify.com/track/4W6yulge3h7FSy0zGFrNKs?si=DXlHEz7xRJOuRhhs2tr3iA",
+   "subtitle": "Noah Kahan",
+   "title": "Orbiter",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 149663,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3lIHa4fUwNKOCSS5k3Za0i",
+   "spotify_url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i?si=U0mp66x4RuK1XQSPUTPSeA",
+   "subtitle": "Steve Lacy",
+   "title": "nothing",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 209680,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4LfCY65LvojKjWEnU7fNN4",
+   "spotify_url": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4?si=p3GlJRFQQzuaEtELsa_Fjw",
+   "subtitle": "Olivia Rodrigo",
+   "title": "stupid song",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 219743,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3oTuTpF1F3A7rEC6RKsMRz",
+   "spotify_url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz?si=52aDE-dCTfCUjc38kn8fHg",
+   "subtitle": "Dave, Tems",
+   "title": "Raindance (feat. Tems)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 260000,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:30YpKShBDGUAGfUx2BfVIb",
+   "spotify_url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb?si=2JmuvEj6QZ2on7Jn8yP8hQ",
+   "subtitle": "Travis Scott, Grand Theft Auto VI",
+   "title": "Burn This Shit Down (from GTAVI: The Album)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 237344,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:514joG57v4yKTsfQmz7stz",
+   "spotify_url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz?si=3YvYVZ2MQpiyG1hGSktXuw",
+   "subtitle": "Drake",
+   "title": "Janice STFU",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 237117,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya",
+   "spotify_url": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya?si=BnNTTZtpR92R7NGrhQ4Q4g",
+   "subtitle": "Bad Bunny",
+   "title": "DtMF",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 170859,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:36idurZmYRjJ56KQ8JD9bN",
+   "spotify_url": "https://open.spotify.com/track/36idurZmYRjJ56KQ8JD9bN?si=nWV8bh5vQp-D7no5qrxDtQ",
+   "subtitle": "STELLA LEFTY",
+   "title": "Boston",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 156393,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7e4zDInS6tA2jwzphvs2Ay",
+   "spotify_url": "https://open.spotify.com/track/7e4zDInS6tA2jwzphvs2Ay?si=-jYOyMB3Q_WODdbePCJANA",
+   "subtitle": "HUGEL, SOLTO (FR)",
+   "title": "Jamaican (Bam Bam)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 183803,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:0GfWxo8gFJKgQ96tBrq3qo",
+   "spotify_url": "https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo?si=Y79h8UUURaGUZzNe59GDwA",
+   "subtitle": "LANY",
+   "title": "Stuck",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 184761,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:1DwscornXpj8fmOmYVlqZt",
+   "spotify_url": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt?si=lRnJcBTvRQKiLNhEepk8Ww",
+   "subtitle": "PinkPantheress, Zara Larsson",
+   "title": "Stateside + Zara Larsson",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 169000,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:6sGIMrtIzQjdzNndVxe397",
+   "spotify_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397?si=VJx3emTwSd2q2E_pRvxrYw",
+   "subtitle": "Olivia Dean",
+   "title": "So Easy (To Fall In Love)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 181911,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7IY0j2xsQqaWtVqb17xpJG",
+   "spotify_url": "https://open.spotify.com/track/7IY0j2xsQqaWtVqb17xpJG?si=30B6OJUQSc-sDgrMjb8ceA",
+   "subtitle": "ILLIT",
+   "title": "You're Under Arrest",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 209066,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:7tICCrK3CcyRFKza7yrR0z",
+   "spotify_url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z?si=xXYbYf8bRPiscCmsLp6lAg",
+   "subtitle": "sombr",
+   "title": "Homewrecker",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 220588,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
+   "spotify_url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA?si=Sd2kQcwkT365034Y5nUh5Q",
+   "subtitle": "Zach Bryan, Lana Del Rey",
+   "title": "Lies (feat. Lana Del Rey)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 175970,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:3DS1UrDXwnpnYZsLjNnugt",
+   "spotify_url": "https://open.spotify.com/track/3DS1UrDXwnpnYZsLjNnugt?si=bS80Sjc6TFCWYFxu93rrNA",
+   "subtitle": "Gracie Abrams",
+   "title": "Lost in It",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 177428,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:2oWFJJW9d1bIra3zHjR6GO",
+   "spotify_url": "https://open.spotify.com/track/2oWFJJW9d1bIra3zHjR6GO?si=lcWIIzJpSXCMmcYEVs8H6g",
+   "subtitle": "Alyssa Grace",
+   "title": "bloodstream",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 173433,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:0FZd4IaxB12sUTKSUUGwWq",
+   "spotify_url": "https://open.spotify.com/track/0FZd4IaxB12sUTKSUUGwWq?si=XA0f6QD0SAibN0uwu43Mpg",
+   "subtitle": "GENER8ION, Yung Lean",
+   "title": "STORM II",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 156106,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:4TnnvhiNjsYdcHxODzNiKA",
+   "spotify_url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA?si=z13Ci8YyQrWEB9VanyXF1Q",
+   "subtitle": "Thekidszn",
+   "title": "IMPULSIVE",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 111655,
+   "is_explicit": true,
+   "spotify_uri": "spotify:track:6VDw2mGBIa4csypjOhS6JT",
+   "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT?si=dH6vPnp9SCyzQzp2-Xo7sw",
+   "subtitle": "Fuerza Regida, Grand Theft Auto VI",
+   "title": "Suzuki (from GTAVI: The Album)",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 189898,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:37UCSVSqiPGdR1DijOFyYY",
+   "spotify_url": "https://open.spotify.com/track/37UCSVSqiPGdR1DijOFyYY?si=9aY02rGkRoCPg6zPvWh9RQ",
+   "subtitle": "Zara Larsson",
+   "title": "Midnight Sun",
+   "traits": [
+    "PLAYABLE"
+   ]
+  },
+  {
+   "duration_ms": 159007,
+   "is_explicit": false,
+   "spotify_uri": "spotify:track:68lbSrXDORS51pmyjZv712",
+   "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712?si=9sLfZq-QTCCkLyY188wkpQ",
+   "subtitle": "BTS",
+   "title": "SWIM",
+   "traits": [
+    "PLAYABLE"
+   ]
+  }
+ ],
+ "artists": [
+  "AD\u00c9LA",
+  "Alyssa Grace",
+  "Ariana Grande",
+  "Ashe",
+  "BTS",
+  "Bad Bunny",
+  "Bruno Mars",
+  "Burna Boy",
+  "Chappell Roan",
+  "Dave",
+  "Dominic Fike",
+  "Drake",
+  "Dua Lipa",
+  "Ella Langley",
+  "Faouzia",
+  "Fuerza Regida",
+  "GENER8ION",
+  "Gracie Abrams",
+  "Grand Theft Auto VI",
+  "HUGEL",
+  "Harry Styles",
+  "ILLIT",
+  "Jamie Miller",
+  "Judeline",
+  "Justice",
+  "KAROL G",
+  "KATSEYE",
+  "King Gizzard & The Lizard Wizard",
+  "LANY",
+  "Lana Del Rey",
+  "Malcolm Todd",
+  "Noah Kahan",
+  "Olivia Dean",
+  "Olivia Rodrigo",
+  "PinkPantheress",
+  "RAYE",
+  "SIENNA SPIRO",
+  "SOLTO (FR)",
+  "STELLA LEFTY",
+  "SZA",
+  "Sam Fender",
+  "Shakira",
+  "Slayyyter",
+  "Steve Lacy",
+  "Tame Impala",
+  "Tate McRae",
+  "Taylor Swift",
+  "Temper City",
+  "Tems",
+  "Thekidszn",
+  "Tove Lo",
+  "Travis Scott",
+  "Yung Lean",
+  "Zach Bryan",
+  "Zara Larsson",
+  "rusowsky",
+  "sombr"
+ ]
+}

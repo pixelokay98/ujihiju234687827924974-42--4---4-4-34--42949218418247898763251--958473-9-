@@ -1,0 +1,332 @@
+{
+ "data": [
+  {
+   "all_awardings": [],
+   "allow_live_comments": false,
+   "approved_at_utc": null,
+   "approved_by": null,
+   "archived": false,
+   "author": "mastomi",
+   "author_flair_background_color": "#b8001f",
+   "author_flair_css_class": null,
+   "author_flair_richtext": [
+    {
+     "a": ":mie_sedaap:",
+     "e": "emoji",
+     "u": "https://emoji.redditmedia.com/uukp351ee9k61_t5_2qkte/mie_sedaap"
+    },
+    {
+     "e": "text",
+     "t": " Mie Sedaap"
+    }
+   ],
+   "author_flair_template_id": "c606216c-79ee-11eb-ba9d-0e5d0c699dab",
+   "author_flair_text": ":mie_sedaap: Mie Sedaap",
+   "author_flair_text_color": "dark",
+   "author_flair_type": "richtext",
+   "author_fullname": "t2_2ew2pgpc",
+   "author_is_blocked": false,
+   "author_patreon_flair": false,
+   "author_premium": false,
+   "awarders": [],
+   "banned_at_utc": null,
+   "banned_by": null,
+   "can_gild": false,
+   "can_mod_post": false,
+   "category": null,
+   "clicked": false,
+   "content_categories": null,
+   "contest_mode": false,
+   "created": 1796436253,
+   "created_utc": 1796436253,
+   "crosspost_parent": "t3_1yd0bk9",
+   "crosspost_parent_list": [
+    {
+     "id": "1yd0bk9",
+     "name": "t3_1yd0bk9",
+     "title": "Indonesia trade deal a possible back door to Canada for China EVs, industry warns",
+     "created_utc": 1796420685,
+     "created": 1796420685,
+     "retrieved_on": 1796436266,
+     "edited": false,
+     "permalink": "/r/EVCanada/comments/1yd0bk9/indonesia_trade_deal_a_possible_back_door_to/",
+     "score": 41,
+     "ups": 41,
+     "downs": 0,
+     "upvote_ratio": 0.8867924528301887,
+     "num_comments": 30,
+     "author": "Biodieselisthefuture",
+     "author_fullname": "t2_qf9t3vko",
+     "author_is_blocked": false,
+     "distinguished": null,
+     "removed_by_category": null,
+     "archived": false,
+     "locked": false,
+     "stickied": false,
+     "pinned": false,
+     "over_18": false,
+     "spoiler": false,
+     "hide_score": false,
+     "contest_mode": false,
+     "is_crosspostable": false,
+     "hidden": false,
+     "quarantine": false,
+     "is_robot_indexable": true,
+     "selftext_html": null,
+     "selftext": "",
+     "is_self": false,
+     "url": "https://archive.ph/c6STH",
+     "domain": "archive.ph",
+     "is_reddit_media_domain": false,
+     "url_overridden_by_dest": "https://archive.ph/c6STH",
+     "post_hint": "link",
+     "media": null,
+     "secure_media": null,
+     "media_embed": {},
+     "secure_media_embed": {},
+     "media_only": false,
+     "thumbnail_width": 140,
+     "thumbnail_height": 105,
+     "thumbnail": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=140&height=105&auto=webp&s=7cfbdb52a0923e7df7daf21aadc118571f6781ad",
+     "preview": {
+      "images": [
+       {
+        "source": {
+         "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?auto=webp&s=ba30f50ad102337c5cd598a2f1d338a93b948aa2",
+         "width": 1024,
+         "height": 768
+        },
+        "resolutions": [
+         {
+          "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=108&auto=webp&s=69d449dd7ea830a87860caf674d883200fdec4d8",
+          "width": 108,
+          "height": 81
+         },
+         {
+          "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=216&auto=webp&s=2e9a1c7b016a667e0dea6177299d33d3c1a41288",
+          "width": 216,
+          "height": 162
+         },
+         {
+          "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=320&auto=webp&s=1ced338dc359fbff3bb672827d102ccac398c05d",
+          "width": 320,
+          "height": 240
+         },
+         {
+          "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=640&auto=webp&s=e928f12e87a5127d594e2dbd6b493ca427c012c3",
+          "width": 640,
+          "height": 480
+         },
+         {
+          "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=960&auto=webp&s=a8cdafad172d1ecec6de3c0e8289651f70c3eb1e",
+          "width": 960,
+          "height": 720
+         }
+        ],
+        "variants": {},
+        "id": "Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U"
+       }
+      ],
+      "enabled": false
+     },
+     "link_flair_text": null,
+     "link_flair_richtext": [],
+     "link_flair_background_color": "",
+     "link_flair_text_color": "dark",
+     "link_flair_type": "text",
+     "author_flair_text": null,
+     "author_flair_richtext": [],
+     "author_flair_background_color": null,
+     "author_flair_template_id": null,
+     "author_flair_text_color": null,
+     "author_flair_type": "text",
+     "author_patreon_flair": false,
+     "author_premium": false,
+     "all_awardings": [],
+     "awarders": [],
+     "total_awards_received": 0,
+     "gilded": 0,
+     "gildings": {},
+     "top_awarded_type": null,
+     "treatment_tags": [],
+     "subreddit": "EVCanada",
+     "subreddit_id": "t5_5l5bv3",
+     "subreddit_name_prefixed": "r/EVCanada",
+     "subreddit_subscribers": 18065,
+     "subreddit_type": "public",
+     "clicked": false,
+     "likes": null,
+     "saved": false,
+     "visited": false,
+     "category": null,
+     "discussion_type": null,
+     "mod_note": null,
+     "mod_reason_by": null,
+     "mod_reason_title": null,
+     "mod_reports": [],
+     "num_reports": null,
+     "user_reports": [],
+     "report_reasons": null,
+     "removal_reason": null,
+     "banned_by": null,
+     "banned_at_utc": null,
+     "approved_by": null,
+     "approved_at_utc": null,
+     "outbound_link": {
+      "created": null,
+      "expiration": 1796454266372,
+      "url": "https://out.reddit.com/t3_1yd0bk9?app_name=android&token=AQAAercTayBCMRxCfNENpWAoXhHp8Y4vFViFBO7u8fBZFzZY-zOy&url=https%3A%2F%2Farchive.ph%2Fc6STH"
+     },
+     "suggested_sort": null,
+     "allow_live_comments": false,
+     "send_replies": true,
+     "no_follow": false,
+     "can_gild": false,
+     "can_mod_post": false,
+     "is_created_from_ads_ui": false,
+     "is_meta": false,
+     "is_video": false,
+     "view_count": null,
+     "author_flair_css_class": null,
+     "content_categories": null,
+     "is_original_content": false,
+     "link_flair_css_class": null,
+     "removed_by": null,
+     "num_crossposts": 0,
+     "wls": 6,
+     "pwls": 6
+    }
+   ],
+   "discussion_type": null,
+   "distinguished": null,
+   "domain": "archive.ph",
+   "downs": 0,
+   "edited": false,
+   "gilded": 0,
+   "gildings": {},
+   "hidden": false,
+   "hide_score": false,
+   "id": "1yd5wkl",
+   "is_created_from_ads_ui": false,
+   "is_crosspostable": false,
+   "is_meta": false,
+   "is_original_content": false,
+   "is_reddit_media_domain": false,
+   "is_robot_indexable": true,
+   "is_self": false,
+   "is_video": false,
+   "likes": null,
+   "link_flair_background_color": "#dadada",
+   "link_flair_css_class": null,
+   "link_flair_richtext": [
+    {
+     "e": "text",
+     "t": "News"
+    }
+   ],
+   "link_flair_template_id": "b3d482c4-bff9-11e8-a94c-0ea07f027ec2",
+   "link_flair_text": "News",
+   "link_flair_text_color": "dark",
+   "link_flair_type": "richtext",
+   "locked": false,
+   "media": null,
+   "media_embed": {},
+   "media_only": false,
+   "mod_note": null,
+   "mod_reason_by": null,
+   "mod_reason_title": null,
+   "mod_reports": [],
+   "name": "t3_1yd5wkl",
+   "no_follow": false,
+   "num_comments": 1,
+   "num_crossposts": 0,
+   "num_reports": null,
+   "outbound_link": {
+    "created": null,
+    "expiration": 1796454266350,
+    "url": "https://out.reddit.com/t3_1yd5wkl?app_name=android&token=AQAAercTa2OBf3VQ5AEPtW3rxIC85eCgN16ukYqb2IEcciqBPFYs&url=https%3A%2F%2Farchive.ph%2Fc6STH"
+   },
+   "over_18": false,
+   "permalink": "/r/indonesia/comments/1yd5wkl/indonesia_trade_deal_a_possible_back_door_to/",
+   "pinned": false,
+   "post_hint": "link",
+   "preview": {
+    "images": [
+     {
+      "source": {
+       "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?auto=webp&s=ba30f50ad102337c5cd598a2f1d338a93b948aa2",
+       "width": 1024,
+       "height": 768
+      },
+      "resolutions": [
+       {
+        "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=108&auto=webp&s=69d449dd7ea830a87860caf674d883200fdec4d8",
+        "width": 108,
+        "height": 81
+       },
+       {
+        "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=216&auto=webp&s=2e9a1c7b016a667e0dea6177299d33d3c1a41288",
+        "width": 216,
+        "height": 162
+       },
+       {
+        "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=320&auto=webp&s=1ced338dc359fbff3bb672827d102ccac398c05d",
+        "width": 320,
+        "height": 240
+       },
+       {
+        "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=640&auto=webp&s=e928f12e87a5127d594e2dbd6b493ca427c012c3",
+        "width": 640,
+        "height": 480
+       },
+       {
+        "url": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=960&auto=webp&s=a8cdafad172d1ecec6de3c0e8289651f70c3eb1e",
+        "width": 960,
+        "height": 720
+       }
+      ],
+      "variants": {},
+      "id": "Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U"
+     }
+    ],
+    "enabled": false
+   },
+   "pwls": 6,
+   "quarantine": false,
+   "removal_reason": null,
+   "removed_by": null,
+   "removed_by_category": null,
+   "report_reasons": null,
+   "retrieved_on": 1796436266,
+   "saved": false,
+   "score": 1,
+   "secure_media": null,
+   "secure_media_embed": {},
+   "selftext": "BYD made in Subang ekspor ke Kanada lesgoooo..",
+   "send_replies": true,
+   "spoiler": false,
+   "stickied": false,
+   "subreddit": "indonesia",
+   "subreddit_id": "t5_2qkte",
+   "subreddit_name_prefixed": "r/indonesia",
+   "subreddit_subscribers": 998838,
+   "subreddit_type": "public",
+   "suggested_sort": null,
+   "thumbnail": "https://external-preview.redd.it/Ti_vBYBD5shp2WUgOesw5jQATEQfEhwflLvE5sZZS_U.png?width=140&height=105&auto=webp&s=7cfbdb52a0923e7df7daf21aadc118571f6781ad",
+   "thumbnail_height": 105,
+   "thumbnail_width": 140,
+   "title": "Indonesia trade deal a possible back door to Canada for China EVs, industry warns",
+   "top_awarded_type": null,
+   "total_awards_received": 0,
+   "treatment_tags": [],
+   "ups": 1,
+   "upvote_ratio": 1,
+   "url": "https://archive.ph/c6STH",
+   "url_overridden_by_dest": "https://archive.ph/c6STH",
+   "user_reports": [],
+   "view_count": null,
+   "visited": false,
+   "wls": 6
+  }
+ ]
+}

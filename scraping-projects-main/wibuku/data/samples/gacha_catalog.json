@@ -1,0 +1,6 @@
+{
+  "method": "POST",
+  "path": "gacha/catalog",
+  "http": 200,
+  "body": "{\"status\":\"failed\",\"error\":\"Invalid Auth credential.\"}"
+}

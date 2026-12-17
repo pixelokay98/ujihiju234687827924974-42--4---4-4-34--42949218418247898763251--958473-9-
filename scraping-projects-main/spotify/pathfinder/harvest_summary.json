@@ -1,0 +1,1346 @@
+[
+ {
+  "name": "ArtistConcerts",
+  "status": "DATA",
+  "note": "artistUnion,nearby,concerts",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "includeNearby": true,
+   "artistUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "ArtistConcertsPageLocation",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "ConcertCampaign",
+  "status": "DATA",
+  "note": "concertCampaigns,lookupEntities,me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "includeNearby": true
+  }
+ },
+ {
+  "name": "ConcertGallery",
+  "status": "DATA",
+  "note": "concertGallery",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "accountAttributes",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "albumPreRelease",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "albumPreReleaseTracks",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "areEntitiesInLibrary",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "assistedCurationSearch",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "term": "Taylor Swift"
+  }
+ },
+ {
+  "name": "assistedCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "assistedCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "browseAll",
+  "status": "ERROR",
+  "note": "no default for $browseEndUserIntegration (BrowseEndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "browsePage",
+  "status": "ERROR",
+  "note": "no default for $pagePagination (PaginationInput)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "browseSection",
+  "status": "ERROR",
+  "note": "no default for $pagination (PaginationInput)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "canvas",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "centralisedStatePlayerOptions",
+  "status": "ERROR",
+  "note": "no default for $deviceInfo (PlayerOptionsDeviceInfo)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "concert",
+  "status": "DATA",
+  "note": "concert",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "authenticated": false
+  }
+ },
+ {
+  "name": "concertConcepts",
+  "status": "DATA",
+  "note": "concertConcepts",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "geohash": "Taylor Swift"
+  }
+ },
+ {
+  "name": "concertCount",
+  "status": "DATA",
+  "note": "concerts",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "radiusInKm": 10
+  }
+ },
+ {
+  "name": "concertFeed",
+  "status": "DATA",
+  "note": "liveEventsFeed",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "concertLocationDetails",
+  "status": "DATA",
+  "note": "concertLocations,me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "isAnonymous": false
+  }
+ },
+ {
+  "name": "concertLocationsByLatLon",
+  "status": "DATA",
+  "note": "concertLocations",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "concertRoutingCardVisuals",
+  "status": "DATA",
+  "note": "lookupEntities",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "countryHubContent",
+  "status": "ERROR",
+  "note": "invalid variable `$contentId`: found JSON string for GraphQL type `CountryHubContentId!`",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "contentId": "3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "countryHubsPage",
+  "status": "DATA",
+  "note": "countryHub",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "countryCode": "ID"
+  }
+ },
+ {
+  "name": "decorateContextEpisodesOrChapters",
+  "status": "DATA",
+  "note": "episodes",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs",
+   "uris": [
+    "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+   ]
+  }
+ },
+ {
+  "name": "decorateContextTracks",
+  "status": "DATA",
+  "note": "tracks",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "decorateQueuedByUsers",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/users) : Invalid URI: spotify:track:3CeCwYWvdfXbZLXFhBrbnf - Expects user URIs",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "userUris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "editablePlaylists",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "episodeSponsoredContent",
+  "status": "DATA",
+  "note": "episodeUnionV2",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ },
+ {
+  "name": "fetchEntitiesForRecentlyPlayed",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForAlbumEntity",
+  "status": "DATA",
+  "note": "albumUnion",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForArtistEntity",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForEpisodeEntity",
+  "status": "DATA",
+  "note": "episodeUnionV2",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForPlaylistEntity",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /playlistV2 is not of type [PLAYLIST, PLAYLIST_V2].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForPodcastEntity",
+  "status": "DATA",
+  "note": "podcastUnionV2",
+  "variables_used": {
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ"
+  }
+ },
+ {
+  "name": "fetchExtractedColorAndImageForTrackEntity",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForAlbumEntity",
+  "status": "DATA",
+  "note": "albumUnion",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForArtistEntity",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForEpisodeEntity",
+  "status": "DATA",
+  "note": "episodeUnionV2",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForPlaylistEntity",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /playlistV2 is not of type [PLAYLIST, PLAYLIST_V2].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForPodcastEntity",
+  "status": "DATA",
+  "note": "podcastUnionV2",
+  "variables_used": {
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForTrackEntity",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchExtractedColors",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/extractedColors) : Invalid URI: spotify:track:3CeCwYWvdfXbZLXFhBrbnf - Expects valid URL",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "imageUris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "fetchLibraryTracks",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchPlaylist",
+  "status": "DATA",
+  "note": "playlistV2",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "enableWatchFeedEntrypoint": true
+  }
+ },
+ {
+  "name": "fetchPlaylistContents",
+  "status": "DATA",
+  "note": "playlistV2",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+  }
+ },
+ {
+  "name": "fetchPlaylistMetadata",
+  "status": "DATA",
+  "note": "playlistV2",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "enableWatchFeedEntrypoint": true
+  }
+ },
+ {
+  "name": "getAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "getAlbumNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getArtistNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "getAudiobooksMetadata",
+  "status": "DATA",
+  "note": "podcasts",
+  "variables_used": {
+   "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd",
+   "uris": [
+    "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+   ]
+  }
+ },
+ {
+  "name": "getCommentsForEntity",
+  "status": "DATA",
+  "note": "comments",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getDynamicColors",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getDynamicColorsByUris",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/dynamicColors) : Invalid URI: spotify:track:3CeCwYWvdfXbZLXFhBrbnf - Expects valid URL o",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "imageUris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "getEpisodeName",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /episodeUnionV2 is not of type [SHOW, EPISODE].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getEpisodeOrChapter",
+  "status": "DATA",
+  "note": "episodeUnionV2",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ },
+ {
+  "name": "getLists",
+  "status": "DATA",
+  "note": "lists",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "uris": [
+    "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   ]
+  }
+ },
+ {
+  "name": "getListsContents",
+  "status": "DATA",
+  "note": "lists",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "uris": [
+    "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   ]
+  }
+ },
+ {
+  "name": "getListsMetadata",
+  "status": "DATA",
+  "note": "lists",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "uris": [
+    "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   ]
+  }
+ },
+ {
+  "name": "getPodcastOrBookName",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /podcastUnionV2 is not of type [SHOW].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getReactions",
+  "status": "DATA",
+  "note": "commentReactions",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getReplies",
+  "status": "DATA",
+  "note": "commentReplies",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "commentUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getTrack",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getTrackName",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "getVideoTrackAssociatedAlbum",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "home",
+  "status": "ERROR",
+  "note": "no default for $homeEndUserIntegration (HomeEndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "homePinnedSections",
+  "status": "ERROR",
+  "note": "no default for $homeEndUserIntegration (HomeEndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "homeSection",
+  "status": "ERROR",
+  "note": "no default for $homeEndUserIntegration (HomeEndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "timeZone": "Asia/Jakarta"
+  }
+ },
+ {
+  "name": "inferredUserLocation",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "internalLinkRecommenderEpisode",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/seoRecommendedEpisode) : Unsupported uri kind for loading spotiformer filter data: TRACK",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "internalLinkRecommenderShow",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/seoRecommendedPodcast) : Unsupported uri kind for loading spotiformer filter data: TRACK",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "internalLinkRecommenderTrack",
+  "status": "DATA",
+  "note": "seoRecommendedTrack",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "isCurated",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/_entities[0]/isCurated) : Username missing",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "isCuratedEntities",
+  "status": "DATA",
+  "note": "lookupEntities",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "isFollowingUsers",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/users) : Invalid URI: spotify:track:3CeCwYWvdfXbZLXFhBrbnf - Expects user URIs",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "libraryV3",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "lookupChildEntities",
+  "status": "DATA",
+  "note": "lookupEntities",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "lookupDebug",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "lookupEntityImages",
+  "status": "DATA",
+  "note": "lookupEntities",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "npvPageContent",
+  "status": "ERROR",
+  "note": "no default for $endUserIntegration (EndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "nowPlayingUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "playContextUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "npvV2TrackSupplementalSections",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "enableRelatedVideos": true,
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "playlistPermissions",
+  "status": "DATA",
+  "note": "playlistV2",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+  }
+ },
+ {
+  "name": "playlistSection",
+  "status": "DATA",
+  "note": "homeSections",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "playlistUri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "sectionUri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+  }
+ },
+ {
+  "name": "profileAttributes",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "queryAlbumMerch",
+  "status": "DATA",
+  "note": "albumUnion",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "queryAlbumTrackUris",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "queryAlbumTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK"
+  }
+ },
+ {
+  "name": "queryArtistAboutModal",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "artistUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistAppearsOn",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscographyAlbums",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscographyAll",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscographyCompilations",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscographyOverview",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscographySingles",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistDiscoveredOn",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /artistUnion is not of type [ARTIST].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "queryArtistFeaturing",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistMinimal",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistOverview",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistPlaylists",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistRelated",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryArtistRelatedVideos",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /artistUnion is not of type [ARTIST].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "showUnmapped": false,
+   "limit": 10,
+   "offset": 0,
+   "showMapped": false
+  }
+ },
+ {
+  "name": "queryBookChapters",
+  "status": "DATA",
+  "note": "podcastUnionV2",
+  "variables_used": {
+   "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchV2",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "term": "Taylor Swift"
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchV2Booklists",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "term": "Taylor Swift"
+  }
+ },
+ {
+  "name": "queryMoreByArtist",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryNpvArtist",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /trackUnion is not of type [TRACK].",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "enableRelatedAudioTracks": true,
+   "enableRelatedVideos": true,
+   "artistUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "trackUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryNpvEpisode",
+  "status": "DATA",
+  "note": "episodeUnionV2",
+  "variables_used": {
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ },
+ {
+  "name": "queryPodcastEpisodes",
+  "status": "DATA",
+  "note": "podcastUnionV2",
+  "variables_used": {
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ"
+  }
+ },
+ {
+  "name": "queryShowMetadataV2",
+  "status": "DATA",
+  "note": "podcastUnionV2",
+  "variables_used": {
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ"
+  }
+ },
+ {
+  "name": "queryTrackArtists",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "queryTrackCreditsGroupedModal",
+  "status": "DATA",
+  "note": "trackUnion",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "queryWhatsNewFeed",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'content-feed-graphql': 400: Bad Request",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "offset": 0,
+   "limit": 10,
+   "onlyUnPlayedItems": false
+  }
+ },
+ {
+  "name": "recentSearches",
+  "status": "DATA",
+  "note": "recentSearches",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "recents",
+  "status": "DATA",
+  "note": "lists",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "searchAlbums",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchArtists",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchAudiobooks",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchAuthors",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchConcertLocations",
+  "status": "DATA",
+  "note": "concertLocations",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "query": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchDesktop",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "limit": 10,
+   "offset": 0,
+   "searchTerm": "Taylor Swift",
+   "numberOfTopResults": 10,
+   "includeAudiobooks": true
+  }
+ },
+ {
+  "name": "searchEpisodes",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchFullEpisodes",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchGenres",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchModalEntityPage",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "includeAuthors": true,
+   "numberOfResults": 10
+  }
+ },
+ {
+  "name": "searchModalResults",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "includeAuthors": true,
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchPlaylists",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchPodcasts",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchSuggestions",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "query": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchTopResultsList",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "query": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchTopResultsOnly",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift",
+   "includeAudiobooks": true
+  }
+ },
+ {
+  "name": "searchTracks",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchUsers",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "searchVideos",
+  "status": "DATA",
+  "note": "searchV2",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "searchTerm": "Taylor Swift"
+  }
+ },
+ {
+  "name": "seoRecommendedTrackPlaylistDesktop",
+  "status": "DATA",
+  "note": "seoRecommendedTrackPlaylist",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "showItemsPlayedState",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "similarAlbumsBasedOnThisTrack",
+  "status": "DATA",
+  "note": "seoRecommendedTrackAlbum",
+  "variables_used": {
+   "uri": "spotify:album:7B6O898MNj77H9ShHbrpCK",
+   "limit": 10
+  }
+ },
+ {
+  "name": "similarAudiobooks",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/seoRecommendedAudiobook) : Unsupported uri kind for loading spotiformer filter data: TRA",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "smartShuffle",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "uris": [
+    "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   ]
+  }
+ },
+ {
+  "name": "thisisPlaylistExtension",
+  "status": "DATA",
+  "note": "playlistV2",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+  }
+ },
+ {
+  "name": "trackPreview",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "userAccountId",
+  "status": "DATA",
+  "note": "user",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "userLocation",
+  "status": "DATA",
+  "note": "me",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "userTopContent",
+  "status": "ERROR",
+  "note": "no default for $topArtistsInput (AffinityInput)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "venue",
+  "status": "DATA",
+  "note": "venue",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "watchFeedEntity",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /getWatchFeedForEntity is not of type [WATCH_FEED].",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "watchFeedUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "watchFeedView",
+  "status": "ERROR",
+  "note": "no default for $homeEndUserIntegration (HomeEndUserIntegration)",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "discoveryFeedUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "sp_t": "Taylor Swift",
+   "country": "ID"
+  }
+ },
+ {
+  "name": "whatsNewFeedNewItems",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'content-feed-graphql': 400: Bad Request",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ }
+]

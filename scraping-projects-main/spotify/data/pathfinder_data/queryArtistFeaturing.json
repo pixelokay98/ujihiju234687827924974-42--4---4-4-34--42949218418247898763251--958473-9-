@@ -1,0 +1,235 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "relatedContent": {
+    "featuringV2": {
+     "items": [
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The essential tracks, all in one playlist.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002fb24bccb89a4fbbd3fdf201b",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "This Is Taylor Swift",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX5KpP2LN299J"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The biggest Christmas songs of all time.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000025a331885c91cb868d17c3059",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Christmas Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0Yxoavh5qJV"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "All the best in new and classic Christmas Pop! Cover: Ariana Grande",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002bedba1620775f89d38ef79ad",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Christmas Pop",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0A8zVl7p82B"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The hottest 50. Cover: Jamie Miller",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002e348e0feea8739b7d101c3d2",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Today\u2019s Top Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Find your favorite Disney hits all in one place. Iconic jams from Moana, Frozen, Encanto, Toy Story and more are here!",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f0000000259466c5f516e22f9029c3549",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Disney Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX8C9xQcOrE6T"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Country music's 50 most played songs in the world. Updated weekly. Cover: Ella Langley",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000028ba3ea969ae1c468d2793fd6",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Country Top 50",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX7aUUBCKwo4Y"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The hottest tracks in the United States. Cover: Ashe",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f0000000278815116fb1ddbf052963f5e",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Hot Hits USA",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0kbJZpiYdZl"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Which character are you based on your music taste? The Hunger Games: Sunrise on the Reaping, in theaters soon.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000023618887db4f9589853327eb9",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "The Hunger Games: Sunrise on the Reaping Official Playlist",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DWT3BGkpbwZZs"
+       }
+      }
+     ],
+     "totalCount": 8
+    }
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "visuals": {
+    "avatarImage": {
+     "extractedColors": {
+      "colorDark": {
+       "hex": "#383030"
+      }
+     },
+     "sources": [
+      {
+       "height": 640,
+       "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+       "width": 640
+      },
+      {
+       "height": 160,
+       "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+       "width": 160
+      },
+      {
+       "height": 320,
+       "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+       "width": 320
+      }
+     ]
+    }
+   }
+  }
+ }
+}

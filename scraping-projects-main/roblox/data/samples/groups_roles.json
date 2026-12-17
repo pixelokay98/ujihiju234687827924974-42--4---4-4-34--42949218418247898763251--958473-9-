@@ -1,0 +1,55 @@
+{
+ "groupId": 1,
+ "roles": [
+  {
+   "id": 231,
+   "name": "Guest",
+   "rank": 0,
+   "memberCount": 0,
+   "color": 0
+  },
+  {
+   "id": 12884901889,
+   "name": "Member",
+   "rank": 1,
+   "memberCount": 301691,
+   "isBase": true,
+   "color": 0
+  },
+  {
+   "id": 169,
+   "name": "--",
+   "rank": 1,
+   "memberCount": 301977,
+   "color": 0
+  },
+  {
+   "id": 143227,
+   "name": "-",
+   "rank": 180,
+   "memberCount": 0,
+   "color": 0
+  },
+  {
+   "id": 143226,
+   "name": "DOOM",
+   "rank": 200,
+   "memberCount": 2,
+   "color": 0
+  },
+  {
+   "id": 94,
+   "name": "&",
+   "rank": 254,
+   "memberCount": 0,
+   "color": 0
+  },
+  {
+   "id": 28,
+   "name": "TREX",
+   "rank": 255,
+   "memberCount": 1,
+   "color": 0
+  }
+ ]
+}

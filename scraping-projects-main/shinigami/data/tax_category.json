@@ -1,0 +1,20 @@
+[
+ {
+  "taxonomy_id": 1243,
+  "slug": "explore-list-1",
+  "name": "explore-list-1",
+  "type": "Category"
+ },
+ {
+  "taxonomy_id": 1244,
+  "slug": "explore-list-2",
+  "name": "explore-list-2",
+  "type": "Category"
+ },
+ {
+  "taxonomy_id": 1245,
+  "slug": "explore-list-3",
+  "name": "explore-list-3",
+  "type": "Category"
+ }
+]

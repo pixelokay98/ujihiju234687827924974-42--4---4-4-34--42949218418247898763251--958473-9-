@@ -1,0 +1,11 @@
+[
+ {
+  "playabilityStatus": "GuestProhibited",
+  "isPlayable": false,
+  "universeId": 295594,
+  "unplayableDisplayText": null,
+  "playableUxTreatment": null,
+  "upsellUxTreatment": null,
+  "privatePlaytestInfo": null
+ }
+]

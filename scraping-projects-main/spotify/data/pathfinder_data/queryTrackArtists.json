@@ -1,0 +1,18 @@
+{
+ "data": {
+  "trackUnion": {
+   "__typename": "Track",
+   "artists": {
+    "items": [
+     {
+      "profile": {
+       "name": "Taylor Swift"
+      },
+      "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+     }
+    ]
+   },
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ }
+}

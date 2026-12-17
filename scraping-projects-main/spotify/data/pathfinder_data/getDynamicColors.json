@@ -1,0 +1,121 @@
+{
+ "data": {
+  "lookup": [
+   {
+    "__typename": "TrackResponseWrapper",
+    "data": {
+     "__typename": "Track",
+     "visualIdentity": {
+      "squareCoverImage": {
+       "__typename": "VisualIdentityImage",
+       "extractedColorSet": {
+        "encoreBaseSetTextColor": {
+         "alpha": 255,
+         "blue": 128,
+         "green": 184,
+         "red": 216
+        },
+        "highContrast": {
+         "backgroundBase": {
+          "alpha": 255,
+          "blue": 20,
+          "green": 78,
+          "red": 106
+         },
+         "backgroundTintedBase": {
+          "alpha": 255,
+          "blue": 0,
+          "green": 45,
+          "red": 71
+         },
+         "textBase": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         },
+         "textBrightAccent": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         },
+         "textSubdued": {
+          "alpha": 255,
+          "blue": 144,
+          "green": 201,
+          "red": 233
+         }
+        },
+        "higherContrast": {
+         "backgroundBase": {
+          "alpha": 255,
+          "blue": 0,
+          "green": 47,
+          "red": 74
+         },
+         "backgroundTintedBase": {
+          "alpha": 255,
+          "blue": 39,
+          "green": 81,
+          "red": 109
+         },
+         "textBase": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         },
+         "textBrightAccent": {
+          "alpha": 255,
+          "blue": 96,
+          "green": 215,
+          "red": 30
+         },
+         "textSubdued": {
+          "alpha": 255,
+          "blue": 144,
+          "green": 201,
+          "red": 233
+         }
+        },
+        "minContrast": {
+         "backgroundBase": {
+          "alpha": 255,
+          "blue": 93,
+          "green": 148,
+          "red": 179
+         },
+         "backgroundTintedBase": {
+          "alpha": 255,
+          "blue": 69,
+          "green": 124,
+          "red": 154
+         },
+         "textBase": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         },
+         "textBrightAccent": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         },
+         "textSubdued": {
+          "alpha": 255,
+          "blue": 255,
+          "green": 255,
+          "red": 255
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "request": "GET /wp-json/wp/v2/users?per_page=10",
+ "status": 200,
+ "headers": {
+  "x-wp-total": "1",
+  "x-wp-totalpages": "1",
+  "content-type": "application/json; charset=UTF-8",
+  "link": "<https://cosplaytele.com/wp-json/>; rel=\"https://api.w.org/\""
+ },
+ "body": [
+  {
+   "id": 1,
+   "name": "Sophia",
+   "url": "https://cosplaytele.com",
+   "description": "",
+   "link": "https://cosplaytele.com/author/yanhanna/",
+   "slug": "yanhanna",
+   "avatar_urls": {
+    "24": "https://secure.gravatar.com/avatar/1db2a70c2d1acc8e7d39e7b2b2bc5cd2702646f84dfd3be4b8554abaa6e0e89c?s=24&d=mm&r=g",
+    "48": "https://secure.gravatar.com/avatar/1db2a70c2d1acc8e7d39e7b2b2bc5cd2702646f84dfd3be4b8554abaa6e0e89c?s=48&d=mm&r=g",
+    "96": "https://secure.gravatar.com/avatar/1db2a70c2d1acc8e7d39e7b2b2bc5cd2702646f84dfd3be4b8554abaa6e0e89c?s=96&d=mm&r=g"
+   },
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/users/1",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/users"
+     }
+    ]
+   }
+  }
+ ]
+}

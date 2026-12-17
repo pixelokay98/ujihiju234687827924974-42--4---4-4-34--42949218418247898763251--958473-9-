@@ -1,0 +1,229 @@
+{
+ "request": "GET /comic/filters",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808796"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": {
+   "options": {
+    "release_types": [
+     "project",
+     "mirror"
+    ],
+    "statuses": [
+     "ongoing",
+     "completed",
+     "hiatus"
+    ],
+    "formats": [
+     "manhwa",
+     "manga",
+     "manhua"
+    ],
+    "sorts": [
+     "latest",
+     "new_manga",
+     "popularity",
+     "rating",
+     "title"
+    ],
+    "sort_orders": [
+     "asc",
+     "desc"
+    ],
+    "popular_periods": [
+     "daily",
+     "weekly",
+     "all_time"
+    ],
+    "taxonomy_types": [
+     "genre",
+     "theme",
+     "format",
+     "subformat",
+     "author"
+    ],
+    "presets": {
+     "manhwa_action_ongoing": {
+      "format": "manhwa",
+      "genre": "action",
+      "status": "ongoing",
+      "sort": "popularity"
+     },
+     "completed_top_rated": {
+      "status": "completed",
+      "sort": "rating"
+     },
+     "long_manhua": {
+      "format": "manhua",
+      "min_chapters": 100,
+      "sort": "popularity"
+     },
+     "project_latest": {
+      "release_type": "project",
+      "sort": "latest"
+     },
+     "new_releases": {
+      "sort": "new_manga"
+     },
+     "fantasy_system": {
+      "genre": "fantasy",
+      "theme": "system",
+      "sort": "popularity"
+     }
+    }
+   },
+   "genres": [
+    {
+     "id": 25,
+     "name": "Action",
+     "slug": "action",
+     "type": "genre"
+    },
+    {
+     "id": 26,
+     "name": "Adventure",
+     "slug": "adventure",
+     "type": "genre"
+    },
+    {
+     "id": 4876,
+     "name": "Boys' Love",
+     "slug": "boys-love",
+     "type": "genre"
+    },
+    {
+     "id": 17,
+     "name": "Comedy",
+     "slug": "comedy",
+     "type": "genre"
+    },
+    {
+     "id": 1762,
+     "name": "Crime",
+     "slug": "crime",
+     "type": "genre"
+    }
+   ],
+   "themes": [
+    {
+     "id": 3411,
+     "name": "Aliens",
+     "slug": "aliens",
+     "type": "theme"
+    },
+    {
+     "id": 3439,
+     "name": "Animals",
+     "slug": "animals",
+     "type": "theme"
+    },
+    {
+     "id": 3440,
+     "name": "Cooking",
+     "slug": "cooking-2",
+     "type": "theme"
+    },
+    {
+     "id": 3330,
+     "name": "Cultivation",
+     "slug": "cultivation",
+     "type": "theme"
+    },
+    {
+     "id": 3343,
+     "name": "Delinquents",
+     "slug": "delinquents",
+     "type": "theme"
+    }
+   ],
+   "formats": [
+    {
+     "id": 9,
+     "name": "Manga",
+     "slug": "manga",
+     "type": "format"
+    },
+    {
+     "id": 11,
+     "name": "Manhua",
+     "slug": "manhua",
+     "type": "format"
+    },
+    {
+     "id": 10,
+     "name": "Manhwa",
+     "slug": "manhwa",
+     "type": "format"
+    }
+   ],
+   "subformats": [
+    {
+     "id": 3326,
+     "name": "Adaptation",
+     "slug": "adaptation-2",
+     "type": "subformat"
+    },
+    {
+     "id": 3388,
+     "name": "Award Winning",
+     "slug": "award-winning",
+     "type": "subformat"
+    },
+    {
+     "id": 3357,
+     "name": "Black & White",
+     "slug": "black-white",
+     "type": "subformat"
+    },
+    {
+     "id": 3327,
+     "name": "Full Color",
+     "slug": "full-color",
+     "type": "subformat"
+    },
+    {
+     "id": 3324,
+     "name": "Long Strip",
+     "slug": "long-strip",
+     "type": "subformat"
+    }
+   ],
+   "demographics": [
+    {
+     "id": 2,
+     "name": "Shounen",
+     "slug": "shounen",
+     "count": 17119
+    },
+    {
+     "id": 4,
+     "name": "Seinen",
+     "slug": "seinen",
+     "count": 16563
+    },
+    {
+     "id": 1,
+     "name": "Shoujo",
+     "slug": "shoujo",
+     "count": 15849
+    },
+    {
+     "id": 3,
+     "name": "Josei",
+     "slug": "josei",
+     "count": 13256
+    }
+   ]
+  }
+ }
+}

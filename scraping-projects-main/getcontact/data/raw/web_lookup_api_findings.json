@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-05",
+  "form_flow": {
+    "hook": "usePhoneSearch (chunk 1srg7n_ja5d98.js)",
+    "steps": "validatePhoneNumber (libphonenumber) -> normalizeToE164 -> phoneToUrlSlug -> router.push()",
+    "slug_function": "phoneToUrlSlug(e) = `/p/${e.replace(/^\\+/, '')}`",
+    "result_url_pattern": "https://getcontact.com/number-lookup/{locale}/p/{digits-tanpa-plus}",
+    "direct_api_call_from_form": false
+  },
+  "api_base_from_bundle": "NEXT_PUBLIC_API_BASE_URL=https://lookupapi.getcontact.com/",
+  "turnstile_site_key_from_bundle": "0x4AAAAAADRwj-2G2ueiNaG1 (NEXT_PUBLIC_TURNSTILE_SITE_KEY)",
+  "execution_attempts": [
+    { "method": "GET halaman /p/ (curl, UA browser)", "result": "HTTP 404 - shell error Next.js (84.876 byte), tanpa data" },
+    { "method": "GET RSC prefetch (RSC: 1 + Next-Router-Prefetch: 1)", "result": "HTTP 200 - hanya kerangka rute [locale]/p/[phoneNumber], tanpa data hasil" },
+    { "method": "GET RSC navigasi penuh (Next-Router-State-Tree)", "result": "HTTP 500 Internal Server Error" },
+    { "method": "Render browser nyata (tugas browser sebelumnya)", "result": "Halaman tampil, SEMUA nilai detail ter-blur di balik gerbang unduh aplikasi (sample: data/samples/web_lookup_own_number.json)" }
+  ],
+  "verdict": "Path persis request ke lookupapi dirangkai di server component/chunk khusus halaman hasil yang tidak ada di bundle landing; halaman hasil terproteksi bot/Turnstile untuk klien non-browser, dan output render-nya pun ter-blur. Lookup web tidak bisa dieksekusi untuk data dari lingkungan ini; jalur API aplikasi (sesi sendiri) adalah satu-satunya jalur data yang terbukti."
+}

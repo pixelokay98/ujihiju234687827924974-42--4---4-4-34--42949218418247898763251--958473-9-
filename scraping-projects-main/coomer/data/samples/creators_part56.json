@@ -1,0 +1,41 @@
+{
+ "method": "GET",
+ "path": "/api/v1/creators",
+ "status": 200,
+ "seconds": 3.23,
+ "note": "bagian 56 dari 56 dari pengambilan ulang utuh 9 Desember 2026 (aturan sampel baru); indeks di creators.json; berkas tunggal utuh ada di Release coomer-data",
+ "sample": [
+  {
+   "id": "thatrowdycowgirl",
+   "name": "thatrowdycowgirl",
+   "service": "onlyfans",
+   "indexed": 1757751546,
+   "updated": 1757751569,
+   "favorited": 0
+  },
+  {
+   "id": "honestandtoxic",
+   "name": "honestandtoxic",
+   "service": "onlyfans",
+   "indexed": 1749797870,
+   "updated": 1749797872,
+   "favorited": 0
+  },
+  {
+   "id": "raddad2",
+   "name": "raddad2",
+   "service": "onlyfans",
+   "indexed": 1709148661,
+   "updated": 1757358562,
+   "favorited": 0
+  },
+  {
+   "id": "u19179693",
+   "name": "u19179693",
+   "service": "onlyfans",
+   "indexed": 1683146191,
+   "updated": 1683148618,
+   "favorited": 0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "data": {
+  "lookup": [
+   {
+    "__typename": "PlaylistResponseWrapper",
+    "_uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+    "data": {
+     "__typename": "Playlist",
+     "smartShuffle": {
+      "available": false,
+      "uri": ""
+     }
+    }
+   }
+  ]
+ }
+}

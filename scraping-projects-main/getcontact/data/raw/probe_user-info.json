@@ -1,0 +1,18 @@
+{
+  "endpoint": "/v2.8/user-info",
+  "httpStatus": 404,
+  "meta": {
+    "httpStatusCode": 404,
+    "errorCode": "404003",
+    "errorMessage": "Page not found"
+  },
+  "resultKeys": [],
+  "response": {
+    "meta": {
+      "requestId": "gt5k-REQ-6b136b082097a",
+      "httpStatusCode": 404,
+      "errorMessage": "Page not found",
+      "errorCode": "404003"
+    }
+  }
+}

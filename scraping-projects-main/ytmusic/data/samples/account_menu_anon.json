@@ -1,0 +1,72 @@
+{
+ "responseContext": {
+  "visitorData": "Cgswc2VqWDlrX1hWNCi5lMbYBjIKCgJVUxIEGgAgSg%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMIu-2Em8a3mAMV7d9yCR3LhQVI"
+ },
+ "actions": [
+  {
+   "clickTrackingParams": "CAAQpbsIIhMIu-2Em8a3mAMV7d9yCR3LhQVIygEEOeCfiQ==",
+   "openPopupAction": {
+    "popup": {
+     "multiPageMenuRenderer": {
+      "sections": [
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": "...",
+         "trackingParams": "..."
+        }
+       }
+      ],
+      "trackingParams": "CAEQ_6sBIhMIu-2Em8a3mAMV7d9yCR3LhQVI",
+      "style": "MULTI_PAGE_MENU_STYLE_TYPE_ACCOUNT"
+     }
+    },
+    "popupType": "DROPDOWN",
+    "reusePopup": true
+   }
+  }
+ ],
+ "trackingParams": "CAAQpbsIIhMIu-2Em8a3mAMV7d9yCR3LhQVIygEEOeCfiQ=="
+}

@@ -1,0 +1,2736 @@
+{
+ "data": {
+  "liveEventsFeed": {
+   "sections": [
+    {
+     "__typename": "LiveEventSection",
+     "concerts": [
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Harry Styles"
+              },
+              "uri": "spotify:artist:6KImCVD70vtIoJWnq6nGn3",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebe309f8c3056a59f20d0968ca"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174e309f8c3056a59f20d0968ca"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Q Marsden"
+              },
+              "uri": "spotify:artist:22vqVhfPJab5kkU9txDGX3",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb227292699cb39978200833fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178227292699cb39978200833fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174227292699cb39978200833fa"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Mercedes-Benz Stadium"
+          },
+          "startDateIsoString": "2027-05-21T19:45-04:00",
+          "title": "Harry Styles, Q Marsden",
+          "uri": "spotify:concert:6gqJTV7mR8AHZ0JOZQNx6G"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Harry Styles"
+              },
+              "uri": "spotify:artist:6KImCVD70vtIoJWnq6nGn3",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebe309f8c3056a59f20d0968ca"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174e309f8c3056a59f20d0968ca"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Q Marsden"
+              },
+              "uri": "spotify:artist:22vqVhfPJab5kkU9txDGX3",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb227292699cb39978200833fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178227292699cb39978200833fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174227292699cb39978200833fa"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Mercedes-Benz Stadium"
+          },
+          "startDateIsoString": "2027-05-22T19:45-04:00",
+          "title": "Harry Styles, Q Marsden",
+          "uri": "spotify:concert:2PCdftBQJOUQIn6MAYL1Wm"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Farruko"
+            },
+            "uri": "spotify:artist:329e4yvIujISKGKz1BZZbO",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb169beb8b0caaaf0b365c88fe"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178169beb8b0caaaf0b365c88fe"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174169beb8b0caaaf0b365c88fe"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "The Eastern"
+        },
+        "startDateIsoString": "2027-05-27T20:00-04:00",
+        "title": "Farruko",
+        "uri": "spotify:concert:0NUTsm4HhV7Nkleh2eqafD"
+       }
+      },
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Ashe"
+              },
+              "uri": "spotify:artist:6P5NO5hzJbuOqSdyPB7SJM",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb1ecbc7955919e10c45604e85"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1781ecbc7955919e10c45604e85"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051741ecbc7955919e10c45604e85"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Claire Rosinkranz"
+              },
+              "uri": "spotify:artist:3V0ZQW0dNuVaFtbVYgSI24",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb88564bb205b7e14018efb431"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f17888564bb205b7e14018efb431"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000517488564bb205b7e14018efb431"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Eastern"
+          },
+          "startDateIsoString": "2027-02-16T20:00-05:00",
+          "title": "Ashe, Claire Rosinkranz",
+          "uri": "spotify:concert:6asfiqcbo82swcOKvI5RJj"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Ashe"
+              },
+              "uri": "spotify:artist:6P5NO5hzJbuOqSdyPB7SJM",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb1ecbc7955919e10c45604e85"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1781ecbc7955919e10c45604e85"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051741ecbc7955919e10c45604e85"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Claire Rosinkranz"
+              },
+              "uri": "spotify:artist:3V0ZQW0dNuVaFtbVYgSI24",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb88564bb205b7e14018efb431"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f17888564bb205b7e14018efb431"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000517488564bb205b7e14018efb431"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Eastern"
+          },
+          "startDateIsoString": "2027-02-17T20:00-05:00",
+          "title": "Ashe, Claire Rosinkranz",
+          "uri": "spotify:concert:41w499VtCl7TOrd1xEJHBW"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Gracie Abrams"
+              },
+              "uri": "spotify:artist:4tuJ0bMpJh08umKkEXKUI5",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebe1800836d95b63c49e60ea3b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178e1800836d95b63c49e60ea3b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174e1800836d95b63c49e60ea3b"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Grace Ives"
+              },
+              "uri": "spotify:artist:4TZieE5978SbTInJswaay2",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebb13056618197091ef0d3b5e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178b13056618197091ef0d3b5e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174b13056618197091ef0d3b5e6"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "State Farm Arena"
+          },
+          "startDateIsoString": "2027-02-23T20:00-05:00",
+          "title": "Gracie Abrams, Grace Ives",
+          "uri": "spotify:concert:3DdF4wjsegQMVxsp3vIFgZ"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Gracie Abrams"
+              },
+              "uri": "spotify:artist:4tuJ0bMpJh08umKkEXKUI5",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebe1800836d95b63c49e60ea3b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178e1800836d95b63c49e60ea3b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174e1800836d95b63c49e60ea3b"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Grace Ives"
+              },
+              "uri": "spotify:artist:4TZieE5978SbTInJswaay2",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebb13056618197091ef0d3b5e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178b13056618197091ef0d3b5e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174b13056618197091ef0d3b5e6"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "State Farm Arena"
+          },
+          "startDateIsoString": "2027-02-24T20:00-05:00",
+          "title": "Gracie Abrams, Grace Ives",
+          "uri": "spotify:concert:5CnjtIbUnOtFiBdA04YPdh"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Feid"
+            },
+            "uri": "spotify:artist:2LRoIwlKmHjgvigdNGBHNo",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb408c139196e09d0602518769"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178408c139196e09d0602518769"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174408c139196e09d0602518769"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Duluth",
+         "name": "Gas South Arena"
+        },
+        "startDateIsoString": "2027-02-18T20:00-05:00",
+        "title": "Feid",
+        "uri": "spotify:concert:6tFic2MEJgNI2wl3J4XqRv"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Def Leppard"
+            },
+            "uri": "spotify:artist:6H1RjVyNruCmrBEWRbD0VZ",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb732222a7a4c725918f485a42"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178732222a7a4c725918f485a42"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174732222a7a4c725918f485a42"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "The Goo Goo Dolls"
+            },
+            "uri": "spotify:artist:2sil8z5kiy4r76CRTXxBCA",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebe7b66b8c4ba729848574df7a"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178e7b66b8c4ba729848574df7a"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174e7b66b8c4ba729848574df7a"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "The Struts"
+            },
+            "uri": "spotify:artist:3lDpdwM8KILepMHqBWUhIA",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebd7e5ca4b5e006f754080c236"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178d7e5ca4b5e006f754080c236"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174d7e5ca4b5e006f754080c236"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "State Farm Arena"
+        },
+        "startDateIsoString": "2027-06-17T19:00-04:00",
+        "title": "Def Leppard, The Goo Goo Dolls, The Struts",
+        "uri": "spotify:concert:3WxT2rFSUPflAmPNAFEWu0"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Bon Jovi"
+            },
+            "uri": "spotify:artist:58lV9VcRSjABbAbfWS6skp",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f17852aade0d2ea19706074da4b9"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000517452aade0d2ea19706074da4b9"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Truist Park"
+        },
+        "startDateIsoString": "2027-07-24T19:00-04:00",
+        "title": "Bon Jovi",
+        "uri": "spotify:concert:5wL4xplObbfppQ8GftcRlk"
+       }
+      },
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Lil Baby"
+              },
+              "uri": "spotify:artist:5f7VJjfbwm532GiveGC0ZK",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb345f9be864ad543c7597936e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178345f9be864ad543c7597936e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "State Farm Arena"
+          },
+          "startDateIsoString": "2026-12-05T20:00-05:00",
+          "title": "Lil Baby",
+          "uri": "spotify:concert:7II6jWqEtSXnWJhiL51Zex"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Lil Baby"
+              },
+              "uri": "spotify:artist:5f7VJjfbwm532GiveGC0ZK",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb345f9be864ad543c7597936e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178345f9be864ad543c7597936e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "State Farm Arena"
+          },
+          "startDateIsoString": "2026-12-06T20:00-05:00",
+          "title": "Lil Baby",
+          "uri": "spotify:concert:5QOubyxH7BDS2wYhwqBFmV"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Kings of Leon"
+            },
+            "uri": "spotify:artist:2qk9voo8llSGYcZ6xrBzKx",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb4e0be890b66350e999ffb4a1"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1784e0be890b66350e999ffb4a1"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051744e0be890b66350e999ffb4a1"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Band of Horses"
+            },
+            "uri": "spotify:artist:0OdUWJ0sBjDrqHygGUXeCF",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb2cb57b092374b2f975ee9adc"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1782cb57b092374b2f975ee9adc"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051742cb57b092374b2f975ee9adc"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Alpharetta",
+         "name": "Ameris Bank Amphitheatre"
+        },
+        "startDateIsoString": "2027-09-30T19:30-04:00",
+        "title": "Kings of Leon, Band of Horses",
+        "uri": "spotify:concert:5A6w4ARzupnSMxDHwL5BAn"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Alan Walker"
+            },
+            "uri": "spotify:artist:7vk5e3vY1uw9plTHJAMwjN",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebe205a6b55ad34e18375e96da"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178e205a6b55ad34e18375e96da"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174e205a6b55ad34e18375e96da"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Coca-Cola Roxy"
+        },
+        "startDateIsoString": "2027-01-29T20:00-05:00",
+        "title": "Alan Walker",
+        "uri": "spotify:concert:25uil0OVy9gWb68uTg1JnN"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Fall Out Boy"
+            },
+            "uri": "spotify:artist:4UXqAaa6dQYAk18Lv7PEgX",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb1854c707ee739f6bba1111ee"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1781854c707ee739f6bba1111ee"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051741854c707ee739f6bba1111ee"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "The Offspring"
+            },
+            "uri": "spotify:artist:5LfGQac0EIXyAN8aUwmNAQ",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebffb1ffb7c417745cdad67b88"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178ffb1ffb7c417745cdad67b88"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174ffb1ffb7c417745cdad67b88"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Good Charlotte"
+            },
+            "uri": "spotify:artist:5aYyPjAsLj7UzANzdupwnS",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebc4d383def970a8566db1cd2a"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178c4d383def970a8566db1cd2a"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174c4d383def970a8566db1cd2a"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "The Story So Far"
+            },
+            "uri": "spotify:artist:6meTcQ79DrfkIuSLPZkpBg",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb4d8d055d82fc1e5b1c5ecb1d"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1784d8d055d82fc1e5b1c5ecb1d"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051744d8d055d82fc1e5b1c5ecb1d"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Truist Park"
+        },
+        "startDateIsoString": "2027-07-16T17:30-04:00",
+        "title": "Fall Out Boy, The Offspring, Good Charlotte, The Story So Far",
+        "uri": "spotify:concert:1cx5E96uAKBGUQqzxHZyu7"
+       }
+      },
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Chencho Corleone"
+              },
+              "uri": "spotify:artist:37230BxxYs9ksS7OkZw3IU",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb7ab9ab65a8d38cad451d3417"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1787ab9ab65a8d38cad451d3417"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051747ab9ab65a8d38cad451d3417"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Duluth",
+           "name": "Atlanta Coliseum"
+          },
+          "startDateIsoString": "2026-12-12T13:00-05:00",
+          "title": "Chencho Corleone",
+          "uri": "spotify:concert:6NggmbvaFrXAvKtIcHxy7M"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Chencho Corleone"
+              },
+              "uri": "spotify:artist:37230BxxYs9ksS7OkZw3IU",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb7ab9ab65a8d38cad451d3417"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1787ab9ab65a8d38cad451d3417"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051747ab9ab65a8d38cad451d3417"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Duluth",
+           "name": "Atlanta Coliseum"
+          },
+          "startDateIsoString": "2026-12-12T21:00-05:00",
+          "title": "Chencho Corleone",
+          "uri": "spotify:concert:6CQEHf4YdJGY6ci8DSAXYX"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Nickelback"
+            },
+            "uri": "spotify:artist:6deZN1bslXzeGvOLaLMOIF",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb2b4ea46f1ccb49ec25e74273"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1782b4ea46f1ccb49ec25e74273"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051742b4ea46f1ccb49ec25e74273"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "DON BROCO"
+            },
+            "uri": "spotify:artist:1aOt6LvXOV6I8dv1A5Diia",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebf9c096894d182edd0466cf4c"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178f9c096894d182edd0466cf4c"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174f9c096894d182edd0466cf4c"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "The Props"
+            },
+            "uri": "spotify:artist:2ZtPtWYsItQg39R0sKvGos",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb842e0f748c28b02d720e658d"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178842e0f748c28b02d720e658d"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174842e0f748c28b02d720e658d"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "State Farm Arena"
+        },
+        "startDateIsoString": "2027-03-02T18:30-05:00",
+        "title": "Nickelback, DON BROCO, The Props",
+        "uri": "spotify:concert:5XvmBGDehFo2VLWlW34JVB"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Zach Bryan"
+            },
+            "uri": "spotify:artist:40ZNYROS4zLfyyBSs2PGe2",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb6492861f8e00ecfb8cabea3f"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1786492861f8e00ecfb8cabea3f"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051746492861f8e00ecfb8cabea3f"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "John Fogerty"
+            },
+            "uri": "spotify:artist:5ujCegv1BRbEPTCwQqFk6t",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb36dbc620fca4c2c66e9133d7"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f17836dbc620fca4c2c66e9133d7"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000517436dbc620fca4c2c66e9133d7"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Fey Fili"
+            },
+            "uri": "spotify:artist:5cUSDvZhB3RtNOgfvsVWMe",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb8445ffda5788b9ffa6174259"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1788445ffda5788b9ffa6174259"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051748445ffda5788b9ffa6174259"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Mercedes-Benz Stadium"
+        },
+        "startDateIsoString": "2027-05-29T19:00-04:00",
+        "title": "Zach Bryan, John Fogerty, Fey Fili",
+        "uri": "spotify:concert:3vIjx0GJD3dtuWpFCexWtF"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Temper City"
+            },
+            "uri": "spotify:artist:5mHUmlJWkcoOk1NbjfrXWz",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb58cd69025e54b4f139005b6e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f17858cd69025e54b4f139005b6e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000517458cd69025e54b4f139005b6e"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Terminal West"
+        },
+        "startDateIsoString": "2027-03-31T20:00-04:00",
+        "title": "Temper City",
+        "uri": "spotify:concert:6YWLxiqoVALGeDe1jZRtqv"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "U2"
+            },
+            "uri": "spotify:artist:51Blml2LZPmy7TTiAg47vQ",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebba9faec141011cab24faccf5"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178ba9faec141011cab24faccf5"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174ba9faec141011cab24faccf5"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Stephen Wilson Jr."
+            },
+            "uri": "spotify:artist:4DSDa4HvAWqvb3dMHUOAfd",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebb3742dba464d8b1737f0374e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178b3742dba464d8b1737f0374e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174b3742dba464d8b1737f0374e"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Mercedes-Benz Stadium"
+        },
+        "startDateIsoString": "2027-08-17T19:30-04:00",
+        "title": "U2, Stephen Wilson Jr.",
+        "uri": "spotify:concert:45AbkQGEgqWx3RidwpyjVk"
+       }
+      },
+      {
+       "__typename": "ConcertGroup",
+       "concerts": [
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Tinashe"
+              },
+              "uri": "spotify:artist:0NIIxcxNHmOoyBx03SfTCD",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb2aa31460f72545bb40d3fdd7"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1782aa31460f72545bb40d3fdd7"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Eastern"
+          },
+          "startDateIsoString": "2027-04-22T20:00-04:00",
+          "title": "Tinashe",
+          "uri": "spotify:concert:3oGwXP1zyhWoAwUnqYNBCQ"
+         }
+        },
+        {
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Tinashe"
+              },
+              "uri": "spotify:artist:0NIIxcxNHmOoyBx03SfTCD",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb2aa31460f72545bb40d3fdd7"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1782aa31460f72545bb40d3fdd7"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Eastern"
+          },
+          "startDateIsoString": "2027-04-23T20:00-04:00",
+          "title": "Tinashe",
+          "uri": "spotify:concert:4399DzG8jffVkQBzxvZ6Sk"
+         }
+        }
+       ]
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Jay Wheeler"
+            },
+            "uri": "spotify:artist:2cPqdH7XMvwaBJEVjheH8g",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb537338bb3fe308a1e4c36e00"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178537338bb3fe308a1e4c36e00"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174537338bb3fe308a1e4c36e00"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Coca-Cola Roxy"
+        },
+        "startDateIsoString": "2027-03-12T20:00-05:00",
+        "title": "Jay Wheeler",
+        "uri": "spotify:concert:0OylVcPuFZR4cGHDwsbR9P"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Lola Young"
+            },
+            "uri": "spotify:artist:67FB4n52MgexGQIG8s0yUH",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebb9fb07d9832af024020defac"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178b9fb07d9832af024020defac"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174b9fb07d9832af024020defac"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Sofia and the Antoinettes"
+            },
+            "uri": "spotify:artist:2Wmot0sq6wOOjvcYD4NRD7",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb8ec57ad6791a1c902f807596"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1788ec57ad6791a1c902f807596"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051748ec57ad6791a1c902f807596"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Coca-Cola Roxy"
+        },
+        "startDateIsoString": "2027-04-07T20:00-04:00",
+        "title": "Lola Young, Sofia and the Antoinettes",
+        "uri": "spotify:concert:0rOdYfQImeMKdP85c57WvG"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Foo Fighters"
+            },
+            "uri": "spotify:artist:7jy3rLJdDQY21OgRLCZ9sD",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb1db35bc9c01d2b1c151e44ce"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1781db35bc9c01d2b1c151e44ce"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051741db35bc9c01d2b1c151e44ce"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Garbage"
+            },
+            "uri": "spotify:artist:6S0GHTqz5sxK5f9HtLXn9q",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb370f18dc80c5e21816c42ea8"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178370f18dc80c5e21816c42ea8"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174370f18dc80c5e21816c42ea8"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Teen Mortgage"
+            },
+            "uri": "spotify:artist:4SX1RwkM82CQll2eoV9HaP",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb780bcc62f4f52737131f1b97"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178780bcc62f4f52737131f1b97"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174780bcc62f4f52737131f1b97"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Truist Park"
+        },
+        "startDateIsoString": "2027-05-24T17:30-04:00",
+        "title": "Foo Fighters, Garbage, Teen Mortgage",
+        "uri": "spotify:concert:56zQlMs3kYjGgWUDH2uOoo"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Earth, Wind & Fire"
+            },
+            "uri": "spotify:artist:4QQgXkCYTt3BlENzhyNETg",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb9722e16a886767adf1178f92"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1789722e16a886767adf1178f92"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Synovus Bank Amphitheater at Chastain Park"
+        },
+        "startDateIsoString": "2027-04-23T20:00-04:00",
+        "title": "Earth, Wind & Fire",
+        "uri": "spotify:concert:0WatFBr3cRFCmuSfvz2Ykz"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Carly Rae Jepsen"
+            },
+            "uri": "spotify:artist:6sFIWsNpZYqfjUpaCgueju",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb55e3a8d4fe7f0053fffca258"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f17855e3a8d4fe7f0053fffca258"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000517455e3a8d4fe7f0053fffca258"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Sarah Kinsley"
+            },
+            "uri": "spotify:artist:34A8vV1MCxGpA14KspqQuC",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb2bd0d5319cf1eaf527b0a043"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f1782bd0d5319cf1eaf527b0a043"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab676161000051742bd0d5319cf1eaf527b0a043"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Coca-Cola Roxy"
+        },
+        "startDateIsoString": "2027-05-11T19:30-04:00",
+        "title": "Carly Rae Jepsen, Sarah Kinsley",
+        "uri": "spotify:concert:33qsS7PNpNFfw4xyK0SvFT"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "Tyla"
+            },
+            "uri": "spotify:artist:3SozjO3Lat463tQICI9LcE",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb69719e4164b893213a525d25"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f17869719e4164b893213a525d25"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000517469719e4164b893213a525d25"
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "data": {
+            "profile": {
+             "name": "Jae Stephens"
+            },
+            "uri": "spotify:artist:4HiLipaDjOwRkhJlk5s1uT",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5eb148e0b4e0b270f2de520882e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178148e0b4e0b270f2de520882e"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174148e0b4e0b270f2de520882e"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Coca-Cola Roxy"
+        },
+        "startDateIsoString": "2026-12-06T20:00-05:00",
+        "title": "Tyla, Jae Stephens",
+        "uri": "spotify:concert:4BTtsMdYHBf7oEO36i0mjS"
+       }
+      },
+      {
+       "__typename": "ConcertV2ResponseWrapper",
+       "data": {
+        "artists": {
+         "items": [
+          {
+           "data": {
+            "profile": {
+             "name": "BigXthaPlug"
+            },
+            "uri": "spotify:artist:6qxpnaukVayrQn6ViNvu9I",
+            "visuals": {
+             "avatarImage": {
+              "sources": [
+               {
+                "url": "https://i.scdn.co/image/ab6761610000e5ebcaecec918fd007e143100ed0"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab6761610000f178caecec918fd007e143100ed0"
+               },
+               {
+                "url": "https://i.scdn.co/image/ab67616100005174caecec918fd007e143100ed0"
+               }
+              ]
+             }
+            }
+           }
+          }
+         ]
+        },
+        "location": {
+         "city": "Atlanta",
+         "name": "Tabernacle"
+        },
+        "startDateIsoString": "2027-04-09T20:00-04:00",
+        "title": "BigXthaPlug",
+        "uri": "spotify:concert:6wFyMXSlEMSH0Yv4Flftz9"
+       }
+      }
+     ],
+     "description": null,
+     "key": "popular-events"
+    },
+    {
+     "__typename": "AllEvents",
+     "paginationKey": "MjU=",
+     "sections": [
+      {
+       "concerts": [
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Gold City"
+              },
+              "uri": "spotify:artist:6CkyBXEUTNVKtjuvpm4FrY",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebc7c330f7840b8d2d3a5fd151"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178c7c330f7840b8d2d3a5fd151"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174c7c330f7840b8d2d3a5fd151"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Conyers",
+           "name": "First Baptist Conyers"
+          },
+          "startDateIsoString": "2026-12-03T13:30-05:00",
+          "title": "Gold City",
+          "uri": "spotify:concert:58AqkRwJcZiC7j2l0sXXkI"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Steve Ladd"
+              },
+              "uri": "spotify:artist:2GBRZCghfOIVV6LSjRlNnD",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebf2c4ea5643a17b8197acf785"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178f2c4ea5643a17b8197acf785"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174f2c4ea5643a17b8197acf785"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Carrollton",
+           "name": "Mt Pleasant Baptist Church"
+          },
+          "startDateIsoString": "2026-12-03T16:00-05:00",
+          "title": "Steve Ladd",
+          "uri": "spotify:concert:4j1UppohIXp1CjM8SjzqDS"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Muckers"
+              },
+              "uri": "spotify:artist:0fYtAPt0LSM1B6us3ESFhr",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb7b93d36a3744dc948c48adf9"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1787b93d36a3744dc948c48adf9"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051747b93d36a3744dc948c48adf9"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Decatur",
+           "name": "Eddie's Attic"
+          },
+          "startDateIsoString": "2026-12-03T18:00-05:00",
+          "title": "Muckers",
+          "uri": "spotify:concert:6FE8n32cvT0aHuiERUZvPE"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Anthem Edition"
+              },
+              "uri": "spotify:artist:3TwyBg0LHDJKKo3lRkftQ5",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb0c3827afd50ff3c1a619639b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1780c3827afd50ff3c1a619639b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051740c3827afd50ff3c1a619639b"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Fayetteville",
+           "name": "Fayetteville First Baptist Church"
+          },
+          "startDateIsoString": "2026-12-03T18:00-05:00",
+          "title": "Anthem Edition",
+          "uri": "spotify:concert:2Wn5mi26DzXy5GpGJr0Aq9"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "UPTEMPO"
+              },
+              "uri": "spotify:artist:57UvWeSK7HG0B6tgDLkdow",
+              "visuals": {
+               "avatarImage": null
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Woodruff Arts Center"
+          },
+          "startDateIsoString": "2026-12-03T18:45-05:00",
+          "title": "UPTEMPO",
+          "uri": "spotify:concert:1ALcqhMJjm5oAaJhcSnH68"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "BeeLax"
+              },
+              "uri": "spotify:artist:5FkAHpQiWzHHjQWvI9Nho7",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebd818fb9230b5c91f96aad37b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178d818fb9230b5c91f96aad37b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174d818fb9230b5c91f96aad37b"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Smith's Olde Bar"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "BeeLax",
+          "uri": "spotify:concert:432JfKed6isspaJXQsh8JY"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Yacht Rock Revue"
+              },
+              "uri": "spotify:artist:5vJbbFDnRQql9BtSgR9vZH",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebd1d58d7a3f0191ad0c504906"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178d1d58d7a3f0191ad0c504906"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174d1d58d7a3f0191ad0c504906"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "10 High Club"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "Yacht Rock Revue",
+          "uri": "spotify:concert:74T9GuAXp3n3Eq4PLxceIq"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Laya"
+              },
+              "uri": "spotify:artist:6auNxcM6jYrvzjZnzwbUz6",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d0000b2735bc9bb27f4a1dc1e1a4529e8"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d000048515bc9bb27f4a1dc1e1a4529e8"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d00001e025bc9bb27f4a1dc1e1a4529e8"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Masquerade - Purgatory"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "Laya",
+          "uri": "spotify:concert:6TTz5JvoFNkdcplf5pDvA5"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "DJ Trauma"
+              },
+              "uri": "spotify:artist:733KHlWluPPsim3sasvzDj",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb6f6d9708ad5d5bcdca875154"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1786f6d9708ad5d5bcdca875154"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051746f6d9708ad5d5bcdca875154"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Masquerade - Altar"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "DJ Trauma",
+          "uri": "spotify:concert:37hvtPBTO0byDX8IuNao6J"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "LAYA"
+              },
+              "uri": "spotify:artist:7JNff2HS8nrk3x0VZ5pT2X",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb8573f25dc46b54185c6e418e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1788573f25dc46b54185c6e418e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051748573f25dc46b54185c6e418e"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Masquerade - Altar"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "LAYA",
+          "uri": "spotify:concert:3QeQbyxWwlSqxhooVTYV6l"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Ovrkast."
+              },
+              "uri": "spotify:artist:4YISTUJnoZtAy6LjgOpRL7",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb7d6f72f4d63207a5f302b12e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1787d6f72f4d63207a5f302b12e"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051747d6f72f4d63207a5f302b12e"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Masquerade - Altar"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "Ovrkast.",
+          "uri": "spotify:concert:7I5aIzA15KeGLw1LO3xCKh"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Sed The Saint"
+              },
+              "uri": "spotify:artist:5vaLRyLHM7BTvJTHucX4iB",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d0000b2739b383b3314a3269a9c72a929"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d000048519b383b3314a3269a9c72a929"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d00001e029b383b3314a3269a9c72a929"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Wild Heaven Beer: West End Brewery & Gardens"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "Sed The Saint",
+          "uri": "spotify:concert:3I8JGFCUNEiRz8D9QULi5u"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Pylon Reenactment Society"
+              },
+              "uri": "spotify:artist:4xI0nwMhlWAd7aVxn9VqeT",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb0b40cb5990ef8ea0a5063021"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1780b40cb5990ef8ea0a5063021"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051740b40cb5990ef8ea0a5063021"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Athens",
+           "name": "40 Watt Club"
+          },
+          "startDateIsoString": "2026-12-03T19:00-05:00",
+          "title": "Pylon Reenactment Society",
+          "uri": "spotify:concert:2k2lFfFDJysfMXJ8Qk4Lp6"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Maurice Griffin"
+              },
+              "uri": "spotify:artist:2JhzANu81M011rzvhOJIZQ",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebd1f48eecc31ec6732e4565c8"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178d1f48eecc31ec6732e4565c8"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174d1f48eecc31ec6732e4565c8"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Ferst Center For The Arts"
+          },
+          "startDateIsoString": "2026-12-03T19:30-05:00",
+          "title": "Maurice Griffin",
+          "uri": "spotify:concert:4QbRfqGSSAEHPuTuMezHDM"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Atlanta Symphony Orchestra"
+              },
+              "uri": "spotify:artist:4Ty9IkZ89a93AEwhLGTjo6",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb4d565f5af346f355b8ac90e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1784d565f5af346f355b8ac90e6"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051744d565f5af346f355b8ac90e6"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Atlanta Symphony Hall"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Atlanta Symphony Orchestra",
+          "uri": "spotify:concert:2QcQrxnCwFYcObcVUtCP5h"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Klor"
+              },
+              "uri": "spotify:artist:70dKeCF38TiiLV0Z3FVGo7",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebdb6732e788f5da14eeed0e18"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178db6732e788f5da14eeed0e18"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174db6732e788f5da14eeed0e18"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Hooper James"
+              },
+              "uri": "spotify:artist:2fIXwhTTPOyJumWgfUe5Mu",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb6926010b6518936779dfb40b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1786926010b6518936779dfb40b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051746926010b6518936779dfb40b"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Smith's Olde Bar"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Klor, Hooper James",
+          "uri": "spotify:concert:17rARFLACc00t27ywrtxjB"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Kut Klose"
+              },
+              "uri": "spotify:artist:3g0RlUGYDE7rdAJSnLkNOv",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb2082dfe998d220d09ded2169"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1782082dfe998d220d09ded2169"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051742082dfe998d220d09ded2169"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "City Winery Atlanta"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Kut Klose",
+          "uri": "spotify:concert:4zMmcmPyDKXb5BmUyiM5cx"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Assembly"
+              },
+              "uri": "spotify:artist:1sWcp3vXhSScWlKSWiMifV",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d0000b2737e0553158d4cdb90616757b5"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d000048517e0553158d4cdb90616757b5"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d00001e027e0553158d4cdb90616757b5"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The Drunken Unicorn"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Assembly",
+          "uri": "spotify:concert:0Cz8fuwuqVsPgUFASUPbeS"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Shakey Graves"
+              },
+              "uri": "spotify:artist:1fZpYWNWdL5Z3wrDtISFUH",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb7c892311a9deb82539c7af63"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f1787c892311a9deb82539c7af63"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab676161000051747c892311a9deb82539c7af63"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Jobi Riccio"
+              },
+              "uri": "spotify:artist:0iBeDti8V9DLGVPA2xHMeO",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb725ed907df4d401bcb62ddcc"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178725ed907df4d401bcb62ddcc"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174725ed907df4d401bcb62ddcc"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Variety Playhouse"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Shakey Graves, Jobi Riccio",
+          "uri": "spotify:concert:5BXpMOj3fZ5eKqilcEHN26"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Drivin N Cryin"
+              },
+              "uri": "spotify:artist:26yYgoh7hehqYix76g3LcS",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eb63166d3b7fb6a3d6cab85d14"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f17863166d3b7fb6a3d6cab85d14"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000517463166d3b7fb6a3d6cab85d14"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Laid Back Country Picker"
+              },
+              "uri": "spotify:artist:70CTDh7vOrJ8OaVLieBiB0",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebeef2e7cfbd651d8771f3f5fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178eef2e7cfbd651d8771f3f5fa"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174eef2e7cfbd651d8771f3f5fa"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "The EARL"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Drivin N Cryin, Laid Back Country Picker",
+          "uri": "spotify:concert:4GMiWmeORbZEepx0FqLvah"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Dreams So Real"
+              },
+              "uri": "spotify:artist:575W6k2Qe2rWAuCPOKu8f1",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebfd7fcb71c9eca362181ac549"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178fd7fcb71c9eca362181ac549"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174fd7fcb71c9eca362181ac549"
+                 }
+                ]
+               }
+              }
+             }
+            },
+            {
+             "data": {
+              "profile": {
+               "name": "Kilkenny Cats"
+              },
+              "uri": "spotify:artist:4Ju7CMtyR6tVJT5Oacz0t2",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebb5980150844a45135d99a9fd"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178b5980150844a45135d99a9fd"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174b5980150844a45135d99a9fd"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Athens",
+           "name": "40 Watt Club"
+          },
+          "startDateIsoString": "2026-12-03T20:00-05:00",
+          "title": "Dreams So Real, Kilkenny Cats",
+          "uri": "spotify:concert:4Ih7wIDgMsqeg4pWMQeWec"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Young Dro"
+              },
+              "uri": "spotify:artist:3ZooCJzNMTLpmJaIRUEorI",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5ebce2091b416f6984c7828659b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178ce2091b416f6984c7828659b"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174ce2091b416f6984c7828659b"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Believe Music Hall"
+          },
+          "startDateIsoString": "2026-12-03T20:30-05:00",
+          "title": "Young Dro",
+          "uri": "spotify:concert:7rd1lwcCWOHqko6shOViGF"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "Adeline Hill"
+              },
+              "uri": "spotify:artist:1PbQULXA8xQ6G8VuGPDaY8",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000e5eba8f274aa34ab586fcdada21c"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab6761610000f178a8f274aa34ab586fcdada21c"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616100005174a8f274aa34ab586fcdada21c"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Decatur",
+           "name": "Eddie's Attic"
+          },
+          "startDateIsoString": "2026-12-03T20:30-05:00",
+          "title": "Adeline Hill",
+          "uri": "spotify:concert:1jganqA0azLnO3qYv4dgxb"
+         }
+        },
+        {
+         "__typename": "ConcertV2ResponseWrapper",
+         "data": {
+          "artists": {
+           "items": [
+            {
+             "data": {
+              "profile": {
+               "name": "DJ EU"
+              },
+              "uri": "spotify:artist:6bRk5fctSDdDaRaYEvGWOR",
+              "visuals": {
+               "avatarImage": {
+                "sources": [
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d0000b27383b6b16b28b80348af66c8a9"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d0000485183b6b16b28b80348af66c8a9"
+                 },
+                 {
+                  "url": "https://i.scdn.co/image/ab67616d00001e0283b6b16b28b80348af66c8a9"
+                 }
+                ]
+               }
+              }
+             }
+            }
+           ]
+          },
+          "location": {
+           "city": "Atlanta",
+           "name": "Tongue & Groove"
+          },
+          "startDateIsoString": "2026-12-03T22:00-05:00",
+          "title": "DJ EU",
+          "uri": "spotify:concert:0PnIxP5iaZwdZ0iMo7Q24q"
+         }
+        }
+       ],
+       "key": "all-events"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

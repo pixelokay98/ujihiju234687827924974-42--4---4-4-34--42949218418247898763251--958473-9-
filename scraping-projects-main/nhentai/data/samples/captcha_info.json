@@ -1,0 +1,9 @@
+{
+ "_request": "GET /api/v2/captcha",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "provider": "turnstile",
+  "site_key": "0x4AAAAAABmfxjJLaRcDE3KW"
+ }
+}

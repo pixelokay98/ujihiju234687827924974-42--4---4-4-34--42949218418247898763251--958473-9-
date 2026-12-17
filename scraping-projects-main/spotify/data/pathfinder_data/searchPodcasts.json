@@ -1,0 +1,802 @@
+{
+ "data": {
+  "searchV2": {
+   "podcasts": {
+    "items": [
+     {
+      "__typename": "PodcastResponseWrapper",
+      "data": {
+       "__typename": "Podcast",
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#202840",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d158917a4748ad1b7f2361505",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f158917a4748ad1b7f2361505",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a158917a4748ad1b7f2361505",
+          "width": 640
+         }
+        ]
+       },
+       "mediaType": "AUDIO",
+       "name": "what i will say - a Taylor Swift Podcast",
+       "publisher": {
+        "name": "Bop Culture"
+       },
+       "topics": {
+        "items": [
+         {
+          "__typename": "PodcastTopic",
+          "title": "Celebrities",
+          "uri": "spotify:genre:0JQ5IMCbQBLwyf3yahCa0M"
+         },
+         {
+          "__typename": "PodcastTopic",
+          "title": "Comedy",
+          "uri": "spotify:genre:0JQ5DAqbMKFNr6gDrHHVKL"
+         }
+        ]
+       },
+       "uri": "spotify:show:3Zkz3z7lLpOO3TllQTRdLN",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 218,
+           "green": 187,
+           "red": 175
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 40,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 105,
+            "green": 78,
+            "red": 69
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 237,
+            "green": 205,
+            "red": 193
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 40,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 105,
+            "green": 78,
+            "red": 69
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 237,
+            "green": 205,
+            "red": 193
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 40,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 105,
+            "green": 78,
+            "red": 69
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "PodcastResponseWrapper",
+      "data": {
+       "__typename": "Podcast",
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#B81818",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d52d2213b5984bf04d565864c",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f52d2213b5984bf04d565864c",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a52d2213b5984bf04d565864c",
+          "width": 640
+         }
+        ]
+       },
+       "mediaType": "AUDIO",
+       "name": "Evolution of a Snake: The Taylor Swift Fan Podcast",
+       "publisher": {
+        "name": "Evolution of a Snake: The Taylor Swift Fan Podcast"
+       },
+       "topics": {
+        "items": [
+         {
+          "__typename": "PodcastTopic",
+          "title": "Celebrities",
+          "uri": "spotify:genre:0JQ5IMCbQBLwyf3yahCa0M"
+         },
+         {
+          "__typename": "PodcastTopic",
+          "title": "Pop culture",
+          "uri": "spotify:genre:0JQ5IMCbQBLm1xnyRGiyzw"
+         }
+        ]
+       },
+       "uri": "spotify:show:70xT4aA9FayuPmrRAbMrSn",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 149,
+           "green": 162,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 159
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 97
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 179,
+            "green": 190,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 101
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 41,
+            "green": 52,
+            "red": 147
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 179,
+            "green": 190,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 24,
+            "green": 24,
+            "red": 184
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 130
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "PodcastResponseWrapper",
+      "data": {
+       "__typename": "Podcast",
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#587850",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d03e8bd9c6e7656b14efd2602",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f03e8bd9c6e7656b14efd2602",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a03e8bd9c6e7656b14efd2602",
+          "width": 640
+         }
+        ]
+       },
+       "mediaType": "AUDIO",
+       "name": "13: A Taylor Swift Fan Podcast",
+       "publisher": {
+        "name": "Ana Szabo, Nick Adams, Amy Nichols and Lacey Gee"
+       },
+       "topics": {
+        "items": [
+         {
+          "__typename": "PodcastTopic",
+          "title": "Music",
+          "uri": "spotify:genre:music_interviews_podcasts-page"
+         }
+        ]
+       },
+       "uri": "spotify:show:57chMWWvJOZlwLEPZyxXKg",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 153,
+           "green": 196,
+           "red": 161
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 52,
+            "green": 91,
+            "red": 60
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 20,
+            "green": 57,
+            "red": 28
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 171,
+            "green": 215,
+            "red": 180
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 22,
+            "green": 60,
+            "red": 30
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 55,
+            "green": 94,
+            "red": 63
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 171,
+            "green": 215,
+            "red": 180
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 80,
+            "green": 120,
+            "red": 88
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 53,
+            "green": 91,
+            "red": 61
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "PodcastResponseWrapper",
+      "data": {
+       "__typename": "Podcast",
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#A85848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68db888507a30509aaf6f002472",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fb888507a30509aaf6f002472",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ab888507a30509aaf6f002472",
+          "width": 640
+         }
+        ]
+       },
+       "mediaType": "MIXED",
+       "name": "Jordan & Salish Matter",
+       "publisher": {
+        "name": "Jordan Matter"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:49WGE9NtHNulzcTaZKb8JZ",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 145,
+           "green": 164,
+           "red": 252
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 44,
+            "green": 58,
+            "red": 135
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 7,
+            "green": 20,
+            "red": 94
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 173,
+            "green": 190,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 10,
+            "green": 23,
+            "red": 97
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 47,
+            "green": 61,
+            "red": 138
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 173,
+            "green": 190,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 72,
+            "green": 88,
+            "red": 168
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 44,
+            "green": 59,
+            "red": 135
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "PodcastResponseWrapper",
+      "data": {
+       "__typename": "Podcast",
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#4E8400",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d1f2313d683995bd8e30c9ed5",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f1f2313d683995bd8e30c9ed5",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a1f2313d683995bd8e30c9ed5",
+          "width": 640
+         }
+        ]
+       },
+       "mediaType": "MIXED",
+       "name": "The LOL Podcast",
+       "publisher": {
+        "name": "Cash, Maverick, Kate, Harper, Kenzie"
+       },
+       "topics": {
+        "items": [
+         {
+          "__typename": "PodcastTopic",
+          "title": "Comedy",
+          "uri": "spotify:genre:0JQ5DAqbMKFNr6gDrHHVKL"
+         }
+        ]
+       },
+       "uri": "spotify:show:6E1u3kxII5CbbFR4VObax4",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 0,
+           "green": 216,
+           "red": 128
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 95,
+            "red": 36
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 59,
+            "red": 2
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 165,
+            "green": 215,
+            "red": 183
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 61,
+            "red": 3
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 97,
+            "red": 44
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 165,
+            "green": 215,
+            "red": 183
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 171,
+            "red": 91
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 145,
+            "red": 65
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 1000
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "f57f7d6a-957b-adb3-1619-30a5c28db12e/BHcY"
+   }
+  }
+ }
+}

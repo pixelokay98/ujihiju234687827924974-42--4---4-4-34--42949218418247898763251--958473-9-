@@ -1,0 +1,8 @@
+{
+ "data": {
+  "concertGallery": {
+   "__typename": "GenericError",
+   "message": "Cannot invoke \"com.spotify.common.uri.SpotifyUri.getBaseUriString()\" because \"pageUri\" is null"
+  }
+ }
+}

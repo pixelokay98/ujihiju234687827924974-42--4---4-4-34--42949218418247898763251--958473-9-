@@ -1,0 +1,92 @@
+[
+ {
+  "name": "profileAttributes",
+  "status": "DATA",
+  "note": "me"
+ },
+ {
+  "name": "libraryV3",
+  "status": "DATA",
+  "note": "me"
+ },
+ {
+  "name": "userLocation",
+  "status": "DATA",
+  "note": "me"
+ },
+ {
+  "name": "userAccountId",
+  "status": "DATA",
+  "note": "user"
+ },
+ {
+  "name": "userTopContent",
+  "status": "DATA",
+  "note": "me"
+ },
+ {
+  "name": "queryWhatsNewFeed",
+  "status": "DATA",
+  "note": "whatsNewFeedItems"
+ },
+ {
+  "name": "whatsNewFeedNewItems",
+  "status": "DATA",
+  "note": "whatsNewFeedHasNewItems"
+ },
+ {
+  "name": "getAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "getAlbumNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "getArtistNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "queryAlbumTrackUris",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "assistedCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "assistedCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "queryInlineCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "queryInlineCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ },
+ {
+  "name": "countryHubContent",
+  "status": "ERROR",
+  "note": "invalid variable `$contentId`: found JSON string for GraphQL type `CountryHubContentId!`"
+ },
+ {
+  "name": "watchFeedEntity",
+  "status": "ERROR",
+  "note": "Argument <uri> for field /getWatchFeedForEntity is not of type [WATCH_FEED]."
+ },
+ {
+  "name": "isFollowingUsers",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/users) : Invalid URI: spotify:track:3CeCwYWvdfXbZLXFhBrbnf - Expects user URIs"
+ }
+]

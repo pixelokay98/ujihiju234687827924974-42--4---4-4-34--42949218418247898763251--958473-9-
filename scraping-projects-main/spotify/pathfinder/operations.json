@@ -1,0 +1,1631 @@
+[
+ {
+  "name": "ArtistConcerts",
+  "type": "query",
+  "sha256Hash": "ef53c43b865496b9890b7167eab1dc614a8949ef9451b3c41184ea888de8bd2b",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "ArtistConcertsPageLocation",
+  "type": "query",
+  "sha256Hash": "320698465a352f0d0247ec8ed02471244106d4199820f99de4d0a785561c2b03",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "ConcertCampaign",
+  "type": "query",
+  "sha256Hash": "c7d2e205f8e9a86ff591b04dec97785769b403f8b936a0826c936d2ea0c4add9",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert-campaign.faca23e3.js"
+  ]
+ },
+ {
+  "name": "ConcertGallery",
+  "type": "query",
+  "sha256Hash": "2712501d317e8fb585b74dfdbaeaf4f36f9d7d49fc8620b29e307b2fe0f053f7",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-collection-concert-gallery.7f6f2b29.js"
+  ]
+ },
+ {
+  "name": "SetItemsStateInWhatsNewFeed",
+  "type": "mutation",
+  "sha256Hash": "d889c8c936ab192af8ced595427f5ba2acdf63478fdc0a181c8d477f8322630e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "accountAttributes",
+  "type": "query",
+  "sha256Hash": "be4ce359daee01463ddb8e77536220e108e3d28105e12199f244d7a5954e9d14",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addComment",
+  "type": "mutation",
+  "sha256Hash": "504a54dcb144fc345869c93887152f53450bd41298b6edb57d9e3b1c5aae92e6",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addCommentReaction",
+  "type": "mutation",
+  "sha256Hash": "0af9821ff5cc680412c61c470d55493fe26e6cf938101a93b18c7cc8e5590acb",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addCommentReply",
+  "type": "mutation",
+  "sha256Hash": "d4046f61457dad19e9315f8829a92e6d162592729d08ed0f9fe70f4c04cd09ae",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addToLibrary",
+  "type": "mutation",
+  "sha256Hash": "896ebcb47815681340860d121cb5d494e157e2a78d3950385cd54e0393c67148",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addToPlaylist",
+  "type": "mutation",
+  "sha256Hash": "b907ad6b088d5bf7680fa81198996d58398c2d55dfcdf59fcc959e0be98a418a",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "addVenueToLibrary",
+  "type": "mutation",
+  "sha256Hash": "353cc0ecbf123f4166f6887a1478520dab08fc1de527aaca8d72c9851693620c",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-venues.fcaee96b.js"
+  ]
+ },
+ {
+  "name": "albumPreRelease",
+  "type": "query",
+  "sha256Hash": "e1a5537a42c3b8a687f10ae865c3b6776d6d797f8c0c272b2d40dc159a8e1a94",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-album-prerelease.377a000e.js"
+  ]
+ },
+ {
+  "name": "albumPreReleaseTracks",
+  "type": "query",
+  "sha256Hash": "dfbdcf2688995adc2c2196fcdd7802b2a5137a2549b361aa7fb23cd6493f4672",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-album-prerelease.377a000e.js"
+  ]
+ },
+ {
+  "name": "applyCurations",
+  "type": "mutation",
+  "sha256Hash": "05b739a3a73091c213385233b9d3ed8a857c2ca29d2eebadb3d04ed12e288697",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "applyCurationsV2",
+  "type": "mutation",
+  "sha256Hash": "8d106cadf80dbe8dfaf62746b254b8e90aff782ba50c14a3c451b528b527a382",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "areEntitiesInLibrary",
+  "type": "query",
+  "sha256Hash": "134337999233cc6fdd6b1e6dbf94841409f04a946c5c7b744b09ba0dfe5a85ed",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "assistedCurationSearch",
+  "type": "query",
+  "sha256Hash": "f78953bf9207d73493c27284103f5aeb6e728876d5793851bf79bc706127ff70",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "assistedCurationSearchAlbum",
+  "type": "query",
+  "sha256Hash": "e33489c81fdab1986d8b785fb9bf13993a2d5ff171190c575963f97e525870fe",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "assistedCurationSearchArtist",
+  "type": "query",
+  "sha256Hash": "a562324cea8976b4d51f08cee971bb180ce9279c947d27e0814675220b160cf7",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "browseAll",
+  "type": "query",
+  "sha256Hash": "dbd8b55e09a58afc52eab438bc228ba28fd72ac2f2148c6c26354980e4579001",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "browsePage",
+  "type": "query",
+  "sha256Hash": "6725ed9af4252225fb94a93debf333e019889f1e2ee732642a3285d0f342ed2d",
+  "alt_hashes": [],
+  "files": [
+   "browse-v2.bf9725bc.js"
+  ]
+ },
+ {
+  "name": "browseSection",
+  "type": "query",
+  "sha256Hash": "eec3907047e0e3b0810507547000fde97b499bb9cb8ea48ae96ea91a8a9dc220",
+  "alt_hashes": [],
+  "files": [
+   "browse-v2.bf9725bc.js"
+  ]
+ },
+ {
+  "name": "canvas",
+  "type": "query",
+  "sha256Hash": "575138ab27cd5c1b3e54da54d0a7cc8d85485402de26340c2145f0f6bb5e7a9f",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "centralisedStatePlayerOptions",
+  "type": "query",
+  "sha256Hash": "e2dcfcab470854d4d1c7cb1a851438f14fe0a94d57db7f0b9dde492559d5395d",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "changeAttributes",
+  "type": "mutation",
+  "sha256Hash": "c51f514c143b5a4ff830bb2e85c3bef7441814ae4e3392a671f476c903c487ac",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "concert",
+  "type": "query",
+  "sha256Hash": "c871eb145f1d4a00b660d54a8bb6e9b8fe866825fdb46bc127fca95580716fd1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js",
+   "xpui-routes-concert.c0329bba.js"
+  ]
+ },
+ {
+  "name": "concertConcepts",
+  "type": "query",
+  "sha256Hash": "a409c1eb39b6345e7993d424d2408b65a6699bafc2b8a03217033e517cd76b72",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-collection-concerts.9d9002f7.js"
+  ]
+ },
+ {
+  "name": "concertCount",
+  "type": "query",
+  "sha256Hash": "29be9d486e073a49268e13ed9e2d2180187e669fcb7a19b98011aca7ab61b141",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "concertFeed",
+  "type": "query",
+  "sha256Hash": "9cae2dbee3f47904c60bab45256260b3ddb9844d5ef25038c17112619d14ce9a",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-collection-concerts.9d9002f7.js"
+  ]
+ },
+ {
+  "name": "concertLocationDetails",
+  "type": "query",
+  "sha256Hash": "b13f195349f188fee25480ae889d782852d68663bf07743c654244454750d681",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-collection-concerts.9d9002f7.js"
+  ]
+ },
+ {
+  "name": "concertLocationsByLatLon",
+  "type": "query",
+  "sha256Hash": "8a059d072a17a1199feb21fe846271f1680eda87010c832852ced0c55c6c7c96",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "concertNotInterestedSet",
+  "type": "mutation",
+  "sha256Hash": "81c188764fbf5c76d6b10a47c7b3623b46d9d13d69663a3774cfeae89d52e16e",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert.c0329bba.js"
+  ]
+ },
+ {
+  "name": "concertNotInterestedUndo",
+  "type": "mutation",
+  "sha256Hash": "6e7189ddd2537fa7f9700324986c1f062790746df9183066077952e5ca13494c",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert.c0329bba.js"
+  ]
+ },
+ {
+  "name": "concertRoutingCardVisuals",
+  "type": "query",
+  "sha256Hash": "a69f1a97f02c81533bd4e4ac2fed4669cb35a44a294e36a02c14df892d63ff0f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert.c0329bba.js"
+  ]
+ },
+ {
+  "name": "countryHubContent",
+  "type": "query",
+  "sha256Hash": "0e82bf24f321731e43423d9cdce71aa154ee876cd12b055e7c3af4dcb44c9225",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-country-hub-section.ba9d7b14.js"
+  ]
+ },
+ {
+  "name": "countryHubsPage",
+  "type": "query",
+  "sha256Hash": "6c2e4b04d8836507c2ad09c954f27a6c98d8b0a761f99ef6f4dc9bbe7834ba55",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-country-hub.904a7866.js"
+  ]
+ },
+ {
+  "name": "curateItems",
+  "type": "mutation",
+  "sha256Hash": "7ec153d699355ef54da22366723b66b11aae0c288b166dc6813b70ac91901af1",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "decorateContextEpisodesOrChapters",
+  "type": "query",
+  "sha256Hash": "383de00240775c39a6afe0b1055dc562b2a3930894201f9762f3fc32a74971c7",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "decorateContextTracks",
+  "type": "query",
+  "sha256Hash": "383de00240775c39a6afe0b1055dc562b2a3930894201f9762f3fc32a74971c7",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "decorateQueuedByUsers",
+  "type": "query",
+  "sha256Hash": "33fe7085b4a9dde404955eeee4f8f93aa7a8e55028058354bc707727d8a7890d",
+  "alt_hashes": [],
+  "files": [
+   "dwp-panel-section.45e23d3a.js"
+  ]
+ },
+ {
+  "name": "deleteComment",
+  "type": "mutation",
+  "sha256Hash": "9ecb2804fc1c8f85f8112ffc962b038a31a1c63d59bcf8b5fb23cb2765b8b6d9",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "deleteCommentReaction",
+  "type": "mutation",
+  "sha256Hash": "b93a40eaa470fcaaa886352e3268e3e5c6e303e11e8b849490e98ba158796cca",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "deleteCommentReply",
+  "type": "mutation",
+  "sha256Hash": "5cef2a525100a08976bf6079771d5b88b1ec8b0fe5eee402185a7449e53d494c",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "deleteLocation",
+  "type": "mutation",
+  "sha256Hash": "2f681a7c30da3bc905c469374aa2983d0d00a1b6ba88e5fdd6a23caa02057971",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "editablePlaylists",
+  "type": "query",
+  "sha256Hash": "d5c4b8096437dcc2ac9528c91dfcd299e35b747cda2f8f75d28f41f49c5092ba",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "episodeSponsoredContent",
+  "type": "query",
+  "sha256Hash": "a5c1fe722b60c29ad247ea3df57ace52043382a7f080d525f58745db78a42618",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchEntitiesForRecentlyPlayed",
+  "type": "query",
+  "sha256Hash": "cf5d2e94ffd82788470788ae1f6090cc3e9e774fb8fd383580634c6e6f50f7be",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForAlbumEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForArtistEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForEpisodeEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForPlaylistEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForPodcastEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorAndImageForTrackEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForAlbumEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForArtistEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForEpisodeEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForPlaylistEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForPodcastEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColorForTrackEntity",
+  "type": "query",
+  "sha256Hash": "b2d6d99fb6237952dfa6638385f9c6085f1b1fb9d0468753ca6ad98ff45adc6f",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "fetchExtractedColors",
+  "type": "query",
+  "sha256Hash": "36e90fcaea00d47c695fce31874efeb2519b97d4cd0ee1abfb4f8dc9348596ea",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchLibraryTracks",
+  "type": "query",
+  "sha256Hash": "087278b20b743578a6262c2b0b4bcd20d879c503cc359a2285baf083ef944240",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchPlaylist",
+  "type": "query",
+  "sha256Hash": "9d10e82a075b6d371a5a8161fc8b1b802ca55971d52bb79d127a0251a432c57e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchPlaylistContents",
+  "type": "query",
+  "sha256Hash": "9d10e82a075b6d371a5a8161fc8b1b802ca55971d52bb79d127a0251a432c57e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "fetchPlaylistMetadata",
+  "type": "query",
+  "sha256Hash": "9d10e82a075b6d371a5a8161fc8b1b802ca55971d52bb79d127a0251a432c57e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "followUsers",
+  "type": "mutation",
+  "sha256Hash": "c00e0cb6c7766e7230fc256cf4fe07aec63b53d1160a323940fce7b664e95596",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getAlbum",
+  "type": "query",
+  "sha256Hash": "0b6ce3511e1b02e4a40fa95440f992acbe85080eb308af9194322d708fc1914f",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getAlbumNameAndTracks",
+  "type": "query",
+  "sha256Hash": "8628ad33de3267d7bef516c76a746979a5f98891a2c9eaff3dfec828abdcd983",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getArtistNameAndTracks",
+  "type": "query",
+  "sha256Hash": "0adaf1a1a8a94c7ed095639c4d9456d2b1cfac16ac511d5dd2b01b6dd89f748a",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getAudiobooksMetadata",
+  "type": "query",
+  "sha256Hash": "06e0153b0545399f39587312180889f8008071dfd60156bf0ed81a925c06a232",
+  "alt_hashes": [],
+  "files": [
+   "7671.febb2cd4.js"
+  ]
+ },
+ {
+  "name": "getCommentsForEntity",
+  "type": "query",
+  "sha256Hash": "5075cb710c32d369eb5b67f6abdfd11a48d58214795064181a7da830b5fc84b6",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getDynamicColors",
+  "type": "query",
+  "sha256Hash": "f0f112945d6d745bd8ff790317bbf8d310036da75df33130490e9d6dc96c59d9",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getDynamicColorsByUris",
+  "type": "query",
+  "sha256Hash": "f0f112945d6d745bd8ff790317bbf8d310036da75df33130490e9d6dc96c59d9",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getEpisodeName",
+  "type": "query",
+  "sha256Hash": "508f9db2e7dc340c338950dc67a6045ee1406703646f23b760986fa689c239b1",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getEpisodeOrChapter",
+  "type": "query",
+  "sha256Hash": "5f77db47e5a2ce6680330bb61317aa09e17ddd1d189513cb218e7cd3e43288be",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getLists",
+  "type": "query",
+  "sha256Hash": "130589ef0ac5ffc096b08ab11c031292812f91620665af1a339112ca3016c5c1",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getListsContents",
+  "type": "query",
+  "sha256Hash": "130589ef0ac5ffc096b08ab11c031292812f91620665af1a339112ca3016c5c1",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getListsMetadata",
+  "type": "query",
+  "sha256Hash": "130589ef0ac5ffc096b08ab11c031292812f91620665af1a339112ca3016c5c1",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getPodcastOrBookName",
+  "type": "query",
+  "sha256Hash": "631676b4cf1eb7c93d1133e3f1f17e5bfe8d6a5e2fb9560148bac61f1531f267",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getReactions",
+  "type": "query",
+  "sha256Hash": "0d209bf9507779887fe2b3032d1afd8f35de8425b01aead094698ff1abecda71",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getReplies",
+  "type": "query",
+  "sha256Hash": "4c45f55fdfd691e08ad983d5c914baf5581824a81b2da1cdb8a9dad747c012bf",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getTrack",
+  "type": "query",
+  "sha256Hash": "e7b1bf4e95cb3d733d48b442f93006e9712fd504e8b88d7a82e6e3bac9306a6b",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getTrackName",
+  "type": "query",
+  "sha256Hash": "3dee761788854e8dd9239e13ce0d712da031fb8c2036f096a1c765062b410660",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "getVideoTrackAssociatedAlbum",
+  "type": "query",
+  "sha256Hash": "e9ecdc49f7777062fc841415262d47c3927e09ab6e6845b420a373caec602812",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "home",
+  "type": "query",
+  "sha256Hash": "e8cedfc1aa7cc8bad7a83a3f39456164fbca7eb92dd626640a5910991ec898c0",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "homePinnedSections",
+  "type": "query",
+  "sha256Hash": "e8cedfc1aa7cc8bad7a83a3f39456164fbca7eb92dd626640a5910991ec898c0",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "homeSection",
+  "type": "query",
+  "sha256Hash": "e8cedfc1aa7cc8bad7a83a3f39456164fbca7eb92dd626640a5910991ec898c0",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "inferredUserLocation",
+  "type": "query",
+  "sha256Hash": "5db4c507ea735d2a1f37bd1166eca2c1a0e3387bb875ebca5d6031b6eccceeba",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "internalLinkRecommenderEpisode",
+  "type": "query",
+  "sha256Hash": "122f5c777aae5c0918baec11cd646b7034b8f213f260097b4d229ad947ec7f93",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-episode-more-like-this.ce3347f5.js",
+   "xpui-routes-episode.0f482cb7.js"
+  ]
+ },
+ {
+  "name": "internalLinkRecommenderShow",
+  "type": "query",
+  "sha256Hash": "6c369ff272a666b31fef1629c169925a1bd80f372195396c82304142cacd89e8",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-show-more-like-this.6f94873e.js",
+   "xpui-routes-show.dba3b4c8.js"
+  ]
+ },
+ {
+  "name": "internalLinkRecommenderTrack",
+  "type": "query",
+  "sha256Hash": "642923b2e705fceb9984697c1620fecd42615fd8b116b8a9faf2786b389d3e4a",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-track-v2.cfa8a8e0.js"
+  ]
+ },
+ {
+  "name": "isCurated",
+  "type": "query",
+  "sha256Hash": "e4ed1f91a2cc5415befedb85acf8671dc1a4bf3ca1a5b945a6386101a22e28a6",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "isCuratedEntities",
+  "type": "query",
+  "sha256Hash": "af6bb0d2691f78f9169e1ba2dfed34a414bb4994e858f81487d6a26b95280566",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "isFollowingUsers",
+  "type": "query",
+  "sha256Hash": "c00e0cb6c7766e7230fc256cf4fe07aec63b53d1160a323940fce7b664e95596",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "libraryV3",
+  "type": "query",
+  "sha256Hash": "83c39c86ce0bd2f045ba068154ef1bf7a75483951fa1c7f1bf28a77b9540f38c",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "lookupChildEntities",
+  "type": "query",
+  "sha256Hash": "91ce02e32b19123de231dc8de91fe4b9ab84eca087d4c015549308d77fbb6d10",
+  "alt_hashes": [],
+  "files": [
+   "254.d7984739.js"
+  ]
+ },
+ {
+  "name": "lookupDebug",
+  "type": "query",
+  "sha256Hash": "d9e3161d1f346d5790f18e28aabdf27e916ebe5eb7cf7806204799844a771b82",
+  "alt_hashes": [],
+  "files": [
+   "xpui-debug-window-contents.54bea15f.js"
+  ]
+ },
+ {
+  "name": "lookupEntityImages",
+  "type": "query",
+  "sha256Hash": "35e3dfa923e93cd4840a8f7847058d08d0f5a7862c158644a32a59ca28b6122c",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-taste-profile.f15abdbc.js"
+  ]
+ },
+ {
+  "name": "moveItemsInPlaylist",
+  "type": "mutation",
+  "sha256Hash": "b907ad6b088d5bf7680fa81198996d58398c2d55dfcdf59fcc959e0be98a418a",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "npvPageContent",
+  "type": "query",
+  "sha256Hash": "6e58365b05723c3f917b0df611cbd11dae31d36cc3e71a8dd73d72300b663b46",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "npvV2TrackSupplementalSections",
+  "type": "query",
+  "sha256Hash": "3268e307f08330b620de5c161a03b48acf66ec57164eac446e0653694a485764",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "pinLibraryItem",
+  "type": "mutation",
+  "sha256Hash": "896ebcb47815681340860d121cb5d494e157e2a78d3950385cd54e0393c67148",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "playlistPermissions",
+  "type": "query",
+  "sha256Hash": "e43d1d35f231cf289c23c9d9c489f4a4f502e4eda09839c530608f107b6556b8",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "playlistSection",
+  "type": "query",
+  "sha256Hash": "2615df403a9043c1d7d3094fbeb4c9653b07b11a33d8081fbd31f0f7959ff4a1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "profileAttributes",
+  "type": "query",
+  "sha256Hash": "08ffb4730af3746e04a8301396f20875dbbce10c75243803091a9274eacc8ac0",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryAlbumMerch",
+  "type": "query",
+  "sha256Hash": "3ef44ed6f17be67299538fe77faffab4075aeaf9e1085f10fc835592266711b5",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-album.40066422.js"
+  ]
+ },
+ {
+  "name": "queryAlbumTrackUris",
+  "type": "query",
+  "sha256Hash": "a2a17981f8439ca1798f56260277d9d7800ec0ca7040053b564e0f975d8aa344",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryAlbumTracks",
+  "type": "query",
+  "sha256Hash": "0b6ce3511e1b02e4a40fa95440f992acbe85080eb308af9194322d708fc1914f",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryArtistAboutModal",
+  "type": "query",
+  "sha256Hash": "702e29a866e0b4b4fabdf974454512a2c32d93643b1969b7a3a0dd92084f05f6",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "queryArtistAppearsOn",
+  "type": "query",
+  "sha256Hash": "9a4bb7a20d6720fe52d7b47bc001cfa91940ddf5e7113761460b4a288d18a4c1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscographyAlbums",
+  "type": "query",
+  "sha256Hash": "5e07d323febb57b4a56a42abbf781490e58764aa45feb6e3dc0591564fc56599",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscographyAll",
+  "type": "query",
+  "sha256Hash": "5e07d323febb57b4a56a42abbf781490e58764aa45feb6e3dc0591564fc56599",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscographyCompilations",
+  "type": "query",
+  "sha256Hash": "5e07d323febb57b4a56a42abbf781490e58764aa45feb6e3dc0591564fc56599",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscographyOverview",
+  "type": "query",
+  "sha256Hash": "5e07d323febb57b4a56a42abbf781490e58764aa45feb6e3dc0591564fc56599",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscographySingles",
+  "type": "query",
+  "sha256Hash": "5e07d323febb57b4a56a42abbf781490e58764aa45feb6e3dc0591564fc56599",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistDiscoveredOn",
+  "type": "query",
+  "sha256Hash": "71c2392e4cecf6b48b9ad1311ae08838cbdabcfd189c6bf0c66c2430b8dcfdb1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistFeaturing",
+  "type": "query",
+  "sha256Hash": "20842d6d9d2d28ef945984b68cb927bb33edd00eab84a8da1667def21f1f2c54",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistMinimal",
+  "type": "query",
+  "sha256Hash": "53d3f76582c49ad0a05dc685955f20dc2a5f2209b192e5446e5e4e623ce23a48",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistOverview",
+  "type": "query",
+  "sha256Hash": "eafb1620d783ece118e72fbfede2b0064483e029d3c1aafafa1c2de0e25a89e7",
+  "alt_hashes": [
+   "1ac33ddab5d39a3a9c27802774e6d78b9405cc188c6f75aed007df2a32737c72"
+  ],
+  "files": [
+   "8436.4320cf59.js",
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryArtistPlaylists",
+  "type": "query",
+  "sha256Hash": "54f7e5a5a2af05b7dc98526df376a46c6b15c05440c8dfdc8f6cecb1a807eca7",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistRelated",
+  "type": "query",
+  "sha256Hash": "3d031d6cb22a2aa7c8d203d49b49df731f58b1e2799cc38d9876d58771aa66f3",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryArtistRelatedVideos",
+  "type": "query",
+  "sha256Hash": "7c391a047143eff8a698121b8b55e92cdc2c862f92870f10899bd3ed7d1a9f01",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-artist.bd83da31.js"
+  ]
+ },
+ {
+  "name": "queryBookChapters",
+  "type": "query",
+  "sha256Hash": "8f342d1c624755901657fa65cbb80dd3bacbcca2f6d802f570ae3269d59a403e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryInlineCurationSearchAlbum",
+  "type": "query",
+  "sha256Hash": "122fd4817f7e9cd7b944c3103d9c81a950668423ba9d2008413b5291f9d7e547",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "queryInlineCurationSearchArtist",
+  "type": "query",
+  "sha256Hash": "be42f25d92bdadac4082e6581d35b771c3b5e8bbdd1b76c279d0924a5975f12e",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "queryInlineCurationSearchV2",
+  "type": "query",
+  "sha256Hash": "926ab567cfd279f9b31164ea704701e2cc4228842268bbb96d73851bf57e5b35",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "queryInlineCurationSearchV2Booklists",
+  "type": "query",
+  "sha256Hash": "926ab567cfd279f9b31164ea704701e2cc4228842268bbb96d73851bf57e5b35",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "queryMoreByArtist",
+  "type": "query",
+  "sha256Hash": "24c137a56995c042eef9d23b14539a6d9b9b154aff12ce77230f652c9e4d6b64",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-music-video-prerelease.172b6c04.js"
+  ]
+ },
+ {
+  "name": "queryNpvArtist",
+  "type": "query",
+  "sha256Hash": "a40d98dc2f41ccd0a705d3d1e811d2515914609198f6dce80a4a9af7ac37d703",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryNpvEpisode",
+  "type": "query",
+  "sha256Hash": "5704293e4a52b987c87bc11afe210aaca52813405c85ff8d0632e7587ebc6e18",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryPodcastEpisodes",
+  "type": "query",
+  "sha256Hash": "3539d746cf882f3909660de40b4ef472b3f5893a0761d617c282541de5d412c5",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryShowMetadataV2",
+  "type": "query",
+  "sha256Hash": "7bf63b90dd8f0390e0973bf9ad40ee340732153ee45d942d251183aaa35d4714",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryTrackArtists",
+  "type": "query",
+  "sha256Hash": "ee2b038198f5e62c679c3996584d9249bbee55fe69fc212271c56492a022c798",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "queryTrackCreditsGroupedModal",
+  "type": "query",
+  "sha256Hash": "5c109593bca8ea4cb28104e178820ff035418fb4694d34d10c89cc755fe64694",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js",
+   "xpui-routes-track-v2.cfa8a8e0.js"
+  ]
+ },
+ {
+  "name": "queryWhatsNewFeed",
+  "type": "query",
+  "sha256Hash": "d889c8c936ab192af8ced595427f5ba2acdf63478fdc0a181c8d477f8322630e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "recentSearches",
+  "type": "query",
+  "sha256Hash": "167ce429fb79589360d2f75a6f63eb71a08a68c8cf833f70ec291742e01cb4cc",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "recents",
+  "type": "query",
+  "sha256Hash": "94be830be40f0f3759ef83a4ea6e4dd1bef1f6108f7502c11ee1fa7fb1bb1658",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "removeFromLibrary",
+  "type": "mutation",
+  "sha256Hash": "896ebcb47815681340860d121cb5d494e157e2a78d3950385cd54e0393c67148",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "removeFromPlaylist",
+  "type": "mutation",
+  "sha256Hash": "b907ad6b088d5bf7680fa81198996d58398c2d55dfcdf59fcc959e0be98a418a",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "removeRecentSearches",
+  "type": "mutation",
+  "sha256Hash": "167ce429fb79589360d2f75a6f63eb71a08a68c8cf833f70ec291742e01cb4cc",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "removeVenueFromLibrary",
+  "type": "mutation",
+  "sha256Hash": "353cc0ecbf123f4166f6887a1478520dab08fc1de527aaca8d72c9851693620c",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-venues.fcaee96b.js"
+  ]
+ },
+ {
+  "name": "requestPromoCode",
+  "type": "mutation",
+  "sha256Hash": "e90e712768b6041ed97f49184289f5fe0d8841134dd715f1f79c704994cd0ac7",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert.c0329bba.js"
+  ]
+ },
+ {
+  "name": "saveLocation",
+  "type": "mutation",
+  "sha256Hash": "5502351e9f201ae29014ca55d3b24b755ba261a1a9eb35fb498cb4c7df419353",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "saveRecentSearches",
+  "type": "mutation",
+  "sha256Hash": "167ce429fb79589360d2f75a6f63eb71a08a68c8cf833f70ec291742e01cb4cc",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "searchAlbums",
+  "type": "query",
+  "sha256Hash": "202cb3305e31e5a0767ba7925f28bd728cf8f8b0217e6da43909056071cd70e9",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchArtists",
+  "type": "query",
+  "sha256Hash": "7bf95d754fdbe32c8b161fbbe54d1ae50974900df4dce4c8f1afcbcad153224d",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchAudiobooks",
+  "type": "query",
+  "sha256Hash": "746e53ae535715e82f62e7c9d45a40b7eba3f42e458d9b50b839c5b177e079af",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchAuthors",
+  "type": "query",
+  "sha256Hash": "4a9d403a7cbc7e19da5520d619a865472b35382b043bfa458154e73a5c6f46bd",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchConcertLocations",
+  "type": "query",
+  "sha256Hash": "43ededefcba8b3f519fd0c2d6c025dfeec9f742cf47d04a3c3711d95b27deda3",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "searchDesktop",
+  "type": "query",
+  "sha256Hash": "dd4baf2c2759133c5422531bda654eadd8363589991778e0496abb8b9d9a40bc",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchEpisodes",
+  "type": "query",
+  "sha256Hash": "dbc56e15e7c1254f11d499e8647343bbf28a5594e14a8f5c8b1e7eee67a55740",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchFullEpisodes",
+  "type": "query",
+  "sha256Hash": "397a4e93a21d140d088cfd26641133c5146a2f5f08e420654868153e720f5571",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchGenres",
+  "type": "query",
+  "sha256Hash": "9e1c0e056c46239dd1956ea915b988913c87c04ce3dadccdb537774490266f46",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchModalEntityPage",
+  "type": "query",
+  "sha256Hash": "25d73ce01f3011ff8b37f44c23ebbad18610db1a2cec2c84f20c1e822c748524",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "searchModalResults",
+  "type": "query",
+  "sha256Hash": "9a79751378a306d87d9789fa0c4a8f7c7213891c47a3993a0d0b58ff26514e59",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "searchPlaylists",
+  "type": "query",
+  "sha256Hash": "d520014e748f9ea44f7707d8df1819867ac1205e8b7f3e28f22fe5fc858921b1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchPodcasts",
+  "type": "query",
+  "sha256Hash": "0195d9f61b43606d490bca64c3456e3593528cea6cc05c7e822c7c42beed0f4e",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchSuggestions",
+  "type": "query",
+  "sha256Hash": "384b40abf8539c17d0627bc004f87b92b98bead65ff7173f68895633c66b1c06",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "searchTopResultsList",
+  "type": "query",
+  "sha256Hash": "9b9c72708a3011ad2d446250be050e7bb195e92feb7dd31a33852b4ecfdeebbd",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchTopResultsOnly",
+  "type": "query",
+  "sha256Hash": "65f8f8166dd93464e6110db062adef35392aff25e75a8c42124de63cf24d0fba",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchTracks",
+  "type": "query",
+  "sha256Hash": "b02683192a98dde7966b5e6655a79eeb62713eab703eda9902c932818dd52751",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchUsers",
+  "type": "query",
+  "sha256Hash": "8f358dd82e62f61dd4ceaa9f8cd0889e644c9b707f1b724fbfb356a757cb7e5a",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "searchVideos",
+  "type": "query",
+  "sha256Hash": "0d6a190e561fc7d101c7ce5c858bca2ce1a2ea7b82290a6bb09effa3a5de7091",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-search.4c381c11.js"
+  ]
+ },
+ {
+  "name": "seoRecommendedTrackPlaylistDesktop",
+  "type": "query",
+  "sha256Hash": "2121830f81030dea46648d65a05c430cd822f08db6aaa18c7f35cc9b93c22396",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "showItemsPlayedState",
+  "type": "query",
+  "sha256Hash": "4a070b9bfab2e8537a5271e6839bc3ef51501dcac8170b5fb69a98f967c5fb60",
+  "alt_hashes": [],
+  "files": [
+   "xpui-root-dialogs.91f71441.js"
+  ]
+ },
+ {
+  "name": "similarAlbumsBasedOnThisTrack",
+  "type": "query",
+  "sha256Hash": "1d1f93a737498adca2c892c73af87fc0b052afe4e1a33c989540c32413dfae17",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "similarAudiobooks",
+  "type": "query",
+  "sha256Hash": "d62da1bbf5859e5a156da1f52ce21a73a642f925db717a179fd89626b27a80b8",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-show-more-like-this.6f94873e.js",
+   "xpui-routes-show.dba3b4c8.js"
+  ]
+ },
+ {
+  "name": "smartShuffle",
+  "type": "query",
+  "sha256Hash": "3384085be84fbf2f855b024f99bc06cded1c0fd71af3a8fb8abb84e9656faba2",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "thisisPlaylistExtension",
+  "type": "query",
+  "sha256Hash": "906c2e14927400c8a71645c647576ce032f837a112d5e6f9375b19c80445c8cf",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-playlist.f00890f4.js"
+  ]
+ },
+ {
+  "name": "trackPreview",
+  "type": "query",
+  "sha256Hash": "fc26ffc7a1a4f93bd4c2d705649f7dba1de34005b3dc2915549847a9959405d8",
+  "alt_hashes": [],
+  "files": [
+   "7671.febb2cd4.js",
+   "dwp-panel-section.45e23d3a.js"
+  ]
+ },
+ {
+  "name": "undoConcertCampaignNotInterested",
+  "type": "mutation",
+  "sha256Hash": "efb05c3c9a617885cbce2c90a5cc758ec79dc13807d988489a2fe5b83739bfe1",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-concert-campaign.faca23e3.js"
+  ]
+ },
+ {
+  "name": "unfollowUsers",
+  "type": "mutation",
+  "sha256Hash": "c00e0cb6c7766e7230fc256cf4fe07aec63b53d1160a323940fce7b664e95596",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "unpinLibraryItem",
+  "type": "mutation",
+  "sha256Hash": "896ebcb47815681340860d121cb5d494e157e2a78d3950385cd54e0393c67148",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ },
+ {
+  "name": "userAccountId",
+  "type": "query",
+  "sha256Hash": "c56c2b33c2ded49960530771844ed482ffc1518169fb3d0dda91ac1608b019e2",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-profile.847ae475.js"
+  ]
+ },
+ {
+  "name": "userLocation",
+  "type": "query",
+  "sha256Hash": "079939378ca79b67c6d047be9152ea940d21f10bbfa2f5d4cf4d8320d87774c2",
+  "alt_hashes": [],
+  "files": [
+   "556.45b3e9a3.js"
+  ]
+ },
+ {
+  "name": "userTopContent",
+  "type": "query",
+  "sha256Hash": "61b7353d3625780022dbc63d459eb64cd609e7e5e2a820f9160d65030efe2e15",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-profile.847ae475.js"
+  ]
+ },
+ {
+  "name": "venue",
+  "type": "query",
+  "sha256Hash": "d1cfef72d2434a9db538f47c5092ec93f49f6abc9cb97b8d72a4f97b303899dd",
+  "alt_hashes": [],
+  "files": [
+   "xpui-routes-venues.fcaee96b.js"
+  ]
+ },
+ {
+  "name": "watchFeedEntity",
+  "type": "query",
+  "sha256Hash": "d1a805f815ee0c20281330317d8c00c8fce9026686a86c38bc700ccaefb9ac5c",
+  "alt_hashes": [],
+  "files": [
+   "dwp-watch-feed-view-container.7c2519f2.js"
+  ]
+ },
+ {
+  "name": "watchFeedView",
+  "type": "query",
+  "sha256Hash": "ce10864fccc53ca77c422143ee027bacf220f9d714e27ec592905334079ad743",
+  "alt_hashes": [],
+  "files": [
+   "dwp-watch-feed-view-container.7c2519f2.js"
+  ]
+ },
+ {
+  "name": "whatsNewFeedNewItems",
+  "type": "query",
+  "sha256Hash": "d889c8c936ab192af8ced595427f5ba2acdf63478fdc0a181c8d477f8322630e",
+  "alt_hashes": [],
+  "files": [
+   "web-player.7fd985c2.js"
+  ]
+ }
+]

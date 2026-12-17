@@ -1,0 +1,127 @@
+{
+ "data": {
+  "lists": [
+   {
+    "__typename": "List",
+    "description": "",
+    "formatListAttributes": [],
+    "items": {
+     "items": [
+      {
+       "addedAt": null,
+       "entity": {
+        "__typename": "EntityResponseWrapper",
+        "_uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+        "data": {
+         "__typename": "Entity",
+         "consumptionExperienceTrait": {
+          "__typename": "ConsumptionExperienceTrait",
+          "contentRatings": [],
+          "duration": {
+           "nanoSeconds": 766000000,
+           "seconds": 235
+          },
+          "formats": [
+           "FORMAT_AUDIO",
+           "FORMAT_LOSSLESS"
+          ]
+         },
+         "entityTypeTrait": {
+          "__typename": "EntityTypeTrait",
+          "type": "ENTITY_TYPE_TRACK"
+         },
+         "identityTrait": {
+          "__typename": "IdentityTrait",
+          "contentHierarchyParent": {
+           "__typename": "Entity",
+           "identityTrait": {
+            "__typename": "IdentityTrait",
+            "name": "Love Story (Taylor\u2019s Version)"
+           },
+           "uri": "spotify:album:4j2syEjl3h1To8KbRgvmJn"
+          },
+          "contributors": {
+           "items": [
+            {
+             "name": "Taylor Swift",
+             "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+            }
+           ],
+           "totalCount": 1
+          },
+          "description": "",
+          "name": "Love Story (Taylor\u2019s Version)",
+          "type": "Song"
+         },
+         "typedEntity": {
+          "__typename": "TrackResponseWrapper"
+         },
+         "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+         "visualIdentityTrait": {
+          "__typename": "VisualIdentityTrait",
+          "squareCoverImage": {
+           "image": {
+            "data": {
+             "__typename": "ImageV2",
+             "sources": [
+              {
+               "imageFormat": "WEBP",
+               "maxHeight": 640,
+               "maxWidth": 640,
+               "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000075a0877ea8fa223c26f19aaef92d"
+              },
+              {
+               "imageFormat": "WEBP",
+               "maxHeight": 64,
+               "maxWidth": 64,
+               "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000090d5877ea8fa223c26f19aaef92d"
+              },
+              {
+               "imageFormat": "WEBP",
+               "maxHeight": 300,
+               "maxWidth": 300,
+               "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000ab87877ea8fa223c26f19aaef92d"
+              }
+             ]
+            }
+           },
+           "originalInstances": [
+            {
+             "flatFile": {
+              "cdnUrl": "https://i.scdn.co/image/ab67616d00004851877ea8fa223c26f19aaef92d"
+             },
+             "size": "IMAGE_SIZE_SMALL"
+            },
+            {
+             "flatFile": {
+              "cdnUrl": "https://i.scdn.co/image/ab67616d00001e02877ea8fa223c26f19aaef92d"
+             },
+             "size": "IMAGE_SIZE_DEFAULT"
+            },
+            {
+             "flatFile": {
+              "cdnUrl": "https://i.scdn.co/image/ab67616d0000b273877ea8fa223c26f19aaef92d"
+             },
+             "size": "IMAGE_SIZE_LARGE"
+            }
+           ]
+          }
+         }
+        }
+       },
+       "formatListAttributes": []
+      }
+     ],
+     "pagingInfo": {
+      "limit": 0,
+      "nextOffset": null,
+      "offset": 0
+     },
+     "totalCount": 0
+    },
+    "name": "",
+    "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   }
+  ]
+ }
+}

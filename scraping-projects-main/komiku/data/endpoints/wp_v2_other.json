@@ -1,0 +1,278 @@
+[
+ {
+  "id": 26,
+  "count": 4068,
+  "description": "",
+  "link": "https://secure.komikid.org/other/berwarna/",
+  "name": "Berwarna",
+  "slug": "berwarna",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/26",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=26"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "count": 1254,
+  "description": "",
+  "link": "https://secure.komikid.org/other/chapter-100/",
+  "name": "Chapter &gt;100",
+  "slug": "chapter-100",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/29",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=29"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "count": 895,
+  "description": "",
+  "link": "https://secure.komikid.org/other/crazy-update/",
+  "name": "Crazy Update",
+  "slug": "crazy-update",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/30",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=30"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "count": 1093,
+  "description": "",
+  "link": "https://secure.komikid.org/other/hot/",
+  "name": "Hot",
+  "slug": "hot",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/27",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=27"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7065,
+  "count": 204,
+  "description": "",
+  "link": "https://secure.komikid.org/other/project/",
+  "name": "Project",
+  "slug": "project",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/7065",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=7065"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "count": 855,
+  "description": "",
+  "link": "https://secure.komikid.org/other/rekomendasi/",
+  "name": "Rekomendasi",
+  "slug": "rekomendasi",
+  "taxonomy": "other",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other/28",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/other"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?other=28"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

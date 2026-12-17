@@ -1,0 +1,18 @@
+{
+  "endpoint": "/v2.8/spam-score",
+  "httpStatus": 404,
+  "meta": {
+    "httpStatusCode": 404,
+    "errorCode": "404003",
+    "errorMessage": "Page not found"
+  },
+  "resultKeys": [],
+  "response": {
+    "meta": {
+      "requestId": "tggb-REQ-6b136b13b3aac",
+      "httpStatusCode": 404,
+      "errorMessage": "Page not found",
+      "errorCode": "404003"
+    }
+  }
+}

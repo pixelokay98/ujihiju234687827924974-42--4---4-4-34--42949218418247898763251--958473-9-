@@ -1,0 +1,14 @@
+{
+ "data": {
+  "podcastUnionV2": {
+   "__typename": "Podcast",
+   "coverArt": {
+    "extractedColors": {
+     "colorDark": {
+      "hex": "#535353"
+     }
+    }
+   }
+  }
+ }
+}

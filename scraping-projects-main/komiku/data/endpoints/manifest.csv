@@ -1,0 +1,72 @@
+route,status,total_header,items_saved,pages_fetched,file,note
+/,200,,1,1,root.json,
+/litespeed/v1,200,,1,1,litespeed_v1.json,
+/litespeed/v1/tool/check_ip,401,,1,0,litespeed_v1_tool_check_ip.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/litespeed/v3,200,,1,1,litespeed_v3.json,
+/oembed/1.0,200,,1,1,oembed_1.0.json,
+/oembed/1.0/embed,404,,1,0,oembed_1.0_embed.json,"{'code': 'oembed_invalid_url', 'message': 'Not Found', 'data': {'status': 404}}"
+/oembed/1.0/proxy,401,,1,0,oembed_1.0_proxy.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tidak diizinkan membuat permintaan oEmbed terproxy.', 'data': {'status': 401}}"
+/wp-block-editor/v1,200,,1,1,wp-block-editor_v1.json,
+/wp-block-editor/v1/export,401,,1,0,wp-block-editor_v1_export.json,"{'code': 'rest_cannot_export_templates', 'message': 'Maaf, Anda tidak diizinkan untuk mengekspor template dan komponen template.', 'data': {'status': 401}}"
+/wp-block-editor/v1/navigation-fallback,401,,1,0,wp-block-editor_v1_navigation-fallback.json,"{'code': 'rest_cannot_create', 'message': 'Maaf, Anda tidak diizinkan membuat Menu Navigasi sebagai pengguna ini.', 'data': {'status': 401}}"
+/wp-block-editor/v1/url-details,400,,1,0,wp-block-editor_v1_url-details.json,"{'code': 'rest_missing_callback_param', 'message': 'Parameter yang kurang: url', 'data': {'status': 400, 'params': ['url']}}"
+/wp-site-health/v1,200,,1,1,wp-site-health_v1.json,
+/wp-site-health/v1/directory-sizes,401,,1,0,wp-site-health_v1_directory-sizes.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/authorization-header,401,,1,0,wp-site-health_v1_tests_authorization-header.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/background-updates,401,,1,0,wp-site-health_v1_tests_background-updates.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/dotorg-communication,401,,1,0,wp-site-health_v1_tests_dotorg-communication.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/https-status,401,,1,0,wp-site-health_v1_tests_https-status.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/loopback-requests,401,,1,0,wp-site-health_v1_tests_loopback-requests.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp-site-health/v1/tests/page-cache,401,,1,0,wp-site-health_v1_tests_page-cache.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp/v2,200,,1,1,wp_v2.json,
+/wp/v2/berwarna,200,0,0,1,wp_v2_berwarna.json,
+/wp/v2/blacklist,200,4,4,1,wp_v2_blacklist.json,
+/wp/v2/block-directory/search,400,,1,0,wp_v2_block-directory_search.json,"{'code': 'rest_missing_callback_param', 'message': 'Parameter yang kurang: term', 'data': {'status': 400, 'params': ['term']}}"
+/wp/v2/block-patterns/categories,401,,1,0,wp_v2_block-patterns_categories.json,"{'code': 'rest_cannot_view', 'message': 'Maaf, Anda tidak diizinkan melihat kategori pola blok yang terdaftar.', 'data': {'status': 401}}"
+/wp/v2/block-patterns/patterns,401,,1,0,wp_v2_block-patterns_patterns.json,"{'code': 'rest_cannot_view', 'message': 'Maaf, Anda tidak diizinkan melihat pola blok yang terdaftar.', 'data': {'status': 401}}"
+/wp/v2/block-types,401,,1,0,wp_v2_block-types.json,"{'code': 'rest_block_type_cannot_view', 'message': 'Maaf, Anda tidak diizinkan mengelola tipe blok.', 'data': {'status': 401}}"
+/wp/v2/blocks,200,0,0,1,wp_v2_blocks.json,
+/wp/v2/cache,200,1,1,1,wp_v2_cache.json,
+/wp/v2/categories,200,1,1,1,wp_v2_categories.json,
+/wp/v2/check,200,4,4,1,wp_v2_check.json,
+/wp/v2/comments,200,0,0,1,wp_v2_comments.json,
+/wp/v2/font-collections,401,,1,0,wp_v2_font-collections.json,"{'code': 'rest_cannot_read', 'message': 'Maaf, Anda tidak diizinkan mengakses koleksi font.', 'data': {'status': 401}}"
+/wp/v2/font-families,401,,1,0,wp_v2_font-families.json,"{'code': 'rest_cannot_read', 'message': 'Maaf, Anda tidak diizinkan mengakses kelompok font.', 'data': {'status': 401}}"
+/wp/v2/genre,200,213,213,3,wp_v2_genre.json,
+/wp/v2/genreutama,200,21,21,1,wp_v2_genreutama.json,
+/wp/v2/media,200,0,0,1,wp_v2_media.json,
+/wp/v2/menu-items,401,,1,0,wp_v2_menu-items.json,"{'code': 'rest_cannot_view', 'message': 'Maaf, Anda tak diizinkan melihat item menu.', 'data': {'status': 401}}"
+/wp/v2/menu-locations,401,,1,0,wp_v2_menu-locations.json,"{'code': 'rest_cannot_view', 'message': 'Maaf, Anda tidak diizinkan untuk melihat lokasi menu.', 'data': {'status': 401}}"
+/wp/v2/menus,401,,1,0,wp_v2_menus.json,"{'code': 'rest_cannot_view', 'message': 'Maaf, Anda tidak diizinkan untuk melihat menu.', 'data': {'status': 401}}"
+/wp/v2/navigation,200,1,1,1,wp_v2_navigation.json,
+/wp/v2/notif,200,1,1,1,wp_v2_notif.json,
+/wp/v2/other,200,6,6,1,wp_v2_other.json,
+/wp/v2/pages,200,9,9,1,wp_v2_pages.json,
+/wp/v2/pattern-directory/patterns,401,,1,0,wp_v2_pattern-directory_patterns.json,"{'code': 'rest_pattern_directory_cannot_view', 'message': 'Maaf, Anda tidak diizinkan untuk menjelajahi direktori pola blok.', 'data': {'status': 401}}"
+/wp/v2/plugins,401,,1,0,wp_v2_plugins.json,"{'code': 'rest_cannot_view_plugins', 'message': 'Maaf, Anda tidak diizinkan mengelola plugin untuk situs ini.', 'data': {'status': 401}}"
+/wp/v2/posts,200,439696,1,1,wp_v2_posts.json,sedang diambil scraper utama -> chapters_api.jsonl
+/wp/v2/ratemanga,200,4,4,1,wp_v2_ratemanga.json,
+/wp/v2/search,200,447984,1,1,wp_v2_search.json,"total 447.984, duplikat posts/pages/manga — sampel 1 halaman saja"
+/wp/v2/series,200,29,29,1,wp_v2_series.json,
+/wp/v2/servergambar,200,4,4,1,wp_v2_servergambar.json,
+/wp/v2/setting,200,67,67,1,wp_v2_setting.json,
+/wp/v2/settings,401,,1,0,wp_v2_settings.json,"{'code': 'rest_forbidden', 'message': 'Maaf, Anda tak dizinkan melakukannya.', 'data': {'status': 401}}"
+/wp/v2/sidebars,401,,1,0,wp_v2_sidebars.json,"{'code': 'rest_cannot_manage_widgets', 'message': 'Maaf, Anda tidak diizinkan mengelola widget pada situs berikut.', 'data': {'status': 401}}"
+/wp/v2/stag,200,8,8,1,wp_v2_stag.json,
+/wp/v2/statuses,200,,1,1,wp_v2_statuses.json,
+/wp/v2/statusmanga,200,6,6,1,wp_v2_statusmanga.json,
+/wp/v2/tags,200,12369,12369,124,wp_v2_tags.json,
+/wp/v2/taxonomies,200,,1,1,wp_v2_taxonomies.json,
+/wp/v2/template-parts,401,,1,0,wp_v2_template-parts.json,"{'code': 'rest_cannot_manage_templates', 'message': 'Maaf, Anda tak diizinkan mengakses templat pada situs ini.', 'data': {'status': 401}}"
+/wp/v2/template-parts/lookup,400,,1,0,wp_v2_template-parts_lookup.json,"{'code': 'rest_missing_callback_param', 'message': 'Parameter yang kurang: slug', 'data': {'status': 400, 'params': ['slug']}}"
+/wp/v2/templates,401,,1,0,wp_v2_templates.json,"{'code': 'rest_cannot_manage_templates', 'message': 'Maaf, Anda tak diizinkan mengakses templat pada situs ini.', 'data': {'status': 401}}"
+/wp/v2/templates/lookup,400,,1,0,wp_v2_templates_lookup.json,"{'code': 'rest_missing_callback_param', 'message': 'Parameter yang kurang: slug', 'data': {'status': 400, 'params': ['slug']}}"
+/wp/v2/themes,401,,1,0,wp_v2_themes.json,"{'code': 'rest_cannot_view_themes', 'message': 'Maaf, Anda tidak diizinkan untuk melihat tema.', 'data': {'status': 401}}"
+/wp/v2/tipe,200,4,4,1,wp_v2_tipe.json,
+/wp/v2/tools,200,8,8,1,wp_v2_tools.json,
+/wp/v2/types,200,,1,1,wp_v2_types.json,
+/wp/v2/update,200,5,5,1,wp_v2_update.json,
+/wp/v2/upload,200,4,4,1,wp_v2_upload.json,
+/wp/v2/widget-types,401,,1,0,wp_v2_widget-types.json,"{'code': 'rest_cannot_manage_widgets', 'message': 'Maaf, Anda tidak diizinkan mengelola widget pada situs berikut.', 'data': {'status': 401}}"
+/wp/v2/widgets,401,,1,0,wp_v2_widgets.json,"{'code': 'rest_cannot_manage_widgets', 'message': 'Maaf, Anda tidak diizinkan mengelola widget pada situs berikut.', 'data': {'status': 401}}"
+/wp/v2/wp_pattern_category,200,0,0,1,wp_v2_wp_pattern_category.json,

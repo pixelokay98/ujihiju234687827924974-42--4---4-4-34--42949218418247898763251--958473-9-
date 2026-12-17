@@ -1,0 +1,31 @@
+{
+ "data": {
+  "podcastUnionV2": {
+   "__typename": "Podcast",
+   "coverArt": {
+    "extractedColors": {
+     "colorDark": {
+      "hex": "#535353"
+     }
+    },
+    "sources": [
+     {
+      "height": 64,
+      "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+      "width": 64
+     },
+     {
+      "height": 300,
+      "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+      "width": 300
+     },
+     {
+      "height": 640,
+      "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+      "width": 640
+     }
+    ]
+   }
+  }
+ }
+}

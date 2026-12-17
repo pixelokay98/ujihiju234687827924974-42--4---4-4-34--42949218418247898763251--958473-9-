@@ -1,0 +1,207 @@
+{
+ "request": "GET /comic/popular?period=trending&type=manga&lang=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823884"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 51,
+   "total_pages": 11,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-eefbdd4d-a794-43da-9725-180c98114d40",
+    "title": "The Regressed Mercenary’s Machinations",
+    "alt_titles": [
+     "회귀한 용병은 다 계획이 있다",
+     "The Regressed Mercenary Has a Plan",
+     "The Regressed Mercenary's Machinations",
+     "L'intrigue surprenante d'un mercenaire régresseur",
+     "Las conspiraciones del mercenario regresado",
+     "重生佣兵王的复仇",
+     "重生傭兵的完美計畫",
+     "Najemnik który ma plan",
+     "Os Planos Do Mercenário Regressado",
+     "Hoegwihan Yongbyeong eun Da Gyehoegi Itda",
+     "Hoegwihan Yongbyeong-eun Da Gyehoeg-i Itda",
+     "Every Returned Mercenary Has a Plan",
+     "As maquinações do mercenário regredido",
+     "Der reinkarnierte Söldner hat einen Plan",
+     "El mercenario que regresó tiene un plan",
+     "Kembalinya Sang Mercenary Yang Cerdik",
+     "Paralı Askerin Gizli Planı",
+     "逆行傭兵は全て計画済み",
+     "Hoegwihan Yongbyeong eun Da Gyehoek i Itda"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.7,
+    "follows_total": 140630,
+    "rank": 17,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/nRmn3OdWtcl2LmGF1Z0GqbI9BF-FtjG0YjbzZoSnCCmh_wo-4RS-FpC_3XuSs3U8cChMOy1K_5DOojXVGujOzxhSD0C1iFk8mt3iOKRj5hEyE_-_FclbRRu9hQMaHq1QHTFpAzxX7Gj40RJ8Jh5DGbam88K1nd3GVzWnXepmWPP9PaWhWZhLSTFa.png",
+    "synopsis": "Ghislain Perdium sang Mercenary King dan salah satu orang terkuat di benua memulai perang untuk membalaskan dendam keluarganya Rencana balas dendamnya berjalan dengan lancar sampai dia dihabisi oleh Idun yang tidak disangkasangka malah muncul Ghislain mengira bahwa dia sudah mati namun kembali bangun sebagai dirinya yang masih muda sebelum keluarganya runtuh Dengan kesempatan kedua ini dia memutuskan untuk memperbaiki semua kepingan puzzle yang salah dan menghindari kesalahankesalahan di kehidupan sebelumnya",
+    "latest_chapter": 117,
+    "chapter_updated_at": "7h ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+    "title": "Return Of The Mount Hua Sect",
+    "alt_titles": [
+     "Return of the Blossoming Blade",
+     "화산귀환",
+     "Return of Sword Master",
+     "Volcanic Return",
+     "剑尊归来",
+     "劍尊歸來",
+     "Hoa Sơn Quy Hoàn",
+     "Return of the Flowery Mountain Sect",
+     "Retorno da seita do monte hua",
+     "El regreso de la secta del monte hua",
+     "Le retour du clan Hwasan",
+     "Hwasangwihwan",
+     "Die Rückkehr der Huashan-Sekte",
+     "El retorno de la hoja del Ciruelo",
+     "El retorno del Monte Hua",
+     "Hwasan Gwihwan",
+     "O retorno da seita do Monte Hua",
+     "Return of the Huashan Sect",
+     "Return of the Sword Master (LICO)",
+     "Secta de la montaña",
+     "劍尊歸來 第二季",
+     "花山歸還",
+     "華山帰還"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.8,
+    "follows_total": 109653,
+    "rank": 7,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/FnBcGt3CpCuX9ySaqouLxSxdxaQGuw_nFxP-nKxzGpvifVj6QoxWVkw_DCwueUYBbsQEo6zolALcUEPc2MGGiqkFO-OEENKZfAnY2wUEJ0nWr90bxB5V4spYe8_wZGFctOutaXFyA3lHfPYCwY7-2upgHmIJvQMIAZzOITfs2MKH6JcNKxVm22Zy.png",
+    "synopsis": "Chung Myung Murid ke- 13 dari Mount hua sect salah satu dari 3 swordsman terkuat Plum Blossom Sword Saint Mengalahkan Cheonn Ma yang membawa kehancuran pada dunia ini. Setelah pertarungan tersebut ia menghembuskan nafas terakhirnya di atas gunung tempat mount hua sect berada. dia terlahir kembali 100 tahun kemudian di dalam tubuh seorang anak kecil > Apa?, Sekte Mount Hua telah hancur? > Omong kosong macam apa itu > \\[!caution] > Badass MC",
+    "latest_chapter": 191,
+    "chapter_updated_at": "22h ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-05bbcbc4-56a6-47e6-ac36-1d482339a322",
+    "title": "Eleceed",
+    "alt_titles": [
+     "일렉시드",
+     "Eleceed: Velocidad eléctrica",
+     "Electricidad veloz",
+     "觉醒吧",
+     "铲屎官!",
+     "覺醒吧!貓奴",
+     "エレキシード",
+     "Velocidad eléctrica"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.7,
+    "follows_total": 105452,
+    "rank": 4,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/QRBtnD2qNkY69JwaACKtQf2IFZmvrQn6V3qNAah1DRGv22WF_83saEN5P6rwXD-0qmtr5uZefVwO9OEV8JTZUinQ4YOkjJHnD9MJqamPZiOhmzApC0WgX_bAvnioBmJXyKzbOWmP82c1vmUHkyk6zuqBobbKTKv5DMfFk6JXq_p0ej_h-5qHNePA.png",
+    "synopsis": "Kaiden Pengguna kemampuan misterius yang bersembunyi di dalam tubuh kucing jalanan Dia kemudian dijemput oleh Jiwoo setelah terluka setelah berkelahi dengan pengguna kemampuan lain Ia memiliki kepribadian yang keras kepala dan suka memerintah Jiwoo anak SMA yang energik dan banyak bicara yang suka kucing Ia sangat baik dan juga tampaknya memiliki kemampuan khusus",
+    "latest_chapter": 430,
+    "chapter_updated_at": "21h ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
+    "title": "Infinite Mage",
+    "alt_titles": [
+     "무한의 마법사",
+     "Muhanui Mabeopsa",
+     "The Infinite Mage",
+     "Infinite Wizard",
+     "Mago do infinito",
+     "El mago infinito",
+     "無限の魔法使い",
+     "无限魔法师",
+     "無限魔法師",
+     "Penyihir tak Terhingga",
+     "Đại Pháp Sư Toàn Năng"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.4,
+    "follows_total": 125064,
+    "rank": 11,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/3qSkrj7PdgoGaXdacGbJW0Z-MQVoDL2Lx36rr4FaHxlv9ZEogComKyTjBiZsC3H3SwYgIS1BXyuWu1oBc0O6lj9wbaKZDs-6rBwazV9Pxx6ZPP5ZM0o8qEH-Ih5yAEFs4-hlIPj13TYZZgGNqNOforMzySAkJA5ZRr36rbXcFU5Tk8_04xqjvl7k.png",
+    "synopsis": "Shirone seorang anak yang ditinggalkan di kandang dan dibesarkan sebagai orang biasa Seorang anak yang terbangun untuk menulis dengan wawasan bawaan Suatu hari ketika dia pergi ke kota dia mengalami keajaiban yang sangat dia ingin tahu Di jalan itu Sirone bermimpi menjadi seorang penyihir Namun tempat dengan penghalang status yang tebal ini kejam terhadap anakanak Dia menemukan sisi lain dari dunia ini bahkan sebelum dia menjadi dewasa Di dunia ini berputar di suatu tempat Akankah dia bisa menjadi penyihir impiannya.",
+    "latest_chapter": 197,
+    "chapter_updated_at": "22h ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-799eb33b-c086-47a6-b4e0-4516cb87bc77",
+    "title": "Omniscient Reader’s Viewpoint",
+    "alt_titles": [
+     "Prespektif Pembaca Mahatahu",
+     "전지적 독자 시점",
+     "Jeonjijeok Dokja Sijeom",
+     "Lecteur omniscient",
+     "Lector omnisciente",
+     "Omniscient Reader",
+     "Punkt Widzenia Wszechwiedzącego Czytelnika",
+     "全知的な読者の視点から",
+     "全知讀者視角",
+     "全知读者",
+     "전독시",
+     "Der allwissende Leser",
+     "Toàn Trí Độc Giả",
+     "全知读者视角",
+     "Góc nhìn của Độc giả Toàn tri",
+     "ORV",
+     "Omniscient Reader's Viewpoint (Book Version)",
+     "Omniscient Reader's Point of View",
+     "Ponto de vista de um leitor onisciente",
+     "Punto de vista de lector omnisciente",
+     "Omniscient Fucker's Viewpoint"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.4,
+    "follows_total": 102176,
+    "rank": 13,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/nSH7_URg4xq5BcCHukgNfEd3F5EC35gy6aCjJf4j3q-CO0djCWmFrUbmPpZly4bbSqCUfwmr0q9TIgF2M1UpoveIJJQUeAIxCoYbB9pPljAS1PoHh3IIx-f_dyvXpHm-1QOFhm_jfuuaU1nniZ8m8Sry3Wyx8mb35CKHzgFxVREr5RZQ_ddPBYPa.png",
+    "synopsis": "Kim Dokja adalah pekerja kantoran biasa yang minat satusatunya adalah membaca novel web favoritnya Tiga Cara untuk Bertahan dari Kiamat Tetapi ketika novel itu tibatiba menjadi kenyataan dia adalah satusatunya orang yang tahu bagaimana dunia akan berakhir Berbekal hal tersebut Dokja menggunakan pemahamannya untuk mengubah jalannya cerita dan dunia seperti yang dia tahu",
+    "latest_chapter": 319,
+    "chapter_updated_at": "20h ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

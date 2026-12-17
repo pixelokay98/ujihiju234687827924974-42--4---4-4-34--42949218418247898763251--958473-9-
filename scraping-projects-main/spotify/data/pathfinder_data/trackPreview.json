@@ -1,0 +1,17 @@
+{
+ "data": {
+  "lookup": [
+   {
+    "__typename": "TrackResponseWrapper",
+    "data": {
+     "previews": {
+      "audioPreviewsV2": {
+       "items": []
+      }
+     },
+     "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+    }
+   }
+  ]
+ }
+}

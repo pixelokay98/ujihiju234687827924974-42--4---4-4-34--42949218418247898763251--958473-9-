@@ -1,0 +1,164 @@
+[
+ {
+  "id": "1ff02b37-ef2f-419d-8699-d9c5bd5ccc25",
+  "name": "Finance",
+  "slug": "finance",
+  "created_at": "2026-03-12T02:09:18.960378+00:00"
+ },
+ {
+  "id": "a4d99233-8919-453d-aa7a-8708a232b2fd",
+  "name": "Self Improvement",
+  "slug": "self-improvement",
+  "created_at": "2026-03-12T02:09:18.960378+00:00"
+ },
+ {
+  "id": "bcdd5022-804d-4f28-930c-37565674de8f",
+  "name": "Technology",
+  "slug": "technology",
+  "created_at": "2026-03-12T02:09:18.960378+00:00"
+ },
+ {
+  "id": "f3d2df11-af19-4192-9852-cd27b8bc0789",
+  "name": "Psychology",
+  "slug": "psychology",
+  "created_at": "2026-03-12T02:09:18.960378+00:00"
+ },
+ {
+  "id": "e5761373-59a5-48a9-be04-14149723691f",
+  "name": "Business",
+  "slug": "business",
+  "created_at": "2026-03-12T02:09:18.960378+00:00"
+ },
+ {
+  "id": "182dc331-eb9f-4d9a-8afa-5c9b020422fb",
+  "name": "Religion",
+  "slug": "religion",
+  "created_at": "2026-03-13T01:10:46.249089+00:00"
+ },
+ {
+  "id": "c2740337-c17a-4cf5-a9dc-5bd10a8c80e2",
+  "name": "History",
+  "slug": "history",
+  "created_at": "2026-03-13T01:10:46.249089+00:00"
+ },
+ {
+  "id": "72a139bf-1922-43bf-be02-dfc0fdf97e4f",
+  "name": "Literature",
+  "slug": "literature",
+  "created_at": "2026-03-13T01:10:46.249089+00:00"
+ },
+ {
+  "id": "577376c3-f6bd-4a06-b3fc-50c33793f158",
+  "name": "Education",
+  "slug": "education",
+  "created_at": "2026-03-13T04:25:36.075577+00:00"
+ },
+ {
+  "id": "97ddd02a-1a2a-419b-bb1d-550b29b5ebdd",
+  "name": "Manga",
+  "slug": "manga",
+  "created_at": "2026-03-19T15:12:51.647079+00:00"
+ },
+ {
+  "id": "a151b623-0569-4f63-a6c5-ff225fb9882e",
+  "name": "Comic",
+  "slug": "comic",
+  "created_at": "2026-03-19T15:19:16.269211+00:00"
+ },
+ {
+  "id": "04b40e09-3726-4975-921c-361a9ce744f6",
+  "name": "Science",
+  "slug": "science",
+  "created_at": "2026-03-19T15:24:12.570895+00:00"
+ },
+ {
+  "id": "921d3a90-7610-41cb-9abf-0b6374fdccd8",
+  "name": "Novel",
+  "slug": "novel",
+  "created_at": "2026-03-21T21:46:23.355942+00:00"
+ },
+ {
+  "id": "c6f8ee5e-34ce-4e17-b84e-f4a4df7b532d",
+  "name": "Political Science",
+  "slug": "political-science",
+  "created_at": "2026-03-22T01:08:15.357954+00:00"
+ },
+ {
+  "id": "34569100-96c5-4535-b229-d048582f0b6a",
+  "name": "Sociology",
+  "slug": "sociology",
+  "created_at": "2026-03-22T01:12:35.691348+00:00"
+ },
+ {
+  "id": "af8f69de-1a37-48a6-9772-91cba978c7f6",
+  "name": "Travel",
+  "slug": "travel",
+  "created_at": "2026-03-24T08:50:15.55762+00:00"
+ },
+ {
+  "id": "9919dc9b-fd7c-49db-931f-923fd00233d3",
+  "name": "Horror",
+  "slug": "horror",
+  "created_at": "2026-03-24T09:24:38.941494+00:00"
+ },
+ {
+  "id": "ebde70a6-093b-48ac-863c-729610b47a31",
+  "name": "Other",
+  "slug": "other",
+  "created_at": "2026-04-25T02:23:42.8551+00:00"
+ },
+ {
+  "id": "dad1f8dd-0043-46e3-a80a-38cf84d23722",
+  "name": "Sports",
+  "slug": "sports",
+  "created_at": "2026-08-19T22:48:13.974761+00:00"
+ },
+ {
+  "id": "406e8555-c023-4b51-8b54-3c9a2cc2d0d3",
+  "name": "Romance",
+  "slug": "romance",
+  "created_at": "2026-08-19T22:59:30.430455+00:00"
+ },
+ {
+  "id": "6430f705-9317-43cd-89d2-85114e1b5634",
+  "name": "Fantasy",
+  "slug": "fantasy",
+  "created_at": "2026-08-31T18:23:44.109735+00:00"
+ },
+ {
+  "id": "4b422312-4897-4c25-b1c6-91da3f276393",
+  "name": "Mystery",
+  "slug": "mystery",
+  "created_at": "2026-08-31T18:28:14.390411+00:00"
+ },
+ {
+  "id": "b61c185e-2949-434a-b769-778eefac2fad",
+  "name": "Young Adult",
+  "slug": "young-adult",
+  "created_at": "2026-10-06T04:15:09.701618+00:00"
+ },
+ {
+  "id": "73b22898-4e60-45f8-b647-77c5ded0d21b",
+  "name": "Cooking",
+  "slug": "cooking",
+  "created_at": "2026-10-13T15:31:56.051709+00:00"
+ },
+ {
+  "id": "34d1ec3d-c978-4968-baaa-f7b63ab9ced3",
+  "name": "Philosophy",
+  "slug": "philosophy",
+  "created_at": "2026-10-27T07:42:40.605005+00:00"
+ },
+ {
+  "id": "5882b9f9-8ff7-4078-b7a9-f5ca47e0954d",
+  "name": "Economics",
+  "slug": "economics",
+  "created_at": "2026-10-27T08:29:32.313045+00:00"
+ },
+ {
+  "id": "782db7fb-683e-48b1-8f35-8167090cafb5",
+  "name": "Science Fiction",
+  "slug": "science-fiction",
+  "created_at": "2026-11-01T17:12:16.457334+00:00"
+ }
+]

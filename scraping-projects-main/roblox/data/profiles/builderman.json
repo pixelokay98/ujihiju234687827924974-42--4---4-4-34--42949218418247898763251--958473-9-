@@ -1,0 +1,624 @@
+{
+  "userId": 156,
+  "generatedAt": "2026-12-04T04:24:55.705884+00:00",
+  "sources": {
+    "profile": "https://users.roblox.com/v1/users/156",
+    "usernameHistory": "https://users.roblox.com/v1/users/156/username-history?limit=100",
+    "friendsCount": "https://friends.roblox.com/v1/users/156/friends/count",
+    "followersCount": "https://friends.roblox.com/v1/users/156/followers/count",
+    "followingCount": "https://friends.roblox.com/v1/users/156/followings/count",
+    "presence": "https://presence.roblox.com/v1/presence/users",
+    "avatar": "https://avatar.roblox.com/v1/users/156/avatar",
+    "currentlyWearing": "https://avatar.roblox.com/v1/users/156/currently-wearing",
+    "thumbnail_headshot": "https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=156&size=150x150&format=Png&isCircular=false",
+    "thumbnail_bust": "https://thumbnails.roblox.com/v1/users/avatar-bust?userIds=156&size=150x150&format=Png&isCircular=false",
+    "thumbnail_fullBody": "https://thumbnails.roblox.com/v1/users/avatar?userIds=156&size=420x420&format=Png&isCircular=false",
+    "groups": "https://groups.roblox.com/v2/users/156/groups/roles",
+    "canViewInventory": "https://inventory.roblox.com/v1/users/156/can-view-inventory",
+    "collectibles": "https://inventory.roblox.com/v1/users/156/assets/collectibles?limit=100&sortOrder=Desc",
+    "favoriteGames": "https://games.roblox.com/v2/users/156/favorite/games?limit=50&sortOrder=Desc",
+    "createdGames": "https://games.roblox.com/v2/users/156/games?limit=50&sortOrder=Desc"
+  },
+  "profile": {
+    "status": 200,
+    "data": {
+      "name": "builderman",
+      "displayName": "builderman",
+      "description": "Welcome to Roblox!",
+      "created": "2006-03-08T17:17:52.9Z",
+      "isBanned": false,
+      "hasVerifiedBadge": true,
+      "externalAppDisplayName": null,
+      "id": 156
+    }
+  },
+  "accountAgeDays": 7575,
+  "usernameHistory": {
+    "status": 200,
+    "data": []
+  },
+  "socialCounts": {
+    "status": 200,
+    "data": {
+      "friends": 0,
+      "followers": 69913371,
+      "following": 67852530
+    }
+  },
+  "socialLists": {
+    "status": "walled",
+    "note": "Daftar friends/followers/following butuh sesi; terverifikasi saat audit 2026-12-04, tidak dicoba ulang.",
+    "data": {
+      "friendsList": {
+        "http": 403,
+        "url": "https://friends.roblox.com/v1/users/156/friends"
+      },
+      "followersList": {
+        "http": 401,
+        "url": "https://friends.roblox.com/v1/users/156/followers"
+      },
+      "followingsList": {
+        "http": 401,
+        "url": "https://friends.roblox.com/v1/users/156/followings"
+      }
+    }
+  },
+  "presence": {
+    "status": 200,
+    "data": {
+      "userPresenceType": 0,
+      "userPresenceTypeLabel": "Offline",
+      "lastLocation": "Website",
+      "placeId": null,
+      "rootPlaceId": null,
+      "gameId": null,
+      "universeId": null,
+      "lastOnline": null
+    }
+  },
+  "avatar": {
+    "status": 200,
+    "data": {
+      "playerAvatarType": "R6",
+      "scales": {
+        "height": 1.0,
+        "width": 1.0,
+        "head": 1.0,
+        "depth": 1.0,
+        "proportion": 0.0,
+        "bodyType": 0.0
+      },
+      "bodyColors": {
+        "headColorId": 226,
+        "torsoColorId": 1017,
+        "rightArmColorId": 26,
+        "leftArmColorId": 26,
+        "rightLegColorId": 26,
+        "leftLegColorId": 26
+      },
+      "assets": [
+        {
+          "id": 1080951,
+          "name": "Builders Club Hard Hat",
+          "assetType": {
+            "id": 8,
+            "name": "Hat"
+          },
+          "currentVersionId": 883359816
+        },
+        {
+          "id": 1142116,
+          "name": "bm-mo2.jpg",
+          "assetType": {
+            "id": 2,
+            "name": "TShirt"
+          },
+          "currentVersionId": 142362
+        }
+      ],
+      "emotes": []
+    }
+  },
+  "currentlyWearing": {
+    "status": 200,
+    "data": [
+      1080951,
+      1142116
+    ]
+  },
+  "wornAssetDetails": {
+    "status": 200,
+    "source": "https://economy.roblox.com/v2/assets/{assetId}/details",
+    "data": [
+      {
+        "assetId": 1080951,
+        "name": "Builders Club Hard Hat",
+        "assetTypeId": 8,
+        "creator": "Roblox",
+        "priceInRobux": null,
+        "isLimited": false,
+        "isLimitedUnique": false,
+        "collectibleItemId": null
+      },
+      {
+        "assetId": 1142116,
+        "resolveStatus": 400
+      }
+    ]
+  },
+  "thumbnails": {
+    "status": 200,
+    "data": {
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-635A2AA0A87D473B6136800B5B86F761-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "bust": "https://tr.rbxcdn.com/30DAY-AvatarBust-635A2AA0A87D473B6136800B5B86F761-Png/150/150/AvatarBust/Png/noFilter",
+      "fullBody": "https://tr.rbxcdn.com/30DAY-Avatar-635A2AA0A87D473B6136800B5B86F761-Png/420/420/Avatar/Png/noFilter"
+    }
+  },
+  "groups": {
+    "status": 200,
+    "data": [
+      {
+        "groupId": 9,
+        "groupName": "Turbo Builders Club",
+        "memberCount": 531678,
+        "roleName": "Owner",
+        "roleRank": 255,
+        "isOwner": false
+      },
+      {
+        "groupId": 8,
+        "groupName": "Builders Club",
+        "memberCount": 1379482,
+        "roleName": "Owner",
+        "roleRank": 255,
+        "isOwner": false
+      },
+      {
+        "groupId": 3829,
+        "groupName": "Staff",
+        "memberCount": 304098,
+        "roleName": "ROBLOX Staff",
+        "roleRank": 250,
+        "isOwner": false
+      },
+      {
+        "groupId": 5,
+        "groupName": "Builderman",
+        "memberCount": 1079787,
+        "roleName": "Owner",
+        "roleRank": 255,
+        "isOwner": false
+      }
+    ]
+  },
+  "canViewInventory": {
+    "status": 200,
+    "data": true
+  },
+  "collectibles": {
+    "status": 200,
+    "data": {
+      "count": 48,
+      "totalRecentAveragePrice": 13950541,
+      "truncatedAtPageCap": false,
+      "items": [
+        {
+          "assetId": 136613436441070,
+          "name": "Roblox Innovation Awards 24 Sparkle Buddy",
+          "recentAveragePrice": 301,
+          "originalPrice": 0,
+          "assetStock": 1129269
+        },
+        {
+          "assetId": 123375593579461,
+          "name": "Roblox Innovation Awards 24 Ribbon Wings",
+          "recentAveragePrice": 283,
+          "originalPrice": 0,
+          "assetStock": 1116368
+        },
+        {
+          "assetId": 17408283,
+          "name": "Outrageous Builders Club Hard Hat",
+          "recentAveragePrice": 868,
+          "originalPrice": 0,
+          "assetStock": 924493
+        },
+        {
+          "assetId": 12313531,
+          "name": "W's Top Hat",
+          "recentAveragePrice": 134982,
+          "originalPrice": 4500,
+          "assetStock": 604
+        },
+        {
+          "assetId": 110892321,
+          "name": "London BLOXcon Black Fedora",
+          "recentAveragePrice": 19679,
+          "originalPrice": 0,
+          "assetStock": 380
+        },
+        {
+          "assetId": 101191388,
+          "name": "Dual Illumina",
+          "recentAveragePrice": 745521,
+          "originalPrice": 0,
+          "assetStock": 451
+        },
+        {
+          "assetId": 76692407,
+          "name": "The Last Egg of 2012",
+          "recentAveragePrice": 354,
+          "originalPrice": 0,
+          "assetStock": 451675
+        },
+        {
+          "assetId": 11844853,
+          "name": "Turbo Builders Club Hard Hat",
+          "recentAveragePrice": 836,
+          "originalPrice": 0,
+          "assetStock": 1001980
+        },
+        {
+          "assetId": 42211680,
+          "name": "Red Domino Crown",
+          "recentAveragePrice": 2653087,
+          "originalPrice": 0,
+          "assetStock": 247
+        },
+        {
+          "assetId": 16437015,
+          "name": "Happy Jack-o'-Lantern",
+          "recentAveragePrice": 2192,
+          "originalPrice": 25,
+          "assetStock": 16259
+        },
+        {
+          "assetId": 25930613,
+          "name": "Sophisticated Spectacles",
+          "recentAveragePrice": 7473,
+          "originalPrice": 50,
+          "assetStock": 936
+        },
+        {
+          "assetId": 25556219,
+          "name": "Freckled Cheeks",
+          "recentAveragePrice": 76449,
+          "originalPrice": 9,
+          "assetStock": 915
+        },
+        {
+          "assetId": 21024661,
+          "name": "Optimist",
+          "recentAveragePrice": 90667,
+          "originalPrice": 100,
+          "assetStock": 468
+        },
+        {
+          "assetId": 19027209,
+          "name": "Perfectly Legitimate Business Hat",
+          "recentAveragePrice": 5006,
+          "originalPrice": 0,
+          "assetStock": 648595
+        },
+        {
+          "assetId": 17527923,
+          "name": "Pumpkin Bucket",
+          "recentAveragePrice": 12845,
+          "originalPrice": 15,
+          "assetStock": 4663
+        },
+        {
+          "assetId": 13334984,
+          "name": "Summertime 2009 R&R&R",
+          "recentAveragePrice": 2068,
+          "originalPrice": 0,
+          "assetStock": 110204
+        },
+        {
+          "assetId": 7319168,
+          "name": "The Moon",
+          "recentAveragePrice": 1806,
+          "originalPrice": 0,
+          "assetStock": 8400
+        },
+        {
+          "assetId": 1029025,
+          "name": "The Classic ROBLOX Fedora",
+          "recentAveragePrice": 466484,
+          "originalPrice": 900,
+          "assetStock": 10647
+        },
+        {
+          "assetId": 1080949,
+          "name": "Bunny Ears",
+          "recentAveragePrice": 26946,
+          "originalPrice": 2424,
+          "assetStock": 56574
+        },
+        {
+          "assetId": 10860580,
+          "name": "The Viridium Skull",
+          "recentAveragePrice": 1522,
+          "originalPrice": 240,
+          "assetStock": 3573
+        },
+        {
+          "assetId": 12313606,
+          "name": "Green Martian Space Helmet",
+          "recentAveragePrice": 3830,
+          "originalPrice": 170,
+          "assetStock": 1344
+        },
+        {
+          "assetId": 1028720,
+          "name": "Classic ROBLOX Viking Helm",
+          "recentAveragePrice": 6317,
+          "originalPrice": 125,
+          "assetStock": 5473
+        },
+        {
+          "assetId": 2264398,
+          "name": "The Crown of Warlords",
+          "recentAveragePrice": 91296,
+          "originalPrice": 0,
+          "assetStock": 1056
+        },
+        {
+          "assetId": 9465511,
+          "name": "Red Crown of Ozymandias",
+          "recentAveragePrice": 294666,
+          "originalPrice": 0,
+          "assetStock": 213
+        },
+        {
+          "assetId": 11999235,
+          "name": "Spec Alpha Biograft Energy Sword",
+          "recentAveragePrice": 8503,
+          "originalPrice": 0,
+          "assetStock": 25330
+        },
+        {
+          "assetId": 6548058,
+          "name": "Thought Fortress",
+          "recentAveragePrice": 6102,
+          "originalPrice": 0,
+          "assetStock": 7509
+        },
+        {
+          "assetId": 1098273,
+          "name": "Vegetable Hat",
+          "recentAveragePrice": 23050,
+          "originalPrice": 0,
+          "assetStock": 2531
+        },
+        {
+          "assetId": 1309918,
+          "name": "Blue Winter Cap",
+          "recentAveragePrice": 2101,
+          "originalPrice": 0,
+          "assetStock": 40949
+        },
+        {
+          "assetId": 6552812,
+          "name": "Golden Top Hat of Bling Bling",
+          "recentAveragePrice": 16593,
+          "originalPrice": 0,
+          "assetStock": 6073
+        },
+        {
+          "assetId": 6551281,
+          "name": "Helm of the Flashing Bolt",
+          "recentAveragePrice": 15865,
+          "originalPrice": 0,
+          "assetStock": 6665
+        },
+        {
+          "assetId": 6379764,
+          "name": "Racing Helmet",
+          "recentAveragePrice": 536,
+          "originalPrice": 0,
+          "assetStock": 115179
+        },
+        {
+          "assetId": 5832475,
+          "name": "Cool Snowman Head",
+          "recentAveragePrice": 2401,
+          "originalPrice": 0,
+          "assetStock": 15829
+        },
+        {
+          "assetId": 1098277,
+          "name": "Santa Hat",
+          "recentAveragePrice": 3329,
+          "originalPrice": 25,
+          "assetStock": 9665
+        },
+        {
+          "assetId": 1533893,
+          "name": "Bluesteel Egg of Genius",
+          "recentAveragePrice": 2072,
+          "originalPrice": 0,
+          "assetStock": 15228
+        },
+        {
+          "assetId": 5786047,
+          "name": "Gold Tetramino of Mastery",
+          "recentAveragePrice": 1556,
+          "originalPrice": 0,
+          "assetStock": 16576
+        },
+        {
+          "assetId": 5786026,
+          "name": "Silver Tetramino of Accomplishment",
+          "recentAveragePrice": 1378,
+          "originalPrice": 0,
+          "assetStock": 16238
+        },
+        {
+          "assetId": 5785985,
+          "name": "Rusty Tetramino of Competence",
+          "recentAveragePrice": 2053,
+          "originalPrice": 0,
+          "assetStock": 18608
+        },
+        {
+          "assetId": 1049198,
+          "name": "ROBLOX Classic: Wizard's Hat",
+          "recentAveragePrice": 7501,
+          "originalPrice": 50,
+          "assetStock": 10015
+        },
+        {
+          "assetId": 1158416,
+          "name": "Eerie Pumpkin Head",
+          "recentAveragePrice": 2275664,
+          "originalPrice": 0,
+          "assetStock": 34
+        },
+        {
+          "assetId": 4765718,
+          "name": "The Riddling Skull",
+          "recentAveragePrice": 8122,
+          "originalPrice": 0,
+          "assetStock": 40762
+        },
+        {
+          "assetId": 1125510,
+          "name": "The Void Star",
+          "recentAveragePrice": 3518992,
+          "originalPrice": 0,
+          "assetStock": 2112
+        },
+        {
+          "assetId": 1483632,
+          "name": "Bluesteel Viking Helm of Infinite Pillage",
+          "recentAveragePrice": 3237,
+          "originalPrice": 0,
+          "assetStock": 20689
+        },
+        {
+          "assetId": 1048338,
+          "name": "Flag",
+          "recentAveragePrice": 291937,
+          "originalPrice": 50,
+          "assetStock": 145
+        },
+        {
+          "assetId": 1286496,
+          "name": "Ninja Mask of Awesome",
+          "recentAveragePrice": 11988,
+          "originalPrice": 0,
+          "assetStock": 2050
+        },
+        {
+          "assetId": 1286495,
+          "name": "Buildermaster Headband",
+          "recentAveragePrice": 4166,
+          "originalPrice": 0,
+          "assetStock": 3454
+        },
+        {
+          "assetId": 1285307,
+          "name": "Sparkle Time Fedora",
+          "recentAveragePrice": 3085652,
+          "originalPrice": 0,
+          "assetStock": 765
+        },
+        {
+          "assetId": 1272713,
+          "name": "Christmas Baseball Cap",
+          "recentAveragePrice": 1185,
+          "originalPrice": 0,
+          "assetStock": 48351
+        },
+        {
+          "assetId": 1193534,
+          "name": "Halloween Lorebook One",
+          "recentAveragePrice": 11080,
+          "originalPrice": 15,
+          "assetStock": 1179
+        }
+      ]
+    }
+  },
+  "favoriteGames": {
+    "status": 200,
+    "data": {
+      "count": 11,
+      "truncatedAtPageCap": false,
+      "items": [
+        {
+          "universeId": 10766456501,
+          "name": "The Hunt: Roblox 20",
+          "rootPlaceId": 74205509034203
+        },
+        {
+          "universeId": 31532538,
+          "name": "The Oasis",
+          "rootPlaceId": 5140373
+        },
+        {
+          "universeId": 479437,
+          "name": "Roblox Tutorial (Legacy)",
+          "rootPlaceId": 3004201
+        },
+        {
+          "universeId": 1430801,
+          "name": "Briguy's ROBLOX Tutorial (Legacy)",
+          "rootPlaceId": 1599495
+        },
+        {
+          "universeId": 1081610,
+          "name": "ROBLOX Spanish Tutorial/Tutorial ROBLOX Español",
+          "rootPlaceId": 3589278
+        },
+        {
+          "universeId": 1138081,
+          "name": "New Place",
+          "rootPlaceId": 2373367
+        },
+        {
+          "universeId": 120362,
+          "name": "Tutorial for all people NEW DESING",
+          "rootPlaceId": 502311
+        },
+        {
+          "universeId": 559668,
+          "name": "*Tutorial*",
+          "rootPlaceId": 2490349
+        },
+        {
+          "universeId": 173259,
+          "name": "Script Builder",
+          "rootPlaceId": 113456
+        },
+        {
+          "universeId": 154611,
+          "name": "✪Ultimate Paintball",
+          "rootPlaceId": 47828
+        },
+        {
+          "universeId": 114146,
+          "name": "N/A",
+          "rootPlaceId": 561099
+        }
+      ]
+    }
+  },
+  "createdGames": {
+    "status": 200,
+    "data": {
+      "count": 0,
+      "truncatedAtPageCap": false,
+      "items": []
+    }
+  },
+  "badges": {
+    "status": "walled",
+    "note": "Daftar badge per user menjawab 401 (code 9002) untuk user 1 dan 156 saat audit 2026-12-04; route publik badge hanya per universe dan per id badge.",
+    "data": {
+      "url": "https://badges.roblox.com/v1/users/156/badges",
+      "http": 401
+    }
+  }
+}

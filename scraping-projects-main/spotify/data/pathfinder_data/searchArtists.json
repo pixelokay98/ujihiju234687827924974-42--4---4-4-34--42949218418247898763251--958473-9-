@@ -1,0 +1,783 @@
+{
+ "data": {
+  "searchV2": {
+   "artists": {
+    "items": [
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "onPlatformReputationTrait": {
+        "verification": {
+         "aiPersona": null,
+         "isVerified": true
+        }
+       },
+       "profile": {
+        "name": "Taylor Swift"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 184,
+           "green": 184,
+           "red": 195
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 48,
+            "green": 48,
+            "red": 56
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 82,
+            "green": 82,
+            "red": 90
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 203,
+            "green": 203,
+            "red": 213
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 48,
+            "green": 48,
+            "red": 56
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 82,
+            "green": 82,
+            "red": 90
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 203,
+            "green": 203,
+            "red": 213
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 48,
+            "green": 48,
+            "red": 56
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 82,
+            "green": 82,
+            "red": 90
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       },
+       "visuals": {
+        "avatarImage": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#383030",
+           "isFallback": false
+          }
+         },
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "onPlatformReputationTrait": {
+        "verification": {
+         "aiPersona": null,
+         "isVerified": false
+        }
+       },
+       "profile": {
+        "name": "Taylor"
+       },
+       "uri": "spotify:artist:5kuWDLwVfSgL4RFPUVDdnG",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 176,
+           "green": 159,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 63,
+            "green": 23,
+            "red": 154
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 29,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 30,
+            "green": 0,
+            "red": 101
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 66,
+            "green": 51,
+            "red": 146
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 80,
+            "green": 48,
+            "red": 176
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 46,
+            "green": 0,
+            "red": 132
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       },
+       "visuals": {
+        "avatarImage": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#B03050",
+           "isFallback": false
+          }
+         },
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b27332ad2389cbd07df5f8cbb10c",
+           "width": 640
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d0000485132ad2389cbd07df5f8cbb10c",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e0232ad2389cbd07df5f8cbb10c",
+           "width": 300
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "onPlatformReputationTrait": {
+        "verification": {
+         "aiPersona": null,
+         "isVerified": true
+        }
+       },
+       "profile": {
+        "name": "Olivia Rodrigo"
+       },
+       "uri": "spotify:artist:1McMsnEElThX1knmY4oliG",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 216,
+           "green": 216,
+           "red": 216
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 83,
+            "green": 83,
+            "red": 83
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 51,
+            "green": 51,
+            "red": 51
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 205,
+            "green": 205,
+            "red": 205
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 53,
+            "green": 53,
+            "red": 53
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 86,
+            "green": 86,
+            "red": 86
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 205,
+            "green": 205,
+            "red": 205
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 153,
+            "green": 153,
+            "red": 153
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 128,
+            "green": 128,
+            "red": 128
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       },
+       "visuals": {
+        "avatarImage": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#777777",
+           "isFallback": false
+          }
+         },
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5ebb14eb4dcfd2f3858bed06e44",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab67616100005174b14eb4dcfd2f3858bed06e44",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "onPlatformReputationTrait": {
+        "verification": {
+         "aiPersona": null,
+         "isVerified": true
+        }
+       },
+       "profile": {
+        "name": "Katy Perry"
+       },
+       "uri": "spotify:artist:6jJ0s89eD6GaHleKKya26X",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 150,
+           "green": 162,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 159
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 97
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 179,
+            "green": 189,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 101
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 41,
+            "green": 52,
+            "red": 147
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 179,
+            "green": 189,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 72,
+            "red": 232
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 34,
+            "green": 34,
+            "red": 198
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       },
+       "visuals": {
+        "avatarImage": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#D4423A",
+           "isFallback": false
+          }
+         },
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f178b2fc60388e7581b878a2a4a8",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab67616100005174b2fc60388e7581b878a2a4a8",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "onPlatformReputationTrait": {
+        "verification": {
+         "aiPersona": null,
+         "isVerified": false
+        }
+       },
+       "profile": {
+        "name": "Taylor Swift Piano Covers"
+       },
+       "uri": "spotify:artist:0DwbGCdaD8YLRiVUEiV70Q",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 187,
+           "green": 187,
+           "red": 187
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 83,
+            "green": 83,
+            "red": 83
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 51,
+            "green": 51,
+            "red": 51
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 205,
+            "green": 205,
+            "red": 205
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 53,
+            "green": 53,
+            "red": 53
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 86,
+            "green": 86,
+            "red": 86
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 205,
+            "green": 205,
+            "red": 205
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 83,
+            "green": 83,
+            "red": 83
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 51,
+            "green": 51,
+            "red": 51
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       },
+       "visuals": {
+        "avatarImage": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#535353",
+           "isFallback": true
+          }
+         },
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b2738160a48bb1693050f496b11e",
+           "width": 640
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d000048518160a48bb1693050f496b11e",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e028160a48bb1693050f496b11e",
+           "width": 300
+          }
+         ]
+        }
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 117
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "0efa6318-4d3d-309b-6c5c-c300a964b056/QtVq"
+   }
+  }
+ }
+}

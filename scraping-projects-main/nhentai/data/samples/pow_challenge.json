@@ -1,0 +1,9 @@
+{
+ "_request": "GET /api/v2/pow",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "challenge": "dea9b1d0ef0c241568969bc63422107c",
+  "difficulty": 16
+ }
+}

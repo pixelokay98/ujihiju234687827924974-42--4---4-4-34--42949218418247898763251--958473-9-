@@ -1,0 +1,192 @@
+{
+ "categories": [
+  {
+   "name": "Info",
+   "rooms": [
+    {
+     "id": 12,
+     "slug": "pengumuman",
+     "name": "pengumuman",
+     "category": "Info",
+     "topic": "Info resmi dari tim Shinigami",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": true,
+     "position": 0,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 13,
+     "slug": "info-komik",
+     "name": "info-komik",
+     "category": "Info",
+     "topic": "Rilis, jadwal, dan kabar komik terbaru",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": true,
+     "position": 1,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 11,
+     "slug": "rules",
+     "name": "rules",
+     "category": "Info",
+     "topic": "Aturan komunitas, wajib dibaca",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": true,
+     "position": 2,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    }
+   ]
+  },
+  {
+   "name": "Premium",
+   "rooms": [
+    {
+     "id": 1,
+     "slug": "diskusi-elit",
+     "name": "👑・diskusi-elit",
+     "category": "Premium",
+     "topic": "Ruang khusus anggota Premium",
+     "icon": "crown",
+     "is_private": true,
+     "is_locked": false,
+     "position": 3,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    }
+   ]
+  },
+  {
+   "name": "Umum",
+   "rooms": [
+    {
+     "id": 2,
+     "slug": "umum",
+     "name": "💬・umum",
+     "category": "Umum",
+     "topic": "Obrolan bebas seputar manga, manhwa, dan manhua",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 4,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 10
+    },
+    {
+     "id": 3,
+     "slug": "rekomendasi",
+     "name": "📚・rekomendasi",
+     "category": "Umum",
+     "topic": "Saling kasih rekomendasi bacaan",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 5,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 4,
+     "slug": "teori-spoiler",
+     "name": "🔮・teori-spoiler",
+     "category": "Umum",
+     "topic": "Teori dan bocoran chapter. Wajib pakai tag spoiler",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 6,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 5,
+     "slug": "fanart",
+     "name": "🎨・fanart",
+     "category": "Umum",
+     "topic": "Pamerkan karya fanart kamu",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 7,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 6,
+     "slug": "off-topic",
+     "name": "🎲・off-topic",
+     "category": "Umum",
+     "topic": "Obrolan di luar topik komik",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 8,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 18,
+     "slug": "bt-bt-bt-bt",
+     "name": "🤝・bt-bt-bt-bt",
+     "category": "Umum",
+     "topic": "BT BT BT BT BT BT BT BT",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": false,
+     "position": 9,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 10
+    }
+   ]
+  },
+  {
+   "name": "Dukungan",
+   "rooms": [
+    {
+     "id": 54,
+     "slug": "respon-aduan",
+     "name": "📨・respon-aduan",
+     "category": "Dukungan",
+     "topic": "",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": true,
+     "position": 10,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    },
+    {
+     "id": 10,
+     "slug": "bantuan",
+     "name": "bantuan",
+     "category": "Dukungan",
+     "topic": "Buka tiket untuk bantuan tim moderator",
+     "icon": "hash",
+     "is_private": false,
+     "is_locked": true,
+     "position": 11,
+     "can_read": false,
+     "can_send": false,
+     "slow_mode_seconds": 0
+    }
+   ]
+  }
+ ]
+}

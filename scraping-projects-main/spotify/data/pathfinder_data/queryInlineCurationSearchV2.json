@@ -1,0 +1,1331 @@
+{
+ "data": {
+  "searchV2": {
+   "albumsV2": {
+    "items": [
+     {
+      "__typename": "AlbumResponseWrapper",
+      "data": {
+       "__typename": "Album",
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e022f8c0fd72a80a93f8c53b96c",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048512f8c0fd72a80a93f8c53b96c",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2732f8c0fd72a80a93f8c53b96c",
+          "width": 640
+         }
+        ]
+       },
+       "id": "7mzrIsaAjnXihW3InKjlC3",
+       "name": "Taylor Swift",
+       "uri": "spotify:album:7mzrIsaAjnXihW3InKjlC3"
+      }
+     },
+     {
+      "__typename": "AlbumResponseWrapper",
+      "data": {
+       "__typename": "Album",
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0295f754318336a07e85ec59bc",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485195f754318336a07e85ec59bc",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27395f754318336a07e85ec59bc",
+          "width": 640
+         }
+        ]
+       },
+       "id": "2fenSS68JI1h4Fo296JfGr",
+       "name": "folklore",
+       "uri": "spotify:album:2fenSS68JI1h4Fo296JfGr"
+      }
+     },
+     {
+      "__typename": "AlbumResponseWrapper",
+      "data": {
+       "__typename": "Album",
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02d7812467811a7da6e6a44902",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851d7812467811a7da6e6a44902",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273d7812467811a7da6e6a44902",
+          "width": 640
+         }
+        ]
+       },
+       "id": "4a6NzYL1YHRUgx9e3YZI6I",
+       "name": "The Life of a Showgirl",
+       "uri": "spotify:album:4a6NzYL1YHRUgx9e3YZI6I"
+      }
+     },
+     {
+      "__typename": "AlbumResponseWrapper",
+      "data": {
+       "__typename": "Album",
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+          "width": 640
+         }
+        ]
+       },
+       "id": "2QJmrSgbdM35R67eoGQo4j",
+       "name": "1989",
+       "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+      }
+     },
+     {
+      "__typename": "AlbumResponseWrapper",
+      "data": {
+       "__typename": "Album",
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02cf3de6b538d8b1ed73a4d5d1",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851cf3de6b538d8b1ed73a4d5d1",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273cf3de6b538d8b1ed73a4d5d1",
+          "width": 640
+         }
+        ]
+       },
+       "id": "4hF2gTGuPYlykYuphDxi8J",
+       "name": "The Life of a Showgirl: The Encore",
+       "uri": "spotify:album:4hF2gTGuPYlykYuphDxi8J"
+      }
+     }
+    ]
+   },
+   "artists": {
+    "items": [
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "id": "06HL4z0CvFAxyc27GXpf02",
+       "profile": {
+        "name": "Taylor Swift"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "visuals": {
+        "avatarImage": {
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "id": "1McMsnEElThX1knmY4oliG",
+       "profile": {
+        "name": "Olivia Rodrigo"
+       },
+       "uri": "spotify:artist:1McMsnEElThX1knmY4oliG",
+       "visuals": {
+        "avatarImage": {
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5ebb14eb4dcfd2f3858bed06e44",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab67616100005174b14eb4dcfd2f3858bed06e44",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "id": "6jJ0s89eD6GaHleKKya26X",
+       "profile": {
+        "name": "Katy Perry"
+       },
+       "uri": "spotify:artist:6jJ0s89eD6GaHleKKya26X",
+       "visuals": {
+        "avatarImage": {
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
+           "width": 640
+          },
+          {
+           "height": 160,
+           "url": "https://i.scdn.co/image/ab6761610000f178b2fc60388e7581b878a2a4a8",
+           "width": 160
+          },
+          {
+           "height": 320,
+           "url": "https://i.scdn.co/image/ab67616100005174b2fc60388e7581b878a2a4a8",
+           "width": 320
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "id": "0DwbGCdaD8YLRiVUEiV70Q",
+       "profile": {
+        "name": "Taylor Swift Piano Covers"
+       },
+       "uri": "spotify:artist:0DwbGCdaD8YLRiVUEiV70Q",
+       "visuals": {
+        "avatarImage": {
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b2738160a48bb1693050f496b11e",
+           "width": 640
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d000048518160a48bb1693050f496b11e",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e028160a48bb1693050f496b11e",
+           "width": 300
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "__typename": "ArtistResponseWrapper",
+      "data": {
+       "__typename": "Artist",
+       "id": "5kuWDLwVfSgL4RFPUVDdnG",
+       "profile": {
+        "name": "Taylor"
+       },
+       "uri": "spotify:artist:5kuWDLwVfSgL4RFPUVDdnG",
+       "visuals": {
+        "avatarImage": {
+         "sources": [
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b27332ad2389cbd07df5f8cbb10c",
+           "width": 640
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d0000485132ad2389cbd07df5f8cbb10c",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e0232ad2389cbd07df5f8cbb10c",
+           "width": 300
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   "episodes": {
+    "items": [
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68dc4ff3545c0b49a61521cba17",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fc4ff3545c0b49a61521cba17",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ac4ff3545c0b49a61521cba17",
+          "width": 640
+         }
+        ]
+       },
+       "id": "6iwfnrqRYzupuslBwxsOoC",
+       "mediaTypes": [
+        "AUDIO",
+        "VIDEO"
+       ],
+       "name": "Wrapping It Up: Wednesday, December 2nd, 2026",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE"
+       },
+       "podcastV2": {
+        "data": {
+         "__typename": "Podcast",
+         "id": "2pC9RlB48sW1pwtz5PieJE",
+         "name": "The Toast",
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE"
+        }
+       },
+       "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC"
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d664ccc944f8a17f30fa71e34",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f664ccc944f8a17f30fa71e34",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a664ccc944f8a17f30fa71e34",
+          "width": 640
+         }
+        ]
+       },
+       "id": "0CI3ldneloXSeoKV59CMgH",
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Who is Taylor Swift?",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE"
+       },
+       "podcastV2": {
+        "data": {
+         "__typename": "Podcast",
+         "id": "5SlwOYEeceSD2pCUDjRmET",
+         "name": "Famous People for Kids / People Are Not Boring: The Kids Biographies Podcast",
+         "uri": "spotify:show:5SlwOYEeceSD2pCUDjRmET"
+        }
+       },
+       "uri": "spotify:episode:0CI3ldneloXSeoKV59CMgH"
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+          "width": 640
+         }
+        ]
+       },
+       "id": "5amfacm5diBhs0zVz0zFhl",
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Ranking Every Single Taylor Swift Song",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE"
+       },
+       "podcastV2": {
+        "data": {
+         "__typename": "Podcast",
+         "id": "7yOItp0P3MZIVLYyFB2SnH",
+         "name": "Every Single Album",
+         "uri": "spotify:show:7yOItp0P3MZIVLYyFB2SnH"
+        }
+       },
+       "uri": "spotify:episode:5amfacm5diBhs0zVz0zFhl"
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68da4bf78ce86cf951fcab34fba",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fa4bf78ce86cf951fcab34fba",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8aa4bf78ce86cf951fcab34fba",
+          "width": 640
+         }
+        ]
+       },
+       "id": "4OcQ2RA8Qt4iASaScsgBTk",
+       "mediaTypes": [
+        "AUDIO",
+        "VIDEO"
+       ],
+       "name": "The Year Of The Jensen: Tuesday, November 24th, 2026",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE"
+       },
+       "podcastV2": {
+        "data": {
+         "__typename": "Podcast",
+         "id": "2pC9RlB48sW1pwtz5PieJE",
+         "name": "The Toast",
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE"
+        }
+       },
+       "uri": "spotify:episode:4OcQ2RA8Qt4iASaScsgBTk"
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68ddb31bb71cfa975a268c3c82c",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fdb31bb71cfa975a268c3c82c",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8adb31bb71cfa975a268c3c82c",
+          "width": 640
+         }
+        ]
+       },
+       "id": "53bd5Ox66g8qRuUyfiR36l",
+       "mediaTypes": [
+        "AUDIO",
+        "VIDEO"
+       ],
+       "name": "Ep 642 - Popstar Halftime (feat. SWIM)",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE"
+       },
+       "podcastV2": {
+        "data": {
+         "__typename": "Podcast",
+         "id": "32p08HngccrVVyugc45Ljp",
+         "name": "Matt and Shane's Secret Podcast",
+         "uri": "spotify:show:32p08HngccrVVyugc45Ljp"
+        }
+       },
+       "uri": "spotify:episode:53bd5Ox66g8qRuUyfiR36l"
+      }
+     }
+    ]
+   },
+   "query": "Taylor Swift",
+   "topResultsV2": {
+    "itemsV2": [
+     {
+      "item": {
+       "__typename": "ArtistResponseWrapper",
+       "data": {
+        "__typename": "Artist",
+        "id": "06HL4z0CvFAxyc27GXpf02",
+        "profile": {
+         "name": "Taylor Swift"
+        },
+        "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+        "visuals": {
+         "avatarImage": {
+          "sources": [
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+            "width": 640
+           },
+           {
+            "height": 160,
+            "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+            "width": 160
+           },
+           {
+            "height": 320,
+            "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+            "width": 320
+           }
+          ]
+         }
+        }
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "EpisodeResponseWrapper",
+       "data": {
+        "__typename": "Episode",
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68dc4ff3545c0b49a61521cba17",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1fc4ff3545c0b49a61521cba17",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8ac4ff3545c0b49a61521cba17",
+           "width": 640
+          }
+         ]
+        },
+        "id": "6iwfnrqRYzupuslBwxsOoC",
+        "mediaTypes": [
+         "AUDIO",
+         "VIDEO"
+        ],
+        "name": "Wrapping It Up: Wednesday, December 2nd, 2026",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "id": "2pC9RlB48sW1pwtz5PieJE",
+          "name": "The Toast",
+          "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE"
+         }
+        },
+        "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AlbumResponseWrapper",
+       "data": {
+        "__typename": "Album",
+        "coverArt": {
+         "sources": [
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e0295f754318336a07e85ec59bc",
+           "width": 300
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d0000485195f754318336a07e85ec59bc",
+           "width": 64
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b27395f754318336a07e85ec59bc",
+           "width": 640
+          }
+         ]
+        },
+        "id": "2fenSS68JI1h4Fo296JfGr",
+        "name": "folklore",
+        "uri": "spotify:album:2fenSS68JI1h4Fo296JfGr"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2QJmrSgbdM35R67eoGQo4j",
+         "name": "1989",
+         "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "1p80LdxRV74UKvL8gnD7ky",
+        "trackMediaType": "AUDIO",
+        "name": "Blank Space",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:1p80LdxRV74UKvL8gnD7ky"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AlbumResponseWrapper",
+       "data": {
+        "__typename": "Album",
+        "coverArt": {
+         "sources": [
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e02d7812467811a7da6e6a44902",
+           "width": 300
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d00004851d7812467811a7da6e6a44902",
+           "width": 64
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b273d7812467811a7da6e6a44902",
+           "width": 640
+          }
+         ]
+        },
+        "id": "4a6NzYL1YHRUgx9e3YZI6I",
+        "name": "The Life of a Showgirl",
+        "uri": "spotify:album:4a6NzYL1YHRUgx9e3YZI6I"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AlbumResponseWrapper",
+       "data": {
+        "__typename": "Album",
+        "coverArt": {
+         "sources": [
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e022f8c0fd72a80a93f8c53b96c",
+           "width": 300
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d000048512f8c0fd72a80a93f8c53b96c",
+           "width": 64
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b2732f8c0fd72a80a93f8c53b96c",
+           "width": 640
+          }
+         ]
+        },
+        "id": "7mzrIsaAjnXihW3InKjlC3",
+        "name": "Taylor Swift",
+        "uri": "spotify:album:7mzrIsaAjnXihW3InKjlC3"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e027b25c072237f29ee50025fdc",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048517b25c072237f29ee50025fdc",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2737b25c072237f29ee50025fdc",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2dqn5yOQWdyGwOpOIi9O4x",
+         "name": "Fearless",
+         "uri": "spotify:album:2dqn5yOQWdyGwOpOIi9O4x"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "3GCL1PydwsLodcpv0Ll1ch",
+        "trackMediaType": "AUDIO",
+        "name": "You Belong With Me",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:3GCL1PydwsLodcpv0Ll1ch"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2QJmrSgbdM35R67eoGQo4j",
+         "name": "1989",
+         "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "5xTtaWoae3wi06K5WfVUUH",
+        "trackMediaType": "AUDIO",
+        "name": "Shake It Off",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:5xTtaWoae3wi06K5WfVUUH"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AlbumResponseWrapper",
+       "data": {
+        "__typename": "Album",
+        "coverArt": {
+         "sources": [
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+           "width": 300
+          },
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+           "width": 64
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+           "width": 640
+          }
+         ]
+        },
+        "id": "2QJmrSgbdM35R67eoGQo4j",
+        "name": "1989",
+        "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02cf3de6b538d8b1ed73a4d5d1",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851cf3de6b538d8b1ed73a4d5d1",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273cf3de6b538d8b1ed73a4d5d1",
+            "width": 640
+           }
+          ]
+         },
+         "id": "4hF2gTGuPYlykYuphDxi8J",
+         "name": "The Life of a Showgirl: The Encore",
+         "uri": "spotify:album:4hF2gTGuPYlykYuphDxi8J"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "11hcBLPtbMp4aQI6zGQLub",
+        "trackMediaType": "AUDIO",
+        "name": "Patient Zero",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub"
+       }
+      }
+     }
+    ]
+   },
+   "tracksV2": {
+    "items": [
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e027b25c072237f29ee50025fdc",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048517b25c072237f29ee50025fdc",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2737b25c072237f29ee50025fdc",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2dqn5yOQWdyGwOpOIi9O4x",
+         "name": "Fearless",
+         "uri": "spotify:album:2dqn5yOQWdyGwOpOIi9O4x"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "3GCL1PydwsLodcpv0Ll1ch",
+        "trackMediaType": "AUDIO",
+        "name": "You Belong With Me",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:3GCL1PydwsLodcpv0Ll1ch"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2QJmrSgbdM35R67eoGQo4j",
+         "name": "1989",
+         "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "1p80LdxRV74UKvL8gnD7ky",
+        "trackMediaType": "AUDIO",
+        "name": "Blank Space",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:1p80LdxRV74UKvL8gnD7ky"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048519abdf14e6058bd3903686148",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+            "width": 640
+           }
+          ]
+         },
+         "id": "2QJmrSgbdM35R67eoGQo4j",
+         "name": "1989",
+         "uri": "spotify:album:2QJmrSgbdM35R67eoGQo4j"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "5xTtaWoae3wi06K5WfVUUH",
+        "trackMediaType": "AUDIO",
+        "name": "Shake It Off",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:5xTtaWoae3wi06K5WfVUUH"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02cf3de6b538d8b1ed73a4d5d1",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851cf3de6b538d8b1ed73a4d5d1",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273cf3de6b538d8b1ed73a4d5d1",
+            "width": 640
+           }
+          ]
+         },
+         "id": "4hF2gTGuPYlykYuphDxi8J",
+         "name": "The Life of a Showgirl: The Encore",
+         "uri": "spotify:album:4hF2gTGuPYlykYuphDxi8J"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 1
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "11hcBLPtbMp4aQI6zGQLub",
+        "trackMediaType": "AUDIO",
+        "name": "Patient Zero",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "albumOfTrack": {
+         "coverArt": {
+          "sources": [
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02cf3de6b538d8b1ed73a4d5d1",
+            "width": 300
+           },
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851cf3de6b538d8b1ed73a4d5d1",
+            "width": 64
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273cf3de6b538d8b1ed73a4d5d1",
+            "width": 640
+           }
+          ]
+         },
+         "id": "4hF2gTGuPYlykYuphDxi8J",
+         "name": "The Life of a Showgirl: The Encore",
+         "uri": "spotify:album:4hF2gTGuPYlykYuphDxi8J"
+        },
+        "artists": {
+         "items": [
+          {
+           "id": "06HL4z0CvFAxyc27GXpf02",
+           "profile": {
+            "name": "Taylor Swift"
+           },
+           "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+          }
+         ]
+        },
+        "associationsV3": {
+         "audioAssociations": {
+          "totalCount": 0
+         },
+         "videoAssociations": {
+          "totalCount": 0
+         }
+        },
+        "contentRating": {
+         "label": "NONE"
+        },
+        "id": "3gyJbNBTRVRdZDA1yO3clm",
+        "trackMediaType": "AUDIO",
+        "name": "Pink Clouding",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE"
+        },
+        "uri": "spotify:track:3gyJbNBTRVRdZDA1yO3clm"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "1a8b58bd-67e7-64d8-a54f-7a2485a621a2/7csh"
+   },
+   "/searchV2/topResultsV2": {
+    "search-api": "1a8b58bd-67e7-64d8-a54f-7a2485a621a2/fJd1"
+   }
+  }
+ }
+}

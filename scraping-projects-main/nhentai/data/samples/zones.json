@@ -1,0 +1,123 @@
+{
+ "_request": "GET /api/v2/zones",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "zones": {
+   "tagged:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "JEIdM47uR47yig2Brzskr30ZCXRK9W8I"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_fmv57",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "tags:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "JEIdM47uR47yig2Brzskr30ZCXRK9W8I"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_fmv57",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "search:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "JEIdM47uR47yig2Brzskr30ZCXRK9W8I"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_fmv57",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "homepage:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "JEIdM47uR47yig2Brzskr30ZCXRK9W8I"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_fmv57",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "gallery:more_like_this": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "Yd5n8mPxR3rVPc7rtwAZ7UHKeq5buK7F"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_wscjr",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 250
+   },
+   "image:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "pSxBxSWfnST18wE3xCT4ABuoHaIoOYg3"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_yuhtj",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "gallery:top": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/ms.js",
+    "attrs": {
+     "data-ts-spot": "pSxBxSWfnST18wE3xCT4ABuoHaIoOYg3"
+    },
+    "cleanup": [],
+    "container": {
+     "id": "ts_ad_native_yuhtj",
+     "attrs": {}
+    },
+    "type": "script_tag",
+    "min_height": 100
+   },
+   "global:video": {
+    "src": "https://cdn.tsyndicate.com/sdk/v1/video.instant.message.js",
+    "fn": "TSVideoInstantMessage",
+    "args": {
+     "spot": "c7aa50958cfd455ea6895840c8b0924a",
+     "width": "5%",
+     "displayMode": "capped",
+     "mobileWidth": "15%",
+     "cappedAction": "click",
+     "showCTAButton": true,
+     "hideOnComplete": false,
+     "cappedValueInMinutes": 10
+    },
+    "cleanup": [
+     ".ts-im-container"
+    ],
+    "container": {
+     "id": null,
+     "attrs": {}
+    },
+    "type": "script_call",
+    "min_height": 0
+   }
+  }
+ }
+}

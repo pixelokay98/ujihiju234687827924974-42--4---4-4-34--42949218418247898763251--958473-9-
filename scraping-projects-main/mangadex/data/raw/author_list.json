@@ -1,0 +1,3829 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "cc0b9d92-2e66-477c-ad27-ae481fa3dc6f",
+   "type": "author",
+   "attributes": {
+    "name": "Song Shu 200",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-11-10T16:55:56+00:00",
+    "updatedAt": "2022-11-10T20:17:57+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "b8b31598-ca6a-4872-a118-2aa4bb6ccd84",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3000f7a0-53ec-4f0c-9c0a-419528d5a8c2",
+   "type": "author",
+   "attributes": {
+    "name": "Reiha",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-05-24T14:03:08+00:00",
+    "updatedAt": "2022-05-24T14:03:08+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "8c54d09b-e24d-4679-98e0-44786e8e172e",
+     "type": "manga"
+    },
+    {
+     "id": "b34f7fc6-fd17-4b2e-bb59-66f3b5932e0a",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3001cd3d-125f-4c40-9b1d-90f8a4af757a",
+   "type": "author",
+   "attributes": {
+    "name": "Kazahana Chiruwo",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "f064aa80-b99e-46b6-b3d5-b876dced62a4",
+     "type": "manga"
+    },
+    {
+     "id": "95408710-94b9-456a-b902-cf0dd03c31b1",
+     "type": "manga"
+    },
+    {
+     "id": "8ec9d595-f128-4eff-a467-b532012df171",
+     "type": "manga"
+    },
+    {
+     "id": "f968b757-d616-4a76-85f7-d03822f1773a",
+     "type": "manga"
+    },
+    {
+     "id": "b81714ad-c2af-41d7-b658-8f27f1ad070c",
+     "type": "manga"
+    },
+    {
+     "id": "7fd29292-cbcc-442e-ab91-49106e240069",
+     "type": "manga"
+    },
+    {
+     "id": "c81ee107-c944-4920-bd6d-a1ec4e7d103f",
+     "type": "manga"
+    },
+    {
+     "id": "a53e69fc-ddb5-4817-9909-043d644c7ba7",
+     "type": "manga"
+    },
+    {
+     "id": "ced1cfc2-7668-417d-be44-18a0a6902b2d",
+     "type": "manga"
+    },
+    {
+     "id": "bb4bf3e3-6aca-4636-bf05-a5091f00d252",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300220df-d675-4ed0-99b8-23a0eda50abc",
+   "type": "author",
+   "attributes": {
+    "name": "Kamaboko RED",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Alt names**:\nかまぼこRED"
+    },
+    "twitter": "https://twitter.com/_kamaboko_",
+    "pixiv": "https://www.pixiv.net/users/19303",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2023-04-12T03:47:10+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "2c32b2c9-2036-420a-a778-a6b09dedfcfa",
+     "type": "manga"
+    },
+    {
+     "id": "5790713d-b306-4173-bc68-0dba6420fc55",
+     "type": "manga"
+    },
+    {
+     "id": "a7e02b38-37b0-4c93-a8b5-4068e332d8af",
+     "type": "manga"
+    },
+    {
+     "id": "7fc7e83c-a86a-4130-a80b-0c75a147290a",
+     "type": "manga"
+    },
+    {
+     "id": "ba3ddde9-9ae4-4da0-9a46-eafca495b86d",
+     "type": "manga"
+    },
+    {
+     "id": "751fb01e-3391-4d9f-9067-7894035b5bf6",
+     "type": "manga"
+    },
+    {
+     "id": "027df837-7a15-4893-9dc3-e2ae11b94717",
+     "type": "manga"
+    },
+    {
+     "id": "5b6d9b9b-d34f-419e-bc02-24a22f9e5ea4",
+     "type": "manga"
+    },
+    {
+     "id": "13492ed2-6342-4ace-9ec8-6a678f4e9a81",
+     "type": "manga"
+    },
+    {
+     "id": "ec466b5e-78a1-4a8a-ba7c-7a34c3c4fe53",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30027871-7fd1-45f0-a661-ef965f9ee89b",
+   "type": "author",
+   "attributes": {
+    "name": "Kanou Miki",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "8d589c54-8a0f-49fe-bae8-57cbdb2090ec",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30053f15-b88a-4b06-9df6-1f6b3f864fa9",
+   "type": "author",
+   "attributes": {
+    "name": "Jiao Ye",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-08-12T16:23:38+00:00",
+    "updatedAt": "2025-08-12T16:23:38+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "3561c328-fcb3-46d2-b244-7c8ad071aa48",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3005c313-b608-4783-a6e3-1c333606ae27",
+   "type": "author",
+   "attributes": {
+    "name": "Sakura Amane",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-08-28T19:59:52+00:00",
+    "updatedAt": "2024-08-28T19:59:52+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "20bffaca-b662-4060-ba06-12c82afe8261",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30067cd9-3634-423f-987b-6b4963f6f8e4",
+   "type": "author",
+   "attributes": {
+    "name": "Jang Mokdan",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "630ceee2-3ff7-4542-8d72-8741d97c5df7",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3008e27a-3508-4ebf-ab94-9f005e31e1be",
+   "type": "author",
+   "attributes": {
+    "name": "Red Shoes",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "19e8a06f-9866-4d17-b20c-766b22a83946",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300944de-3f62-4f99-86c4-2c878cca2244",
+   "type": "author",
+   "attributes": {
+    "name": "Yeonyun",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-06-15T16:43:16+00:00",
+    "updatedAt": "2025-06-15T16:43:16+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "3009fd73-8708-4211-afb4-52a10615d2b2",
+   "type": "author",
+   "attributes": {
+    "name": "Ayu",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-11-09T12:09:16+00:00",
+    "updatedAt": "2025-11-09T12:09:16+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "1081031e-7065-48fd-aa4b-8b388ed0c0ae",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300b1155-9f10-4d18-8793-29e54e35d1cd",
+   "type": "author",
+   "attributes": {
+    "name": "C.A.T (Circle)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "207955ac-0a10-4678-ba5a-f002b8c0385e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300bd9f5-ef7e-45fb-8565-a0734c7f01ef",
+   "type": "author",
+   "attributes": {
+    "name": "Ben Fleuter",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-11-27T18:14:26+00:00",
+    "updatedAt": "2024-11-27T18:14:26+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "be6dc8d7-0e5d-4250-9a2d-cddc767d0895",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300c71fc-965b-435d-8760-84f3dd8e17ab",
+   "type": "author",
+   "attributes": {
+    "name": "月牙湾wan",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-11-23T07:46:51+00:00",
+    "updatedAt": "2024-09-08T18:05:17+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "89284991-699c-4771-bdb2-f671a6dc6eb3",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300c7252-34ab-472b-a632-398d8b0fe9ba",
+   "type": "author",
+   "attributes": {
+    "name": "Hanagata Rei",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Name In Native Language:** 花形怜"
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": "https://www.instagram.com/hanagata_0/",
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2025-03-03T04:48:17+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "3acf3683-fa7b-4376-81af-6def84459528",
+     "type": "manga"
+    },
+    {
+     "id": "8220e2e4-8af1-474d-9dfc-07dbf058396b",
+     "type": "manga"
+    },
+    {
+     "id": "5d4016cc-b654-4358-bcd6-fccec0c6aa0f",
+     "type": "manga"
+    },
+    {
+     "id": "cee757e7-f360-4b86-8232-933e0bc8b508",
+     "type": "manga"
+    },
+    {
+     "id": "b58d48a7-d2f9-4754-bbc3-99a9d20806fa",
+     "type": "manga"
+    },
+    {
+     "id": "03ec3be5-6c78-4122-82a3-0e7a1d9e0d74",
+     "type": "manga"
+    },
+    {
+     "id": "bfa33b2f-1dbe-44bf-bead-3171f1ad235e",
+     "type": "manga"
+    },
+    {
+     "id": "bd009c93-bc2e-4641-85d0-5797e434a269",
+     "type": "manga"
+    },
+    {
+     "id": "a39cd8a1-3528-48a0-b876-47e15e1ae67f",
+     "type": "manga"
+    },
+    {
+     "id": "d86fec8a-367a-4846-ac93-b67e57c6b361",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300cf984-c65b-435e-82e7-8e249b2ef5ee",
+   "type": "author",
+   "attributes": {
+    "name": "Tsutsumi Chinaya",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "d5d8654e-67a8-4cda-9249-698592fffbb9",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300db2f7-39b1-479e-9245-4d86531784d1",
+   "type": "author",
+   "attributes": {
+    "name": "Mu Qi",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-08-06T00:17:12+00:00",
+    "updatedAt": "2022-08-06T00:17:12+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "008818c3-3cc6-478b-b957-43bc96276dc0",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "300fdf1f-72a8-4f55-a319-f62a4428745b",
+   "type": "author",
+   "attributes": {
+    "name": "Allen",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-11-06T13:45:41+00:00",
+    "updatedAt": "2021-11-06T13:45:41+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "4cb3d22f-83f8-410b-b567-6eea77f20bfc",
+     "type": "manga"
+    },
+    {
+     "id": "4a435bc6-81a5-4ff8-8c2c-9dfa01e2e697",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30116b77-c8fc-4483-9284-5a8ce718157f",
+   "type": "author",
+   "attributes": {
+    "name": "Lilydusk",
+    "imageUrl": null,
+    "biography": {
+     "en": "Lilydusk is the creator and illustrator of Midnight Poppy Land on LINE Webtoon.\n\nInstagram:\nwww.instagram.com/lilydusk.art\n"
+    },
+    "twitter": "https://twitter.com/lilydusk",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": "https://www.patreon.com/lilydusk",
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2022-07-07T19:20:54+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "63e911a1-92af-4d97-a424-5a9e9855ac53",
+     "type": "manga"
+    },
+    {
+     "id": "b5d69a56-c3c7-483d-b056-6d41804696a1",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3013a283-311c-490b-8b36-24e63f3e06d4",
+   "type": "author",
+   "attributes": {
+    "name": "Tetsutaro Chiba",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "01cfdb5e-96eb-443a-8132-61de1c21f6f3",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3013af58-c48f-42d0-b3ef-60882c98422d",
+   "type": "author",
+   "attributes": {
+    "name": "Miyahara Ayumu",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "c210fd41-3fa8-4b76-85cc-cbd393d61188",
+     "type": "manga"
+    },
+    {
+     "id": "3ba2a01e-007f-479a-9b73-c9c2d3985cfa",
+     "type": "manga"
+    },
+    {
+     "id": "95f489fc-81c7-4f2e-bdd4-c3df485fca5c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301439b3-1eb1-45b9-9357-83c190434620",
+   "type": "author",
+   "attributes": {
+    "name": "Hidaka Sarii",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "d88ec571-ff8f-4e51-8310-c6f72caf8b8d",
+     "type": "manga"
+    },
+    {
+     "id": "a41c5af7-f7b1-48bf-b42b-f3c19677696e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3014c9ec-e82d-44be-adda-a3cb1c613b88",
+   "type": "author",
+   "attributes": {
+    "name": "Jordan Mechner",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-09-16T15:51:36+00:00",
+    "updatedAt": "2025-09-16T15:51:36+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "a4ec3a2a-4e7c-48b2-acf3-3644e5dc96f4",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30157e89-bf69-49a2-9206-099d6901e943",
+   "type": "author",
+   "attributes": {
+    "name": "virtuebare",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-01-08T04:33:40+00:00",
+    "updatedAt": "2024-01-08T04:33:40+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "3015eb5e-f82d-4c3a-be75-237abe10bf7b",
+   "type": "author",
+   "attributes": {
+    "name": "Aseo",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-07-18T12:54:01+00:00",
+    "updatedAt": "2023-07-18T12:54:01+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "30186dab-f42d-4057-9a23-0b81823d7c24",
+   "type": "author",
+   "attributes": {
+    "name": "Yuzu Soft",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "365a8860-5a12-4f08-8a94-39451cf884eb",
+     "type": "manga"
+    },
+    {
+     "id": "803c9e7e-e504-4030-90b1-5771334e25d5",
+     "type": "manga"
+    },
+    {
+     "id": "fc78e153-e70a-4179-9f35-ff159643b6ac",
+     "type": "manga"
+    },
+    {
+     "id": "153cd1ac-3af6-4a29-a8e9-98aafcaa16a3",
+     "type": "manga"
+    },
+    {
+     "id": "fb72c6f0-6745-48bc-b783-d5807303277c",
+     "type": "manga"
+    },
+    {
+     "id": "ea56940a-683f-4c5e-8006-8a75f6bc74a4",
+     "type": "manga"
+    },
+    {
+     "id": "b316f910-d621-4e76-a139-c94f9dd5b63a",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301ac561-b70f-463f-984c-ce2d566a3791",
+   "type": "author",
+   "attributes": {
+    "name": "快意人生漫画工作室",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-02-12T08:45:50+00:00",
+    "updatedAt": "2022-02-12T08:45:50+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "a15c93a7-c2ee-464f-9bfe-93896ce94a33",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301aeb64-0512-4230-b5cf-a51407f1146d",
+   "type": "author",
+   "attributes": {
+    "name": "Mashima Hiro",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Name In Native Language:** 真島ヒロ\n\n**Birthdate:** May 3, 1977\n\nMashima Hiro first gained success with *Rave Master*, serialized in Koudansha's *Weekly Shounen Magazine* from 1999 to 2005. His best-selling work, *Fairy Tail*, published in the same magazine from 2006 to 2017, became one of the best-selling manga series ever with over 72 million copies in print. Mashima began the currently ongoing *EDENS ZERO* in 2018.\n\nMashima is known for many things, but his big three tend to be an artstyle reminiscent of *One Piece*, a love for the power of friendship, and a strong work ethic - at one point, he wrote six chapters of *Fairy Tail* in two weeks, and even recently simultaneously balanced drawing *EDENS ZERO*, doing storyboards for *Fairy Tail* spinoffs, and playing video games in his spare time. "
+    },
+    "twitter": "https://twitter.com/hiro_mashima",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2025-07-11T06:39:00+00:00",
+    "version": 5
+   },
+   "relationships": [
+    {
+     "id": "d3b58257-c2f3-4830-901b-b136b6235d70",
+     "type": "manga"
+    },
+    {
+     "id": "b68a8aa3-ac2b-4f66-bb09-adee3f32b323",
+     "type": "manga"
+    },
+    {
+     "id": "399f4c2b-8405-4c98-ad48-0b645afe5769",
+     "type": "manga"
+    },
+    {
+     "id": "63c2de5e-9ac9-4a2f-a276-5c76265ee62a",
+     "type": "manga"
+    },
+    {
+     "id": "ffc23e2c-a7a0-4b41-942d-fa204d61b6a8",
+     "type": "manga"
+    },
+    {
+     "id": "73a2abc9-5b1a-45d2-a1d5-d62444fd6878",
+     "type": "manga"
+    },
+    {
+     "id": "e4fc8779-acd2-4f73-8bac-cae3805dfabd",
+     "type": "manga"
+    },
+    {
+     "id": "08706716-b590-400d-8613-fb0da1a28592",
+     "type": "manga"
+    },
+    {
+     "id": "3b3678f2-e016-421e-a790-d32d8910bc6c",
+     "type": "manga"
+    },
+    {
+     "id": "95e964d3-55da-4218-b841-46f0f2db663c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301b62bf-5300-4b69-a58c-3d9e4b7c2805",
+   "type": "author",
+   "attributes": {
+    "name": "Jo Husang (조후상)",
+    "imageUrl": null,
+    "biography": {
+     "en": "A manhwa adaptation writer."
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-12-08T07:20:03+00:00",
+    "updatedAt": "2025-10-07T23:33:11+00:00",
+    "version": 4
+   },
+   "relationships": [
+    {
+     "id": "707a112b-55cb-41a5-afe1-601d3e52e9a8",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301c1f47-b468-4a64-b5ec-c530245ed143",
+   "type": "author",
+   "attributes": {
+    "name": "Ataru",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Alt names**:\nあたる"
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2023-06-29T19:48:20+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "34d1f553-fc45-417e-b314-28134942a539",
+     "type": "manga"
+    },
+    {
+     "id": "e7e6dc5f-fea6-4fbd-9338-fc5e3776308e",
+     "type": "manga"
+    },
+    {
+     "id": "e80f1442-ab71-4894-85b5-04246e4507cb",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301cdd63-90a7-4527-92fb-ebbd9d0f0a0a",
+   "type": "author",
+   "attributes": {
+    "name": "Mayumi Rino",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "809322f6-5867-4c48-8112-58f6a6eb0514",
+     "type": "manga"
+    },
+    {
+     "id": "256b4fb5-2102-4111-89d7-3166532f58ba",
+     "type": "manga"
+    },
+    {
+     "id": "9da7e9eb-e6c4-43b7-9948-ee300d9b3353",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301dbcd0-62de-488e-842a-b70d6ec69dc8",
+   "type": "author",
+   "attributes": {
+    "name": "PK2 (Ogura)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "0512a5f1-1f46-4fe1-b2ee-78013b8365c6",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301e06af-d664-4f4a-98b6-5ae663d24b0f",
+   "type": "author",
+   "attributes": {
+    "name": "Nako Sir",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Native name**: なこ汁\n\n**Alt. names**:\nNako Shiru\n\n**Circle/s**:\nNameko Shiru"
+    },
+    "twitter": "https://twitter.com/nako_sir",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-05-11T21:15:42+00:00",
+    "updatedAt": "2024-05-13T05:19:39+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "b6e1659b-3a5c-48f2-b67c-03540a56b889",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301eabc1-6302-4e75-b408-278486ee8a9f",
+   "type": "author",
+   "attributes": {
+    "name": "Kid Sui",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "6ec039db-f52f-4fc8-9a37-df914351e341",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301ead8e-341f-48f0-8319-3b7f60228e57",
+   "type": "author",
+   "attributes": {
+    "name": "Sori",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-06-20T14:17:22+00:00",
+    "updatedAt": "2024-06-20T14:17:22+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "bd784cb7-0364-4152-a58f-394b51ee2a94",
+     "type": "manga"
+    },
+    {
+     "id": "f66b26e3-6104-4d14-83bd-67ed77a07bbe",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301efad0-38ca-4714-893a-431b4d4d847f",
+   "type": "author",
+   "attributes": {
+    "name": "Mitarou Teishoku (Mitarou)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "354acd53-e023-42a8-a06e-741920bbdb0a",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301efc44-f1d8-4838-81e2-676cb9d2a431",
+   "type": "author",
+   "attributes": {
+    "name": "Smile Studio (Circle)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "749326bb-44c0-473b-854b-ea279ff99264",
+     "type": "manga"
+    },
+    {
+     "id": "84d77aff-62c2-4f2f-98e7-e4ec2492e443",
+     "type": "manga"
+    },
+    {
+     "id": "a7ee9c9d-bf30-4219-889f-de788c824b9a",
+     "type": "manga"
+    },
+    {
+     "id": "21d12181-d790-4b81-be82-98da52984660",
+     "type": "manga"
+    },
+    {
+     "id": "cf21fb9a-8928-4dcb-899b-3bdc4b3fc5c5",
+     "type": "manga"
+    },
+    {
+     "id": "43e07f97-ee0f-46fb-ab55-4f9d64671439",
+     "type": "manga"
+    },
+    {
+     "id": "07fce70c-78ec-495d-9775-be6769bc2f3e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "301f089a-41b4-4cad-a935-a01dc1a634b9",
+   "type": "author",
+   "attributes": {
+    "name": "Flow (플로우)",
+    "imageUrl": null,
+    "biography": {
+     "en": "A webnovelist."
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2025-06-22T23:58:06+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "24393be3-8e57-4d0b-8a21-7e63be238c56",
+     "type": "manga"
+    },
+    {
+     "id": "49cdb2d0-8f93-4307-881f-0dea243d4da8",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3020600e-cacd-4653-8b19-efc4c5ab4357",
+   "type": "author",
+   "attributes": {
+    "name": "Tribe",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "0e67005a-1c15-4b14-adf0-b8179dc20361",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30211b4c-aa40-433b-9431-deb7c6f81a9f",
+   "type": "author",
+   "attributes": {
+    "name": "Akiba Ruiki",
+    "imageUrl": null,
+    "biography": {
+     "en": "Associated Names:\n- 아키바 루이키\n\nName in native language:\n-  あきばるいき"
+    },
+    "twitter": "https://twitter.com/ruiki_akiba",
+    "pixiv": "https://www.pixiv.net/users/5790997",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": "https://pawoo.net/@tinkle2013",
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2022-05-30T18:15:21+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "334445cd-de52-4809-b545-53a3a42a132f",
+     "type": "manga"
+    },
+    {
+     "id": "ab7aef75-57a7-4304-bd5b-c5599f98054a",
+     "type": "manga"
+    },
+    {
+     "id": "86cab994-3b2b-46a4-bbc6-3258f14a98c8",
+     "type": "manga"
+    },
+    {
+     "id": "90f0aa0c-b70c-4c12-aa78-a446e446440e",
+     "type": "manga"
+    },
+    {
+     "id": "444d49a6-524b-43ed-8c62-024d0e99b2fe",
+     "type": "manga"
+    },
+    {
+     "id": "3ac5ae4c-33b9-40b2-9c88-16f6c004d9c8",
+     "type": "manga"
+    },
+    {
+     "id": "70aec3cc-ec15-4dfa-bfe4-93d54d5449dd",
+     "type": "manga"
+    },
+    {
+     "id": "bd7c4fd3-fd2d-45c1-ab9a-5869c26e06e0",
+     "type": "manga"
+    },
+    {
+     "id": "b9a672c5-5bba-4ed4-a286-245092431caa",
+     "type": "manga"
+    },
+    {
+     "id": "c81b78ce-b6d8-4100-8a4b-cccc253e7eb1",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30215044-9bef-4b14-809e-a4b0247aac56",
+   "type": "author",
+   "attributes": {
+    "name": "Bae nal da",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-05-26T18:42:47+00:00",
+    "updatedAt": "2023-05-26T18:42:47+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "f8a85119-5d5f-49fd-b1e3-0f25568892f0",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3021e2b3-0bd3-4c2e-a33d-9f006e8cb316",
+   "type": "author",
+   "attributes": {
+    "name": "Kkokkio",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "61a20199-905e-48f6-9dfa-fc821b9e83d6",
+     "type": "manga"
+    },
+    {
+     "id": "78efa87f-e169-463a-9f5f-8aabecffcaaf",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3024cd21-8dfd-4f74-8ae3-4cb1185f1a43",
+   "type": "author",
+   "attributes": {
+    "name": "Naro",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": "https://twitter.com/AtelierNaro",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": "https://www.youtube.com/channel/UCvosPJN9VAGOxra0kxCAj6Q",
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-10-10T15:41:42+00:00",
+    "updatedAt": "2022-04-11T12:56:09+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "712fa8ad-722a-4f00-b88f-45b677902feb",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3026aec8-ddd5-4332-bd13-957817abf5dc",
+   "type": "author",
+   "attributes": {
+    "name": "레드고",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-02-02T18:15:52+00:00",
+    "updatedAt": "2022-02-02T18:15:52+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9c2535a0-ee32-4abe-be3f-6f4070d55b01",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3028a417-b2d9-4841-b70f-cd69bc17cb6f",
+   "type": "author",
+   "attributes": {
+    "name": "Karukiya",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "32f4ea36-fbcd-4303-986a-b376bcdb1d41",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30293c59-dbb4-4e80-9133-1e4f435fcd1f",
+   "type": "author",
+   "attributes": {
+    "name": "Zakiko",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "38ab6c55-beed-4124-b24f-d2f90744cf72",
+     "type": "manga"
+    },
+    {
+     "id": "dc4d5ca0-9c35-4f8d-8683-53fa100ce659",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "302991ec-4df4-448e-ae11-edf4c429eba0",
+   "type": "author",
+   "attributes": {
+    "name": "Ogawa Kanran",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "af35778c-b269-4abb-b703-afb6f8f493c6",
+     "type": "manga"
+    },
+    {
+     "id": "58550f01-ff63-4448-9403-13a1c0a4338c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "302b4a4e-32a0-4ba2-8b03-8c502e387ffa",
+   "type": "author",
+   "attributes": {
+    "name": "Akane Kotetsu",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "6d23c46c-9725-4193-9631-35839900d8db",
+     "type": "manga"
+    },
+    {
+     "id": "b0c46ec4-1a7e-40ef-ab0f-62624e3a3181",
+     "type": "manga"
+    },
+    {
+     "id": "25ba1e0e-f566-4359-8819-844ca40b2726",
+     "type": "manga"
+    },
+    {
+     "id": "34144247-0c21-43d9-a62f-f4143adface0",
+     "type": "manga"
+    },
+    {
+     "id": "ac676e4d-9d01-4ce3-9d8e-9e30e77bfb6f",
+     "type": "manga"
+    },
+    {
+     "id": "38957a65-92c1-4412-b3fc-0c2176647a49",
+     "type": "manga"
+    },
+    {
+     "id": "bd9c9336-fb35-48fa-85e9-1db9c51ff2c8",
+     "type": "manga"
+    },
+    {
+     "id": "f577a941-9858-477c-b44d-0d014cc764ce",
+     "type": "manga"
+    },
+    {
+     "id": "d6bbd808-df3a-4dc2-a73a-a755f8b24f70",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "302d07dd-5dad-4002-bd21-786f822b81ba",
+   "type": "author",
+   "attributes": {
+    "name": "Tomizawa Midori",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "fefefec6-46ef-440c-8ca2-46d288ad4cf4",
+     "type": "manga"
+    },
+    {
+     "id": "bb790a3b-9232-4552-97c4-50040f62c960",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "302e1c2f-69b6-4ebd-bd1c-5bd8a30badf5",
+   "type": "author",
+   "attributes": {
+    "name": "Himajin no Izu",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-09-08T00:31:48+00:00",
+    "updatedAt": "2022-09-08T00:31:48+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "6ded7ab8-9c6b-4cf7-8fae-51e13a20874f",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "302f535d-35a2-4a81-85f7-8d170eeec301",
+   "type": "author",
+   "attributes": {
+    "name": "BIBASUKU (Circle)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "1fe8b29d-ab96-4763-9690-d8a65c23007c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3030cbbb-6b12-420e-becc-67d78136f425",
+   "type": "author",
+   "attributes": {
+    "name": "Gotou Yukiko",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Alt names**:\nゴトウユキコ "
+    },
+    "twitter": "https://twitter.com/gotouyukiko",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2023-01-16T16:46:55+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "c83b996e-f72f-4dc8-be9b-b7cda27c2981",
+     "type": "manga"
+    },
+    {
+     "id": "8c1c8374-c175-4c18-aae5-8cd879f552ef",
+     "type": "manga"
+    },
+    {
+     "id": "0434a978-ba15-4d19-963a-e71c83fe30ac",
+     "type": "manga"
+    },
+    {
+     "id": "d8e1b071-fd86-416b-be99-8721d1acf3ee",
+     "type": "manga"
+    },
+    {
+     "id": "2f78d21e-cb2c-49c4-bc86-d824305c9050",
+     "type": "manga"
+    },
+    {
+     "id": "84cbfe9a-adec-43b6-9ffd-1c88ed4725e6",
+     "type": "manga"
+    },
+    {
+     "id": "afe3ef77-cc46-49f5-a854-0d74f308d664",
+     "type": "manga"
+    },
+    {
+     "id": "aa7acaaa-f5b6-44cd-98cb-beb7979e8b20",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3031d7dc-7ad1-4a12-8e1e-e07f8563c772",
+   "type": "author",
+   "attributes": {
+    "name": "Nian Hua Fu Liu (拈花拂柳)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-09-22T00:50:56+00:00",
+    "updatedAt": "2024-09-22T00:50:56+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9d77daf1-bc1f-4fd6-85c4-4cef82afb7c7",
+     "type": "manga"
+    },
+    {
+     "id": "02d5f7d6-03dc-46a8-b495-db514c2b4fff",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303243ca-4cc2-4ca7-873e-f003494a1d31",
+   "type": "author",
+   "attributes": {
+    "name": "Kusonoki Iro",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-02-14T15:55:26+00:00",
+    "updatedAt": "2022-02-14T15:55:26+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "e6b490a3-a6e6-4f76-91c2-ba6aa04d9796",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303318cc-7bb1-402c-a715-a02674bfd32e",
+   "type": "author",
+   "attributes": {
+    "name": "Navia",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Alt names**:\nNabia\nUemura Navia\nなびあ\n上村なびあ\n\n**Circle**: Kyou Majo! (京まじょ！)"
+    },
+    "twitter": "https://twitter.com/2015chaosgroup",
+    "pixiv": "https://www.pixiv.net/users/4306147",
+    "melonBook": null,
+    "fanBox": "https://chaosgroup.fanbox.cc/",
+    "booth": "https://navia.booth.pm/",
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": "https://skeb.jp/@2015chaosgroup",
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-03-14T05:53:14+00:00",
+    "updatedAt": "2023-03-14T06:00:23+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "a93682f9-46af-46dc-b4de-37544c30a5bd",
+     "type": "manga"
+    },
+    {
+     "id": "1916fee6-a149-44b2-afde-81bca7c3dff6",
+     "type": "manga"
+    },
+    {
+     "id": "b79282e1-382b-4cac-a1b0-8e726c39019a",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30341603-d667-443e-8de1-f2be4089f396",
+   "type": "author",
+   "attributes": {
+    "name": "Nekota Riko",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-01-30T14:47:23+00:00",
+    "updatedAt": "2023-01-30T14:47:23+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "972fdc49-1ce7-43e2-a7bc-af9d9260b907",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3038aa5b-c7d6-4504-8416-e02b1332a9b1",
+   "type": "author",
+   "attributes": {
+    "name": "KP",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "25bf7956-b403-4cf8-a5e2-cb1aacf51d51",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30391976-1723-4881-849b-b6a7dd70af2a",
+   "type": "author",
+   "attributes": {
+    "name": "Aya Shachou",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Native name**: 彩社長 \n\n**Circle name**: [Gokusaishiki](https://mangadex.org/author/6717eb93-1c8f-4350-99ce-f4c6064e5a11) (極彩色)"
+    },
+    "twitter": "https://twitter.com/ayasyatyou",
+    "pixiv": "https://www.pixiv.net/en/users/110212",
+    "melonBook": null,
+    "fanBox": "https://ayasyatyou.fanbox.cc/",
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": "http://skeb.jp/@ayasyatyou",
+    "fantia": "https://fantia.jp/fanclubs/479942",
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2024-02-20T10:55:56+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "556ac1f3-46ee-4f9d-ad79-f5944781349b",
+     "type": "manga"
+    },
+    {
+     "id": "b29ac3ee-badf-4851-bfcc-2b7de275b84d",
+     "type": "manga"
+    },
+    {
+     "id": "1c51f0c0-81de-427c-b25e-79fa12bb7d6c",
+     "type": "manga"
+    },
+    {
+     "id": "a97c5731-fe8a-44ac-bc01-126c196ed64b",
+     "type": "manga"
+    },
+    {
+     "id": "68b66999-099a-4f7d-a7c8-3b5fec5c2a02",
+     "type": "manga"
+    },
+    {
+     "id": "73f22f09-7c85-4bfb-bfa3-e29299c42c3a",
+     "type": "manga"
+    },
+    {
+     "id": "35f133ac-8452-4817-8fed-7ce04160edc6",
+     "type": "manga"
+    },
+    {
+     "id": "0980d466-0ae5-471a-9874-9917a7feb06b",
+     "type": "manga"
+    },
+    {
+     "id": "1517b797-4d91-43d2-bab3-cc764a18bf86",
+     "type": "manga"
+    },
+    {
+     "id": "3a50a650-50e1-4d91-a2bc-5560b6f74179",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30391ee7-ab67-4591-8ae3-43ad2d506f0b",
+   "type": "author",
+   "attributes": {
+    "name": "Konno Aya",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-06-02T11:04:23+00:00",
+    "updatedAt": "2024-06-02T11:04:23+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "b02030f2-dc1b-477b-af44-ee91d07dba59",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303b90bd-3b18-49ad-a8c8-e9ce4f94697a",
+   "type": "author",
+   "attributes": {
+    "name": "You Yada",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-05-19T08:07:22+00:00",
+    "updatedAt": "2023-05-19T08:07:22+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "58f9d2f6-ddcd-4907-a8ed-82ef80d55103",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303c1959-9e77-4a42-a710-9063caf59c7e",
+   "type": "author",
+   "attributes": {
+    "name": "Frapowa",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "f151a445-246e-4902-8904-5bc6ecb53374",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303cc5ea-3869-4d7a-b57b-f840c749f082",
+   "type": "author",
+   "attributes": {
+    "name": "Takano Atsunori",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-02-04T03:43:11+00:00",
+    "updatedAt": "2023-02-04T03:43:11+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "24d55be6-a265-40c7-b4c4-dc3d4cdfa5c7",
+     "type": "manga"
+    },
+    {
+     "id": "8ad03abb-1aa8-47f4-a134-d086260262a7",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303d6182-5ca1-473e-8ac6-17604fcb7836",
+   "type": "author",
+   "attributes": {
+    "name": "SrKnow",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-08-14T02:59:55+00:00",
+    "updatedAt": "2025-08-14T02:59:55+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "d93f28a7-7024-422b-8379-5ebbd7645ed3",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303e022d-3517-4139-8f6a-58e9d841b42d",
+   "type": "author",
+   "attributes": {
+    "name": "Bada",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-09-02T04:36:22+00:00",
+    "updatedAt": "2022-09-02T04:36:22+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9191c038-0003-4f9a-9237-45ca2b21c796",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303e0917-51ff-4d87-aeb9-20aada5c0143",
+   "type": "author",
+   "attributes": {
+    "name": "takahen",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "0d723dc2-be5f-4767-a2f1-8d2a1da2c22f",
+     "type": "manga"
+    },
+    {
+     "id": "8c3b0e36-41b8-45eb-9ed7-6f5a7fa5f63f",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303e1c75-4db6-423c-920a-60462e9e516d",
+   "type": "author",
+   "attributes": {
+    "name": "Inoue Emiko",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "a351e610-8513-466a-ba5d-5231e393abe4",
+     "type": "manga"
+    },
+    {
+     "id": "35db921e-b2d5-4aee-8735-c0173ef69fc0",
+     "type": "manga"
+    },
+    {
+     "id": "e98a42b8-450f-47f5-a1a8-27612bddff8c",
+     "type": "manga"
+    },
+    {
+     "id": "c2df1eed-b421-43bc-8af7-4a5a45244efc",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303ee466-e9a9-4dfd-a071-92911d31dc54",
+   "type": "author",
+   "attributes": {
+    "name": "Aoki U-hei",
+    "imageUrl": null,
+    "biography": {
+     "en": "Alt names:\nAoki Uhei\nAoki Yuhei\n青木U平 \n\nWas assistant of Kita Yasuaki on Daihyoubito."
+    },
+    "twitter": "https://twitter.com/aokiuhei",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2022-02-22T16:35:48+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "abc27014-b522-433e-99d9-3cd5ad34db63",
+     "type": "manga"
+    },
+    {
+     "id": "26c609d2-2dd3-4e8f-a5a0-3b347713f249",
+     "type": "manga"
+    },
+    {
+     "id": "f9af2cbd-be49-4dd3-9d28-22f8dcde1b36",
+     "type": "manga"
+    },
+    {
+     "id": "b1f57b6d-1709-4dfb-8a5d-c7658eba1051",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "303f57ce-0d5d-47a0-a336-338219057563",
+   "type": "author",
+   "attributes": {
+    "name": "Satou Toshio",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "16f7069d-e2a6-4faf-9795-154b70cbce23",
+     "type": "manga"
+    },
+    {
+     "id": "e526a5d9-e54d-4e3b-b344-129dd145fa6a",
+     "type": "manga"
+    },
+    {
+     "id": "234ac269-7b60-4fcc-a907-10d71b9db2b2",
+     "type": "manga"
+    },
+    {
+     "id": "18cee764-9066-4fc5-a30f-8cee54788c3a",
+     "type": "manga"
+    },
+    {
+     "id": "ac7ad06e-00c5-4683-b195-02c71e65dbe5",
+     "type": "manga"
+    },
+    {
+     "id": "c8531d6d-240a-479b-b3fd-daf0c3811050",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "304213ed-a38e-4f12-bebc-2541bc28b085",
+   "type": "author",
+   "attributes": {
+    "name": "Nakabayashi Zun",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-10-22T15:46:01+00:00",
+    "updatedAt": "2025-08-12T13:51:27+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "3ece0b4f-df5b-4109-a600-fe9e58497653",
+     "type": "manga"
+    },
+    {
+     "id": "8c17c213-c1fb-4f9b-ad4e-813a2daeea59",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30427a74-faeb-49c8-bff6-38d156b8b99b",
+   "type": "author",
+   "attributes": {
+    "name": "Karasuma Saki",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "c5bf33f1-498d-425b-b22b-83d4ccb8c341",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30441cc1-a9da-4f1e-befc-b2437d16721a",
+   "type": "author",
+   "attributes": {
+    "name": "Ai_naBecce'",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-11-27T06:34:29+00:00",
+    "updatedAt": "2021-11-27T06:34:29+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "19cc32ee-b0cc-4f4c-aceb-6f6c4e16d63e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3045acef-e02c-4269-a4f7-36a79343d219",
+   "type": "author",
+   "attributes": {
+    "name": "Luna Creative Media",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "5baf4d30-a736-4904-8354-27ddcbef8360",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3046191a-1e20-4be6-8ea8-3d4cc7e5d27a",
+   "type": "author",
+   "attributes": {
+    "name": "墨书白",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-12-31T15:53:48+00:00",
+    "updatedAt": "2021-12-31T15:53:48+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9d55a713-957d-4314-8af5-b01e33b5703f",
+     "type": "manga"
+    },
+    {
+     "id": "cc87334b-f052-4edf-be9f-f755ac17e0bd",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3046e0a1-1955-4824-8554-4e216d2aac33",
+   "type": "author",
+   "attributes": {
+    "name": "Kawauchi",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": "https://twitter.com/kawauchi05",
+    "pixiv": "https://www.pixiv.net/en/users/8384271",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2023-01-20T19:33:38+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "38d07067-3f2c-4a7e-8826-fda9acb7be57",
+     "type": "manga"
+    },
+    {
+     "id": "9bbfea49-5601-4df1-b5c0-d9722fa8a7a6",
+     "type": "manga"
+    },
+    {
+     "id": "e3193b57-b33a-4c50-a13d-17aae8032291",
+     "type": "manga"
+    },
+    {
+     "id": "740df907-bc4c-4d19-ae84-b646054c5faf",
+     "type": "manga"
+    },
+    {
+     "id": "df5a94a4-0145-4f27-871d-962cc1137eea",
+     "type": "manga"
+    },
+    {
+     "id": "12a77e4d-9e9c-47d5-9a72-0c5c15ca5822",
+     "type": "manga"
+    },
+    {
+     "id": "2440ce57-e151-442b-b88a-a814ffa17654",
+     "type": "manga"
+    },
+    {
+     "id": "b8574838-2a52-4bc9-988a-7fb1ed2cc81b",
+     "type": "manga"
+    },
+    {
+     "id": "9e862cd8-dabf-46aa-820f-b4488a2af341",
+     "type": "manga"
+    },
+    {
+     "id": "aa8ca32b-b2e6-45b1-926c-3ebc1d6cab81",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30483c43-dbf8-4c2a-a149-50e0d3bbaba3",
+   "type": "author",
+   "attributes": {
+    "name": "KIM Jae-Hwan",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "cf1bc9fb-b3c9-4a90-9786-3655c87b68df",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30485105-80e4-498f-8f9a-1c17a405d5a5",
+   "type": "author",
+   "attributes": {
+    "name": "Hiro Hirono",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Native Name**: ヒロ広野\n\n**Links:**\n- [Misskey](https://misskey.io/@hiro_y61294)"
+    },
+    "twitter": "https://twitter.com/hiro_y61294",
+    "pixiv": "https://www.pixiv.net/users/98126220",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-10-18T10:12:28+00:00",
+    "updatedAt": "2024-03-11T12:25:51+00:00",
+    "version": 4
+   },
+   "relationships": [
+    {
+     "id": "40496175-8a61-4f56-9c32-d2a5b32629c7",
+     "type": "manga"
+    },
+    {
+     "id": "94ebc600-3b51-45cf-9513-d4473ddff125",
+     "type": "manga"
+    },
+    {
+     "id": "9450845c-d19e-43b2-9650-ec55c1ccc6ec",
+     "type": "manga"
+    },
+    {
+     "id": "0d19cd59-bc08-4e9e-ac60-2797590a0f4f",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "304865a5-e415-4cb3-b376-1b61fd126138",
+   "type": "author",
+   "attributes": {
+    "name": "Takatsuna Senba",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-10-06T00:18:47+00:00",
+    "updatedAt": "2023-10-06T00:18:47+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "5dde29ef-86c2-449e-b389-18f8881d2b17",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30492634-5fde-42df-9256-59a5b2acb70b",
+   "type": "author",
+   "attributes": {
+    "name": "Sumina En",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-11-11T16:11:18+00:00",
+    "updatedAt": "2024-11-11T16:11:18+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "dbed0c83-306f-43ea-9bcb-02aaa6c8c9da",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30493b20-429c-4fdc-8848-d10c59578ed4",
+   "type": "author",
+   "attributes": {
+    "name": "shwan0930",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "76baced2-a84c-46f6-911f-7dd2c28e921b",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30499a3d-bd61-49af-8c28-9792fc24fcc2",
+   "type": "author",
+   "attributes": {
+    "name": "Saitou Kusuo",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "2f60a17c-e6e0-48c0-9c26-6aa00456a50f",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "304b9927-6766-4835-8135-9dc226613448",
+   "type": "author",
+   "attributes": {
+    "name": "Gen Z Group",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Links:**\n- [Email](admin@genzclub.org)\n- [MangaDex Group](https://mangadex.org/group/52c70297-799e-4fa7-aa51-6556fa27d10f/gen-z-group)"
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": "https://www.genzgroup.org/",
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2024-02-15T18:50:38+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "dba0aa94-a622-45a3-89bb-198715196265",
+     "type": "manga"
+    },
+    {
+     "id": "89620f6f-b1da-410f-b8a3-7e7d9cf67e1c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "304ba9d4-5451-4333-9737-d26fc12884cd",
+   "type": "author",
+   "attributes": {
+    "name": "Gimik",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "1255b602-9be3-4f9d-98f5-9995283dbf5c",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30504ae0-0e06-443e-ab77-ef85eaadc928",
+   "type": "author",
+   "attributes": {
+    "name": "Ishiguro Nao",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-07-02T17:43:17+00:00",
+    "updatedAt": "2024-07-02T17:43:17+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "e694b9dc-ff2d-498b-bba9-2e1afed860e6",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3050e3d3-e789-473f-b670-f7d2a45500e5",
+   "type": "author",
+   "attributes": {
+    "name": "胡伟",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-08-05T17:35:34+00:00",
+    "updatedAt": "2022-11-21T03:26:16+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "04fa182e-a9ee-486d-b61f-4aec90cdc191",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30517689-9cdc-45c7-99f4-05fa4eafa13e",
+   "type": "author",
+   "attributes": {
+    "name": "Ueno Yuuhi",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Additional Sites:**\n- [Kakuyomu](https://kakuyomu.jp/users/yuhiueno)\n- [Shousetsuka ni Narou](https://mypage.syosetu.com/314135/)"
+    },
+    "twitter": "https://twitter.com/yuhiueno",
+    "pixiv": "https://www.pixiv.net/users/94298906",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": "https://skeb.jp/@yueno",
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-10-28T22:18:12+00:00",
+    "updatedAt": "2024-11-17T06:10:57+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "c05c4c9f-4511-446d-a48d-ae3318023e90",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305224a4-027c-482a-9aa7-78d3f9997fa7",
+   "type": "author",
+   "attributes": {
+    "name": "Kobayashi Jin",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "b68a8aa3-ac2b-4f66-bb09-adee3f32b323",
+     "type": "manga"
+    },
+    {
+     "id": "1ad3344a-c320-48ff-a290-61fa711d83b1",
+     "type": "manga"
+    },
+    {
+     "id": "a4ce9279-0228-41eb-890a-c57380f52fbe",
+     "type": "manga"
+    },
+    {
+     "id": "89ed5db9-c9e5-4a90-b29b-87fbca7a6f86",
+     "type": "manga"
+    },
+    {
+     "id": "54c2de19-889c-4b04-b9f0-39e28a769a98",
+     "type": "manga"
+    },
+    {
+     "id": "a6e0940a-5555-4c64-b844-b6bde03143d7",
+     "type": "manga"
+    },
+    {
+     "id": "d805919a-88e9-4dd2-9c81-fb9a76789699",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3052e9cb-aa0a-4315-9770-a7838da83cc0",
+   "type": "author",
+   "attributes": {
+    "name": "Gogochan",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": "https://twitter.com/gogochan0505",
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-10-05T10:47:24+00:00",
+    "updatedAt": "2023-10-05T11:03:55+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "e04f46e8-8bff-421c-b328-1135df81d950",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30559a30-7a67-4721-856a-b019bf9a482c",
+   "type": "author",
+   "attributes": {
+    "name": "Kawata Yushi",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "54e8ff24-8631-461a-a7a4-449fb71fb65a",
+     "type": "manga"
+    },
+    {
+     "id": "f4bbb127-3951-44af-8c31-2d7aecc5c086",
+     "type": "manga"
+    },
+    {
+     "id": "7a10d20e-aec9-4d4f-b732-7402c2ef550d",
+     "type": "manga"
+    },
+    {
+     "id": "d38ffe07-4733-4a23-a76a-a1a6ff985abe",
+     "type": "manga"
+    },
+    {
+     "id": "e78a2ecd-9e95-439f-a92a-2ef23a33502e",
+     "type": "manga"
+    },
+    {
+     "id": "57f31274-8b36-4f31-8d97-ac1b79f5e409",
+     "type": "manga"
+    },
+    {
+     "id": "0fe91d96-738a-4fec-b518-d00c20e85a89",
+     "type": "manga"
+    },
+    {
+     "id": "6e4ec889-af10-4f4b-a067-db90d0bed86e",
+     "type": "manga"
+    },
+    {
+     "id": "5c9161ef-11f4-4409-ada1-c61ecf5ef039",
+     "type": "manga"
+    },
+    {
+     "id": "fb01ad8e-571e-4582-84ac-663086348fb6",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3055af42-2403-43bc-9841-41ce40b96b1b",
+   "type": "author",
+   "attributes": {
+    "name": "Jako (II)",
+    "imageUrl": null,
+    "biography": {
+     "en": "Not to be confused with the doujin artist Jako\n\n**Trackers:**\n\n- [AniList](https://anilist.co/staff/284854/Jako)"
+    },
+    "twitter": "https://twitter.com/jaco_jaco_jaco_",
+    "pixiv": "https://www.pixiv.net/en/users/6571233",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2024-10-03T10:00:49+00:00",
+    "updatedAt": "2024-10-03T10:05:25+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "b12ff4f0-e300-4ca4-82cc-44c0f545205e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3057b7cc-7cf0-4c3e-bef1-9b180e26ddfb",
+   "type": "author",
+   "attributes": {
+    "name": "Choi Eun Kyung",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-10-29T18:18:33+00:00",
+    "updatedAt": "2022-10-29T18:18:33+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "dca0ba98-035e-498e-ae8f-55e144b4fd7b",
+     "type": "manga"
+    },
+    {
+     "id": "20692f23-58f8-4fff-bb39-7fecd0e4152e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305911e7-9709-4324-8a50-f847d6eeb58b",
+   "type": "author",
+   "attributes": {
+    "name": "Yamamoto Takato",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "fa64adbc-fb1b-44bd-ab4a-45bad1cc3e69",
+     "type": "manga"
+    },
+    {
+     "id": "16a3b159-4009-4db6-958e-6722c00a1d10",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30591e78-353d-460e-98c8-5d0ddfc63e12",
+   "type": "author",
+   "attributes": {
+    "name": "Imatani Tecchuu",
+    "imageUrl": null,
+    "biography": {
+     "en": "**Name In Native Language:** 今谷鉄柱"
+    },
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-12-03T09:48:37+00:00",
+    "updatedAt": "2025-03-05T02:35:08+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "5d4016cc-b654-4358-bcd6-fccec0c6aa0f",
+     "type": "manga"
+    },
+    {
+     "id": "b9e1a2dd-f02b-4dd9-aa41-a2988e9f85ad",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "30596f20-d937-4bb7-8f88-b62e8c9493cf",
+   "type": "author",
+   "attributes": {
+    "name": "mmu2000 (Circle)",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9174344a-b2e2-4d75-baab-c4c62cdd9208",
+     "type": "manga"
+    },
+    {
+     "id": "1ecf7beb-777f-4d31-93bd-61474f80c549",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3059acb2-29f4-4058-901d-04cc1b8a4e5d",
+   "type": "author",
+   "attributes": {
+    "name": "Seokan Dubui",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2025-06-18T05:07:04+00:00",
+    "updatedAt": "2025-06-18T05:07:04+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "2005eef6-ded9-42f4-89f2-6cf497de6c16",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3059b032-442e-4396-ab3e-b314c8b3f42e",
+   "type": "author",
+   "attributes": {
+    "name": "Ishihara Shinichi",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2023-05-26T05:26:54+00:00",
+    "updatedAt": "2023-05-26T05:26:54+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "4242d2e9-c92d-4d74-8da0-96034a99acb9",
+     "type": "manga"
+    },
+    {
+     "id": "41c50f32-f374-4574-8f57-2858c6e07c24",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "3059be06-8f45-458b-93d9-fd16c3e41fbb",
+   "type": "author",
+   "attributes": {
+    "name": "Koga Shirou",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": "https://twitter.com/kg4row",
+    "pixiv": "https://www.pixiv.net/member.php?id=324429",
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2023-05-12T04:16:45+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "11f236fa-3aa3-45f5-bf55-bcd59c9c3165",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305a7aa2-54e8-4dc1-a6b4-59e5c68d6eb6",
+   "type": "author",
+   "attributes": {
+    "name": "Hoshino Minato",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2022-03-02T22:48:10+00:00",
+    "updatedAt": "2022-03-02T22:48:10+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "9ddcaeec-813b-4381-8fe1-e2867bcfd2d5",
+     "type": "manga"
+    },
+    {
+     "id": "71d802ab-01bf-4a2b-bfb8-9abb4d82ce3d",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305bbdcc-6467-43f6-957f-bcf97a125508",
+   "type": "author",
+   "attributes": {
+    "name": "Yamaoka Yui",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "98d501ca-3899-4b28-8d1c-401575e67314",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305be99d-50ae-471c-8414-78c09c7ef398",
+   "type": "author",
+   "attributes": {
+    "name": "大神互娱",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "15a8b217-b46e-47cd-9773-fdcc8b36d14b",
+     "type": "manga"
+    },
+    {
+     "id": "68d9a231-8968-4c88-b257-c8ec877ed233",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "305bf8e2-1b3c-4a2d-bd0c-6793c4bfc212",
+   "type": "author",
+   "attributes": {
+    "name": "Himiko",
+    "imageUrl": null,
+    "biography": {},
+    "twitter": null,
+    "pixiv": null,
+    "melonBook": null,
+    "fanBox": null,
+    "booth": null,
+    "namicomi": null,
+    "nicoVideo": null,
+    "skeb": null,
+    "fantia": null,
+    "tumblr": null,
+    "youtube": null,
+    "weibo": null,
+    "naver": null,
+    "website": null,
+    "createdAt": "2021-04-19T21:59:45+00:00",
+    "updatedAt": "2021-04-19T21:59:45+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "4a5de5c5-6043-42c1-a9bc-9e4ac65c2b08",
+     "type": "manga"
+    }
+   ]
+  }
+ ],
+ "limit": 100,
+ "offset": 0,
+ "total": 75484
+}

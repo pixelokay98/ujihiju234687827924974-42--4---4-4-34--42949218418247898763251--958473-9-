@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "id": 295594,
+   "rootPlaceId": 14403,
+   "name": "Chaos Canyon",
+   "description": "Experience Chaos Canyon - Escape from Desolation Valley, explore the ruins on the cliffs, walk on the Sky Bridge and hold the Battle Cube from invaders! This map features models created by the community, including: PilotLuke, tingc222, and Yahoo.\n\nChaos Canyon is a classic Brick Battle game, and was one of Roblox's first \"official arena maps\". In pure Roblox fashion, the places could be edited by anyone. (This game will be available to tinker with after The Hunt: Roblox 20).\n\n\"One thing we at Roblox have been thinking hard about is how to make sure users can find fun maps on Roblox when they want to play a quick game. In the past this has not been a problem since we didn’t have all that many users... Recently, the number of users who are proficient builders has exploded... If you go to the “Browse Places” tab, you’ll now get exactly 100 pages of places (as of this writing). That’s 1000 places.\" ~ Shedletsky, December 11th, 2006, The Roblox Blog\n\n4eb4-808f-5bf5d4cb7759",
+   "sourceName": null,
+   "sourceDescription": null,
+   "creator": {
+    "id": 1,
+    "name": "Roblox",
+    "type": "User",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+   },
+   "price": null,
+   "allowedGearGenres": [
+    "Ninja"
+   ],
+   "allowedGearCategories": [],
+   "isGenreEnforced": true,
+   "copyingAllowed": false,
+   "playing": 0,
+   "visits": 12194680,
+   "maxPlayers": 10,
+   "created": "2007-05-01T01:09:00.263Z",
+   "updated": "2026-09-25T16:34:55.906Z",
+   "studioAccessToApisAllowed": false,
+   "createVipServersAllowed": false,
+   "universeAvatarType": "MorphToR15",
+   "genre": "Fighting",
+   "genre_l1": "Action",
+   "genre_l2": "Battlegrounds & Fighting",
+   "untranslated_genre_l1": "action",
+   "isAllGenre": false,
+   "isFavoritedByUser": false,
+   "favoritedCount": 57867,
+   "canonicalUrlPath": "/games/14403/Chaos-Canyon",
+   "isContentRestricted": false,
+   "isOfficiallyLicensed": false,
+   "isCommunityLicensed": false
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "_request": "GET /api/v2/taxonomy/stats",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "pending": 4101,
+  "accepted_total": 127,
+  "rejected_total": 96,
+  "withdrawn_total": 541,
+  "accepted_30d": 15,
+  "accepted_7d": 9,
+  "created_30d": 5,
+  "renamed_30d": 0,
+  "merged_30d": 0,
+  "described_30d": 10,
+  "trending_count": 10,
+  "active_count": 3719,
+  "declined_count": 367,
+  "held_count": 5,
+  "recent_accepted": [
+   {
+    "id": "03685be0-fb9e-401a-88c6-da1e8f0c54d1",
+    "action": "describe",
+    "status": "accepted",
+    "score": 184,
+    "voter_count": 263,
+    "proposer": {
+     "id": 3306075,
+     "username": "ANYLOVER",
+     "slug": "anylover",
+     "avatar_url": "avatars/3306075.png?_=107a6714f5ae709a"
+    },
+    "created_at": "2026-05-15T15:22:26.278765Z",
+    "edited_at": "2026-11-08T16:22:56.823411Z",
+    "resolved_at": "2026-12-01T05:51:38.185068Z",
+    "resolved_via": "staff",
+    "resolver": {
+     "id": 1301280,
+     "username": "ranchdong",
+     "slug": "ranchdong",
+     "avatar_url": "avatars/1301280.png?_=b3175e53ccb4396c"
+    },
+    "target_tag": {
+     "id": 6346,
+     "type": "language",
+     "name": "japanese",
+     "slug": "japanese",
+     "url": "/language/japanese/",
+     "count": 349927,
+     "description": "A work made in or translated to Japanese."
+    },
+    "new_description": "A work made in or translated to Japanese.",
+    "accepted_description": "A work made in or translated to Japanese.",
+    "resolved_tag": {
+     "id": 6346,
+     "type": "language",
+     "name": "japanese",
+     "slug": "japanese",
+     "url": "/language/japanese/",
+     "count": 349927,
+     "description": "A work made in or translated to Japanese."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 0
+   },
+   {
+    "id": "12edaddf-8041-4339-8a0b-249fb5bc86bf",
+    "action": "describe",
+    "status": "accepted",
+    "score": 245,
+    "voter_count": 286,
+    "proposer": {
+     "id": 4462342,
+     "username": "TotallyNotISLA",
+     "slug": "totallynotisla",
+     "avatar_url": "avatars/yomi.png"
+    },
+    "proposer_note": "Often depicted in train settings",
+    "created_at": "2026-05-15T02:04:49.316176Z",
+    "edited_at": "2026-11-14T23:32:27.874067Z",
+    "resolved_at": "2026-12-01T05:50:42.628762Z",
+    "resolved_via": "review",
+    "target_tag": {
+     "id": 32745,
+     "type": "tag",
+     "name": "chikan",
+     "slug": "chikan",
+     "url": "/tag/chikan/",
+     "count": 4632,
+     "description": "When a character is molested or groped in public spaces."
+    },
+    "new_description": "When a character is molested or groped in public spaces.",
+    "accepted_description": "When a character is molested or groped in public spaces.",
+    "resolved_tag": {
+     "id": 32745,
+     "type": "tag",
+     "name": "chikan",
+     "slug": "chikan",
+     "url": "/tag/chikan/",
+     "count": 4632,
+     "description": "When a character is molested or groped in public spaces."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 0
+   },
+   {
+    "id": "d9a5ae95-2516-4557-a5d3-1a18a225f377",
+    "action": "describe",
+    "status": "accepted",
+    "score": 265,
+    "voter_count": 336,
+    "proposer": {
+     "id": 4118597,
+     "username": "LwedQ",
+     "slug": "lwedq",
+     "avatar_url": "avatars/4118597.png?_=09bcf3d45bb4f54c"
+    },
+    "created_at": "2026-05-20T18:01:05.272641Z",
+    "edited_at": "2026-11-22T00:49:07.510977Z",
+    "resolved_at": "2026-12-01T05:49:22.465355Z",
+    "resolved_via": "staff",
+    "resolver": {
+     "id": 1301280,
+     "username": "ranchdong",
+     "slug": "ranchdong",
+     "avatar_url": "avatars/1301280.png?_=b3175e53ccb4396c"
+    },
+    "target_tag": {
+     "id": 29963,
+     "type": "language",
+     "name": "chinese",
+     "slug": "chinese",
+     "url": "/language/chinese/",
+     "count": 166935,
+     "description": "A work made in or translated to Chinese."
+    },
+    "new_description": "A work made in or translated to Chinese.",
+    "accepted_description": "A work made in or translated to Chinese.",
+    "resolved_tag": {
+     "id": 29963,
+     "type": "language",
+     "name": "chinese",
+     "slug": "chinese",
+     "url": "/language/chinese/",
+     "count": 166935,
+     "description": "A work made in or translated to Chinese."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 5
+   },
+   {
+    "id": "33cad70e-d8ce-4990-a842-41270231e093",
+    "action": "describe",
+    "status": "accepted",
+    "score": 273,
+    "voter_count": 300,
+    "proposer": {
+     "id": 483175,
+     "username": "Frozehunter",
+     "slug": "frozehunter",
+     "avatar_url": "avatars/yomi.png"
+    },
+    "created_at": "2026-05-15T06:11:08.632931Z",
+    "edited_at": "2026-10-13T05:16:54.043107Z",
+    "resolved_at": "2026-12-01T05:49:00.861291Z",
+    "resolved_via": "review",
+    "target_tag": {
+     "id": 10314,
+     "type": "tag",
+     "name": "schoolgirl uniform",
+     "slug": "schoolgirl-uniform",
+     "url": "/tag/schoolgirl-uniform/",
+     "count": 95056,
+     "description": "Character(s) wear a school girl uniform in a sexual scene."
+    },
+    "new_description": "Character(s) wear a school girl uniform in a sexual scene.",
+    "accepted_description": "Character(s) wear a school girl uniform in a sexual scene.",
+    "resolved_tag": {
+     "id": 10314,
+     "type": "tag",
+     "name": "schoolgirl uniform",
+     "slug": "schoolgirl-uniform",
+     "url": "/tag/schoolgirl-uniform/",
+     "count": 95056,
+     "description": "Character(s) wear a school girl uniform in a sexual scene."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 0
+   },
+   {
+    "id": "defcf908-b0b9-4154-93d5-f252bc0a8072",
+    "action": "describe",
+    "status": "accepted",
+    "score": 370,
+    "voter_count": 401,
+    "proposer": {
+     "id": 483175,
+     "username": "Frozehunter",
+     "slug": "frozehunter",
+     "avatar_url": "avatars/yomi.png"
+    },
+    "created_at": "2026-05-16T07:12:36.237240Z",
+    "edited_at": "2026-11-27T06:17:02.879045Z",
+    "resolved_at": "2026-12-01T05:48:13.524727Z",
+    "resolved_via": "staff",
+    "resolver": {
+     "id": 1301280,
+     "username": "ranchdong",
+     "slug": "ranchdong",
+     "avatar_url": "avatars/1301280.png?_=b3175e53ccb4396c"
+    },
+    "target_tag": {
+     "id": 15348,
+     "type": "tag",
+     "name": "ffm threesome",
+     "slug": "ffm-threesome",
+     "url": "/tag/ffm-threesome/",
+     "count": 39293,
+     "description": "A kind of group sex involving two females and one male."
+    },
+    "new_description": "A kind of group sex involving two females and one male.",
+    "accepted_description": "A kind of group sex involving two females and one male.",
+    "resolved_tag": {
+     "id": 15348,
+     "type": "tag",
+     "name": "ffm threesome",
+     "slug": "ffm-threesome",
+     "url": "/tag/ffm-threesome/",
+     "count": 39293,
+     "description": "A kind of group sex involving two females and one male."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 2
+   },
+   {
+    "id": "70fb2462-ac9e-4e6c-b835-711b84427070",
+    "action": "create",
+    "status": "accepted",
+    "score": 58,
+    "voter_count": 65,
+    "proposer": {
+     "id": 6053038,
+     "username": "tvyc",
+     "slug": "tvyc",
+     "avatar_url": "avatars/yomi.png"
+    },
+    "created_at": "2026-05-14T19:37:15.507109Z",
+    "edited_at": "2026-11-13T11:57:12.917172Z",
+    "resolved_at": "2026-11-30T02:18:23.369463Z",
+    "resolved_via": "review",
+    "new_name": "succubus",
+    "new_type": "tag",
+    "new_description": "A kind of female sex demon with magical powers that she may use to arouse and seduce men.",
+    "accepted_type": "tag",
+    "accepted_name": "succubus",
+    "accepted_description": "A kind of female sex demon with magical powers that she may use to arouse and seduce men.",
+    "resolved_tag": {
+     "id": 171185,
+     "type": "tag",
+     "name": "succubus",
+     "slug": "succubus",
+     "url": "/tag/succubus/",
+     "count": 13,
+     "description": "A kind of female sex demon with magical powers that she may use to arouse and seduce men."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 0
+   },
+   {
+    "id": "1efa17e6-e951-4219-8d4f-07fe27476dc2",
+    "action": "create",
+    "status": "accepted",
+    "score": 595,
+    "voter_count": 650,
+    "proposer": {
+     "id": 3607621,
+     "username": "Rafugapu",
+     "slug": "rafugapu",
+     "avatar_url": "avatars/3607621.png?_=b94c8480880e6c65"
+    },
+    "created_at": "2026-05-13T21:28:24.440853Z",
+    "edited_at": "2026-11-13T11:53:44.986177Z",
+    "resolved_at": "2026-11-30T01:50:00.935934Z",
+    "resolved_via": "review",
+    "new_name": "incubus",
+    "new_type": "tag",
+    "new_description": "A kind of male sex demon with magical powers that he may use to arouse and seduce women.",
+    "accepted_type": "tag",
+    "accepted_name": "incubus",
+    "accepted_description": "A kind of male sex demon with magical powers that he may use to arouse and seduce women.",
+    "resolved_tag": {
+     "id": 171184,
+     "type": "tag",
+     "name": "incubus",
+     "slug": "incubus",
+     "url": "/tag/incubus/",
+     "count": 11,
+     "description": "A kind of male sex demon with magical powers that he may use to arouse and seduce women."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 14
+   },
+   {
+    "id": "2433d659-8421-4b31-8858-b2b8acf6c87f",
+    "action": "describe",
+    "status": "accepted",
+    "score": 354,
+    "voter_count": 369,
+    "proposer": {
+     "id": 519860,
+     "username": "dark3ye",
+     "slug": "dark3ye",
+     "avatar_url": "avatars/yomi.png"
+    },
+    "created_at": "2026-05-17T13:21:33.169459Z",
+    "edited_at": "2026-11-04T03:47:26.652813Z",
+    "resolved_at": "2026-11-29T12:39:40.214595Z",
+    "resolved_via": "review",
+    "target_tag": {
+     "id": 24967,
+     "type": "tag",
+     "name": "sumata",
+     "slug": "sumata",
+     "url": "/tag/sumata/",
+     "count": 2941,
+     "description": "Intercrural sex. Thighjob."
+    },
+    "new_description": "Intercrural sex. Thighjob.",
+    "accepted_description": "Intercrural sex. Thighjob.",
+    "resolved_tag": {
+     "id": 24967,
+     "type": "tag",
+     "name": "sumata",
+     "slug": "sumata",
+     "url": "/tag/sumata/",
+     "count": 2941,
+     "description": "Intercrural sex. Thighjob."
+    },
+    "comment_count": 0,
+    "recent_comments": [],
+    "reviews": [],
+    "example_count": 0
+   }
+  ]
+ }
+}

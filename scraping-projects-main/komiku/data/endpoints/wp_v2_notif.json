@@ -1,0 +1,47 @@
+[
+ {
+  "id": 5976,
+  "count": 132,
+  "description": "",
+  "link": "https://secure.komikid.org/notif/update/",
+  "name": "update",
+  "slug": "update",
+  "taxonomy": "notif",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/notif/5976",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/notif"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/notif"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?notif=5976"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,540 @@
+[
+  {
+    "name": "profile",
+    "endpoint": "/v2.8/profile",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "profile",
+      "numberFix",
+      "settings",
+      "otherAppsSetting",
+      "premiumType",
+      "profileForm",
+      "bp"
+    ]
+  },
+  {
+    "name": "my-profile",
+    "endpoint": "/v2.8/my-profile",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "account",
+    "endpoint": "/v2.8/account",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "user",
+    "endpoint": "/v2.8/user",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "user-info",
+    "endpoint": "/v2.8/user-info",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "get-profile",
+    "endpoint": "/v2.8/get-profile",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "profile-info",
+    "endpoint": "/v2.8/profile-info",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "my-tags",
+    "endpoint": "/v2.8/my-tags",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "tags",
+    "endpoint": "/v2.8/tags",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "tag-list",
+    "endpoint": "/v2.8/tag-list",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "my-tag-list",
+    "endpoint": "/v2.8/my-tag-list",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "spam-info",
+    "endpoint": "/v2.8/spam-info",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "cleared",
+      "spamCountFor24Hour",
+      "spamCountFor6Hour",
+      "dailyCallSpam",
+      "allTimesCallSpam",
+      "spamImage",
+      "spamVideo",
+      "spamSetting",
+      "spamCountDiff",
+      "country",
+      "countryCode"
+    ]
+  },
+  {
+    "name": "number-info",
+    "endpoint": "/v2.8/number-info",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "statistics",
+    "endpoint": "/v2.8/statistics",
+    "httpStatus": null,
+    "meta": null,
+    "resultKeys": [],
+    "error": "Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  {
+    "name": "number-statistics",
+    "endpoint": "/v2.8/number-statistics",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "report-count",
+    "endpoint": "/v2.8/report-count",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "search-count",
+    "endpoint": "/v2.8/search-count",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "spam-score",
+    "endpoint": "/v2.8/spam-score",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "settings",
+    "endpoint": "/v2.8/settings",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "devices",
+    "endpoint": "/v2.8/devices",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "sessions",
+    "endpoint": "/v2.8/sessions",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "device-list",
+    "endpoint": "/v2.8/device-list",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "premium",
+    "endpoint": "/v2.8/premium",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "subscription-detail",
+    "endpoint": "/v2.8/subscription-detail",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "products",
+    "endpoint": "/v2.8/products",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "tag-views",
+    "endpoint": "/v2.8/tag-views",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "profile-views",
+    "endpoint": "/v2.8/profile-views",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "who-searched",
+    "endpoint": "/v2.8/who-searched",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "search-history",
+    "endpoint": "/v2.8/search-history",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "getcontact-web",
+    "endpoint": "/v2.8/getcontact-web",
+    "httpStatus": 404,
+    "meta": {
+      "httpStatusCode": 404,
+      "errorCode": "404003",
+      "errorMessage": "Page not found"
+    },
+    "resultKeys": []
+  },
+  {
+    "name": "raw_search_source_search",
+    "endpoint": "/v2.8/search",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "profile",
+      "badge",
+      "rewardedAd",
+      "voip",
+      "videoCall",
+      "chat",
+      "closeAdBtn",
+      "newTagCount",
+      "deletedTagCount",
+      "deletedTagRequestButton",
+      "config",
+      "addTagButton",
+      "spamInfo",
+      "trust",
+      "numberFix",
+      "searchedHimself",
+      "shouldInvite",
+      "limitedResult",
+      "newInviteFlow",
+      "teaser",
+      "premiumType",
+      "subscriptionInfo",
+      "showPrivatePopup",
+      "dialerPermission",
+      "adSettings",
+      "inviteText",
+      "inviteTextUI",
+      "customEvents",
+      "privateMode",
+      "showPaywallDirectly",
+      "showPrivateModeSetting",
+      "premiumDialog",
+      "ratingOptions",
+      "verify",
+      "event",
+      "bots",
+      "comments",
+      "rating",
+      "business",
+      "bVer",
+      "bp",
+      "placeDetails",
+      "communicationChannel",
+      "suggestAddable",
+      "communitySuggestion",
+      "teliSettings",
+      "isBlockedBySearchedUser",
+      "note",
+      "hasAccount",
+      "sc",
+      "sendProtectionNudge",
+      "nativeblocks",
+      "t",
+      "tagFlow"
+    ]
+  },
+  {
+    "name": "raw_search_source_profile",
+    "endpoint": "/v2.8/search",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "profile",
+      "badge",
+      "rewardedAd",
+      "voip",
+      "videoCall",
+      "chat",
+      "closeAdBtn",
+      "newTagCount",
+      "deletedTagCount",
+      "deletedTagRequestButton",
+      "config",
+      "addTagButton",
+      "spamInfo",
+      "trust",
+      "numberFix",
+      "searchedHimself",
+      "shouldInvite",
+      "limitedResult",
+      "newInviteFlow",
+      "teaser",
+      "premiumType",
+      "subscriptionInfo",
+      "showPrivatePopup",
+      "dialerPermission",
+      "adSettings",
+      "inviteText",
+      "inviteTextUI",
+      "customEvents",
+      "privateMode",
+      "showPaywallDirectly",
+      "showPrivateModeSetting",
+      "premiumDialog",
+      "ratingOptions",
+      "verify",
+      "event",
+      "bots",
+      "comments",
+      "rating",
+      "business",
+      "bVer",
+      "bp",
+      "placeDetails",
+      "communicationChannel",
+      "suggestAddable",
+      "communitySuggestion",
+      "teliSettings",
+      "isBlockedBySearchedUser",
+      "note",
+      "hasAccount",
+      "sc",
+      "sendProtectionNudge",
+      "nativeblocks",
+      "t",
+      "tagFlow"
+    ]
+  },
+  {
+    "name": "raw_number-detail_source_profile",
+    "endpoint": "/v2.8/number-detail",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "tags",
+      "deletedTags",
+      "deletedTagCount",
+      "subscriptionInfo",
+      "deletedTagRequestButton",
+      "verify",
+      "infoBanner",
+      "teaser",
+      "isBlockedBySearchedUser",
+      "adSettings",
+      "tagGroupingEnabled"
+    ]
+  },
+  {
+    "name": "raw_number-detail_source_search",
+    "endpoint": "/v2.8/number-detail",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "tags",
+      "deletedTags",
+      "deletedTagCount",
+      "subscriptionInfo",
+      "deletedTagRequestButton",
+      "verify",
+      "infoBanner",
+      "teaser",
+      "isBlockedBySearchedUser",
+      "adSettings",
+      "tagGroupingEnabled"
+    ]
+  },
+  {
+    "name": "raw_subscription_full",
+    "endpoint": "/v2.8/subscription",
+    "httpStatus": 200,
+    "meta": {
+      "httpStatusCode": 200,
+      "errorCode": null,
+      "errorMessage": null
+    },
+    "resultKeys": [
+      "subscriptionInfo"
+    ]
+  }
+]

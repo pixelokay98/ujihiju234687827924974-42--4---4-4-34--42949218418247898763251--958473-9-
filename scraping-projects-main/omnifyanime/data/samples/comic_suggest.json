@@ -1,0 +1,79 @@
+{
+ "request": "GET /comic/suggest?q=solo+leveling&limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "62",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "id": "c2-5c612573-fe38-42df-8618-dc3de1c9d04a",
+    "title": "Solo Leveling",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/XZp65Jf9VWoyDliVZ1DXiDKAhDNFwo-UgHZ99bbCL0wjWqgHCsO49BgPq5T0bXh6Lz0bPCwpKoAdwOqUW3wfNqoWC1U5rGt51I-rO8voj43kg1jcSTPxt-aliiey7jwOwmFy3uQtf_qVZepeOuXzktKLnA.png",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 9.9,
+    "latest_chapter": 180,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+    "title": "Solo Leveling : Ragnarok",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/owVadQrTc_PbO8hKLOI7V-zkUkOQQ5Z_RuYsozUEwAPYcO0BkV4QcBtFdo_x3Wqb9ta85OI-er0h5-pBqjfTK30o1PZl6O4u0u3z_neMMY1I0qF1lKQYE-JmDMzJfHFUc40Bl6kMcjZ08h2dNFB3VPCFnqGV1rB4ItBXZ9QovDeguJwh6KGFxf35.png",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 8.5,
+    "latest_chapter": 75,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-c997bb12-9d0a-4112-968e-55787fefb413",
+    "title": "Solo Leveling Side Story",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/dNPIV6WBewAcB6yEW6DxP5NPaA010G5LwT6XesqFDRNd0Lmd7iv15r1yZToAdVMY6QhvlhujpllJZSjw29fOqCeTt-jCvDDEClOnkB_1_5SIsHtzKP88lZWA-qWkBXffwNQV78T3AVtatBLUxyYk0fc9pA.png",
+    "type": "manhwa",
+    "status": "finished",
+    "rating": 8.5,
+    "latest_chapter": 21,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f436aae8-c2b2-4108-85c3-4f82e80179b6",
+    "title": "Solo Leveling ARISE: Hunter Origin",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/-hM48Xczk0z_n2UQ6ngsXmHmNiwfyfnss7WyzC8_anSfjacYjwP66NwfvB2yGmBeWYrbF_w4eR7lOPW69sb03AqHsl6pJl3H8Z0af-IOOpgPirvT4NE0X6khmPcaiBhDYeA7YxP-Yhpg3yNZtNaVmZ16BcOKIA7c15RvMZKvdvyDj3eZMlsjenY0.png",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 7.5,
+    "latest_chapter": 17,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-b5f07831-f952-4919-af7c-aae4cadeb607",
+    "title": "The Regressed Son Of A Duke Is An Assassin",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/IrzUxohLhs7AASxnPnXIfssXS8yoci06m96amVJlzP1v4I7JG_dT9Pnu8zE1uD_gAeCxDmeDLp6dcaG7TV7plFrtqIJ1L336QB77q8z6GJH_qwZ_sLEe-8oJzPp4uzQlUz6VAEIuO7vANVhrghwUJw-kC87x3zu4tK8u32YDpwn1boS-7f3ZI4aW.png",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 9,
+    "latest_chapter": 156,
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

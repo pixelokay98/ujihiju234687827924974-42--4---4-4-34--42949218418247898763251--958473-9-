@@ -1,0 +1,176 @@
+{
+ "request": "GET /anime/popular?period=weekly&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "68",
+  "x-ratelimit-reset": "1796823835"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "km-4873-steel-ball-run-jojo-no-kimyou-na-bouken",
+    "title": "JoJo no Kimyou na Bouken: Steel Ball Run - 1st STAGE",
+    "alt_titles": [
+     "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+     "ジョジョの奇妙な冒険 スティール・ボール・ラン 1st STAGE",
+     "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+     "SBR",
+     "ГОНКА «СТАЛЬНОЙ ШАР»: Невероятные приключения ДжоДжо",
+     "Перегони «Сталева куля»: Химерні пригоди ДжоДжо",
+     "Steel Ball Run: JoJo no Kimyou na Bouken"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/G8uY4L0-D8qs0fW5NyZPZYvWwbC8xiZbYEDQnHObrleG8Vih8HywkDjhmYlEuvqDQamitoISuSFIzak35_0j6YDUVEOQ1mMSTGTxJXUein3VrSMCrP32gplKCuLdfK3rk6UmvCQ4k7qBcGyyNAGePcpMqM1Sz80D251--lrAUTNwu-oy2_TPz92KvpJpMOWS-FOmGmVb_hQEpJCYyBRvnccWW_y6FWBPLqRHIUymuDDildUr95Y.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/rPOsuK7n0Sz4arXtpbqnxQ-riRVRIRyhlxxEItg-pwnerknTaiWLywYYaBeEYflHlyB-w7KJLt_R7SRBZjQnKKpqdx7TMPGBlqliPZtWDaPV0LUsuBfxvd4FHHP1DelmuGxNaSrTHGsc8tZieexbDv7W5whZaE27o2-T43w3OhN5evyGYFQdfDm1rH1XyBpWtF9a_B6a8XajRC2GpUmDIt4IDBtoiej5bgxSEy8TeItuIi71Bg.png",
+    "rating": "8.7",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Mystery",
+     "Sports",
+     "Supernatural"
+    ],
+    "views": 88448,
+    "favorites": 3730,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "black-clover-2nd-season",
+    "title": "Black Clover 2nd Season",
+    "alt_titles": [
+     "Black Clover Season 2",
+     "ブラッククローバー 第2期"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/1GqoSnoQabkDa9nAT3F0doifJMLRWl13BdPXmBhhqo9hbA9yysujpbYHKdsW3nnQE4wdgesiuEBy3UUlInmAQTx86QGpj0HCQVmJFa4wVjo-utmfJdOD4nhwM2eD2lSgIqpNrVumIT5vLZ33rKgfOajEg2ZnBV45OnvmY-YrcfhPEEt1Xs8zmR1WWLYxfy30Ih8xJZkwi5hPVl5zk8gldQQ4GzYk057hV3e8Zy67MfN-_O-w338.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/XH2EzXvh8LcdFOEW3BQXP8iHmytYRaKHxJenfUSbaVcLkOvbYpAxoRu2WlkoY6bS1tEZ17w5sxakgbI9mgbwEsbx5gIRt8JRdIRGIQJBirVs5wkAFWtb3isyItNE7RBZLEYvlw5rVK2WRirPCkcPN4_H02h8mukR_9-pOYFb9M4sv_lBDhHFW3RDs2cwKDEHe6Wh4WK_xh3BOC6ZMEL2BRJgFZkyHAnKeemddvaZ3dLnaXAB1g.png",
+    "rating": "8.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Shounen"
+    ],
+    "views": 116475,
+    "favorites": 4130,
+    "current_episode": 10,
+    "available_qualities": []
+   },
+   {
+    "id": "op-indonesia",
+    "title": "ONE PIECE",
+    "alt_titles": [
+     "ワンピース",
+     "海贼王",
+     "וואן פיס",
+     "ون بيس",
+     "วันพีซ",
+     "Vua Hải Tặc",
+     "All'arrembaggio!",
+     "Tutti all'arrembaggio!",
+     "Ντρέηκ, το Κυνήγι του Θησαυρού",
+     "OP",
+     "Ван-Пис"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/V3s_WYLlCtCTJQe1nTknDzcnGqAO76t_qG-nMMjhpZpqml_-g90tWETXQG0CrdrcjuRSa-Gd4Guhdg54YVumehcctH5m2izYxX73IiQwmmMIpX_od40EP9CElssOFIK8_Pu3wCGb2r3bcPgu3sakAx-Pefandb7dL5xmIkx4r5F5FWq--jcjLLr77gY45P_kU33LWBD9Rv_rajOSkOC_1Op8Q77fZUZeV71UJf6_50AMAg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/TbcuEc3mQdH2QlrrE52Y_FfLFm0I-dI1WTOVwhkJbYKSA6ABhoMeX9kEyjB3GtF5A9mL1Udl3dkMrb6dCO2jr6OHclPOMrNEn_3EScS9Yg7NonMSzMJbE0q8QpCITtWpfcqGJqD0_m0f55QqJFp1pfG9hgAHh_UQbDpyqCh5ujfGbYex6SHB1jC7QY7WsnF9TnA7qE0VM_jt93noVn71Q1DrWEF1ZTFoYX88XukuylO33A.png",
+    "rating": "8.7",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Super Power",
+     "Shounen"
+    ],
+    "views": 774593,
+    "favorites": 111379,
+    "current_episode": 1180,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5210-kusuriya-no-hitorigoto-3rd-season",
+    "title": "Kusuriya no Hitorigoto 3rd Season",
+    "alt_titles": [
+     "The Apothecary Diaries Season 3",
+     "薬屋のひとりごと 第3期",
+     "Les Carnets de l'Apothicaire Saison 3",
+     "Die Tagebücher der Apothekerin Season 3",
+     "Diários de uma Apotecária 3ª Temporada",
+     "Монолог фармацевта 3",
+     "Los diarios de la boticaria temporada 3"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/rgnRTsC3JwFdge2ZLeHoCfadZwuYmjgG8THb-wGD3YZVK862dhU5_Ang0dOHsvYwClWPUjTSmJuWpdOFgDHluZZBhH473-Z7rCkT9tjq_zDnA-3cba6xNQCn4sIxqfaGmPTNrVKskebiVKBkdWkuJeb-2CGyJBYH9yb0B87X4uzH12N5QxO-qXUbgCgP3p0Yoa0EqMH3h6iMbcfV2EdvrZRYwG9lKKFxno_HnH7QElzHSN0Ggik.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/9pg3uAXa7wOIbdzbctreOHK3Hqqx_cZltFeNrYk6G9F2-VFeiZN3ki9Q9uHXO6hCgCU_N3BInzYsS6E12yLlpGa_-nnJ6YKNDTeaZOM5mPeA25alo56X20vJNvApy4QH95QEU4FEYqV-GdvBAPrRqaWuW4Tk542uwHBYVIGbmBD42WZFwtUsz-d_34PrP9fzpmp_tE_QKS4WeT97JuSlDH377X_zQvNN4YSTO-PeunnTACpLVg.png",
+    "rating": "8.5",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Mystery"
+    ],
+    "views": 119275,
+    "favorites": 3297,
+    "current_episode": 10,
+    "available_qualities": []
+   },
+   {
+    "id": "km-2296-xian-ni",
+    "title": "Xian Ni",
+    "alt_titles": [
+     "Renegade Immortal",
+     "仙逆",
+     "Pemberontak Abadi"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/AUgbi-cLKvYThJ7iwzz3bPebQIX0HGzPaj3hksy5HO8ojxrffeOx4-SImDU83WZukzrHNh6RrG5wHc34UmLzQnVMvKxzErRB1-1pyrYV4HhfgUeY-H4CH0rfstR1VGHidv_DC0pIUJIfnvIXTrS6r6OkBJDFoaFihZiqNyYTQDi8RR1VZOlEyoJfQJg-J2d8Wn3pW5yDis0zVmQPaCsOexcECJnTSA8VX3XNDGm4kneGvoQK6HE.png",
+    "rating": "8.3",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "views": 6925,
+    "favorites": 457,
+    "current_episode": 170,
+    "available_qualities": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "request": "GET /comic/similar?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "63",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "id": "c2-4751525f-359c-423a-9fdb-44d40ac8105d",
+    "title": "The Return Of the Crazy Demon",
+    "alt_titles": [
+     "광마회귀",
+     "Return of The Mad Demon",
+     "狂魔重生",
+     "狂魔重生記",
+     "狂魔回帰",
+     "O retorno do demônio louco",
+     "El regreso del demonio loco",
+     "Le retour du démon fou",
+     "Gwangma Hoegwi",
+     "Gwangmahoegwi",
+     "狂魔回歸"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.5,
+    "follows_total": 72995,
+    "rank": 62,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/-gPlTs3vIAmE6E12sTA76SnB2D1MCv0DGI6nEisQrIzS_-9hF-oSn93hizukslNa4cvfT_UXXq_ePFxSw5MZv2UqUTKUI1hjnZX-Sk3YyGasmQVfoH76Zhqew5MeRRiylNxhYz2WyzgoOTkjQkP4z86spUVjqGYjD92LRNxjcC25fI-6BmEfzW-z.png",
+    "synopsis": "Yi Zaha Crazy Demon yang tergilagila pada seni bela diri Saat dia melarikan diri setelah mencuri Heavenly Pearl dari Lord Kultus Demonic dia jatuh dari tebing Setelah berpikir bahwa semuanya sudah berakhir dia membuka matanya untuk melihat bahwa dia telah kembali ke saat dia menjadi Servant Dan dia dipukuli karena sesuatu yang tidak dia lakukan Crazy Demon yang kembali ke awal hariharinya sebagai Servant",
+    "latest_chapter": 223,
+    "chapter_updated_at": "4d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-6b7ef493-48f9-4f53-976c-a01e4659ae03",
+    "title": "Rebuild Of Icy Mount Hua Sect",
+    "alt_titles": [
+     "Ice Plum Blossom",
+     "Apricot Flower on Ice Sheet",
+     "빙상매화",
+     "Plum Flowers Over the Ice",
+     "Reconstrucción de la helada Secta del Monte Hua"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 172,
+    "rank": 1526,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/Kzgw-K1HVBgy6ZSNhJURXoc2Nk6guo6F36pSvWatAzNZPD-UGpIeGrpoGXe-gwPG40ce76pO2rta23f5H0hTkBJhDamqNGkO_6hhLLeBmm5ZVtzd4zUYGVk029wJ7MVOozo3ewNHUMSmcJsfpPjdPqn6rQ.png",
+    "synopsis": "Di atas es aku akan membuat mekar bunga plum biru Sekte Gunung Hua yang runtuh dalam semalam akibat aliansi antara sekte ortodoks dan nonortodoks Lee Seon mengeluarkan perintah militer untuk mengejar Cheon Bi yang melarikan diri Cheon Bi lolos dari pengejaran dan melarikan diri ke Laut Utara tapi menderita luka serius Cheon Bi kehilangan semua energi internalnya yang merupakan dasar dari seni bela diri karena cedera parah dan lingkungan Laut Utara Dalam keputusasaannya pemilik Laut Utara Baek Soyu muncul di hadapannya Setelah mengenali potensi tak terbatas yang dimiliki Cheonbi dalam satu pandangan Baek Soyu memutuskan untuk menjadikan Cheonbi sebagai mentornya untuk mewarisi keterampilan dan pengetahuannya Cheon Bi memutuskan untuk membangun kembali Sekte Gunung Hua setelah mempelajari cara menggunakan Yin Qi dan menggunakan Pedang Salju Es dari Baek Soyu",
+    "latest_chapter": 24,
+    "chapter_updated_at": "736d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+    "title": "Records of the Demonic Path’s Return",
+    "alt_titles": [
+     "Record of the Devil Path's Return",
+     "The Demon Faction's Return",
+     "마도귀환록",
+     "Chronicles of the Demon Faction's Return",
+     "Record of the Demonic Cultivation's Return",
+     "Registros do Retorno do Caminho Demoníaco",
+     "Regreso de la senda demoníaca",
+     "魔道回帰録",
+     "魔道重生录",
+     "魔道重生記"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 5874,
+    "rank": 776,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/i4fYymm_yXOeD1ztqhXaqt0G7JVKQH2bp3cjw9YDT7E4RsJYSzmW2Pf1Q0YwJoteknn2IPrvvhccXfCmcDlHHMUIUWtJ_-JAKQluY0HSwWvzYKA7juKDC38NOr8eDIx0ftGoqxiouziIc0_Em1mEqMTV0w.png",
+    "synopsis": "Myeong Woon melarikan diri ke desa terpencil untuk menghindari perebutan kepimpinan kultus divine heavenly demon Namun meskipun dia tidak tertarik dengan kursi kepimpinan dia tetap tidak bisa menghindari pertarungan melawan saudarasaudaranya Sampai pada suatu ketika dia didatangi oleh salah satu pasukan dari kultus divine heavenly demon dan berakhir mati di tangan kakaknya sendiri seharusnya begitu tapi takdir berkata lain dengan memberinya kesempatan kedua",
+    "latest_chapter": 75,
+    "chapter_updated_at": "361d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-7276358b-caf5-47bb-a186-f1a008897949",
+    "title": "The Heavenly Path Is Not Stupid",
+    "alt_titles": [
+     "这个天道不昏庸",
+     "Zhege Tiandao Bu Hunyong",
+     "Zhège Tiāndào Bù Hūnyōng",
+     "This Heavenly Law Is No Muddlehead",
+     "O Dao Celestial Não É Estupido",
+     "Thiên Đạo Này Cũng Không Ngốc Lắm",
+     "El Camino Celestial no es Estúpido",
+     "El Dao Celestial no es una Estupidez",
+     "Zhe Ge Tian Dao Bu Hun Yong",
+     "天道〜異世界のプログラマー〜"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 14207,
+    "rank": 623,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/FmfxvraCCMQiiU7xnX5wcZeOmwpYfqz7H53XfkbwJmj4bF76v78P70UYHy43KK36UJlEZor9CHSLgP7Env7oPGVKtZddoOkc37edCt_BfBiYPQLjKqndn1_QqZKWH5sw_PZ8ajMPHEHAkjdGeA5Uf62uU8ljfw2kcizB5879s6_QAYvObZ928iMn.png",
+    "synopsis": "Heaven and earth are benevolent towards everything… Bullshit, I don’t agree with this! The former heavenly Dao was the villain, and the same heavenly Dao is full of slaughter and death! Watch me and how I straighten the yin and yang, reshape the cycle of reincarnation, and create a perfect world of cultivation. One in which all the rebels will….cough cough! In a nutshell, just watch and learn!",
+    "latest_chapter": 193,
+    "chapter_updated_at": "172d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+    "title": "Keep A Low Profile, Sect Leader",
+    "alt_titles": [
+     "Updating",
+     "Zhǎng Mén Dī Diào Diǎn",
+     "掌门低调点",
+     "Tetaplah Merendah",
+     "Pemimpin Sekte",
+     "Keep a Low Profile",
+     "Sect Leader",
+     "Sect Head",
+     "Be a Bit Modest",
+     "Mantenga un perfil bajo",
+     "Líder de Secta",
+     "Stay Low Profile",
+     "Sect Chief",
+     "Headmaster",
+     "Keep Yourself Low Profile",
+     "Chưởng Môn Khiêm Tốn Chút",
+     "掌門低調點",
+     "異世界に転生したらダメ当主になった件"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.4,
+    "follows_total": 17030,
+    "rank": 260,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/pnvbo_VOGZP2avIrVqC9-q_WsuyjclMOW6axHa1W0aKvjxkXdH5RP3X55YMtvo5Pc-4fhjTmSXMGL9dnnbxTwvTYyolkFujlq66j3Aaro6fJC8e8LMcDn1NcdFBN-96fuiUWw-aHkv3LmXA-JpT8gyYCwIFxtJwBEAWVYmPPhApGBg.png",
+    "synopsis": "Bepergian ke dunia Tian Xuan aku tidak percaya telah menjadi pemimpin sekte yang tidak berguna Membayar uang di kota untuk dilahirkan kembali di dunia game Menjadikan para pemain sebagai pekerjaku mengumpulkan karakter utama dari dunia sebagai bawahanku Jika kita berbicara tentang menjadi seorang yang ambisius maka aku hanya akan mengambil tempat nomor satu",
+    "latest_chapter": 594,
+    "chapter_updated_at": "180d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-7eaf3a89-1dd8-4fb6-bb48-5b466d8d442a",
+    "title": "Reborn as The Heavenly Demon",
+    "alt_titles": [
+     "환생천마",
+     "Reincarnated Murim Lord",
+     "Renascimento do Demônio Celestial",
+     "Reincarnated Heavenly Demon",
+     "Reincarnation Heavenly Demon",
+     "Demonio Celestial de la Reencarnación",
+     "Líder de la Alianza",
+     "Rebirth of the Heavenly Demon",
+     "Rebirth",
+     "Heavenly Demon",
+     "Reborn Heavenly Demon",
+     "Reincarnation of the Heavenly Demon",
+     "Renacido como el demonio",
+     "転生天魔",
+     "轮回天魔",
+     "還生天魔"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 28319,
+    "rank": 142,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/shd9pRuZaRibX_g1fVqAK9DKZXZaXCr9O-9Pt0C7Z5B5NigygG0jvfyRhSaytuKmHleQU5RQFjNmQaxbnzpPsGs_H9WkJAyEjPFxJpshfehjN-DpZfkHLcCXFFqBECbjzte4AcKTD8S0qw0AyqwnRuXoJg.png",
+    "synopsis": "Tian Hejin orang yang lebih dikenal sebagai IronBlooded Alliance Leader terbangun di dalam tubuh Bi Liduan seorang aib keluarga Hobinya adalah berjudi dan dia sudah dikurung di dalam gudang cukup lama Hanya dalam semalam Tian Hejin yang dianggap sebagai master murim terkuat dari jianghu menjadi sampah yang bahkan tidak bisa seni beladiri Mari kita mulai semuanya dari awal dan berusaha mencapai pencapaian di kehidupan pertamaku",
+    "latest_chapter": 150,
+    "chapter_updated_at": "1d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-bdbb6be6-3e87-4f12-a3ca-49edde7b3704",
+    "title": "The More I Die the More Invincible I Become",
+    "alt_titles": [
+     "Duō Shā Wǒ Jǐ Cì",
+     "Wǒ Jiù Wúdíle Kill Me a Few More Times and I Will Be Invincible More Death Makes Me Invincible The More I Die",
+     "the More Invincible I Become 多杀我几次，我就无敌了",
+     "The More I Die",
+     "the More Invincible I Become",
+     "Wǒ Jiù Wúdíle",
+     "Kill Me a Few More Times and I Will Be Invincible",
+     "多杀我几次",
+     "我就无敌了",
+     "More Death Makes Me Invincible",
+     "Giết Ta Thêm Vài Lần Nữa",
+     "Ta Liền Trở Thành Vô Địch",
+     "the More Invincible I Become 多杀我几次"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 4580,
+    "rank": 1125,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/i0i-bytxUtloRuR3E1ahOY4f7-X-P0IvkCdgLw8MXMO7LvW_sP9AaIdo-Hhf2-lmhRY6VnS-vKHvMvie5mRJIfSiBz27SHPc2Bg48_Q80rAqclGHlu93GfxHhPlMJX149Jon12hBsRR3xrQndKCiVe3-1JfXY6j1PDCGamaz07JcehMip2iOF6lk.png",
+    "synopsis": "Dipanggil ke dunia di mana seni ilahi dan seni bela diri hidup berdampingan, Qiao Mu dapat hidup kembali tanpa batas dan naik level. Semakin tragis kematiannya, semakin kuat dia menjadi setelah dia dihidupkan kembali. Musuh-musuhnya terkejut ketika menyadari bahwa setelah mengalahkan seorang pria muda, seorang pria yang lebih tua muncul, mengulang tanpa batas! Rumor mulai menyebar tentang keluarga Qiao yang legendaris… Tunggu, tidak ada yang bilang kalau menghidupkan kembali membuat saya lebih tua!",
+    "latest_chapter": 46,
+    "chapter_updated_at": "559d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-724e04ff-14cd-4172-9ebf-980eaf6b8510",
+    "title": "Chronicles Of The Martial God’s Return",
+    "alt_titles": [
+     "Return of Martial God",
+     "무신귀환록",
+     "Return of the War God",
+     "Musingwihwallok",
+     "Chronicles of the Martial God's Return",
+     "Record of Return",
+     "Chronicles of a Returner",
+     "Record of the Heavenly Demon's Comeback",
+     "Chronicles of the Martial God",
+     "Chroniken der Rückkehr des martialischen Gottes",
+     "Le retour du dieu martial",
+     "Crônicas do retorno do deus marcial",
+     "Crónicas del dios marcial",
+     "Crónicas del retorno del dios marcial",
+     "Crónicas del regreso del dios marcial",
+     "A hadak ura visszatér",
+     "武神帰還録",
+     "武神回归录",
+     "Ký sự về sự trở lại của thần chiến",
+     "Dövüş sanatları tanrısının dönüşü",
+     "Dios marcial",
+     "Records of the martial god's return"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.3,
+    "follows_total": 55639,
+    "rank": 253,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/DouCOjDv0G8xiRuonmlrctmTjkeLQQ5M2ykq7IIy7392AAskaQA3jSx5R2mw_3OWe08tavkkFkzUVbSjtU3WU_Jm6R2fyMEaTZBF-BQJznDzHoRDkAfU3abqIwDArEeOPKbqIhP4Ha8oH_wVxYKxFKJHN0ZWYnLwT7UcqKr90N35J0G3MvJkNW3K.png",
+    "synopsis": "Manhwa Baru dari Studio DC Webtoon yang juga mengerjakan Leveling With God Ultimate Martial Divine Demon Dan Woohyun disegel karena dia terlalu kuat untuk ditangani dunia Setelah satu milenium berlalu dia dilepaskan dari segelnya dan merasa semuanya tidak ada artinya saat dia berkeliaran di ganggang belakang Tepat saat dia jatuh karena dia muak dengan dunia sebuah tangan kecil muncul di depannya Apa ini tanya Dan Woohyun Sebuah pangsit jawabnya Ini adalah pertama kalinya dalam hidupnya ada seseorang yang bersikap baik padanya tanpa niat tersembunyi dan itu mengubah nasibnya Chronicle dari seorang Martial God yang melintasi ribuan tahun ruang dan waktu",
+    "latest_chapter": 170,
+    "chapter_updated_at": "124d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-462adeef-c8a4-4bda-9f44-add26d350a9e",
+    "title": "Reborn in a Cyber-Cultivation World: I Fight My Way to the Top",
+    "alt_titles": [
+     "重生在赛博修真世界的我杀上顶端",
+     "I Reincarnated in a Cyber Cultivation World and Fought My Way to the Top",
+     "Reborn in a Cyber Cultivation World",
+     "I Fight My Way to the Top",
+     "Trùng Sinh Tại Thế Giới Tu Chân",
+     "Ta Giết Tới Đỉnh",
+     "Trở Lại Từ Cái Chết",
+     "Ta Thống Trị Kỷ Nguyên Tu Tiên Số",
+     "時を超えた修仙者の復讐",
+     "I Fought My Way to the Top"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 1096,
+    "rank": 1353,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/70QoOztkqRubOKddFSLCCOvWD8wSRA369jrEyNvo49B1EyQgtCHtBuhEBkQq4qCYZ5cTtb73nx6F9hU_oZJBlTBub3Fj-6M2IZd62c1YwpYTRFS8CtzK69i1cOkw0MHURhcuma0RSxwVRTGCwe9bzc8y3JZvvjjWEZylF0y7gVksJQjNQs8TbNZ_.png",
+    "synopsis": "Di era “Shenzhou Baru,” sekte-sekte kultivasi kuno runtuh—hancur di bawah cengkeraman besi Sekte-Sekte Cyber ​​berteknologi tinggi.",
+    "latest_chapter": 30,
+    "chapter_updated_at": "394d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f56d9283-2395-4d52-b793-adc5a6cb238f",
+    "title": "Fist Demon Of Mount Hua",
+    "alt_titles": [
+     "Updating",
+     "화산권마",
+     "Hwasangwonma",
+     "华山拳魔",
+     "Hua Mountain Demon Fist",
+     "華山拳魔",
+     "Enter the Volcano",
+     "Hỏa Sơn Quyền"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 3523,
+    "rank": 766,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/rT7SuWcYUAADMt9rOgecupe5i0gisflaRyanG8UD-WV4XVfLyK9wzPFHcjHqwzReL5mstvdt96zt_KFznh-J7llvUDqtGtCwOwBImC8UlxO-oJ_D_t8tpOkPVWolQ3vEa_P4nDCHoj1wxiG_zx2KnDL-nA.png",
+    "synopsis": "DamHo satusatunya yang selamat dari penggerebekan di desanya memiliki kaki yang lumpuh kondisi yang paling buruk bagi seorang seniman bela diri Meski demikian dia menolak untuk berhenti berlatih Sementara semua orang di sekitarnya mengatakan kepadanya bahwa dia tidak bisa menjadi seniman bela diri DamHo menolak untuk menyerah pada mimpinya Apakah dia benarbenar bisa menjadi seniman bela diri terbaik",
+    "latest_chapter": 182,
+    "chapter_updated_at": "745d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-b8e5e7a1-daa7-43d3-95d9-cf8831c85374",
+    "title": "Battle Through The Heavens: Return Of The Beasts",
+    "alt_titles": [
+     "苍穹榜之万兽归源",
+     "Cang Wan Bang Zhi Wan Shou Gui Yuan",
+     "Return of the Thousand Beasts",
+     "유니언 로드: 만수귀원",
+     "Wan Shou Gui Yuan",
+     "万兽归源"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 752,
+    "rank": 1364,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/CaEq8haZsQXJTIjUwmbGwQ_tz9oAbWSzj4YIK-kMtkxj6pavosBpj-bassqwXonlaobPtd20aaU33MENo9fjyITe1TjDUYZz1EbmxM_39x11l7fr4clWCpSR9DKWYDNZ4FXqYa3G_8CQcKIYSJEbHrbugFvoNz3YtCeofooSESph.png",
+    "synopsis": "Perlombaan iblis dari wilayah luar telah menyerbu Dunia Seribu Besar sekali lagi, Penguasa Mu Chen, ayah seni bela diri Lin Dong, Kaisar Api Xiao Yan dan yang kuat lainnya bertarung hingga mati untuk melindungi miliaran jiwa. Sementara juga saat ini, benua Godly Beast diselimuti bayang-bayang perang. Para menteri merencanakan kekuasaan sementara Raja Kera dibunuh. Anak muda Lu Zhun yang mengembara selama tiga tahun telah kembali ke Dong Chuan, wilayah ras Kera. Lu Zhun, seorang anggota ras Kera, akankah ia dapat mengungkap kebenaran di balik kematian ayahnya, dapatkah ia merebut tahta yang menjadi haknya? Bisakah dia menjadi Kaisar Sejati dari ras binatang buas?",
+    "latest_chapter": 55,
+    "chapter_updated_at": "293d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-a9a97ec8-41cf-4824-a530-9a15d23bea19",
+    "title": "The Descent Of The Demonic Master",
+    "alt_titles": [
+     "마존현세강림기",
+     "Majon Hyeonse Ganglimgi",
+     "Şeytani Egemenin Düşüşü (TR)",
+     "Kızıl İblis’in Dönüşü",
+     "The Return of the Demon Master",
+     "魔尊现世降临记",
+     "魔尊現世降臨",
+     "魔尊現世降臨記",
+     "Descent of the Demon Master"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 3590,
+    "rank": 467,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/62ZCYvw1rZ6EOjLtWuOv_Yd70HPUQkFWv4XB1oI4fNDRLBPwj4HT9nGQ1wR0mNqzXbjs3P8OMaADSL7Ocez7m2vrjhUUSLlGPyiBYYlkMUrDPxZoYkT1hHeB-Kd9RhcK6VUpLxLnAj0t0PXdlWW4tqGPHQ.png",
+    "synopsis": "Kehidupan pertama Setelah kecelakaan tragis dan kehilangan keluarga dan dia juga kehilangam kakinya ia mengakhiri hidupnya sendiri Lalu di Kehidupan kedua Dia mendapatkan ketenaran sebagai Master Setan Merah di Zhongyuan tetapi dikhianati oleh orang yang paling dia percayai Dan sekarang tiba di kehidupan ketiganya Dalam kehidupannya di dunia modern Gang Jinho memutuskan untuk hidup normal Namun ia terlalu terbiasa dengan kehidupan Zhongyuan untuk menjadi orang barbar Aku ingin hidup dengan damai Tapi kaulah yang memulainya Saya harap Anda siap untuk ini Di depan ancaman kehidupan barunya bisakah Gang Jinho melepaskan dorongan hatinya sebagai Master Setan Merah dan mendapatkan kehidupan normal yang diinginkannya Kisah adaptasi seorang seniman bela diri legendaris di abad ke21",
+    "latest_chapter": 168,
+    "chapter_updated_at": "744d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-496c3d55-e2b3-42ea-b224-415cd6568ecd",
+    "title": "Heavenly Demon Cultivation Simulation",
+    "alt_titles": [
+     "Updating",
+     "Murim RPG Simulation",
+     "천마육성",
+     "Cultivation of Heaven",
+     "天魔育成",
+     "天魔玩家",
+     "Kutsal İblis Yetişimi",
+     "Cheonmayukseong"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 13143,
+    "rank": 446,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/GcaLN_g-aah8xYY5CWqXdCHDaG2_dYGechLIdCcnXlcci9SwTvoZOcQRXpoc0Ql-_fZLCid8bicoWNkirhDtKkBtNrmvuZldYFXUNEcSxVDTmVKKge96DBs9-YLEwH7qThOT7dO3s6395_Q09QPcCUgM6w.png",
+    "synopsis": "Sekelompok pengintai telah ditugaskan ke area Sekte Gunung Hua oleh pemimpin besar mereka The Mantis Protagonis Seol Hwi menghadapi Master Sekte Hua Goo Jong Myung dan jatuh dalam bahaya besar Jendela status kemudian muncul dan membuatnya kembali ke waktu sebelum dia menerima misi kepanduan Begitu dia menerima misi pengintaian yang sama yang membuatnya mati Seol Hui berjuang untuk mengubah kenyataan yang tak terhindarkan Jendela status yang muncul setiap krisis Pilihan dengan masa depan yang tidak pasti Kisah Seol Hwi saat dia mencoba menemukan keputusan terbaik di dunianya bercampur dengan hidup dan mati",
+    "latest_chapter": 206,
+    "chapter_updated_at": "23d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-d2c83adc-f248-47e8-ae43-eed51ab99012",
+    "title": "Demonic Master of Mount Kunlun",
+    "alt_titles": [
+     "Updating",
+     "곤륜마협",
+     "L'Ermite Démoniaque",
+     "崑崙魔俠",
+     "The Righteous Demon of Kunlun"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 1864,
+    "rank": 722,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/v609PKlCa56NfRrqnOtfbldWBaTM1M00ZjI4fVBlZi0ZRSaz00YHuArvMHB3nbnIR9Y6lYKeXUMXnBbvh-mecv74KN03R3PYLGDQRz2L3R-m9zE6Kw2OCKTFL65-8Y5PFtzqMbgHUYt9LFBIWH7uRgJsFg.png",
+    "synopsis": "Iblis Surgawi Sejati menjabat sebagai pemimpin muda Sekte Setan selama 100 tahun karena ayahnya pemimpin Sekte itu berumur panjang Namun setelah mewarisi posisi Pemimpin Kultus yang tidak dia inginkan dia meninggal hanya dalam satu tahun Tetapi ketika dia bangun dia sekarang masih bayi Dia ditinggalkan di pinggir jalan tetapi dia dijemput oleh seorang Taois dari Kunlun sebuah sekte milik faksi keadilan Saat itulah ia menjadi Jung Gwang murid termuda dari Jeong Jabae Saat dia meninggal karena sebab alami dia tidak memiliki dendam Dia lebih ingin tahu tentang kehidupan dengan hubungan yang hangat di antara orangorang daripada yang berdarah Dia tidak bisa menikmati kehidupan sebelumnya karena dia sibuk membersihkan kekacauan ayahnya jadi bukankah dia harus hidup untuk dirinya sendiri kali ini Tapi dia sekarang anakanak Setelah memasuki Kunlun dia setidaknya harus memastikan dia tidak akan menyesal sebelum saatsaat terakhir Di bawah pengaruhnya Kunlun secara bertahap berubah Taoisme Itu bukan urusanku Cara iblis Aku sedikit muak Kisah kehidupan yang bergejolak di Murim dari Iblis Surgawi Sejati yang terlahir kembali",
+    "latest_chapter": 51,
+    "chapter_updated_at": "744d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-68b7c1f8-4310-435b-ba26-5198602d11a3",
+    "title": "Return of the Legend",
+    "alt_titles": [
+     "Updating",
+     "The Legendary Return",
+     "회귀의 전설",
+     "Retorno da lenda",
+     "Die Rückkehr der Legende",
+     "El regreso de la gran leyenda",
+     "El retorno de una leyenda",
+     "Le Retour de la Légende"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 6963,
+    "rank": 483,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/kSGUotgjZSUP8G4-n7qg8jJnWH0W_UlER0JcC7HW7xp2lMh3Xeek9GfQKLl_7YfyaPcSljy7FH05DAbbD6FvtfLPyD4hDc1gXBsXdq6UMvWOz90puDpvT49FrKnTAcwtN_Vh7UDAB7i60ViuvquIRb648Q.png",
+    "synopsis": "Karena situasi seperti IMF kedua perusahaan keamanan tempat Jang Taesan bekerja bangkrut dan dia menjadi seorang pengangguran yang berkeliaran di sekitar Noryangjindong Dia kehilangan nyawanya menyelamatkan seorang siswa sekolah dasar yang hampir tertabrak mobil Tapi terima kasih untuk perbuatan baiknya dia kembali ke 14 tahun lalu dan disambut dengan kehidupan baru Namun kegembiraan karena dibangkitkan itu berumur pendek Memikirkan harus mengikuti ujian masuk perguruan tinggi lagi membuat saya pusing Tapi saya ingat semua masalah CSAT yang saya temui saat belajar dan grafik pasar saham yang saya lihat saat bekerja sebagai pialang saham Kehidupan terakhir hancur tetapi kehidupan berikutnya ini akan menjadi sukses",
+    "latest_chapter": 189,
+    "chapter_updated_at": "26d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-8fa13b36-ddd0-4c56-9153-3c1ca441508f",
+    "title": "I Work Nine To Five In The Immortal Cultivation World",
+    "alt_titles": [
+     "我在修仙世界朝九晚五",
+     "I Work 9 to 5 in the Immortal Cultivation World",
+     "Wo Zai Xiuxian Shijie Chao Jiu Wan Wu",
+     "Wǒ Zài Xiūxiān Shìjiè Cháo Jiǔ Wǎn Wǔ",
+     "Ta Ở Tu Tiên Giới Chỉ Làm Giờ Hành Chính",
+     "I Live From Nine to Five in the World of Cultivating Immortals",
+     "修仙世界でも定時で帰りたい!"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 2892,
+    "rank": 846,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/jOBM7YD7eXLjSN1u0HkFCJY4nHY8Gvha8KCOpSRZTyVY689yQPJtOKM-6r0D9e0MXHLZHXrUlnUOuLkGeh6_nlrTsZ53Y6D70EBhMV65pnmPMTDthQyFn1bOjErtwNl_D_2g7tnn8z4zyvkQJVhIkKpaXZsiQFvJZv9eWeRriibwLTzluOCzwEwT.png",
+    "synopsis": "Hua Qingyuan, meninggal secara tiba-tiba karena terlalu lelah bekerja dengan jadwal ‘996’. Namun, dia mendapati dirinya dipindahkan ke dunia fantasi dan menjadi murid dari Sekte Pedang Qingyun. Bertekad untuk tidak mengulangi kesalahan di masa lalunya, dia memutuskan untuk bekerja hanya 8 jam sehari dan tidak menghabiskan waktu setengah menit pun untuk berlatih kultivasi. Dia menjadi anomali di seluruh Sekte Pedang Qingyun, dengan malasnya berbaring di bawah pohon sementara yang lain berlatih siang dan malam. Dia menikmati hidupnya setelah bekerja, sementara yang lain bekerja tanpa lelah pada ilmu pedang mereka. Namun demikian, bakatnya yang hampir tidak normal dalam ilmu pedang membuatnya menjadi sosok yang tangguh. Dalam menghadapi permintaan dari gurunya, sesama murid, dan pemimpin sekte, serta serangan mendadak dari sekte iblis dan tantangan dari talenta muda lainnya, dia tetap bersikukuh: jangan menggangguku sampai tiba waktunya untuk bekerja!",
+    "latest_chapter": 128,
+    "chapter_updated_at": "440d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-59d7acd3-c26a-4841-8fa4-0624abe48cd6",
+    "title": "My Senior Brother Is Too Steady",
+    "alt_titles": [
+     "我師兄實在太穩健了",
+     "My Brother Is Actually Too Stable",
+     "我师兄实在太稳健了",
+     "My Senior Is Really Extremely Firm",
+     "Sư Huynh Của Ta Quá Cẩn Thận Rồi",
+     "Wǒ Shīxiōng Shízài Tài Wěnjiànle",
+     "师兄啊师兄实在是太稳健了"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7,
+    "follows_total": 2155,
+    "rank": 1080,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/JaF81_ss9vVa6x2V5rOm3BkWp9lGFj0I_TYzZ0-_a6tEqUJ937QbmA76q5EEDEKPjaueFT0YfWfSLPTvfa25bLn1gbmnAQYpe7KS6hXV2bh_pyS1cUKwFxM8fZNH46SW28g19C5sWrpUifYC6V3hbpBszf6DA9reD4eyfclwzBKYzQ.png",
+    "synopsis": "Setelah terlahir kembali di zaman kuno sebelum Perang Besar Pemberian Dewa, Li Changshou menjadi seorang kultivator kecil. Dia tidak ditakdirkan untuk hal-hal besar atau celaka besar. Mimpinya satu-satunya adalah panjang umur sebagai seorang kultivator. Untuk bertahan hidup di Zaman Purba yang kejam, Li Changshou berusaha keras untuk tidak mengumpulkan karma apa pun — membunuh pasti akan menyebabkan perseteruan. Karena itu, dia selalu membuat rencana dengan matang sebelum melakukan apa pun dan tidak pernah membiarkan dirinya masuk ke dalam situasi berbahaya. Dia menyembunyikan kartu trufnya dengan baik, melatih dirinya sendiri dalam teknik melarikan diri, memurnikan pil beracun, dan menguasai kemampuan mistiknya. Sebelum melakukan gerakan apa pun, dia bersikap sangat mantap. Namun, setiap gerakan ujungnya menghancurkan bumi. Begitu dia selesai, dia akan menghilang tanpa jejak. Li Changshou awalnya berencana untuk tetap bersembunyi dan aman di gunung. Di sana, dia seharusnya berkultivasi sampai dia naik ke keabadian. Namun, semuanya berubah satu tahun ketika tuannya tampaknya berpikir bahwa hidup mereka terlalu damai … Dia menerima seorang adik perempuan …",
+    "latest_chapter": 175,
+    "chapter_updated_at": "240d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-5daf1521-9f73-4dac-b7cc-d1a0d72a4c77",
+    "title": "I Became a Big-Shot on the Heavenly Leaderboard",
+    "alt_titles": [
+     "从不出手的我混成天榜大佬",
+     "Chưa Từng Xuất Thủ Ta Lăn Lộn Thành Thiên Bảng Đại Lão",
+     "Cong Bu Chushou De Wo Huncheng Tian Bang Da Lao",
+     "Cóng Bù Chūshǒu De Wǒ Hǔnchéng Tiān Bǎng Dà Lǎo",
+     "I Never Take Action And Become a Big Boss in the Sky",
+     "I Never Take Action",
+     "Yet I Was Ranked as One of the Strongest On the Skyboard",
+     "Me convertí en un pez gordo en la tabla de clasificación celestial",
+     "Ta Chưa Từng Ra Tay Nhưng Vẫn Là Đại Lão Trên Thiên Bảng!",
+     "Từ Một Kẻ Án Binh Bất Động",
+     "Ta Trở Thành Thiên Bảng Đại Lão",
+     "Without Making a Move",
+     "I Became The No.1 Master"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7,
+    "follows_total": 1800,
+    "rank": 670,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/l7oXgQ0tk-ES43BI4VOo8NFBH79KV3LvHEWRg-mWORCs-3dg08EF6dv6DtJjz0P9OPjTIRKpHD_eMWyxiFpWDXRyq5uGxcs-3VRdoMeIhGIBiutEakQHMsO9gdk5lmyjogEa3wP3ZB87RYRfJeI5RCKw5rQwygAiM92lZbVb1dGF.png",
+    "synopsis": "Mohon perhatiannya, Pria ini bernama Ah Wei! Ia mengira dirinya telah ter-Isekai ke tubuh Demon King \\[Nomor 1 di Jianghu (Dunia Seni Beladiri)], namun nyatanya, ia adalah super rookie dengan kekuatan \\[0]! Tapi si Husky yang konyol Ah Wei, yang menganggap dirinya seekor serigala, mengandalkan kepercayaan dirinya yang luar biasa untuk membasmi musuhnya sepenuhnya! Menyembunyikan Identitasnya, Meningkatkan kekuatannya, Merebut kembali mantan bawahannya yang cantik, dan melatih murid yang imut dan lucu… Benar-benar menjadi \\[Nomor 1 di Jianghu]?!",
+    "latest_chapter": 50,
+    "chapter_updated_at": "25d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-5d56add0-399a-47f6-ba93-12af1d53accf",
+    "title": "Mount Hua Sect’s Genius Phantom Swordsman",
+    "alt_titles": [
+     "화산파 천재검귀",
+     "Hwasanpa Cheonjae Geomgwi",
+     "El genio espadachín fantasma de la Secta del Monte Hua",
+     "The Genius Swordsman of Mount Hua",
+     "Mount Hua Sect's Genius Phantom Swordsman",
+     "独剑复残门",
+     "華山劍鬼",
+     "華山派の天才剣鬼",
+     "Hwasanpa Cheonjaegeomgwi"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.5,
+    "follows_total": 34399,
+    "rank": 125,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/fjV4s2Mo0SgkjAXBi3zLIPCxdRUJ2ilPJyZXVkxTbQqGHCwCqa2qyLXEi9oODzgc0gy8A20ER3j5VWAokIM7jOxw16FSLUDWdQGpOLkom8kG8iq3n20G0dQIiAudrP-eGYw1Nhl0QihdxLkRbz4g90ecbcyK2vman0D9iVt7aJ3-kWbAr9pmLzoU.png",
+    "synopsis": "Oleh Studio yang membawakan Childhood Friend of the Zenith. Phantom Swordsman Dokgo Heon, Master hebat dari faksi Unortodoks, bersama dengan Hyun Jo, Master dari Sekte Mount Hua, menjalin persabatan melalui pedang. Akan tetapi, Kultus Demonic yang melancarkan serangan tiba-tiba, secara tragis mengakhiri hidup Hyun Jo. Saat di ambang kematiannya, Dokgo Heon merasuki tubuh Mu Hwi, murid dari Hyun Jo. ...Dan dengan begitulah dimulainya perjuangan Mu Hwi memenuhi keinginan temannya yang sedang sekarang - untuk menyelamatkan sekte.",
+    "latest_chapter": 89,
+    "chapter_updated_at": "1d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-accc87fb-1389-4855-a66b-2993400c982e",
+    "title": "Reborn As The Heavenly Martial Demon",
+    "alt_titles": [
+     "Updating",
+     "After I Die",
+     "I Transform Into a Martial Arts Demon",
+     "I",
+     "In My Posthumous Form",
+     "Transform Into The Martial Dao Demon",
+     "Wǒ Sǐ Hòu",
+     "Huàshēn Wǔdào Tiānmó",
+     "我死后",
+     "化身武道天魔",
+     "Después de morir",
+     "me transformé en un demonio marcial",
+     "Le Retour du Guerrier Démoniaque",
+     "O Retorno do Guerreiro Demoníaco",
+     "Sau Khi Chết",
+     "Ta Trở Thành Võ Đạo Thiên Ma",
+     "Wo Si Hou",
+     "Huashen Wudao Tianmo",
+     "武者転生〜異世界で魔獣狩り〜"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 1260,
+    "rank": 1372,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/LYBP73_sp0jpotlYNsVl_v8quoBG2fs2p_z5JWNZWkl9HfEpBSLWH5x-hYBART_eeEo04oQgrB0bpsahZ1xstsKrlFu0XHWTdBJV5tlC0o1bs9VnByQ66cDgNjSXkTVIHVmUzkBdc-BqXtAHY8Ibj4CGTw.png",
+    "synopsis": "Umat manusia kalah perang Pengusaha yang menjual rekan senegaranya Hunter yang berubah menjadi monster mayat manusia yang tak terhitung jumlahnya semuanya demi mendapatkan keuntungan Monster dunia lain yang memasuki dunia kita merajalela sedikit demi sedikit seperti api yang membara Hingga Zuo Chi tiba Apa kau senang menyerang dunia kami jadi mengapa kau menangis",
+    "latest_chapter": 20,
+    "chapter_updated_at": "736d ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

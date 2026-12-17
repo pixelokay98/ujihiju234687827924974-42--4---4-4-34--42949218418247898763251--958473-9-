@@ -1,0 +1,54 @@
+{
+  "created": "2026-12-09T02:45:13.672Z",
+  "count": 38908,
+  "offset": 0,
+  "series": [
+    {
+      "id": "f6fd3de6-bcc7-4322-aea7-38c86911d9f4",
+      "type": "Release group series",
+      "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+      "score": 100,
+      "name": "The Warm Up Tour – Summer 2007",
+      "aliases": [
+        {
+          "sort-name": "Peter Gabriel – The Warm Up Tour – 2007",
+          "name": "Peter Gabriel – The Warm Up Tour – 2007",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "b1009dcb-0b28-45fe-bf02-42b1bf0fc024",
+      "type": "Release group series",
+      "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+      "score": 100,
+      "name": "Axel Zwingenberger and the Friends of Boogie Woogie"
+    },
+    {
+      "id": "4d128080-0b88-4730-80ca-13e17651c7c5",
+      "type": "Release series",
+      "type-id": "52b90f1e-ff62-3bd0-b254-5d91ced5d757",
+      "score": 100,
+      "name": "オーバーロード",
+      "disambiguation": "TVアニメ, Blu-ray"
+    },
+    {
+      "id": "8da166a0-41bd-470f-8806-80eee4a7f18e",
+      "type": "Event series",
+      "type-id": "64640a2a-1c31-394d-b7b0-683a32ff9aff",
+      "score": 100,
+      "name": "Oelde Akustisch Open Stage"
+    },
+    {
+      "id": "1d1e9f62-2670-492e-83bb-d517939ffeaf",
+      "type": "Release group series",
+      "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+      "score": 100,
+      "name": "Pitchfork: Top Albums"
+    }
+  ]
+}

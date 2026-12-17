@@ -1,0 +1,15 @@
+{
+  "method": "GET",
+  "path": "/anime/list?page=1&per_page=5",
+  "http_status": 401,
+  "response": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": false,
+    "error": {
+      "code": "UNAUTHORIZED",
+      "message": "Invalid or missing API key. Provide via header \"X-API-Key: <key>\" or query \"?api_key=<key>\". Register or manage your API key via Telegram bot @omnifylabs1_bot (https://t.me/omnifylabs1_bot)."
+    }
+  }
+}

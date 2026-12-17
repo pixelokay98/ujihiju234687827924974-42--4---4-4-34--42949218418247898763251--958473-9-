@@ -1,0 +1,41 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "314de0a1-0783-4e86-a3b3-37b5afe21485",
+  "type": "cover_art",
+  "attributes": {
+   "description": "",
+   "volume": "1",
+   "fileName": "9a73fd90-5e32-4284-b2ed-170119adbb8f.png",
+   "locale": "ko",
+   "createdAt": "2023-11-02T18:36:57+00:00",
+   "updatedAt": "2023-11-02T18:36:57+00:00",
+   "version": 1
+  },
+  "relationships": [
+   {
+    "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+    "type": "manga"
+   },
+   {
+    "id": "01642be8-72b8-48ae-9199-d8c747946ca5",
+    "type": "user",
+    "attributes": {
+     "username": "T10_",
+     "roles": [
+      "ROLE_CONTRIBUTOR",
+      "ROLE_GLOBAL_MODERATOR",
+      "ROLE_MD_AT_HOME",
+      "ROLE_MEMBER",
+      "ROLE_POWER_UPLOADER",
+      "ROLE_STAFF"
+     ],
+     "avatarFileName": "c62dce3a-2da7-4477-8f3b-03fd18026669.jpg",
+     "bannerFileName": "7b2ca1b5-c798-4b57-9ee9-e729e8ee5f86.jpg",
+     "version": 120464
+    }
+   }
+  ]
+ }
+}

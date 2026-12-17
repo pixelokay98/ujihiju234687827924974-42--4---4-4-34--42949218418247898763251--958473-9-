@@ -1,0 +1,30 @@
+{
+ "publish": {
+  "name": "Telah terbit",
+  "public": true,
+  "queryable": true,
+  "slug": "publish",
+  "date_floating": false,
+  "_links": {
+   "archives": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts"
+    }
+   ]
+  }
+ },
+ "acf-disabled": {
+  "name": "Inactive",
+  "public": true,
+  "queryable": true,
+  "slug": "acf-disabled",
+  "date_floating": false,
+  "_links": {
+   "archives": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?status=acf-disabled"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 194795,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:2zqu9mKVS5p5VyOarUMMTB",
+     "spotify_url": "https://open.spotify.com/episode/2zqu9mKVS5p5VyOarUMMTB?si=b5B_rg_6SZ6_r1mXijfxvA",
+     "subtitle": "Filippo Ruggieri",
+     "title": "Love is Blind - Jung Kook (BTS), CODE KUNST",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 461287,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:0OUQ2hMrkrxY04KDCvd5Yy",
+     "spotify_url": "https://open.spotify.com/episode/0OUQ2hMrkrxY04KDCvd5Yy?si=GAOkmK1ESy6exL-RtnhGkg",
+     "subtitle": "Zeke Wilson",
+     "title": "ASMR",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 664787,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:4pSQgun0z7gSsesxgNfi3D",
+     "spotify_url": "https://open.spotify.com/episode/4pSQgun0z7gSsesxgNfi3D?si=r5k3AHUcSquNXpUWqKL5jQ",
+     "subtitle": "Dhot Design Network",
+     "title": "GARA-GARA VIDEO 13 DETIK, ALDO MAU CERAI DARI DINDA ?! - BABAKO",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 433282,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:0nCCi1y5rrIqy6dtm75yPn",
+     "spotify_url": "https://open.spotify.com/episode/0nCCi1y5rrIqy6dtm75yPn?si=CCt0hnbnSoCT5R8yXR7mMg",
+     "subtitle": "🔪͙֒𝄞⨾ 𝑘𝑖𝑘𝑖 ♪𓍢ִ໋꩜｡ 🎻 ⋆˚",
+     "title": "Dangerously ~ Ahyeon cover",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 439064,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:2s17pehnEwVoicWdJV1eQf",
+     "spotify_url": "https://open.spotify.com/episode/2s17pehnEwVoicWdJV1eQf?si=vO6IfpVVSrms1Z4jUftqVg",
+     "subtitle": "Dhot Design Network",
+     "title": "DHOT PENYEBAR VIDEO 13 DETIK ?! - BABAKO",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 1102506,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:1x6stG1QwBJHPOl68SSQnK",
+     "spotify_url": "https://open.spotify.com/episode/1x6stG1QwBJHPOl68SSQnK?si=SWESVqJ_RlObyXF6uuuHtQ",
+     "subtitle": "Bang Kibo",
+     "title": "WIBU FALLING IN LOVE | Animasi Kisah Nyata",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 4954766,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:22d7WU1kTiBxPNx51aUJ39",
+     "spotify_url": "https://open.spotify.com/episode/22d7WU1kTiBxPNx51aUJ39?si=w6QXWV2gTcOZYJUvwkEXHg",
+     "subtitle": "Deddy Corbuzier",
+     "title": "1194 - DAEHOON! LOE BIKIN GUE MAU NANGIS‼️ AHH!! Love this Warm Family! (ft. DAEHOON & TRIO NA)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 585061,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:7AmJ4Aa0E6GAupzQyppJJi",
+     "spotify_url": "https://open.spotify.com/episode/7AmJ4Aa0E6GAupzQyppJJi?si=R6wVylYJR3-0MrZW5M7Pjw",
+     "subtitle": "Lovely English Stories",
+     "title": "Rosewood Manor - B1 - B2 English Story for Learning English",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 405883,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:2o5qxneXIdcwwCkWMoISLH",
+     "spotify_url": "https://open.spotify.com/episode/2o5qxneXIdcwwCkWMoISLH?si=HBTxMZiPQQmYoBmYsA23Dw",
+     "subtitle": "Angel S2",
+     "title": "Homecoming (Demo)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 297819,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:3J3BV0mWAEW0ciDS0CxuSx",
+     "spotify_url": "https://open.spotify.com/episode/3J3BV0mWAEW0ciDS0CxuSx?si=9CliTnU3QZax8Mbwwubn6w",
+     "subtitle": "Pev",
+     "title": "Bobby Chase - Missing Someone 1965",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Episodes",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

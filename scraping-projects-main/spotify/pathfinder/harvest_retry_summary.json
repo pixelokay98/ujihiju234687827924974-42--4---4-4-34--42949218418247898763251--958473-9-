@@ -1,0 +1,349 @@
+[
+ {
+  "name": "getEpisodeName",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "getPodcastOrBookName",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "internalLinkRecommenderEpisode",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "internalLinkRecommenderShow",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "similarAudiobooks",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "queryArtistDiscoveredOn",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "queryArtistRelatedVideos",
+  "status": "ERROR",
+  "note": "missing variable `$showMapped`: for required GraphQL type `Boolean!`",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "limit": 10,
+   "offset": 0
+  }
+ },
+ {
+  "name": "queryNpvArtist",
+  "status": "ERROR",
+  "note": "missing variable `$enableRelatedAudioTracks`: for required GraphQL type `Boolean!`",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "artistUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "trackUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ },
+ {
+  "name": "fetchExtractedColorForPlaylistEntity",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "fetchExtractedColorAndImageForPlaylistEntity",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "fetchExtractedColors",
+  "status": "ERROR",
+  "note": "missing variable `$imageUris`: for required GraphQL type `[ID!]!`",
+  "variables_used": {
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "getDynamicColorsByUris",
+  "status": "ERROR",
+  "note": "missing variable `$imageUris`: for required GraphQL type `[ID!]!`",
+  "variables_used": {
+   "uris": [
+    "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   ]
+  }
+ },
+ {
+  "name": "getAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:151w1FgRZfnKZA9FEcg9Z3"
+  }
+ },
+ {
+  "name": "getAlbumNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:151w1FgRZfnKZA9FEcg9Z3"
+  }
+ },
+ {
+  "name": "getArtistNameAndTracks",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ },
+ {
+  "name": "queryAlbumTracks",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "queryAlbumTrackUris",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uri": "spotify:album:151w1FgRZfnKZA9FEcg9Z3"
+  }
+ },
+ {
+  "name": "queryArtistDiscographyAll",
+  "status": "DATA",
+  "note": "saved in earlier partial run",
+  "variables_used": {}
+ },
+ {
+  "name": "queryArtistDiscographyAlbums",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "offset": 0,
+   "limit": 10
+  }
+ },
+ {
+  "name": "queryArtistDiscographySingles",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "offset": 0,
+   "limit": 10
+  }
+ },
+ {
+  "name": "queryArtistDiscographyCompilations",
+  "status": "DATA",
+  "note": "artistUnion",
+  "variables_used": {
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "offset": 0,
+   "limit": 10
+  }
+ },
+ {
+  "name": "assistedCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uris": [
+    "spotify:album:151w1FgRZfnKZA9FEcg9Z3"
+   ]
+  }
+ },
+ {
+  "name": "assistedCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uris": [
+    "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+   ]
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uris": [
+    "spotify:album:151w1FgRZfnKZA9FEcg9Z3"
+   ]
+  }
+ },
+ {
+  "name": "queryInlineCurationSearchArtist",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error",
+  "variables_used": {
+   "uris": [
+    "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+   ]
+  }
+ },
+ {
+  "name": "decorateQueuedByUsers",
+  "status": "DATA",
+  "note": "users",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "userUris": [
+    "spotify:user:spotify"
+   ]
+  }
+ },
+ {
+  "name": "isFollowingUsers",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/users[0]/following) : Server error",
+  "variables_used": {
+   "uris": [
+    "spotify:user:spotify"
+   ]
+  }
+ },
+ {
+  "name": "isCurated",
+  "status": "DATA",
+  "note": "lookup",
+  "variables_used": {
+   "uris": [
+    "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   ],
+   "username": "spotify"
+  }
+ },
+ {
+  "name": "browseSection",
+  "status": "ERROR",
+  "note": "missing variable `$browseEndUserIntegration`: for required GraphQL type `BrowseEndUserIntegration!`",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "pagination": {
+    "offset": 0,
+    "limit": 10
+   }
+  }
+ },
+ {
+  "name": "browsePage",
+  "status": "ERROR",
+  "note": "missing variable `$browseEndUserIntegration`: for required GraphQL type `BrowseEndUserIntegration!`",
+  "variables_used": {
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "pagePagination": {
+    "offset": 0,
+    "limit": 10
+   },
+   "sectionPagination": {
+    "offset": 0,
+    "limit": 10
+   }
+  }
+ },
+ {
+  "name": "home",
+  "status": "ERROR",
+  "note": "invalid variable `$homeEndUserIntegration`: found JSON map for GraphQL type `HomeEndUserIntegration!`",
+  "variables_used": {
+   "timeZone": "Asia/Jakarta",
+   "homeEndUserIntegration": {
+    "platform": "WEB_PLAYER"
+   }
+  }
+ },
+ {
+  "name": "homeSection",
+  "status": "ERROR",
+  "note": "invalid variable `$homeEndUserIntegration`: found JSON string for GraphQL type `HomeEndUserIntegration!`",
+  "variables_used": {
+   "timeZone": "Asia/Jakarta",
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "homeEndUserIntegration": "WEB_PLAYER"
+  }
+ },
+ {
+  "name": "homePinnedSections",
+  "status": "ERROR",
+  "note": "invalid variable `$homeEndUserIntegration`: found JSON string for GraphQL type `HomeEndUserIntegration!`",
+  "variables_used": {
+   "timeZone": "Asia/Jakarta",
+   "homeEndUserIntegration": "WEB_PLAYER"
+  }
+ },
+ {
+  "name": "browseAll",
+  "status": "ERROR",
+  "note": "invalid variable `$browseEndUserIntegration`: found JSON string for GraphQL type `BrowseEndUserIntegration!`",
+  "variables_used": {
+   "browseEndUserIntegration": "WEB_PLAYER",
+   "pagePagination": {
+    "offset": 0,
+    "limit": 10
+   },
+   "sectionPagination": {
+    "offset": 0,
+    "limit": 10
+   }
+  }
+ },
+ {
+  "name": "npvPageContent",
+  "status": "ERROR",
+  "note": "invalid variable `$endUserIntegration`: found JSON string for GraphQL type `EndUserIntegration!`",
+  "variables_used": {
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "nowPlayingUri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+   "endUserIntegration": "WEB_PLAYER"
+  }
+ },
+ {
+  "name": "userTopContent",
+  "status": "ERROR",
+  "note": "Exception while fetching data (/me) : User is not authorized",
+  "variables_used": {
+   "includeTopArtists": true,
+   "includeTopTracks": true,
+   "topArtistsInput": {
+    "offset": 0,
+    "limit": 10,
+    "sortBy": "AFFINITY",
+    "timeRange": "LONG_TERM"
+   },
+   "topTracksInput": {
+    "offset": 0,
+    "limit": 10,
+    "sortBy": "AFFINITY",
+    "timeRange": "LONG_TERM"
+   }
+  }
+ },
+ {
+  "name": "centralisedStatePlayerOptions",
+  "status": "ERROR",
+  "note": "missing input value at `$deviceInfo.clientId`: for required GraphQL type `ID!`",
+  "variables_used": {
+   "deviceInfo": {}
+  }
+ }
+]

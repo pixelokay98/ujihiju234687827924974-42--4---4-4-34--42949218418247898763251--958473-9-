@@ -1,0 +1,161 @@
+{
+ "request": "GET /comic/latest?type=manhwa&lang=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823881"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 40,
+   "total_pages": 8,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-fb324635-d138-451e-8e24-8feca0bb6380",
+    "title": "The Forgotten Field",
+    "alt_titles": [
+     "잊혀진 들판",
+     "The Forgotten Meadow",
+     "忘れられた野原"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7,
+    "follows_total": 4672,
+    "rank": 560,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/kZNp2Wvxh1DbkFp7LZcKMRshxX0IYVJGZOPmMPMEW0GoFsPi3p1xYwh94CHD7u3kSdvqlZHoT4TXc-v7axl6cP0dzE8e9Ib4cYvzirK6umgA0SMNxoci269Rl8jnb4NoJG-LFP2-8cIaglB6bemFJHNBTjrTeQJJokKORE9lFO6T2g.png",
+    "synopsis": "\"Aku berdoa setiap hari agar cinta ini lenyap, agar aku hanya mencintaimu hingga hari ini, dan agar besok cinta ini sudah mati.\" Thalia Roem Grta, sang putri malang yang lahir dari sebuah perselingkuhan. Ia tumbuh dengan jiwa yang terbelah di tengah orang tua yang acuh tak acuh, saudara tiri yang memusuhi, dan para pelayan yang membencinya. Thalia melindungi dirinya dengan mengacungkan duri-durinya kepada siapa pun yang mendekat. Namun, bahkan dia pun menjadi tak berdaya di hadapan satu orang. Dia tak lain adalah Pangeran Timur, Barkas Raedgo Sheerkan. Dipaksa untuk menjadi sempurna sebagai pengikut istana kekaisaran dan pewaris Grand Duke, ia tumbuh dengan sebagian besar emosinya mati rasa di bawah disiplin yang mendekati penyiksaan. Seorang pria yang hidup semata-mata demi kehormatan dan kewajiban keluarganya. Untuk menepati janji yang dibuat kepada mendiang Permaisuri, ia menikahi saudara tiri Thalia, Ayla, dan Thalia, yang tenggelam dalam keputusasaan, perlahan-lahan hancur. Namun, cintanya, yang ditakdirkan untuk mati, menghadapi titik balik yang tak terduga....",
+    "latest_chapter": 44,
+    "chapter_updated_at": "24m ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-18bca7dc-f463-40bf-b4fb-75d3d45f315e",
+    "title": "Genius Hitter Hits Fastball",
+    "alt_titles": [
+     "천재 타자가 강속구를 숨김",
+     "回到愛情本壘"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 5282,
+    "rank": 469,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ObLcYG2PqljSLORsXqqQhJQ_jugmVv0Hyo7ZpJxUpgN3HbhLuxwSb8ukl2rAT4XPAe7nkebPxtYndpPGaZKtzxVIQ3sogkZazqAIb2nKe34ngJ55Y2BYu13reJXayjgyjpY4hKqr3vF6Cj_-oMYoXpWf9A.png",
+    "synopsis": "Gang Gunwoo seorang pemain liga utama yang jenius yang telah mendapatkan segalanya kecuali cinta Dia kembali ke masa lalu demi cinta yang dirindukan show the remaining",
+    "latest_chapter": 145,
+    "chapter_updated_at": "24m ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-c09e113a-bbf8-423a-b1eb-71613049dcd4",
+    "title": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+    "alt_titles": [
+     "시한부 아기 의원이 천재인 걸 안 숨김",
+     "The Time-Limited Baby Doctor Doesn't Hide Her Smarts (Promo)",
+     "Sihanbu Agi Uiwon-i Cheonjaein Geol An Sumgim",
+     "The Terminally-Ill Baby Doctor Doesn't Hide the Fact That She's a Genius",
+     "Terminally-Ill Baby Doctor Won't Hide Her Genius",
+     "The Baby Doctor With a Deadline Doesn't Hide That She's a Genius",
+     "The Frail Little Baby Who's Actually a Genius",
+     "The Terminally Ill Baby Congressman Doesn't Hide the Fact That She's a Genius",
+     "The Terminally Ill Baby Doesn't Hide the Fact That She's a Genius",
+     "The Terminally Ill Baby Healer Doesn't Hide Being a Genius",
+     "The Terminally Ill Baby Healer Doesn't Hide Her Genius",
+     "The Time-Limited Baby Doctor Doesn't Hide the Fact That She's a Genius",
+     "余命わずかな赤ちゃん薬師は天才なのを隠さない"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 4134,
+    "rank": 641,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/5hkP687BJe05gwscE8VQqKk6oCMTbs6zWTxkmJ5Jlxh9xgBK8glkF965ZHJ01TR2MQP4Av8QcmpSJFBaF4ar-aMS3MqK1P15aOIQUDPvl2qgvAxkUK31VGaSykPm4F-yoUpatCSl8oTzXagVpoywe0Tpg_2MrJ8D9jniakzZANbe.png",
+    "synopsis": "Ini adalah kehidupan ketigaku. Di kehidupan sebelumnya, aku mencapai puncak sebagai tabib terbaik kekaisaran. Namun aku mati karena dikhianati, lalu terlahir kembali. Dan kembali mati. Aku lelah mengulang kegagalan yang sama. Masalahnya bukan pada kemampuanku, melainkan pada fakta bahwa aku selalu sendirian. Tidak ada satu pun orang yang berdiri di pihakku saat segalanya runtuh. Kali ini, aku terlahir di keluarga yang hancur. Ayahku adalah pendekar terkuat kekaisaran yang terbuang karena penyakit tak tersembuhkan. Seorang pria yang bahkan tidak pernah mencariku. Namun justru itu satu-satunya jalan yang tersisa. Jika aku menyembuhkannya, aku akan mendapatkan perlindungan. Jika aku menyelamatkannya, aku akan punya masa depan. Ini bukan permohonan. Ini kontrak. Aku akan menyembuhkan ayahku. Sebagai gantinya, dia akan menjadi pelindungku. Di kehidupan ketigaku ini, akankah aku akhirnya bisa kembali ke dunia yang seharusnya?",
+    "latest_chapter": 66,
+    "chapter_updated_at": "24m ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-2117a402-4b65-479b-9e2f-400537016127",
+    "title": "Archmage Restaurant",
+    "alt_titles": [
+     "어느 마법사의 식당",
+     "Eoneu Mabeopsa ui Sikdang",
+     "The Archmage's Restaurant",
+     "The Wizard's Restaurant",
+     "Đại Pháp Sư Mở Nhà Hàng",
+     "A Wizard's Restaurant",
+     "Eoneu Mabeobsaui Sigdang",
+     "Magician's Restaurant",
+     "Wizard's Restaurant",
+     "異世界的美味魔法",
+     "魔法使いの異世界レストラン",
+     "魔法师的餐厅"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.2,
+    "follows_total": 53105,
+    "rank": 113,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/fycZreGzvpB38dGTdaTEIwc1MWbGT6yzYHlnBuuY7HpWgeNW0tueVxA075-2IxbSaR1WimmqDRHph729aJEgPunFSOlGYJW5Us8Gyu7-mZR_mOfMHAl5Q61fui5PZBC1pQcBoi400LPJon54XWGjzEZg.png",
+    "synopsis": "Aku selalu bermimpi untuk menjadi koki terkenal tapi aku malah dikirim ke dunia lain setelah mengalami kecelakaan Dunia ini dipenuhi monster dan sihir tapi tidak ada yang tidak bisa kulakukan kalau aku membuka restoran kan Namun aku malah langsung didaftarkan sebagai anggota militer setelah sampai ke dunia ini karena perang Akhirnya aku bisa membangun restoranku sendiri setelah berjuang selama 15 tahun Perjalanan hidup seorang archmage sebagai pemilik restoran",
+    "latest_chapter": 164,
+    "chapter_updated_at": "25m ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-a08f8407-1156-4248-8995-93462a1aa01a",
+    "title": "The Magic Tower's Problem Child",
+    "alt_titles": [
+     "마탑의 문제아들",
+     "Matap ui Munjeadeul",
+     "The White Tower's Rogue Mage",
+     "The Magic Tower Problematic Child",
+     "El chico problemático de la torre mágica",
+     "The Magic Tower's Problematic Child",
+     "魔塔的問題人物",
+     "Matabui Munjeadeul"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.5,
+    "follows_total": 43194,
+    "rank": 482,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ZfcXEqzM5fK50zUFru-_7fxu5glUlXKYZliTKifLAEbbsuhKmYEwoQnEqrNU5yolUKg4FkPxc8FOSe6tt8sdXvbB1MAAsE4Ao2EQmgJISbzt8lRGxvKZnOaI4t0w9voDaRYPsg29FWKGos0C6Ui4Mt76087U07opvOjJUc3yhUDKf53o0xNTixoI.png",
+    "synopsis": "[Oleh Author yang membawakan ! dan oleh Studio yang membawakan !] Master dari White Magic Tower, Oscar Sage, dan para mage harus mengorbankan segalanya, termasuk juga dengan nyawa mereka demi masa depan umat manusia. 20 telah berlalu dan Oscar Sage membuka matanya lalu melihat ke arah cermin, Dia melihat sosok Mage Level 1 yang hanya bisa menggunakan spell-spell dasar, Dan White Magic Tower saat ini sedang terancam dikeluarkan dari League of the Four Tower. Bersumpah ingin mengembalikan White Magic Tower ke masa jayanya. Master menara, Oscar, telah kembali dan memulai kehidupan keduanya.",
+    "latest_chapter": 73,
+    "chapter_updated_at": "25m ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

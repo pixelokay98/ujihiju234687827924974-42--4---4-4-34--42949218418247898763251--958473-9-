@@ -1,0 +1,1304 @@
+{
+ "data": {
+  "podcastUnionV2": {
+   "__typename": "Podcast",
+   "episodesV2": {
+    "__typename": "ContextEpisodePage",
+    "items": [
+     {
+      "entity": {
+       "_uri": "spotify:episode:3nt6U8If4XRSze8gGhpF2P",
+       "data": {
+        "__typename": "Episode",
+        "accessInfo": null,
+        "audio": {
+         "items": [
+          {
+           "url": "https://p.scdn.co/mp3-preview/21ae5cdf0d03cf3b86e1ce733116634643c374a3"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/dcb113607c3c5d2e637abd812bbc461e1335469b"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/3f3a029f6c2c62f654dbac4f22a9026a5764aae2"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/df2fffea372ab9975c272acadccf298145d68be5"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/853043688f83aebe11e817899da6dc690323454e"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/358babe4d190a1a0aff07957508d2b6488d24b77"
+          }
+         ]
+        },
+        "contentInformation": null,
+        "contentRating": {
+         "label": "NONE"
+        },
+        "contents": [],
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+           "width": 640
+          }
+         ]
+        },
+        "creator": null,
+        "description": "Sedikit-sedikit red flag, sedikit-sedikit harus pergi. Tapi, apa semua konflik dan kekurangan pasangan memang tanda bahwa hubungan ini gak layak dilanjutkan? Kali ini kita ngobrolin perbedaan antara hubungan yang sedang sama-sama diperjuangkan dan hubungan yang terus-menerus menyakiti. Mulai dari konsistensi, karakter, sampai perubahan nyata yang perlu kita lihat sebelum memutuskan untuk membawa hubungan ke jenjang pernikahan. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+        "duration": {
+         "totalMilliseconds": 1125802
+        },
+        "gatedEntityRelations": [],
+        "htmlDescription": "<p>Sedikit-sedikit red flag, sedikit-sedikit harus pergi. Tapi, apa semua konflik dan kekurangan pasangan memang tanda bahwa hubungan ini gak layak dilanjutkan? Kali ini kita ngobrolin perbedaan antara hubungan yang sedang sama-sama diperjuangkan dan hubungan yang terus-menerus menyakiti. Mulai dari konsistensi, karakter, sampai perubahan nyata yang perlu kita lihat sebelum memutuskan untuk membawa hubungan ke jenjang pernikahan. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/</p>",
+        "id": "3nt6U8If4XRSze8gGhpF2P",
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "048 - Don't Stop the Wedding: Real People, Real Problems, Real Love",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE",
+         "unplayabilityReasons": []
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Love Talk",
+          "showTypes": [],
+          "trailerV2": null,
+          "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+          "accessInfo": null
+         }
+        },
+        "previewPlayback": {
+         "audioPreview": {
+          "cdnUrl": "https://p.scdn.co/mp3-preview/4dff3b9d97a81f3051d273a3d9e0be127468bdbf.mp3"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-12-02T08:07:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "segments": null,
+        "sharingInfo": {
+         "shareId": "mOFeviRJT0m84LTq5HymYw",
+         "shareUrl": "https://open.spotify.com/episode/3nt6U8If4XRSze8gGhpF2P?si=mOFeviRJT0m84LTq5HymYw"
+        },
+        "transcripts": {
+         "items": []
+        },
+        "type": "PODCAST_EPISODE",
+        "uri": "spotify:episode:3nt6U8If4XRSze8gGhpF2P",
+        "visualIdentity": {
+         "sixteenByNineCoverImage": {
+          "image": {
+           "data": {
+            "__typename": "ImageV2",
+            "sources": [
+             {
+              "maxHeight": 720,
+              "maxWidth": 1280,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030aebc42d1c319fd4fda20b2cdd8"
+             },
+             {
+              "maxHeight": 360,
+              "maxWidth": 640,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e7bc42d1c319fd4fda20b2cdd8"
+             }
+            ]
+           }
+          }
+         },
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 187,
+            "green": 187,
+            "red": 187
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 53,
+             "green": 53,
+             "red": 53
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 86,
+             "green": 86,
+             "red": 86
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "uid": "0f73311bedd5445a67cd"
+     },
+     {
+      "entity": {
+       "_uri": "spotify:episode:4GCZnyWbJeCWoFBxp9O0yf",
+       "data": {
+        "__typename": "Episode",
+        "accessInfo": null,
+        "audio": {
+         "items": [
+          {
+           "url": "https://p.scdn.co/mp3-preview/ee0b93d4cce951b5eb9489cb6abc683499872679"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/41834f111d5dea9ea4bd30148a5fe0845017e276"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/4029b0e307f8d12383c37cddc19eda0779feb0e8"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/795a226abc0a2fcebde6363d64f27ba4acf8632a"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/46e7ffc496b72818ae2d717f4b2d26376c85b1d2"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/0144b59d9c9460ead9fdba9e0e15296d449cf0bd"
+          }
+         ]
+        },
+        "contentInformation": null,
+        "contentRating": {
+         "label": "NONE"
+        },
+        "contents": [],
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+           "width": 640
+          }
+         ]
+        },
+        "creator": null,
+        "description": "Menikah itu memang keputusan besar. Tapi, apa kita harus menunggu sampai semua rasa takut hilang dulu sebelum berani melangkah? Di episode ini, kita ngobrolin berbagai ketakutan soal pernikahan, mulai dari komitmen, tanggung jawab, luka masa lalu, sampai ekspektasi yang terbentuk dari media sosial. Karena mungkin, yang kita butuhkan bukan hidup tanpa rasa takut, tapi keberanian untuk memahami dan mempersiapkannya. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+        "duration": {
+         "totalMilliseconds": 1067456
+        },
+        "gatedEntityRelations": [],
+        "htmlDescription": "<p>Menikah itu memang keputusan besar. Tapi, apa kita harus menunggu sampai semua rasa takut hilang dulu sebelum berani melangkah? Di episode ini, kita ngobrolin berbagai ketakutan soal pernikahan, mulai dari komitmen, tanggung jawab, luka masa lalu, sampai ekspektasi yang terbentuk dari media sosial. Karena mungkin, yang kita butuhkan bukan hidup tanpa rasa takut, tapi keberanian untuk memahami dan mempersiapkannya. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/</p>",
+        "id": "4GCZnyWbJeCWoFBxp9O0yf",
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "047 - Aku Mau Nikah... Tapi Aku Takut",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE",
+         "unplayabilityReasons": []
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Love Talk",
+          "showTypes": [],
+          "trailerV2": null,
+          "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+          "accessInfo": null
+         }
+        },
+        "previewPlayback": {
+         "audioPreview": {
+          "cdnUrl": "https://p.scdn.co/mp3-preview/cc3d35ab399d84947f66783ac9e21fec6b1169f4.mp3"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-11-19T06:37:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "segments": null,
+        "sharingInfo": {
+         "shareId": "jNCd-nv9T6C-ydVcDJn8hA",
+         "shareUrl": "https://open.spotify.com/episode/4GCZnyWbJeCWoFBxp9O0yf?si=jNCd-nv9T6C-ydVcDJn8hA"
+        },
+        "transcripts": {
+         "items": []
+        },
+        "type": "PODCAST_EPISODE",
+        "uri": "spotify:episode:4GCZnyWbJeCWoFBxp9O0yf",
+        "visualIdentity": {
+         "sixteenByNineCoverImage": {
+          "image": {
+           "data": {
+            "__typename": "ImageV2",
+            "sources": [
+             {
+              "maxHeight": 720,
+              "maxWidth": 1280,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030aedc9d8d7a30641c3cc2b47067"
+             },
+             {
+              "maxHeight": 360,
+              "maxWidth": 640,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e7dc9d8d7a30641c3cc2b47067"
+             }
+            ]
+           }
+          }
+         },
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 187,
+            "green": 187,
+            "red": 187
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 53,
+             "green": 53,
+             "red": 53
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 86,
+             "green": 86,
+             "red": 86
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "uid": "09ed14b8a9e2981d024e"
+     },
+     {
+      "entity": {
+       "_uri": "spotify:episode:2v0c039IKRxAOWAyX87hPz",
+       "data": {
+        "__typename": "Episode",
+        "accessInfo": null,
+        "audio": {
+         "items": [
+          {
+           "url": "https://p.scdn.co/mp3-preview/6222794a0a4d237ef878aebf1d26380867ef1a2d"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/d2a27d8d1e9b6a0b603d742abdcb20e2fbaf2aec"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/787c62ff3f22db61264197b8b7c15082f749d17a"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/8bf8437aff296ee9042c58375c54f50d9cf973c4"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/46c9e54bdef7be19b365a1aba014f48936478447"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/394d0220f94a18d73351aea47b9fafe51d89ffd1"
+          }
+         ]
+        },
+        "contentInformation": null,
+        "contentRating": {
+         "label": "NONE"
+        },
+        "contents": [],
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+           "width": 640
+          }
+         ]
+        },
+        "creator": null,
+        "description": "Lagi ramai tren \u201cStop the Wedding\u201d, tapi apa setiap keraguan dalam hubungan berarti kita harus batal menikah? Di episode ini, kita ngobrolin cara membedakan red flag yang gak bisa ditoleransi dengan perbedaan yang masih bisa diusahakan bersama. Mulai dari konflik, kompromi, sampai tekanan media sosial yang bisa memengaruhi cara kita menilai pasangan. Karena menikah bukan tentang menemukan orang yang sempurna, tapi memastikan kita merasa aman bersama seseorang yang mau terus berjuang dan bertumbuh. Jadi, kapan keraguan perlu dibicarakan, dan kapan kita benar-benar perlu berhenti? Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+        "duration": {
+         "totalMilliseconds": 1026965
+        },
+        "gatedEntityRelations": [],
+        "htmlDescription": "<p>Lagi ramai tren \u201cStop the Wedding\u201d, tapi apa setiap keraguan dalam hubungan berarti kita harus batal menikah? Di episode ini, kita ngobrolin cara membedakan red flag yang gak bisa ditoleransi dengan perbedaan yang masih bisa diusahakan bersama. Mulai dari konflik, kompromi, sampai tekanan media sosial yang bisa memengaruhi cara kita menilai pasangan. Karena menikah bukan tentang menemukan orang yang sempurna, tapi memastikan kita merasa aman bersama seseorang yang mau terus berjuang dan bertumbuh. Jadi, kapan keraguan perlu dibicarakan, dan kapan kita benar-benar perlu berhenti? Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/</p>",
+        "id": "2v0c039IKRxAOWAyX87hPz",
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "046 - Stop the Wedding: Batal Sekarang atau Menyesal Seumur Hidup?",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE",
+         "unplayabilityReasons": []
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Love Talk",
+          "showTypes": [],
+          "trailerV2": null,
+          "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+          "accessInfo": null
+         }
+        },
+        "previewPlayback": {
+         "audioPreview": {
+          "cdnUrl": "https://p.scdn.co/mp3-preview/0fcb00d64ba54ee61b8303221c287d5529e21a4f.mp3"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-10-27T08:20:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "segments": null,
+        "sharingInfo": {
+         "shareId": "YUp2EXxfQ2CFKsjCabkxig",
+         "shareUrl": "https://open.spotify.com/episode/2v0c039IKRxAOWAyX87hPz?si=YUp2EXxfQ2CFKsjCabkxig"
+        },
+        "transcripts": {
+         "items": []
+        },
+        "type": "PODCAST_EPISODE",
+        "uri": "spotify:episode:2v0c039IKRxAOWAyX87hPz",
+        "visualIdentity": {
+         "sixteenByNineCoverImage": {
+          "image": {
+           "data": {
+            "__typename": "ImageV2",
+            "sources": [
+             {
+              "maxHeight": 720,
+              "maxWidth": 1280,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae714e8ac6ee701bb0f3103b34"
+             },
+             {
+              "maxHeight": 360,
+              "maxWidth": 640,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e7714e8ac6ee701bb0f3103b34"
+             }
+            ]
+           }
+          }
+         },
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 187,
+            "green": 187,
+            "red": 187
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 53,
+             "green": 53,
+             "red": 53
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 86,
+             "green": 86,
+             "red": 86
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "uid": "a2ba90769d3748203b35"
+     },
+     {
+      "entity": {
+       "_uri": "spotify:episode:5rTEUB3aSeiz9Z5810RQq6",
+       "data": {
+        "__typename": "Episode",
+        "accessInfo": null,
+        "audio": {
+         "items": [
+          {
+           "url": "https://p.scdn.co/mp3-preview/b954da3c03cddfe785f7009179eb0d675b97952b"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/0c21f35ea2cbd0bfc42cc94934afea6059c12ded"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/c36a58c729f4b3492b8201d17da931771c74fd35"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/be801e97c7d70a020a449ba851d1ec2953739db9"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/0aa026f71468e5dcd8c9087dd6cca7085f69d33c"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/61d8ca7ba0493564bcdac3e66dc4bd058d7c1ca5"
+          }
+         ]
+        },
+        "contentInformation": null,
+        "contentRating": {
+         "label": "NONE"
+        },
+        "contents": [],
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+           "width": 640
+          }
+         ]
+        },
+        "creator": null,
+        "description": "Belakangan lagi ramai istilah wildflowering, katanya hubungan gak perlu buru-buru, jalanin aja dulu, dan nyantai. Mungkin kedengerannya sehat, tapi apakah worth buat dilakuin? Di episode ini, kita ngobrol soal bedanya hubungan yang memang bertumbuh pelan dengan hubungan yang sebenarnya gak punya arah. Mulai dari pentingnya komunikasi, kejelasan, sampai kenapa \"santai aja\" gak selalu berarti dewasa. Karena hubungan yang sehat bukan tentang seberapa cepat melangkah, tapi apakah kalian benar-benar berjalan ke tujuan yang sama. Jadi, hubunganmu lagi bertumbuh atau cuma berjalan di tempat? Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+        "duration": {
+         "totalMilliseconds": 1047530
+        },
+        "gatedEntityRelations": [],
+        "htmlDescription": "<p>Belakangan lagi ramai istilah wildflowering, katanya hubungan gak perlu buru-buru, jalanin aja dulu, dan nyantai. Mungkin kedengerannya sehat, tapi apakah worth buat dilakuin? Di episode ini, kita ngobrol soal bedanya hubungan yang memang bertumbuh pelan dengan hubungan yang sebenarnya gak punya arah. Mulai dari pentingnya komunikasi, kejelasan, sampai kenapa &#34;santai aja&#34; gak selalu berarti dewasa. Karena hubungan yang sehat bukan tentang seberapa cepat melangkah, tapi apakah kalian benar-benar berjalan ke tujuan yang sama. Jadi, hubunganmu lagi bertumbuh atau cuma berjalan di tempat? Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/</p>",
+        "id": "5rTEUB3aSeiz9Z5810RQq6",
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "045 - Jalanin Dulu Aja Tapi Mau Sampai Kapan?",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE",
+         "unplayabilityReasons": []
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Love Talk",
+          "showTypes": [],
+          "trailerV2": null,
+          "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+          "accessInfo": null
+         }
+        },
+        "previewPlayback": {
+         "audioPreview": {
+          "cdnUrl": "https://p.scdn.co/mp3-preview/c123da26c07cfbae4c755013dd61add9969c4439.mp3"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-10-08T00:00:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "segments": null,
+        "sharingInfo": {
+         "shareId": "jl0i6uy0RMSxSViLkuqFHQ",
+         "shareUrl": "https://open.spotify.com/episode/5rTEUB3aSeiz9Z5810RQq6?si=jl0i6uy0RMSxSViLkuqFHQ"
+        },
+        "transcripts": {
+         "items": []
+        },
+        "type": "PODCAST_EPISODE",
+        "uri": "spotify:episode:5rTEUB3aSeiz9Z5810RQq6",
+        "visualIdentity": {
+         "sixteenByNineCoverImage": {
+          "image": {
+           "data": {
+            "__typename": "ImageV2",
+            "sources": [
+             {
+              "maxHeight": 720,
+              "maxWidth": 1280,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae5c03161967cc513d4d99fe94"
+             },
+             {
+              "maxHeight": 360,
+              "maxWidth": 640,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e75c03161967cc513d4d99fe94"
+             }
+            ]
+           }
+          }
+         },
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 187,
+            "green": 187,
+            "red": 187
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 53,
+             "green": 53,
+             "red": 53
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 86,
+             "green": 86,
+             "red": 86
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "uid": "c0042b1fba4e056b65da"
+     },
+     {
+      "entity": {
+       "_uri": "spotify:episode:1KFn8RU9aLtbQZTeua1nRt",
+       "data": {
+        "__typename": "Episode",
+        "accessInfo": null,
+        "audio": {
+         "items": [
+          {
+           "url": "https://p.scdn.co/mp3-preview/932c04ec141d31cb922b99bd8c0533449ae987c2"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/4a175414f8024efc115a99af05465fc41f928c7c"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/e8d9e5a69c590379bbcfbc895ea94a84cda48a43"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/53bacca72d74c76e8d5a250a247b7902c6dc6e4f"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/0aa258b642b6bc7d34b8a7a8bda59c0c0c19daf7"
+          },
+          {
+           "url": "https://p.scdn.co/mp3-preview/44ef1af53d231a160f49ee8f21b63bda99bf5653"
+          }
+         ]
+        },
+        "contentInformation": null,
+        "contentRating": {
+         "label": "NONE"
+        },
+        "contents": [],
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+           "width": 640
+          }
+         ]
+        },
+        "creator": null,
+        "description": "Semua orang bisa minta maaf. Semua orang juga bisa berjanji berubah. Tapi apakah itu cukup? Di episode ini, kita ngobrol tentang fondasi sebuah perubahan, kenapa niat baik aja belum tentu bertahan lama, dan gimana cara melihat apakah seseorang benar-benar sedang bertumbuh atau hanya berusaha mempertahankan hubungan untuk sementara waktu. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+        "duration": {
+         "totalMilliseconds": 1121962
+        },
+        "gatedEntityRelations": [],
+        "htmlDescription": "<p>Semua orang bisa minta maaf. Semua orang juga bisa berjanji berubah. Tapi apakah itu cukup? Di episode ini, kita ngobrol tentang fondasi sebuah perubahan, kenapa niat baik aja belum tentu bertahan lama, dan gimana cara melihat apakah seseorang benar-benar sedang bertumbuh atau hanya berusaha mempertahankan hubungan untuk sementara waktu. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/</p>",
+        "id": "1KFn8RU9aLtbQZTeua1nRt",
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "044 - Katanya Berubah... Tapi Kok Balik Gitu Lagi?",
+        "playability": {
+         "playable": true,
+         "reason": "PLAYABLE",
+         "unplayabilityReasons": []
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+             "width": 640
+            }
+           ]
+          },
+          "name": "Love Talk",
+          "showTypes": [],
+          "trailerV2": null,
+          "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+          "accessInfo": null
+         }
+        },
+        "previewPlayback": {
+         "audioPreview": {
+          "cdnUrl": "https://p.scdn.co/mp3-preview/eb2c9be0e6e011fbb9805fe0efa37665fa68c039.mp3"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-09-23T00:00:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "segments": null,
+        "sharingInfo": {
+         "shareId": "3baWy4UhSXCfjQV_rntdKQ",
+         "shareUrl": "https://open.spotify.com/episode/1KFn8RU9aLtbQZTeua1nRt?si=3baWy4UhSXCfjQV_rntdKQ"
+        },
+        "transcripts": {
+         "items": []
+        },
+        "type": "PODCAST_EPISODE",
+        "uri": "spotify:episode:1KFn8RU9aLtbQZTeua1nRt",
+        "visualIdentity": {
+         "sixteenByNineCoverImage": {
+          "image": {
+           "data": {
+            "__typename": "ImageV2",
+            "sources": [
+             {
+              "maxHeight": 720,
+              "maxWidth": 1280,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae461df42bdf5f3263005d4cbc"
+             },
+             {
+              "maxHeight": 360,
+              "maxWidth": 640,
+              "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e7461df42bdf5f3263005d4cbc"
+             }
+            ]
+           }
+          }
+         },
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 187,
+            "green": 187,
+            "red": 187
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 53,
+             "green": 53,
+             "red": 53
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 86,
+             "green": 86,
+             "red": 86
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 205,
+             "green": 205,
+             "red": 205
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 83,
+             "green": 83,
+             "red": 83
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 51,
+             "green": 51,
+             "red": 51
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "uid": "ec168027be4aa92cbabb"
+     }
+    ],
+    "pagingInfo": {
+     "nextOffset": 5
+    },
+    "totalCount": 48
+   },
+   "id": "26DYQBOVR0qSUQAAPLq2MJ",
+   "name": "Love Talk",
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ"
+  }
+ }
+}

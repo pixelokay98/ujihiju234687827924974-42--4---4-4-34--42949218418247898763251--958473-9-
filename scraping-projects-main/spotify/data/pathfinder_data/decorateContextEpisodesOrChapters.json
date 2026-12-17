@@ -1,0 +1,68 @@
+{
+ "data": {
+  "episodes": [
+   {
+    "__typename": "Episode",
+    "contentRating": {
+     "label": "NONE"
+    },
+    "coverArt": {
+     "sources": [
+      {
+       "height": 64,
+       "url": "https://i.scdn.co/image/ab6765630000f68d2dc4b86b5c5898d2d20636d0",
+       "width": 64
+      },
+      {
+       "height": 300,
+       "url": "https://i.scdn.co/image/ab67656300005f1f2dc4b86b5c5898d2d20636d0",
+       "width": 300
+      },
+      {
+       "height": 640,
+       "url": "https://i.scdn.co/image/ab6765630000ba8a2dc4b86b5c5898d2d20636d0",
+       "width": 640
+      }
+     ]
+    },
+    "duration": {
+     "totalMilliseconds": 1519746
+    },
+    "mediaTypes": [
+     "AUDIO"
+    ],
+    "name": "LOVE BIRD JUARA",
+    "podcastV2": {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68dc697c0089b47acc7fc180069",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1fc697c0089b47acc7fc180069",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8ac697c0089b47acc7fc180069",
+         "width": 640
+        }
+       ]
+      },
+      "name": "Kicau Mania",
+      "publisher": {
+       "name": "Kicau Mania"
+      },
+      "uri": "spotify:show:6dmBFZzWCCJvyngJ4pl9CA"
+     }
+    },
+    "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+   }
+  ]
+ }
+}

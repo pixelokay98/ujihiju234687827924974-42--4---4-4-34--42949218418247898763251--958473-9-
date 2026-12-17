@@ -1,0 +1,405 @@
+{
+ "responseContext": {
+  "visitorData": "CgttZG9HYW1MOHJ2OCicl8bYBjIKCgJVUxIEGgAgXA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "1"
+     },
+     {
+      "key": "GetAccountMenu_rid",
+      "value": "0x663670ffdcf8a3bb"
+     }
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMI6aaXxMe3mAMVG601AR15UzUv"
+ },
+ "actions": [
+  {
+   "clickTrackingParams": "CAAQpbsIIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ==",
+   "openPopupAction": {
+    "popup": {
+     "multiPageMenuRenderer": {
+      "header": {
+       "activeAccountHeaderRenderer": {
+        "accountName": {
+         "runs": [
+          {
+           "text": "Reupload Content "
+          }
+         ]
+        },
+        "accountPhoto": {
+         "thumbnails": [
+          {
+           "url": "https://yt3.ggpht.com/r3ib14WamDQQhBmwTe8WDarpLBpBUr16KDKPC9lVu3Y9rlbQBhk-9NHzNk0vo1wAUkPHFLkLfA=s108-c-k-c0x00ffffff-no-rj",
+           "width": 108,
+           "height": 108
+          }
+         ]
+        },
+        "settingsEndpoint": {
+         "clickTrackingParams": "CBAQydkGIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ==",
+         "applicationSettingsEndpoint": {
+          "hack": true
+         }
+        },
+        "manageAccountTitle": {
+         "runs": [
+          {
+           "text": "Manage your Google Account",
+           "navigationEndpoint": {
+            "clickTrackingParams": "CBAQydkGIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ==",
+            "urlEndpoint": {
+             "url": "https://myaccount.google.com/u/0/?utm_source=YouTubeWeb&tab=rk&utm_medium=act&gar=WzgwLCIyMzMzODciXQ&sl=true&tab=rk&hl=en",
+             "target": "TARGET_NEW_WINDOW"
+            }
+           }
+          }
+         ]
+        },
+        "trackingParams": "CBAQydkGIhMI6aaXxMe3mAMVG601AR15UzUv",
+        "channelHandle": {
+         "runs": [
+          {
+           "text": "@ReuploadContent01"
+          }
+         ]
+        }
+       }
+      },
+      "sections": [
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": [
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "ACCOUNT_BOX"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Your channel"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CA8QwJ4JGAAiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "browseEndpoint": {
+              "browseId": "UCXfQ68hEBEHfGi-ZJpT0xbw",
+              "canonicalBaseUrl": "/@ReuploadContent01",
+              "browseEndpointContextSupportedConfigs": {
+               "browseEndpointContextMusicConfig": {
+                "pageType": "MUSIC_PAGE_TYPE_USER_CHANNEL"
+               }
+              }
+             }
+            },
+            "trackingParams": "CA8QwJ4JGAAiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "UNLIMITED"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Get Music Premium"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CA4QmbcBGAEiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "browseEndpoint": {
+              "browseId": "SPunlimited",
+              "params": "kgMXShUIBhIRdW5saW1pdGVkLUItbXVzaWM%3D",
+              "canonicalBaseUrl": "/music_premium"
+             }
+            },
+            "trackingParams": "CA4QmbcBGAEiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "SWITCH_ACCOUNTS"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Switch account"
+              }
+             ]
+            },
+            "trackingParams": "CA0Q7KgHGAIiEwjpppfEx7eYAxUbrTUBHXlTNS8=",
+            "secondaryIcon": {
+             "iconType": "CHEVRON_RIGHT"
+            },
+            "serviceEndpoint": {
+             "clickTrackingParams": "CA0Q7KgHGAIiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "getAccountSwitcherEndpoint": {
+              "hack": true
+             }
+            }
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "EXIT_TO_APP"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Sign out"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CAwQpIEEGAMiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "signOutEndpoint": {
+              "hack": true
+             }
+            },
+            "trackingParams": "CAwQpIEEGAMiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          }
+         ],
+         "trackingParams": "CAsQ968BGAAiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+        }
+       },
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": [
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "CLOUD_UPLOAD"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Upload music"
+              }
+             ]
+            },
+            "trackingParams": "CAoQp0wYACITCOmml8THt5gDFRutNQEdeVM1Lw==",
+            "serviceEndpoint": {
+             "clickTrackingParams": "CAoQp0wYACITCOmml8THt5gDFRutNQEdeVM1L8oBBEbY9Sk=",
+             "signalServiceEndpoint": {
+              "signal": "CLIENT_SIGNAL",
+              "actions": [
+               {
+                "clickTrackingParams": "CAoQp0wYACITCOmml8THt5gDFRutNQEdeVM1L8oBBEbY9Sk=",
+                "signalAction": {
+                 "signal": "OPEN_FILE_PICKER"
+                }
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "WATCH_HISTORY"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "History"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CAkQ5KgHGAEiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "browseEndpoint": {
+              "browseId": "FEmusic_history"
+             }
+            },
+            "trackingParams": "CAkQ5KgHGAEiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "SETTINGS"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Settings"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CAgQ6qgHGAIiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "applicationSettingsEndpoint": {
+              "hack": true
+             }
+            },
+            "trackingParams": "CAgQ6qgHGAIiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "PRIVACY_INFO"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Terms & privacy policy"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CAcQp0wYAyITCOmml8THt5gDFRutNQEdeVM1L8oBBEbY9Sk=",
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/t/terms?gl=ID&chromeless=1"
+             }
+            },
+            "trackingParams": "CAcQp0wYAyITCOmml8THt5gDFRutNQEdeVM1Lw=="
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "HELP"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Help"
+              }
+             ]
+            },
+            "trackingParams": "CAYQ46gHGAQiEwjpppfEx7eYAxUbrTUBHXlTNS8=",
+            "serviceEndpoint": {
+             "clickTrackingParams": "CAYQ46gHGAQiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "signalServiceEndpoint": {
+              "signal": "CLIENT_SIGNAL",
+              "actions": [
+               {
+                "clickTrackingParams": "CAYQ46gHGAQiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+                "signalAction": {
+                 "signal": "HELP"
+                }
+               }
+              ]
+             }
+            }
+           }
+          },
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "FEEDBACK"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Send feedback"
+              }
+             ]
+            },
+            "trackingParams": "CAUQ4agHGAUiEwjpppfEx7eYAxUbrTUBHXlTNS8=",
+            "serviceEndpoint": {
+             "clickTrackingParams": "CAUQ4agHGAUiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "signalServiceEndpoint": {
+              "signal": "CLIENT_SIGNAL",
+              "actions": [
+               {
+                "clickTrackingParams": "CAUQ4agHGAUiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+                "sendFeedbackAction": {
+                 "bucket": "Kevlar"
+                }
+               }
+              ]
+             }
+            }
+           }
+          }
+         ],
+         "trackingParams": "CAQQ968BGAEiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+        }
+       },
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": [
+          {
+           "compactLinkRenderer": {
+            "icon": {
+             "iconType": "OPEN_IN_NEW"
+            },
+            "title": {
+             "runs": [
+              {
+               "text": "Open App"
+              }
+             ]
+            },
+            "navigationEndpoint": {
+             "clickTrackingParams": "CAMQjvkMGAAiEwjpppfEx7eYAxUbrTUBHXlTNS_KAQRG2PUp",
+             "urlEndpoint": {
+              "url": "https://app.music.youtube.com",
+              "target": "TARGET_NEW_WINDOW"
+             }
+            },
+            "trackingParams": "CAMQjvkMGAAiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+           }
+          }
+         ],
+         "trackingParams": "CAIQ968BGAIiEwjpppfEx7eYAxUbrTUBHXlTNS8="
+        }
+       }
+      ],
+      "trackingParams": "CAEQ_6sBIhMI6aaXxMe3mAMVG601AR15UzUv",
+      "style": "MULTI_PAGE_MENU_STYLE_TYPE_ACCOUNT"
+     }
+    },
+    "popupType": "DROPDOWN",
+    "reusePopup": true
+   }
+  }
+ ],
+ "trackingParams": "CAAQpbsIIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ=="
+}

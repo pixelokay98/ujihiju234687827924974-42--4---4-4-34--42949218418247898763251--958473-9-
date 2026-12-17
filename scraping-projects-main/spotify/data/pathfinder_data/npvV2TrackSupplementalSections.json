@@ -1,0 +1,27 @@
+{
+ "data": {
+  "trackUnion": {
+   "__typename": "Track",
+   "artists": {
+    "items": [
+     {
+      "goods": {
+       "concerts": {
+        "items": [],
+        "totalCount": 0
+       }
+      },
+      "id": "06HL4z0CvFAxyc27GXpf02"
+     }
+    ]
+   },
+   "merch": {
+    "items": []
+   },
+   "relatedVideos": {
+    "__typename": "RelatedVideoPage",
+    "items": []
+   }
+  }
+ }
+}

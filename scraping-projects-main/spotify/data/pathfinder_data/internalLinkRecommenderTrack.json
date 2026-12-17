@@ -1,0 +1,313 @@
+{
+ "data": {
+  "seoRecommendedTrack": {
+   "items": [
+    {
+     "data": {
+      "__typename": "Track",
+      "albumOfTrack": {
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02a48964b5d9a3d6968ae3e0de",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851a48964b5d9a3d6968ae3e0de",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273a48964b5d9a3d6968ae3e0de",
+          "width": 640
+         }
+        ]
+       },
+       "id": "4hDok0OAJd57SGIT8xuWJH",
+       "uri": "spotify:album:4hDok0OAJd57SGIT8xuWJH"
+      },
+      "artists": {
+       "items": [
+        {
+         "id": "06HL4z0CvFAxyc27GXpf02",
+         "profile": {
+          "name": "Taylor Swift"
+         },
+         "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+        }
+       ]
+      },
+      "associationsV3": {
+       "audioAssociations": {
+        "totalCount": 0
+       },
+       "videoAssociations": {
+        "totalCount": 0
+       }
+      },
+      "contentRating": {
+       "label": "NONE"
+      },
+      "duration": {
+       "totalMilliseconds": 231124
+      },
+      "id": "1qrpoAMXodY6895hGKoUpA",
+      "mediaType": "AUDIO",
+      "name": "You Belong With Me (Taylor\u2019s Version)",
+      "playability": {
+       "playable": true
+      },
+      "playcount": "1187060542",
+      "uri": "spotify:track:1qrpoAMXodY6895hGKoUpA"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Track",
+      "albumOfTrack": {
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e027b25c072237f29ee50025fdc",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048517b25c072237f29ee50025fdc",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2737b25c072237f29ee50025fdc",
+          "width": 640
+         }
+        ]
+       },
+       "id": "2dqn5yOQWdyGwOpOIi9O4x",
+       "uri": "spotify:album:2dqn5yOQWdyGwOpOIi9O4x"
+      },
+      "artists": {
+       "items": [
+        {
+         "id": "06HL4z0CvFAxyc27GXpf02",
+         "profile": {
+          "name": "Taylor Swift"
+         },
+         "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+        }
+       ]
+      },
+      "associationsV3": {
+       "audioAssociations": {
+        "totalCount": 0
+       },
+       "videoAssociations": {
+        "totalCount": 1
+       }
+      },
+      "contentRating": {
+       "label": "NONE"
+      },
+      "duration": {
+       "totalMilliseconds": 235266
+      },
+      "id": "1vrd6UOGamcKNGnSHJQlSt",
+      "mediaType": "AUDIO",
+      "name": "Love Story",
+      "playability": {
+       "playable": true
+      },
+      "playcount": "1227245730",
+      "uri": "spotify:track:1vrd6UOGamcKNGnSHJQlSt"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Track",
+      "albumOfTrack": {
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e024110bfab1185fdfc9dfc2cf0",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048514110bfab1185fdfc9dfc2cf0",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2734110bfab1185fdfc9dfc2cf0",
+          "width": 640
+         }
+        ]
+       },
+       "id": "64LU4c1nfjz1t4VnGhagcg",
+       "uri": "spotify:album:64LU4c1nfjz1t4VnGhagcg"
+      },
+      "artists": {
+       "items": [
+        {
+         "id": "06HL4z0CvFAxyc27GXpf02",
+         "profile": {
+          "name": "Taylor Swift"
+         },
+         "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+        }
+       ]
+      },
+      "associationsV3": {
+       "audioAssociations": {
+        "totalCount": 0
+       },
+       "videoAssociations": {
+        "totalCount": 0
+       }
+      },
+      "contentRating": {
+       "label": "NONE"
+      },
+      "duration": {
+       "totalMilliseconds": 220433
+      },
+      "id": "1K39ty6o1sHwwlZwO6a7wK",
+      "mediaType": "AUDIO",
+      "name": "Wildest Dreams (Taylor's Version)",
+      "playability": {
+       "playable": true
+      },
+      "playcount": "1077436029",
+      "uri": "spotify:track:1K39ty6o1sHwwlZwO6a7wK"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Track",
+      "albumOfTrack": {
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e020b04da4f224b51ff86e0a481",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048510b04da4f224b51ff86e0a481",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2730b04da4f224b51ff86e0a481",
+          "width": 640
+         }
+        ]
+       },
+       "id": "5AEDGbliTTfjOB8TSm1sxt",
+       "uri": "spotify:album:5AEDGbliTTfjOB8TSm1sxt"
+      },
+      "artists": {
+       "items": [
+        {
+         "id": "06HL4z0CvFAxyc27GXpf02",
+         "profile": {
+          "name": "Taylor Swift"
+         },
+         "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+        }
+       ]
+      },
+      "associationsV3": {
+       "audioAssociations": {
+        "totalCount": 0
+       },
+       "videoAssociations": {
+        "totalCount": 0
+       }
+      },
+      "contentRating": {
+       "label": "NONE"
+      },
+      "duration": {
+       "totalMilliseconds": 353253
+      },
+      "id": "3sW3oSbzsfecv9XoUdGs7h",
+      "mediaType": "AUDIO",
+      "name": "Enchanted (Taylor's Version)",
+      "playability": {
+       "playable": true
+      },
+      "playcount": "572468860",
+      "uri": "spotify:track:3sW3oSbzsfecv9XoUdGs7h"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Track",
+      "albumOfTrack": {
+       "coverArt": {
+        "sources": [
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0234a29f220057810cce98e1b4",
+          "width": 300
+         },
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485134a29f220057810cce98e1b4",
+          "width": 64
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27334a29f220057810cce98e1b4",
+          "width": 640
+         }
+        ]
+       },
+       "id": "4gCNyS7pidfK3rKWhB3JOY",
+       "uri": "spotify:album:4gCNyS7pidfK3rKWhB3JOY"
+      },
+      "artists": {
+       "items": [
+        {
+         "id": "4AK6F7OLvEQ5QYCBNiQWHq",
+         "profile": {
+          "name": "One Direction"
+         },
+         "uri": "spotify:artist:4AK6F7OLvEQ5QYCBNiQWHq"
+        }
+       ]
+      },
+      "associationsV3": {
+       "audioAssociations": {
+        "totalCount": 0
+       },
+       "videoAssociations": {
+        "totalCount": 1
+       }
+      },
+      "contentRating": {
+       "label": "NONE"
+      },
+      "duration": {
+       "totalMilliseconds": 226597
+      },
+      "id": "5O2P9iiztwhomNh8xkR9lJ",
+      "mediaType": "AUDIO",
+      "name": "Night Changes",
+      "playability": {
+       "playable": true
+      },
+      "playcount": "2807646300",
+      "uri": "spotify:track:5O2P9iiztwhomNh8xkR9lJ"
+     }
+    }
+   ]
+  }
+ }
+}

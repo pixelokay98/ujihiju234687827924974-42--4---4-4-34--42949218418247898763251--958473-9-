@@ -1,0 +1,18 @@
+{
+  "endpoint": "/v2.8/tag-views",
+  "httpStatus": 404,
+  "meta": {
+    "httpStatusCode": 404,
+    "errorCode": "404003",
+    "errorMessage": "Page not found"
+  },
+  "resultKeys": [],
+  "response": {
+    "meta": {
+      "requestId": "qd5f-REQ-6b136b1ad25e0",
+      "httpStatusCode": 404,
+      "errorMessage": "Page not found",
+      "errorCode": "404003"
+    }
+  }
+}

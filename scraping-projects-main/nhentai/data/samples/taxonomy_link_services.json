@@ -1,0 +1,15 @@
+{
+ "_request": "GET /api/v2/taxonomy/link-services",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "enabled": true,
+  "mastodon_instances": [
+   "mastodon.social",
+   "mstdn.jp"
+  ],
+  "misskey_instances": [
+   "misskey.io"
+  ]
+ }
+}

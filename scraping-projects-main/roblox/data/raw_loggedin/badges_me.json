@@ -1,0 +1,1568 @@
+{
+ "http": 200,
+ "fetched": 60,
+ "pages": 1,
+ "truncated": false,
+ "data": [
+  {
+   "creator": {
+    "id": 4372130,
+    "name": "Gamer Robot Inc",
+    "type": "Group"
+   },
+   "id": 2125253106,
+   "name": "Second Sea",
+   "description": "You have reached the Second Sea! Ready to awaken the true potential of your fruits?",
+   "displayName": "Laut Kedua",
+   "displayDescription": "Anda telah mencapai Laut Kedua! Siap untuk membangkitkan potensi sebenarnya dari buah Anda?",
+   "enabled": true,
+   "iconImageId": 9043500281,
+   "displayIconImageId": 9043500281,
+   "awarder": {
+    "id": 2753915549,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 103867,
+    "awardedCount": 99725199,
+    "winRatePercentage": 0.02
+   },
+   "created": "2022-03-08T08:32:52.703Z",
+   "updated": "2022-03-08T08:32:52.703Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124521334,
+   "name": "Beginner",
+   "description": "Welcome to Vehicle Legends!",
+   "displayName": "Pemula",
+   "displayDescription": "Selamat datang di Vehicle Legends!",
+   "enabled": true,
+   "iconImageId": 9522017594,
+   "displayIconImageId": 9522017594,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9192,
+    "awardedCount": 279569024,
+    "winRatePercentage": 0.445
+   },
+   "created": "2020-04-02T05:01:36.707Z",
+   "updated": "2022-05-01T23:26:01.58Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124826368,
+   "name": "Own 1 Vehicle",
+   "description": "Own 1 Vehicle!",
+   "displayName": "Miliki 1 Kendaraan",
+   "displayDescription": "Miliki 1 Kendaraan!",
+   "enabled": true,
+   "iconImageId": 122775705830455,
+   "displayIconImageId": 122775705830455,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 8791,
+    "awardedCount": 174430422,
+    "winRatePercentage": 0.425
+   },
+   "created": "2021-09-15T09:40:26.36Z",
+   "updated": "2025-01-08T17:46:55.495Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124539805,
+   "name": "Fine Tuner",
+   "description": "Customize a vehicle to obtain this badge!",
+   "displayName": "Tuner Halus",
+   "displayDescription": "Sesuaikan kendaraan untuk mendapatkan lencana ini!",
+   "enabled": true,
+   "iconImageId": 5483856857,
+   "displayIconImageId": 5483856857,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2299,
+    "awardedCount": 63441404,
+    "winRatePercentage": 0.111
+   },
+   "created": "2020-05-22T07:20:45.96Z",
+   "updated": "2020-08-02T15:12:03.413Z"
+  },
+  {
+   "creator": {
+    "id": 4372130,
+    "name": "Gamer Robot Inc",
+    "type": "Group"
+   },
+   "id": 2125253113,
+   "name": "Third Sea",
+   "description": "You have reached the Third Sea! A new adventure awaits...",
+   "displayName": "Laut Ketiga",
+   "displayDescription": "Anda telah mencapai Laut Ketiga! Petualangan baru menanti...",
+   "enabled": true,
+   "iconImageId": 9043502902,
+   "displayIconImageId": 9043502902,
+   "awarder": {
+    "id": 2753915549,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 46528,
+    "awardedCount": 61864977,
+    "winRatePercentage": 0.009
+   },
+   "created": "2022-03-08T08:33:19.25Z",
+   "updated": "2022-03-08T08:33:19.25Z"
+  },
+  {
+   "creator": {
+    "id": 1226491,
+    "name": "RELL World",
+    "type": "Group"
+   },
+   "id": 2124614387,
+   "name": "Welcome!",
+   "description": "You showed up to the party!",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Anda muncul di pesta!",
+   "enabled": true,
+   "iconImageId": 6000029153,
+   "displayIconImageId": 6000029153,
+   "awarder": {
+    "id": 4616652839,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4785,
+    "awardedCount": 85568426,
+    "winRatePercentage": 0.089
+   },
+   "created": "2020-09-28T20:04:40.94Z",
+   "updated": "2020-11-25T08:41:08.057Z"
+  },
+  {
+   "creator": {
+    "id": 4626344,
+    "name": "Playduo Studio",
+    "type": "Group"
+   },
+   "id": 2124454182,
+   "name": "Welcome to Expedition Antarctica! ❄️",
+   "description": "Play Expedition Antarctica for the first time!",
+   "displayName": "Selamat datang di Ekspedisi Antartika! ❄️",
+   "displayDescription": "Mainkan Ekspedisi Antartika untuk pertama kalinya!",
+   "enabled": true,
+   "iconImageId": 18405748795,
+   "displayIconImageId": 18405748795,
+   "awarder": {
+    "id": 2693023319,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 31657,
+    "awardedCount": 177074419,
+    "winRatePercentage": 0.819
+   },
+   "created": "2019-02-09T10:13:54.42Z",
+   "updated": "2024-11-25T12:28:14.249Z"
+  },
+  {
+   "creator": {
+    "id": 4626344,
+    "name": "Playduo Studio",
+    "type": "Group"
+   },
+   "id": 4130766912258049,
+   "name": "Aurora Encounter! 🌌",
+   "description": "Witness the mesmerizing glow of the Aurora Australis in the night sky.\n[NOTE: You need to be in the vicinity of the Aurora Australis]",
+   "displayName": "Pertemuan Aurora! 🌌",
+   "displayDescription": "Saksikan cahaya mempesona Aurora Australis di langit malam.\n[CATATAN: Anda harus berada di sekitar Aurora Australis]",
+   "enabled": true,
+   "iconImageId": 123261367018781,
+   "displayIconImageId": 123261367018781,
+   "awarder": {
+    "id": 2693023319,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 20568,
+    "awardedCount": 65925446,
+    "winRatePercentage": 0.532
+   },
+   "created": "2024-11-19T10:10:53.393Z",
+   "updated": "2024-12-06T08:56:01.738Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 3539168827011746,
+   "name": "You Played!",
+   "description": "Welcome to Fisherman Island!",
+   "displayName": "Anda bermain!",
+   "displayDescription": "Selamat datang di Pulau Nelayan!",
+   "enabled": true,
+   "iconImageId": 85414389661808,
+   "displayIconImageId": 85414389661808,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 37427,
+    "awardedCount": 104678285,
+    "winRatePercentage": 0.104
+   },
+   "created": "2024-12-07T13:14:16.848Z",
+   "updated": "2025-10-07T21:26:29.808Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 1900815178450382,
+   "name": "Caught BIG",
+   "description": "You caught a BIG fish!",
+   "displayName": "Tertangkap BESAR",
+   "displayDescription": "Anda menangkap ikan BESAR!",
+   "enabled": true,
+   "iconImageId": 80805672279804,
+   "displayIconImageId": 80805672279804,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 12385,
+    "awardedCount": 40523236,
+    "winRatePercentage": 0.035
+   },
+   "created": "2024-12-28T10:22:27.04Z",
+   "updated": "2024-12-28T10:22:27.04Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 3767815666357161,
+   "name": "Sold Fish!",
+   "description": "You sold some of your fish!",
+   "displayName": "Jual Ikan!",
+   "displayDescription": "Anda menjual beberapa ikan Anda!",
+   "enabled": true,
+   "iconImageId": 70390699558746,
+   "displayIconImageId": 70390699558746,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 20060,
+    "awardedCount": 65556617,
+    "winRatePercentage": 0.056
+   },
+   "created": "2024-12-28T10:20:57.707Z",
+   "updated": "2024-12-28T10:20:57.707Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 2711222592612504,
+   "name": "Caught Shiny",
+   "description": "You caught a shiny fish!",
+   "displayName": "Tertangkap Berkilau",
+   "displayDescription": "Anda menangkap ikan mengkilap!",
+   "enabled": true,
+   "iconImageId": 83775564803789,
+   "displayIconImageId": 83775564803789,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 14023,
+    "awardedCount": 47910013,
+    "winRatePercentage": 0.039
+   },
+   "created": "2024-12-28T10:21:39.587Z",
+   "updated": "2024-12-28T10:21:39.587Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 1266063606972645,
+   "name": "50 Catches",
+   "description": "You caught 50 fish!",
+   "displayName": "50 Tangkapan",
+   "displayDescription": "Anda menangkap 50 ikan!",
+   "enabled": true,
+   "iconImageId": 77545706686531,
+   "displayIconImageId": 77545706686531,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 6512,
+    "awardedCount": 29589657,
+    "winRatePercentage": 0.018
+   },
+   "created": "2024-12-28T10:23:40.111Z",
+   "updated": "2024-12-28T10:23:40.111Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 1527836422959102,
+   "name": "Caught Mutated",
+   "description": "You caught a Mutated fish!",
+   "displayName": "Tertangkap Bermutasi",
+   "displayDescription": "Anda menangkap Ikan Mutasi!",
+   "enabled": true,
+   "iconImageId": 97746611217214,
+   "displayIconImageId": 97746611217214,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 12728,
+    "awardedCount": 47571501,
+    "winRatePercentage": 0.036
+   },
+   "created": "2024-12-28T10:22:02.545Z",
+   "updated": "2024-12-28T10:22:02.545Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 581719578652969,
+   "name": "250 Catches",
+   "description": "You caught 250 fish!",
+   "displayName": "250 Tangkapan",
+   "displayDescription": "Anda menangkap 250 ikan!",
+   "enabled": true,
+   "iconImageId": 98535424799603,
+   "displayIconImageId": 98535424799603,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3424,
+    "awardedCount": 17385217,
+    "winRatePercentage": 0.01
+   },
+   "created": "2024-12-28T10:24:05.418Z",
+   "updated": "2024-12-28T10:24:05.418Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 2541621306216030,
+   "name": "1,000 Catches",
+   "description": "You caught 1,000 fish!",
+   "displayName": "1.000 Tangkapan",
+   "displayDescription": "Anda menangkap 1.000 ikan!",
+   "enabled": true,
+   "iconImageId": 131005170125449,
+   "displayIconImageId": 131005170125449,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2275,
+    "awardedCount": 12062005,
+    "winRatePercentage": 0.006
+   },
+   "created": "2024-12-28T10:24:54.913Z",
+   "updated": "2024-12-28T10:24:54.913Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 2418775280333642,
+   "name": "10,000 Catches",
+   "description": "You caught 10,000 fish!",
+   "displayName": "10.000 Tangkapan",
+   "displayDescription": "Anda menangkap 10.000 ikan!",
+   "enabled": true,
+   "iconImageId": 80378112176836,
+   "displayIconImageId": 80378112176836,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1191,
+    "awardedCount": 6770173,
+    "winRatePercentage": 0.003
+   },
+   "created": "2024-12-28T10:26:05.543Z",
+   "updated": "2024-12-28T10:26:05.543Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 2642167388369165,
+   "name": "50,000 Catches",
+   "description": "You caught 50,000 fish!",
+   "displayName": "50.000 Tangkapan",
+   "displayDescription": "Anda menangkap 50.000 ikan!",
+   "enabled": true,
+   "iconImageId": 136332181103795,
+   "displayIconImageId": 136332181103795,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 689,
+    "awardedCount": 3890607,
+    "winRatePercentage": 0.002
+   },
+   "created": "2024-12-28T10:26:34.394Z",
+   "updated": "2024-12-28T10:26:34.394Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 3315642797145314,
+   "name": "100,000 Catches",
+   "description": "WOW!! You've caught over 100,000 fish!!",
+   "displayName": "100.000 Tangkapan",
+   "displayDescription": "WOW!! Anda telah menangkap lebih dari 100.000 ikan!!",
+   "enabled": true,
+   "iconImageId": 77162569067429,
+   "displayIconImageId": 77162569067429,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 547,
+    "awardedCount": 2864563,
+    "winRatePercentage": 0.002
+   },
+   "created": "2024-12-28T10:27:16.63Z",
+   "updated": "2024-12-28T21:30:56.777Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 161625361019083,
+   "name": "250,000 Catches",
+   "description": "WOWZA!! You caught over 250,000 fish!!1",
+   "displayName": "250.000 Tangkapan",
+   "displayDescription": "WOWZA!! Anda menangkap lebih dari 250.000 ikan!!1",
+   "enabled": true,
+   "iconImageId": 98744922071963,
+   "displayIconImageId": 98744922071963,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 405,
+    "awardedCount": 1725831,
+    "winRatePercentage": 0.001
+   },
+   "created": "2024-12-28T10:28:04.609Z",
+   "updated": "2024-12-28T12:49:23.511Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 1747554395316566,
+   "name": "500,000 Catches",
+   "description": "WAAAT!!? You've caught over 500,000 fish!!",
+   "displayName": "500.000 Tangkapan",
+   "displayDescription": "WAAAT!!? Anda telah menangkap lebih dari 500.000 ikan!!",
+   "enabled": true,
+   "iconImageId": 90875186664830,
+   "displayIconImageId": 90875186664830,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 374,
+    "awardedCount": 1042212,
+    "winRatePercentage": 0.001
+   },
+   "created": "2024-12-28T10:28:55.792Z",
+   "updated": "2024-12-28T10:28:55.792Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 1156202034768570,
+   "name": "You visited Mount Bromo",
+   "description": "Thank you for visiting. \n\nLove from Indonesia!",
+   "displayName": "Anda mengunjungi Gunung Bromo",
+   "displayDescription": "Terima kasih sudah berkunjung.\n\nCinta dari Indonesia!",
+   "enabled": true,
+   "iconImageId": 138842067347587,
+   "displayIconImageId": 138842067347587,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 6457,
+    "awardedCount": 5005971,
+    "winRatePercentage": 1.0
+   },
+   "created": "2025-10-30T21:14:05.894Z",
+   "updated": "2026-05-20T16:28:34.931Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 2411713199255453,
+   "name": "Crossed the Bridge",
+   "description": "That was dangerous! The current is very strong below...",
+   "displayName": "Menyeberangi Jembatan",
+   "displayDescription": "Itu berbahaya! Arus sangat kuat di bawah ini...",
+   "enabled": true,
+   "iconImageId": 131751134352425,
+   "displayIconImageId": 131751134352425,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3147,
+    "awardedCount": 2556971,
+    "winRatePercentage": 1.0
+   },
+   "created": "2025-10-30T21:19:18.602Z",
+   "updated": "2026-04-09T03:48:46.52Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 2429876834733613,
+   "name": "Begin Climbing",
+   "description": "Begin ascent.",
+   "displayName": "Mulai Mendaki",
+   "displayDescription": "Mulai mendaki.",
+   "enabled": true,
+   "iconImageId": 135870117181685,
+   "displayIconImageId": 135870117181685,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2186,
+    "awardedCount": 1770477,
+    "winRatePercentage": 0.875
+   },
+   "created": "2025-10-30T21:19:36.52Z",
+   "updated": "2026-04-09T03:48:55.088Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 1679080927131145,
+   "name": "Mind the Gap",
+   "description": "Cross the broken bridge and continue climbing!",
+   "displayName": "Perhatikan Celah",
+   "displayDescription": "Lewati jembatan yang rusak dan lanjutkan pendakian!",
+   "enabled": true,
+   "iconImageId": 111489673147915,
+   "displayIconImageId": 111489673147915,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2178,
+    "awardedCount": 1754435,
+    "winRatePercentage": 0.87
+   },
+   "created": "2025-10-30T21:20:00.738Z",
+   "updated": "2026-04-09T03:49:02.137Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 4110706196226886,
+   "name": "Devil's Peak",
+   "description": "Keep climbing!",
+   "displayName": "Puncak Setan",
+   "displayDescription": "Teruslah mendaki!",
+   "enabled": true,
+   "iconImageId": 95647301204451,
+   "displayIconImageId": 95647301204451,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2138,
+    "awardedCount": 1731844,
+    "winRatePercentage": 0.854
+   },
+   "created": "2025-10-30T21:20:19.314Z",
+   "updated": "2026-04-09T03:49:08.834Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 3178943251813584,
+   "name": "Even Higher",
+   "description": "Looks like the path comes to an end, now you must traverse the snowy cliffs.",
+   "displayName": "Bahkan Lebih Tinggi",
+   "displayDescription": "Sepertinya jalan sampai ke akhir, sekarang Anda harus menyeberangi tebing bersalju.",
+   "enabled": true,
+   "iconImageId": 105284152876423,
+   "displayIconImageId": 105284152876423,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1875,
+    "awardedCount": 1504752,
+    "winRatePercentage": 0.751
+   },
+   "created": "2025-10-30T21:21:03.679Z",
+   "updated": "2026-04-09T03:49:14.976Z"
+  },
+  {
+   "creator": {
+    "id": 202492042,
+    "name": "Mercy Creations",
+    "type": "Group"
+   },
+   "id": 2474328064181204,
+   "name": "Reach the Top",
+   "description": "Congratulations! You scaled Mount Bromo. ",
+   "displayName": "Mencapai Puncak",
+   "displayDescription": "Selamat! Anda mendaki Gunung Bromo.",
+   "enabled": true,
+   "iconImageId": 86338119440684,
+   "displayIconImageId": 86338119440684,
+   "awarder": {
+    "id": 91024618253819,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1409,
+    "awardedCount": 1280096,
+    "winRatePercentage": 0.563
+   },
+   "created": "2025-10-30T21:21:28.08Z",
+   "updated": "2026-04-09T03:49:20.938Z"
+  },
+  {
+   "creator": {
+    "id": 4999963,
+    "name": "Driving Empire by Voldex",
+    "type": "Group"
+   },
+   "id": 2124644484,
+   "name": "You played!",
+   "description": "Earned by joining the game!",
+   "displayName": "Anda bermain!",
+   "displayDescription": "Diperoleh dengan bergabung dengan permainan!",
+   "enabled": true,
+   "iconImageId": 16379901336,
+   "displayIconImageId": 16379901336,
+   "awarder": {
+    "id": 3351674303,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 255137,
+    "awardedCount": 411728541,
+    "winRatePercentage": 0.435
+   },
+   "created": "2020-12-03T01:41:56.537Z",
+   "updated": "2024-02-15T17:55:24.337Z"
+  },
+  {
+   "creator": {
+    "id": 4999963,
+    "name": "Driving Empire by Voldex",
+    "type": "Group"
+   },
+   "id": 1883375296504296,
+   "name": "Own 5 Cars!",
+   "description": "Get this badge by owning 5 cars in Driving Empire!",
+   "displayName": "Miliki 5 Mobil!",
+   "displayDescription": "Dapatkan lencana ini dengan memiliki 5 mobil di Driving Empire!",
+   "enabled": true,
+   "iconImageId": 18846818657,
+   "displayIconImageId": 18846818657,
+   "awarder": {
+    "id": 3351674303,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 170363,
+    "awardedCount": 84151856,
+    "winRatePercentage": 0.29
+   },
+   "created": "2024-08-07T13:54:24.899Z",
+   "updated": "2024-08-09T16:31:42.576Z"
+  },
+  {
+   "creator": {
+    "id": 3303679643,
+    "name": "suprax7615",
+    "type": "User"
+   },
+   "id": 3167990215002285,
+   "name": "Welcome!",
+   "description": "This is your first time playing it, Hope you enjoy it!",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Ini adalah pertama kalinya Anda memainkannya, Semoga Anda menikmatinya!",
+   "enabled": true,
+   "iconImageId": 137028099112110,
+   "displayIconImageId": 137028099112110,
+   "awarder": {
+    "id": 136928539834463,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 11115,
+    "awardedCount": 15517282,
+    "winRatePercentage": 1.0
+   },
+   "created": "2025-01-16T10:43:49.474Z",
+   "updated": "2025-04-09T15:17:45.201Z"
+  },
+  {
+   "creator": {
+    "id": 11378976,
+    "name": "ADV Gamers Team",
+    "type": "Group"
+   },
+   "id": 159311549876984,
+   "name": "Barista Job: First Shift!",
+   "description": "Congratulations! You've successfully started your career at the Cafe! As a reward for clocking in your very first shift, enjoy this exclusive badge to mark the beginning of your journey! ☕🔰",
+   "displayName": "Pekerjaan Barista: Shift Pertama!",
+   "displayDescription": "Selamat! Anda telah berhasil memulai karir Anda di Cafe! Sebagai hadiah untuk berjam-jam di shift pertama Anda, nikmati lencana eksklusif ini untuk menandai awal perjalanan Anda! ☕🔰",
+   "enabled": true,
+   "iconImageId": 106235679046101,
+   "displayIconImageId": 106235679046101,
+   "awarder": {
+    "id": 131378148336503,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2357,
+    "awardedCount": 2831868,
+    "winRatePercentage": 0.013
+   },
+   "created": "2026-01-09T17:32:21.746Z",
+   "updated": "2026-01-23T11:41:39.461Z"
+  },
+  {
+   "creator": {
+    "id": 16528477,
+    "name": "Midnight In-dev",
+    "type": "Group"
+   },
+   "id": 1328066832477796,
+   "name": "Welcome!",
+   "description": "Step into the action as you join the game for the very first time!",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Masuk ke dalam aksi saat Anda bergabung dengan permainan untuk pertama kalinya!",
+   "enabled": true,
+   "iconImageId": 15798433995,
+   "displayIconImageId": 15798433995,
+   "awarder": {
+    "id": 13822562292,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 12699,
+    "awardedCount": 50356083,
+    "winRatePercentage": 0.368
+   },
+   "created": "2023-12-29T18:40:44.095Z",
+   "updated": "2023-12-29T18:40:44.095Z"
+  },
+  {
+   "creator": {
+    "id": 873893591,
+    "name": "Lunara Creative Studio",
+    "type": "Group"
+   },
+   "id": 3921504861465080,
+   "name": "Welcome to Mount Raung",
+   "description": "Welcome to Mount Raung! You receive this badge by joining the game for the first time!",
+   "displayName": "Selamat Datang di Gunung Raung",
+   "displayDescription": "Selamat datang di Gunung Raung! Anda menerima lencana ini dengan bergabung dengan permainan untuk pertama kalinya!",
+   "enabled": true,
+   "iconImageId": 133965870937854,
+   "displayIconImageId": 133965870937854,
+   "awarder": {
+    "id": 93468169358620,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 47,
+    "awardedCount": 337275,
+    "winRatePercentage": 1.0
+   },
+   "created": "2025-10-10T11:33:24.913Z",
+   "updated": "2025-10-10T16:29:47.439Z"
+  },
+  {
+   "creator": {
+    "id": 3461453,
+    "name": "Nosniy Games",
+    "type": "Group"
+   },
+   "id": 2904819966736756,
+   "name": "Welcome!",
+   "description": "Thanks for playing RIVALS!",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Terima kasih telah bermain RIVALS!",
+   "enabled": true,
+   "iconImageId": 18241448005,
+   "displayIconImageId": 18241448005,
+   "awarder": {
+    "id": 17625359962,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 334079,
+    "awardedCount": 516943418,
+    "winRatePercentage": 0.101
+   },
+   "created": "2024-06-28T05:02:16.623Z",
+   "updated": "2025-12-17T20:59:01.649Z"
+  },
+  {
+   "creator": {
+    "id": 33970134,
+    "name": "Demetra Studios",
+    "type": "Group"
+   },
+   "id": 103081071317743,
+   "name": "SHIFT STARTED",
+   "description": "You just started a night shift",
+   "displayName": "SHIFT DIMULAI",
+   "displayDescription": "Anda baru saja memulai shift malam",
+   "enabled": true,
+   "iconImageId": 119063021848220,
+   "displayIconImageId": 119063021848220,
+   "awarder": {
+    "id": 122093998639862,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 23141,
+    "awardedCount": 51503820,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-02-25T02:13:23.055Z",
+   "updated": "2026-02-25T02:13:23.055Z"
+  },
+  {
+   "creator": {
+    "id": 33970134,
+    "name": "Demetra Studios",
+    "type": "Group"
+   },
+   "id": 566321882158448,
+   "name": "You are dead",
+   "description": "You dead by a patrolled enitities? try go to inside a room",
+   "displayName": "Anda sudah mati",
+   "displayDescription": "Anda mati oleh entitas yang dipatroli? coba masuk ke dalam ruangan",
+   "enabled": true,
+   "iconImageId": 128787663742380,
+   "displayIconImageId": 128787663742380,
+   "awarder": {
+    "id": 122093998639862,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9467,
+    "awardedCount": 24011235,
+    "winRatePercentage": 0.442
+   },
+   "created": "2026-03-08T04:14:57.631Z",
+   "updated": "2026-03-08T04:14:57.631Z"
+  },
+  {
+   "creator": {
+    "id": 10659305,
+    "name": "IDEX Official Group",
+    "type": "Group"
+   },
+   "id": 2017896093510886,
+   "name": "Welcome!",
+   "description": "Awarded after joining for the first time",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Diberikan setelah bergabung untuk pertama kalinya",
+   "enabled": true,
+   "iconImageId": 18254240832,
+   "displayIconImageId": 18254240832,
+   "awarder": {
+    "id": 18229297165,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3962,
+    "awardedCount": 3479961,
+    "winRatePercentage": 1.0
+   },
+   "created": "2024-06-29T02:48:12.013Z",
+   "updated": "2024-06-29T02:48:12.013Z"
+  },
+  {
+   "creator": {
+    "id": 35691981,
+    "name": "Cobb County, Florida",
+    "type": "Group"
+   },
+   "id": 4018153763287998,
+   "name": "Welcome to Cobb County!",
+   "description": "You've played Cobb County, Florida! Thank you for playing!",
+   "displayName": "Selamat datang di Cobb County!",
+   "displayDescription": "Anda telah memainkan Cobb County, Florida! Terima kasih telah bermain!",
+   "enabled": true,
+   "iconImageId": 92822286325527,
+   "displayIconImageId": 92822286325527,
+   "awarder": {
+    "id": 110731423465252,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1037,
+    "awardedCount": 408042,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-04-11T18:46:43.056Z",
+   "updated": "2026-04-11T18:46:43.056Z"
+  },
+  {
+   "creator": {
+    "id": 35069335,
+    "name": "Village of Wurtsboro",
+    "type": "Group"
+   },
+   "id": 443094040206864,
+   "name": "Welcome to Wurtsboro, New York!",
+   "description": "Welcome!",
+   "displayName": "Selamat datang di Wurtsboro, New York!",
+   "displayDescription": "Selamat Datang!",
+   "enabled": true,
+   "iconImageId": 93923952691885,
+   "displayIconImageId": 93923952691885,
+   "awarder": {
+    "id": 102589035996719,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 910828,
+    "winRatePercentage": 0.0
+   },
+   "created": "2025-02-11T23:05:11.706Z",
+   "updated": "2025-03-22T22:19:45.698Z"
+  },
+  {
+   "creator": {
+    "id": 162831169,
+    "name": "BlockStreetID",
+    "type": "Group"
+   },
+   "id": 3259687106118586,
+   "name": "Keramat Dusun Pocong",
+   "description": "",
+   "displayName": "Keramat Dusun Pocong",
+   "displayDescription": "",
+   "enabled": true,
+   "iconImageId": 83554552510096,
+   "displayIconImageId": 83554552510096,
+   "awarder": {
+    "id": 138879663836413,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1145,
+    "awardedCount": 1803623,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-06-25T18:12:34.377Z",
+   "updated": "2026-06-25T18:12:34.377Z"
+  },
+  {
+   "creator": {
+    "id": 10737939,
+    "name": "MetroPunk Studio",
+    "type": "Group"
+   },
+   "id": 1050688648571972,
+   "name": "Welcome To Paranormal",
+   "description": "",
+   "displayName": "Selamat Datang di Paranormal",
+   "displayDescription": "",
+   "enabled": true,
+   "iconImageId": 88022743409994,
+   "displayIconImageId": 88022743409994,
+   "awarder": {
+    "id": 16426359665,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 111672,
+    "awardedCount": 20737513,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-01-31T16:20:35.733Z",
+   "updated": "2026-01-31T16:20:35.733Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 347118512651055,
+   "name": "Thanks For Playing",
+   "description": "Welcome to Storage Hunters. Thanks for joining the auction yards.",
+   "displayName": "Terima Kasih Telah Bermain",
+   "displayDescription": "Selamat datang di Storage Hunters. Terima kasih telah bergabung dengan tempat lelang.",
+   "enabled": true,
+   "iconImageId": 77435001909944,
+   "displayIconImageId": 77435001909944,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 33888,
+    "awardedCount": 28527478,
+    "winRatePercentage": 0.378
+   },
+   "created": "2026-06-02T14:59:43.708Z",
+   "updated": "2026-06-09T12:06:45.497Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 4493384153488115,
+   "name": "10 Auctions Won",
+   "description": "Won 10 garages. You're getting the hang of bidding.",
+   "displayName": "10 Lelang Menang",
+   "displayDescription": "Memenangkan 10 garasi. Anda mulai menguasai cara menawar.",
+   "enabled": true,
+   "iconImageId": 79594129078694,
+   "displayIconImageId": 79594129078694,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 7287,
+    "awardedCount": 9075846,
+    "winRatePercentage": 0.081
+   },
+   "created": "2026-06-02T14:59:45.255Z",
+   "updated": "2026-06-02T14:59:45.255Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 4420209178775261,
+   "name": "Net Worth $1,000",
+   "description": "Reached $1,000 in total worth, cash and items combined.",
+   "displayName": "Kekayaan Bersih $1.000",
+   "displayDescription": "Mencapai $1.000 dalam total nilai, uang tunai, dan item digabungkan.",
+   "enabled": true,
+   "iconImageId": 132297176631583,
+   "displayIconImageId": 132297176631583,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9770,
+    "awardedCount": 9357960,
+    "winRatePercentage": 0.109
+   },
+   "created": "2026-06-02T14:59:51.067Z",
+   "updated": "2026-06-10T11:22:25.578Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 3478268039149215,
+   "name": "1 Hour Played",
+   "description": "Spent 1 hour at the auction yards.",
+   "displayName": "1 Jam Dimainkan",
+   "displayDescription": "Menghabiskan 1 jam di halaman lelang.",
+   "enabled": true,
+   "iconImageId": 106934904113388,
+   "displayIconImageId": 106934904113388,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 6171,
+    "awardedCount": 7021026,
+    "winRatePercentage": 0.069
+   },
+   "created": "2026-06-12T15:14:19.67Z",
+   "updated": "2026-06-12T15:14:19.67Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 2174958257257604,
+   "name": "100% Condition Item",
+   "description": "Found a perfect 100% condition item.",
+   "displayName": "100% Kondisi Barang ",
+   "displayDescription": "Menemukan item kondisi 100% yang sempurna.",
+   "enabled": true,
+   "iconImageId": 121928959661592,
+   "displayIconImageId": 121928959661592,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2840,
+    "awardedCount": 5975646,
+    "winRatePercentage": 0.032
+   },
+   "created": "2026-06-02T15:00:19.544Z",
+   "updated": "2026-06-02T15:00:19.544Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 2243860338697823,
+   "name": "Open a Safe",
+   "description": "Cracked your first safe at the Locksmith.",
+   "displayName": "Buka Brankas",
+   "displayDescription": "Memecahkan brankas pertama Anda di Locksmith.",
+   "enabled": true,
+   "iconImageId": 76685567830405,
+   "displayIconImageId": 76685567830405,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3650,
+    "awardedCount": 4616907,
+    "winRatePercentage": 0.041
+   },
+   "created": "2026-06-02T15:00:12.289Z",
+   "updated": "2026-06-02T15:00:12.289Z"
+  },
+  {
+   "creator": {
+    "id": 35888785,
+    "name": "Prospecting!",
+    "type": "Group"
+   },
+   "id": 3464709398420729,
+   "name": "New Prospector",
+   "description": "Welcome! Thanks for playing!",
+   "displayName": "Prospektor Baru",
+   "displayDescription": "Selamat datang! Terima kasih telah bermain!",
+   "enabled": true,
+   "iconImageId": 105002106101259,
+   "displayIconImageId": 105002106101259,
+   "awarder": {
+    "id": 129827112113663,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9714,
+    "awardedCount": 38152340,
+    "winRatePercentage": 0.366
+   },
+   "created": "2025-07-05T16:27:54.888Z",
+   "updated": "2025-07-05T16:27:54.888Z"
+  },
+  {
+   "creator": {
+    "id": 35888785,
+    "name": "Prospecting!",
+    "type": "Group"
+   },
+   "id": 2654463428534602,
+   "name": "Common Find",
+   "description": "Pan a common item!",
+   "displayName": "Temukan Biasa",
+   "displayDescription": "Pan item yang umum!",
+   "enabled": true,
+   "iconImageId": 92977573909154,
+   "displayIconImageId": 92977573909154,
+   "awarder": {
+    "id": 129827112113663,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9060,
+    "awardedCount": 19694529,
+    "winRatePercentage": 0.341
+   },
+   "created": "2025-08-30T04:57:27.101Z",
+   "updated": "2025-08-30T05:07:35.22Z"
+  },
+  {
+   "creator": {
+    "id": 9640154,
+    "name": "Absolute Zero!",
+    "type": "Group"
+   },
+   "id": 2958892288718923,
+   "name": "Place a Gavel Trophy",
+   "description": "Placed a gavel trophy on your plot.",
+   "displayName": "Tempatkan Piala Gavel ",
+   "displayDescription": "Menempatkan piala gavel di plot Anda.",
+   "enabled": true,
+   "iconImageId": 129086234356457,
+   "displayIconImageId": 129086234356457,
+   "awarder": {
+    "id": 98800969324557,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2113,
+    "awardedCount": 2706620,
+    "winRatePercentage": 0.024
+   },
+   "created": "2026-06-02T15:00:08.823Z",
+   "updated": "2026-06-02T15:00:08.823Z"
+  },
+  {
+   "creator": {
+    "id": 1057255034,
+    "name": "Gem Traders",
+    "type": "Group"
+   },
+   "id": 357831691500582,
+   "name": "Welcome!",
+   "description": "",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "",
+   "enabled": true,
+   "iconImageId": 124382507902539,
+   "displayIconImageId": 124382507902539,
+   "awarder": {
+    "id": 111773649152177,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 803,
+    "awardedCount": 4483635,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-07-02T10:49:05.643Z",
+   "updated": "2026-07-02T10:49:05.643Z"
+  },
+  {
+   "creator": {
+    "id": 1057255034,
+    "name": "Gem Traders",
+    "type": "Group"
+   },
+   "id": 2235638524508373,
+   "name": "5 Grinders!",
+   "description": "",
+   "displayName": "5 Penggiling!",
+   "displayDescription": "",
+   "enabled": true,
+   "iconImageId": 109420930762703,
+   "displayIconImageId": 109420930762703,
+   "awarder": {
+    "id": 111773649152177,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 52,
+    "awardedCount": 1695360,
+    "winRatePercentage": 0.118
+   },
+   "created": "2026-07-02T10:50:24.843Z",
+   "updated": "2026-07-02T10:50:24.843Z"
+  },
+  {
+   "creator": {
+    "id": 377344031,
+    "name": "Mentole Studios",
+    "type": "Group"
+   },
+   "id": 1890386562820551,
+   "name": "New Trader",
+   "description": "",
+   "displayName": "Trader Baru",
+   "displayDescription": "",
+   "enabled": true,
+   "iconImageId": 111587086388021,
+   "displayIconImageId": 111587086388021,
+   "awarder": {
+    "id": 112241277471797,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 36578,
+    "awardedCount": 5225998,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-09-25T21:38:15.81Z",
+   "updated": "2026-09-25T21:38:15.81Z"
+  },
+  {
+   "creator": {
+    "id": 137512701,
+    "name": "Sproons",
+    "type": "Group"
+   },
+   "id": 3328685023572479,
+   "name": "First Impressions",
+   "description": "It doesn't shake hands.",
+   "displayName": "Kesan Pertama",
+   "displayDescription": "Itu tidak berjabat tangan.",
+   "enabled": true,
+   "iconImageId": 97650183497626,
+   "displayIconImageId": 97650183497626,
+   "awarder": {
+    "id": 134600002153324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3875,
+    "awardedCount": 1027620,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-08-11T19:05:33.105Z",
+   "updated": "2026-08-18T09:48:26.141Z"
+  },
+  {
+   "creator": {
+    "id": 137512701,
+    "name": "Sproons",
+    "type": "Group"
+   },
+   "id": 3449880115953743,
+   "name": "First Night",
+   "description": "You made it. Don't get used to it.",
+   "displayName": "Malam Pertama",
+   "displayDescription": "Anda berhasil. Jangan terbiasa dengan itu.",
+   "enabled": true,
+   "iconImageId": 123179155925125,
+   "displayIconImageId": 123179155925125,
+   "awarder": {
+    "id": 134600002153324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2585,
+    "awardedCount": 611152,
+    "winRatePercentage": 0.72
+   },
+   "created": "2026-08-25T14:30:57.027Z",
+   "updated": "2026-08-25T14:37:19.98Z"
+  },
+  {
+   "creator": {
+    "id": 745720774,
+    "name": "Genie Interactive",
+    "type": "Group"
+   },
+   "id": 3688751303253228,
+   "name": "First Weld",
+   "description": "Laid your very first weld bead. Welcome to the shop!",
+   "displayName": "Las Pertama",
+   "displayDescription": "Anda telah membuat las pertama Anda. Selamat datang di toko!",
+   "enabled": true,
+   "iconImageId": 137340639458590,
+   "displayIconImageId": 137340639458590,
+   "awarder": {
+    "id": 115530486810469,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 6009,
+    "awardedCount": 159136,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-10-28T12:21:05.482Z",
+   "updated": "2026-10-28T22:25:24.77Z"
+  },
+  {
+   "creator": {
+    "id": 745720774,
+    "name": "Genie Interactive",
+    "type": "Group"
+   },
+   "id": 1648761164054810,
+   "name": "Hired Hands",
+   "description": "Hired your first welder for your shop.",
+   "displayName": "Tangan yang Dipekerjakan",
+   "displayDescription": "Anda telah mempekerjakan tukang las pertama untuk toko Anda.",
+   "enabled": true,
+   "iconImageId": 106682763997838,
+   "displayIconImageId": 106682763997838,
+   "awarder": {
+    "id": 115530486810469,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4698,
+    "awardedCount": 114836,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-10-28T12:21:11.2Z",
+   "updated": "2026-10-28T22:25:38.304Z"
+  },
+  {
+   "creator": {
+    "id": 745720774,
+    "name": "Genie Interactive",
+    "type": "Group"
+   },
+   "id": 2469462515643155,
+   "name": "Certified",
+   "description": "Passed the MIG 1G Flat test and its bend test.",
+   "displayName": "Bersertifikat",
+   "displayDescription": "Lulus uji MIG 1G Flat dan uji tekuknya.",
+   "enabled": true,
+   "iconImageId": 108344933033481,
+   "displayIconImageId": 108344933033481,
+   "awarder": {
+    "id": 115530486810469,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4002,
+    "awardedCount": 80139,
+    "winRatePercentage": 1.0
+   },
+   "created": "2026-10-28T12:21:09.3Z",
+   "updated": "2026-10-28T22:25:36.491Z"
+  },
+  {
+   "creator": {
+    "id": 745720774,
+    "name": "Genie Interactive",
+    "type": "Group"
+   },
+   "id": 3802862205490600,
+   "name": "First Design Sold",
+   "description": "Sold a piece you designed yourself in the Steel Studio.",
+   "displayName": "Desain Pertama yang Dijual",
+   "displayDescription": "Menjual sebuah karya yang Anda desain sendiri di Steel Studio.",
+   "enabled": true,
+   "iconImageId": 139782259498980,
+   "displayIconImageId": 139782259498980,
+   "awarder": {
+    "id": 115530486810469,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1932,
+    "awardedCount": 32417,
+    "winRatePercentage": 0.812
+   },
+   "created": "2026-10-28T12:21:13.134Z",
+   "updated": "2026-10-28T22:25:40.216Z"
+  }
+ ]
+}

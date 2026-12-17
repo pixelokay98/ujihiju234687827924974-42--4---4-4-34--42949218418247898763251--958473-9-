@@ -1,0 +1,178 @@
+{
+ "request": "GET /anime/movies?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "71",
+  "x-ratelimit-reset": "1796823800"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "kimi-no-na-wa-sub-indo",
+    "title": "Suntory Minami Alps no Tennen Mizu",
+    "alt_titles": [
+     "サントリー 南アルプスの天然水",
+     "Kimi no Na wa.",
+     "Your Name.",
+     "SUNTORY × Kimi no Na wa."
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/gN0QOtXnntLGaE6IMWCWoxqmO9Vy6ExfdKLEfv8dt2sZK3ahW_eBqk5nJQr8vnEdsb_utsDwjfJsMRlUv05oTDeKmTlsEux6RpCJZqxgL6IS5PpZ3tQ-48kSgVqA5LuC-dVQKEY2ZIABkv_UP452awJu6sh24TESVVz2er551BMKlfeVeroxOx4Hr5SiJ9GhzKQ9ZLjjm6beWT9QrHV2i4CeIqP22bSyc7fh6XAPiSR0C_J9.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/OgCn0XgF0JuUH70XV1vqAmHgz_En_mjdYimjuLD6SrPjTbiyqMQ4wWjo3eWDnG1NmQA36HtDUI7oLV0hssqaWO0w3MEuWId6_h2usahBJ9XNxUalnUp_nzWV9Chtf2fI-4t8Xs3hpslwjFZPCdXPmd3moUcYFvWV1Cey4OJQd8kN4zR0G7DbbKHh7ITT2hnSS1sFqtM9bDKXNMbXsmw.png",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama"
+    ],
+    "views": 7467,
+    "favorites": 59,
+    "available_qualities": []
+   },
+   {
+    "id": "kimetsu-no-yaiba-mugen-ressha-hen-sub-indo",
+    "title": "Kimetsu no Yaiba: Mugen Ressha-hen",
+    "alt_titles": [
+     "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+     "鬼滅の刃 無限列車編",
+     "KnY Movie",
+     "Els Guardians de la Nit: El Tren Infinit",
+     "Guardianes de la Noche: Tren Infinito",
+     "Demon Slayer: Mugen Treni",
+     "Demon Slayer: Il Treno Mugen",
+     "鬼灭之刃：无限列车篇",
+     "قاتل الشياطين الفيلم: قطار اللانهاية",
+     "ดาบพิฆาตอสูร เดอะมูฟวี่ : ศึกรถไฟสู่นิรันดร์",
+     "Demon Slayer: Kimetsu no Yaiba - Le film : Le train de l'Infini",
+     "ΚΥΝΗΓΟΣ ΔΑΙΜΟΝΩΝ: KIMETSU NO YAIBA – Η ΤΑΙΝΙΑ: ΤΟ ΤΡΕΝΟ ΜΟΥΓΚΕΝ",
+     "극장판 귀멸의 칼날: 무한열차편",
+     "Клинок, Рассекающий Демонов: Бесконечный Поезд"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/hYFSyi3g6pATPX6VWbSXuxeQE7BBruR4cU6SZXp0ZrQ5p0qwTZDQAb3-aUAmNNCGZ9UFf0wqjSiYaMgQdaosCimJzzsw36qbN6H6lMcavkggdHJl88mLDYu1_ELgBBRmnFoEQTca4u2agds8_mjWmw3edDZDsCDY6bflzcQZnrkIVqHUJftKqdJMYLMlGWmi9xeEL8QOACvNer7_eF5N7q7K1u40lblJ7N7x9lzS-GgFjcT7XEY.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/eCTaf_7FA-tpOYmu7sUADYKeGDHbO-1L-GZMFwbg-RMd83_qQ4LiDqzK1dzKMP1qGntFCsWLFYUIKxSzAfmfKMSPtCV7d4g-WzB1oAPvQ6KlCeTnlsu5HIW9Lfl5Z1knSfHuGJ-M-f3nN9lQkMEpZJln2D8xVOUB_dv8GSJmyVPZ-ZjkaKVWoImZ-xxfvutrrmcGIVQNuR1GpEBr0fE.png",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Mystery",
+     "Supernatural"
+    ],
+    "views": 521150,
+    "favorites": 13670,
+    "current_episode": 1,
+    "available_qualities": []
+   },
+   {
+    "id": "kimi-no-suizou-sub-indo",
+    "title": "Kimi no Suizou wo Tabetai",
+    "alt_titles": [
+     "I Want to Eat Your Pancreas",
+     "君の膵臓をたべたい",
+     "Quiero Comerme tu Páncreas",
+     "Voglio mangiare il tuo pancreas",
+     "Je veux manger ton pancréas",
+     "Vull menjar-me el teu pàncrees",
+     "Kimisui",
+     "Eu Quero Comer Seu Pâncreas",
+     "Хочу съесть твою поджелудочную железу",
+     "ตับอ่อนเธอนั้นขอฉันเถอะนะ",
+     "Tớ Muốn Ăn Tụy Của Cậu"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/0OY7Dj1z96F9kg3zfoHB4sGhI54Rg9r2xUygPo4N31vb76AiiYHkiJ8GI6xWfSxxcIT1FDqhxpDc6Lluln3rgolwPLQ0vdrn3Vjf4wY2stpAa2nhGwDKcWwxGnQFep40b2RKqeAwK1QKuhcqqjExy3_b0D1t1IHyLNhC5Za5hquTlCD1dzFgPAl5lsQsePE4gvPrJZtt6AY5tH4m6QDSgNNN352yNIbAr4iOfRKGtkqfBU2dSw.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/XWEQS0NiiyMi2-4-fYUCmtpf8jphQDmoG-ls_NFPKSkB4LeBGDErEs4ZoShROSRzZTk_7GpiGQfoFDeZ1i0ATCRYfrsLUd77UTzpCWFlax0rFIh6icWFGOUdHADBrII_zjQ4LwPsYReJt5JEBzC1Jiqlot0CeAaHYlnWdjI0GWCnIsXXjKJnzZhgI1g4_yrZ4H701ugDqzac08YrtyA.png",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "views": 386533,
+    "favorites": 19867,
+    "available_qualities": []
+   },
+   {
+    "id": "tenkinoko-sub-indo-8",
+    "title": "Tenki no Ko",
+    "alt_titles": [
+     "Weathering With You",
+     "天気の子",
+     "El Tiempo Contigo",
+     "Weathering With You - Das Mädchen, das die Sonne berührte",
+     "Les enfants du temps",
+     "O Tempo Com Você",
+     "天气之子",
+     "La ragazza del tempo",
+     "Дитя погоды",
+     "Weathering With You - Das Mädchen",
+     "das die Sonne berührte"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/LF2F-URdA_j9HtS_y5HbX0LWKgpjH8vrIwBZM1dFOKNuWTul8A16ph4rpkd3Owch_F8C5qS6PfXk_T6kxtUNmf0b55HIHwcXcGVJh2glNY9lDNXMUZqlYAFh08G6j_VOn8LUzDHWCkcazDP9NdkfbO5TzKZhrAQOvAsQcp7ME4nyFaVs8PjxnmRi37tGH6AkusbHxrRMOlfyO_XWx1-32BqKqPmDqkvdrX8v7-Br9k-pJQC8tQs.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/nDxYECWQEtaAsTBAp0W0bPEcT_Zlqo1k5gVVBLOOMgn3JL2x2C_Ix7J-d7v5cz4EnmG67F7S94s18QQHxT2obD637uSKWHzjfPW0uvCpnN8R0yOTMkFW7U8eb59CeTZ51BS00xMYiSqgXogZwUaC7fUNqqw0sS9QR3YiZTooZDFai_NiQSYUF6hH5FtsR_qxEYwSffHsd3N6u4FEyt_n.png",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "views": 365234,
+    "favorites": 13234,
+    "available_qualities": []
+   },
+   {
+    "id": "perfect-blue-movie-sub-indo",
+    "title": "PERFECT BLUE",
+    "alt_titles": [
+     "パーフェクト・ブルー"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/JmIoEB0dh7Tz0C8ik_wKuEZxIxZrxEd8NqMtMNyZNnSmhoMnP8HUituKDdfMHV5Q8SJ8wwZpQaoN4NezxMbl4ocCddWSNj31Ghgu8QIuN2KHBsktCQfMQRfSYoLM7hRi4Nfov3pOpzNuDKa3lbckTG8DZSmn0C6LdkLeF6WtbF6rGkYaSJmqI98I-yjhRxdBv2DbentneAAqOkLtIpgTfu-j3jHZCiIUGUuE7ibbLF3JWsc.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/sbKq6MnxEGrU7BpRSEF7l4qqhkW3oUAEknaMpQK_KU1Z9zpN8m3W4l9b4p_RBwpWbHprJd0-TiVDtV-yz-nhT95B_mzZAV_kKnih1tnKGNVJvOcjVzYCCEBn_XILcAKj0hKd_7r0nFPaqhbcx7wnhs2Ywh012-uulhieaJsb_WHpMVGgKwOe9cziLiOkprKnQCmlAYbP7yOoaebf.png",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Horror",
+     "Psychological",
+     "Thriller"
+    ],
+    "views": 252197,
+    "favorites": 17071,
+    "available_qualities": []
+   }
+  ]
+ }
+}

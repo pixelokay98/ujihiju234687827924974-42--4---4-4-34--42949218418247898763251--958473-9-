@@ -1,0 +1,12 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

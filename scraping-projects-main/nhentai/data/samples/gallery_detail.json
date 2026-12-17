@@ -1,0 +1,307 @@
+{
+ "_request": "GET /api/v2/galleries/699530",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "id": 699530,
+  "media_id": "4349636",
+  "title": {
+   "english": "[takoyaki] アナル舐め綱手様",
+   "japanese": "[takoyaki] アナル舐め綱手様",
+   "pretty": "アナル舐め綱手様"
+  },
+  "cover": {
+   "path": "galleries/4349636/cover.webp.webp",
+   "width": 350,
+   "height": 526
+  },
+  "thumbnail": {
+   "path": "galleries/4349636/thumb.webp",
+   "width": 250,
+   "height": 376
+  },
+  "scanlator": "",
+  "upload_date": 1795422415,
+  "tags": [
+   {
+    "id": 33172,
+    "type": "category",
+    "name": "doujinshi",
+    "slug": "doujinshi",
+    "url": "/category/doujinshi/",
+    "count": 525980,
+    "description": "Self published works by an individual or group of creators."
+   },
+   {
+    "id": 6346,
+    "type": "language",
+    "name": "japanese",
+    "slug": "japanese",
+    "url": "/language/japanese/",
+    "count": 349922,
+    "description": "A work made in or translated to Japanese."
+   },
+   {
+    "id": 2937,
+    "type": "tag",
+    "name": "big breasts",
+    "slug": "big-breasts",
+    "url": "/tag/big-breasts/",
+    "count": 244502,
+    "description": "Female characters with notably large, heavy, or exaggerated breasts. Often the central visual focus, with emphasis on size, jiggle, cleavage, paizuri (titjobs), and breast play."
+   },
+   {
+    "id": 35762,
+    "type": "tag",
+    "name": "sole female",
+    "slug": "sole-female",
+    "url": "/tag/sole-female/",
+    "count": 212947,
+    "description": "Galleries featuring a singular female participant in any sexual content."
+   },
+   {
+    "id": 35763,
+    "type": "tag",
+    "name": "sole male",
+    "slug": "sole-male",
+    "url": "/tag/sole-male/",
+    "count": 191049,
+    "description": "Galleries featuring a singular male participant in any sexual content."
+   },
+   {
+    "id": 27473,
+    "type": "tag",
+    "name": "mosaic censorship",
+    "slug": "mosaic-censorship",
+    "url": "/tag/mosaic-censorship/",
+    "count": 67497
+   },
+   {
+    "id": 20035,
+    "type": "tag",
+    "name": "x-ray",
+    "slug": "x-ray",
+    "url": "/tag/x-ray/",
+    "count": 57081,
+    "description": "Visualization of a cross-section with an internal view. Commonly used when depicting penetration, impregnation or ejaculation into the cervix."
+   },
+   {
+    "id": 1207,
+    "type": "tag",
+    "name": "milf",
+    "slug": "milf",
+    "url": "/tag/milf/",
+    "count": 54071,
+    "description": "MILF stands for \"mother I'd like to fuck\". It implies an older woman, typically one with children, considered sexually attractive."
+   },
+   {
+    "id": 25614,
+    "type": "tag",
+    "name": "paizuri",
+    "slug": "paizuri",
+    "url": "/tag/paizuri/",
+    "count": 47753,
+    "description": "The act of thrusting a penis (or similar object) in between breasts."
+   },
+   {
+    "id": 24676,
+    "type": "tag",
+    "name": "rimjob",
+    "slug": "rimjob",
+    "url": "/tag/rimjob/",
+    "count": 10247
+   },
+   {
+    "id": 13159,
+    "type": "parody",
+    "name": "naruto",
+    "slug": "naruto",
+    "url": "/parody/naruto/",
+    "count": 2237
+   },
+   {
+    "id": 14499,
+    "type": "character",
+    "name": "tsunade",
+    "slug": "tsunade",
+    "url": "/character/tsunade/",
+    "count": 606
+   },
+   {
+    "id": 8695,
+    "type": "artist",
+    "name": "takoyaki",
+    "slug": "takoyaki",
+    "url": "/artist/takoyaki/",
+    "count": 144,
+    "links": []
+   }
+  ],
+  "num_pages": 18,
+  "num_favorites": 269,
+  "pages": [
+   {
+    "number": 1,
+    "path": "galleries/4349636/1.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/1t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 2,
+    "path": "galleries/4349636/2.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/2t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 3,
+    "path": "galleries/4349636/3.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/3t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 4,
+    "path": "galleries/4349636/4.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/4t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 5,
+    "path": "galleries/4349636/5.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/5t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 6,
+    "path": "galleries/4349636/6.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/6t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 7,
+    "path": "galleries/4349636/7.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/7t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 8,
+    "path": "galleries/4349636/8.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/8t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 9,
+    "path": "galleries/4349636/9.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/9t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 10,
+    "path": "galleries/4349636/10.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/10t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 11,
+    "path": "galleries/4349636/11.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/11t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 12,
+    "path": "galleries/4349636/12.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/12t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 13,
+    "path": "galleries/4349636/13.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/13t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 14,
+    "path": "galleries/4349636/14.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/14t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 15,
+    "path": "galleries/4349636/15.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/15t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 16,
+    "path": "galleries/4349636/16.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/16t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 17,
+    "path": "galleries/4349636/17.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/17t.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   },
+   {
+    "number": 18,
+    "path": "galleries/4349636/18.webp",
+    "width": 1280,
+    "height": 1923,
+    "thumbnail": "galleries/4349636/18t.webp.webp",
+    "thumbnail_width": 200,
+    "thumbnail_height": 300
+   }
+  ]
+ }
+}

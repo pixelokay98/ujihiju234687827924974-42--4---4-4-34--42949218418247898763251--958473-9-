@@ -1,0 +1,61 @@
+{
+ "data": {
+  "lookup": [
+   {
+    "__typename": "TrackResponseWrapper",
+    "data": {
+     "__typename": "Track",
+     "albumOfTrack": {
+      "coverArt": {
+       "extractedColors": {
+        "colorDark": {
+         "hex": "#887450",
+         "isFallback": false
+        }
+       },
+       "sources": [
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67616d00001e02877ea8fa223c26f19aaef92d",
+         "width": 300
+        },
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab67616d00004851877ea8fa223c26f19aaef92d",
+         "width": 64
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab67616d0000b273877ea8fa223c26f19aaef92d",
+         "width": 640
+        }
+       ]
+      },
+      "name": "Love Story (Taylor\u2019s Version)",
+      "uri": "spotify:album:4j2syEjl3h1To8KbRgvmJn"
+     },
+     "artists": {
+      "items": [
+       {
+        "profile": {
+         "name": "Taylor Swift"
+        },
+        "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+       }
+      ]
+     },
+     "associationsV3": {
+      "audioAssociations": {
+       "items": []
+      }
+     },
+     "contentRating": {
+      "label": "NONE"
+     },
+     "name": "Love Story (Taylor\u2019s Version)",
+     "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+    }
+   }
+  ]
+ }
+}

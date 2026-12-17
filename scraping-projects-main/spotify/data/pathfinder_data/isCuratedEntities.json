@@ -1,0 +1,25 @@
+{
+ "data": {
+  "lookupEntities": [
+   {
+    "__typename": "Entity",
+    "isCurated": null,
+    "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+   }
+  ]
+ },
+ "errors": [
+  {
+   "message": "Exception while fetching data (/_entities[0]/isCurated) : Username missing",
+   "path": [
+    "lookupEntities",
+    0,
+    "isCurated"
+   ],
+   "extensions": {
+    "classification": "DataFetchingException",
+    "service": "aligned-curation-service"
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "http": 200,
+ "fetched": 2,
+ "pages": 1,
+ "truncated": false,
+ "data": [
+  {
+   "creator": {
+    "id": 2467279,
+    "name": "Xysanth",
+    "type": "User"
+   },
+   "id": 83516904,
+   "name": "You found 5 coins",
+   "description": "Reward for finding 5 coins",
+   "displayName": "Anda menemukan 5 koin",
+   "displayDescription": "Hadiah untuk menemukan 5 koin",
+   "enabled": true,
+   "iconImageId": 4617007756,
+   "displayIconImageId": 4617007756,
+   "awarder": {
+    "id": 14769582,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 165798,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-06-13T23:57:50.47Z",
+   "updated": "2020-01-20T21:42:03.603Z"
+  },
+  {
+   "creator": {
+    "id": 771417,
+    "name": "mew903",
+    "type": "User"
+   },
+   "id": 94278219,
+   "name": "You visited my game!",
+   "description": "https://www.roblox.com/communities/7092115/mew903-games",
+   "displayName": "Anda mengunjungi permainan saya!",
+   "displayDescription": "https://www.roblox.com/communities/7092115/mew903-games",
+   "enabled": true,
+   "iconImageId": 5429529330,
+   "displayIconImageId": 5429529330,
+   "awarder": {
+    "id": 21575449,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 3,
+    "awardedCount": 300207,
+    "winRatePercentage": 1.0
+   },
+   "created": "2012-10-05T13:29:27.687Z",
+   "updated": "2026-02-03T17:30:54.742Z"
+  }
+ ]
+}

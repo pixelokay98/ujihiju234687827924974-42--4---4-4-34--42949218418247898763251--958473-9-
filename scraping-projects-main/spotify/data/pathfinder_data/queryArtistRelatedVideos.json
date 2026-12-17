@@ -1,0 +1,655 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "relatedMusicVideos": {
+    "__typename": "MusicVideosPage",
+    "items": [
+     {
+      "_uri": "spotify:track:5d95p8ry5xdrumLpNtexgJ",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b755c2cf8367d095ce4b38a972",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b755c2cf8367d095ce4b38a972",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b755c2cf8367d095ce4b38a972",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:3dVljZwC69UzVOpdukLZ6K"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:6NFyWDv5CjfwuzoCkw47Xf",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Delicate",
+       "uri": "spotify:track:5d95p8ry5xdrumLpNtexgJ"
+      }
+     },
+     {
+      "_uri": "spotify:track:1C2OIG5Tej0HJPg0A1l8GK",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7fed12463ef4b19a3708b4c55",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7fed12463ef4b19a3708b4c55",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7fed12463ef4b19a3708b4c55",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:6NKVV1xVHFQuUmRprkXHoH"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:6Eu31gddWw0gOGO506pJYA",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Fearless",
+       "uri": "spotify:track:1C2OIG5Tej0HJPg0A1l8GK"
+      }
+     },
+     {
+      "_uri": "spotify:track:1mVu54VMpMHctKV5oIqGfV",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7c92c5f4528d7dce327d83b63",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7c92c5f4528d7dce327d83b63",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7c92c5f4528d7dce327d83b63",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:5KqV4JriuP6gcP4pgKjmEd"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:67Io3gxHwfbUreBf114c0u",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Mine",
+       "uri": "spotify:track:1mVu54VMpMHctKV5oIqGfV"
+      }
+     },
+     {
+      "_uri": "spotify:track:0wcvnSPKvF9BzmNsY2Ohze",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7ba29be9c8501a76b1b73e02e",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7ba29be9c8501a76b1b73e02e",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7ba29be9c8501a76b1b73e02e",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:0AINX7jMtPwho5vIh2sIBR"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:0ug5NqcwcFR2xrfTkc7k8e",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Style",
+       "uri": "spotify:track:0wcvnSPKvF9BzmNsY2Ohze"
+      }
+     },
+     {
+      "_uri": "spotify:track:7rLfgtxVOdKMJDD6NB253k",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b759db68ba0cc6056bc57ae105",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b759db68ba0cc6056bc57ae105",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b759db68ba0cc6056bc57ae105",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:1zVoj0z2HrYy9ueh2EU9Kt"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:3qoftcUZaUOncvIYjFSPdE",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Bejeweled",
+       "uri": "spotify:track:7rLfgtxVOdKMJDD6NB253k"
+      }
+     },
+     {
+      "_uri": "spotify:track:1v7PA3GoqxXqQxUp8CLisz",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7a1a7657a1415d33919e51f71",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7a1a7657a1415d33919e51f71",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7a1a7657a1415d33919e51f71",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:5SOPFPgc1HC1zo3ywX6W3X"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:6ON9UuIq49xXY9GPmHIYRp",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "The Best Day (Taylor\u2019s Version)",
+       "uri": "spotify:track:1v7PA3GoqxXqQxUp8CLisz"
+      }
+     },
+     {
+      "_uri": "spotify:track:5Jly8ltNN6mNQo1jwFT9Ye",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7c2ff4b27f2a4a3a219f555a4",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7c2ff4b27f2a4a3a219f555a4",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7c2ff4b27f2a4a3a219f555a4",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:4Qgwr00zy0Mz5oBGPxzVyC"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:3RauEVgRgj1IuWdJ9fDs70",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "The Man",
+       "uri": "spotify:track:5Jly8ltNN6mNQo1jwFT9Ye"
+      }
+     },
+     {
+      "_uri": "spotify:track:5o5lw1i3l6Lm4at57XeS3s",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7f17e6fd798322d6ff651d692",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7f17e6fd798322d6ff651d692",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7f17e6fd798322d6ff651d692",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:768U2pV20PE0wmLwNCDUqc"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:3fVnlF4pGqWI9flVENcT28",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "Wildest Dreams",
+       "uri": "spotify:track:5o5lw1i3l6Lm4at57XeS3s"
+      }
+     },
+     {
+      "_uri": "spotify:track:5MyvGkoUB5bWuLNlkGpsGz",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7cc1555e7f6c6a39f11bb177d",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7cc1555e7f6c6a39f11bb177d",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7cc1555e7f6c6a39f11bb177d",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:6z5c20sJIywxzugm0S1S90"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:0qAIiGFKLdV1xpNlEhjpq8",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "NONE"
+             },
+             "contentRatingV2": null
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contentRatingV2": null,
+       "name": "New Romantics",
+       "uri": "spotify:track:5MyvGkoUB5bWuLNlkGpsGz"
+      }
+     },
+     {
+      "_uri": "spotify:track:3E3SUZkeDYgpKzghEHQ8ng",
+      "data": {
+       "__typename": "Track",
+       "albumOfTrack": {
+        "coverArt": {
+         "sources": [
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7d062960e74e7aa5f6a52efe9",
+           "width": 1280
+          },
+          {
+           "height": 360,
+           "url": "https://i.scdn.co/image/ab6742d3000052b7d062960e74e7aa5f6a52efe9",
+           "width": 640
+          },
+          {
+           "height": 720,
+           "url": "https://i.scdn.co/image/ab6742d3000053b7d062960e74e7aa5f6a52efe9",
+           "width": 1280
+          }
+         ]
+        },
+        "uri": "spotify:album:5UIFGxvp2ggsz3bkiC6ryt"
+       },
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         },
+         {
+          "profile": {
+           "name": "Ice Spice"
+          },
+          "uri": "spotify:artist:3LZZPxNDGDFVSIPqf4JuEf"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "items": [
+          {
+           "trackAudio": {
+            "_uri": "spotify:track:4i6cwNY6oIUU2XZxPIw82Y",
+            "data": {
+             "__typename": "Track",
+             "contentRating": {
+              "label": "EXPLICIT"
+             },
+             "contentRatingV2": {
+              "labels": [
+               "EXPLICIT"
+              ]
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "contentRatingV2": {
+        "labels": [
+         "EXPLICIT"
+        ]
+       },
+       "name": "Karma",
+       "uri": "spotify:track:3E3SUZkeDYgpKzghEHQ8ng"
+      }
+     }
+    ],
+    "pagingInfo": {
+     "nextOffset": 10
+    },
+    "totalCount": 77
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

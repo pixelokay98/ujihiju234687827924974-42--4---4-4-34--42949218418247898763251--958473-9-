@@ -1,0 +1,129 @@
+{
+ "request": "GET /anime/popular?period=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "70",
+  "x-ratelimit-reset": "1796823813"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "km-4921-avatar-the-last-airbender",
+    "title": "Avatar: The Last Airbender",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/TytKiLLWgxHXgKAv3fUe3las6tqzwCnfOGR_X2LEQ4AJWXRRhYktsBgXKBi5Vau-3wrfPSYcIM4q__FPikARGWmjluhGUFPJp3mf7Zwhmby_wMrHsoTgBvqyfduzQYnIrEmjldq3uhsJJMfhmUEtrewVJ_cS78n95qoJNgT1pA8nV-49kLASV14N43tu4q65E3YbPVRGqZc6q8LIy90Z6hu8IPFwU9ilOBpftJGC6DvPmAUpMBH2FKAd.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/TJundVKPEbE708c9OT2cKqszjV1D4WxRY5PxDtHdm3ibbm4KhD3tBORjAOPifPdWZ2lWqATfApO74XcUex1HFNCm-ZpoKETzFomnirKCcRlzuycgVePRe2JHUbRPZsHlMDOqZ072r7d0fDHBNexU4YfjJ0H1LyCiznuVi361cepEAheSWq_aL2OekcR_fjtmPg85bkpFedM7Kan5fg.png",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-4922-avatar-the-last-airbender-book-2",
+    "title": "Avatar: The Last Airbender - Book 2",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/yzBSbYZ6Y2LNe2NwFudpB1Ak38tNG-SFVmRiCEa6SM9e2Tsn6m5hAHqjWb9CSBZ4BkQfRbXlSj_RAV18064Rp2pOiYrMVS72byeEcMTcm9x-CXJ3JgFyGdhNktuA_rgYojOkVyqlf1rvbypFy1CtBa3IUhB3f6zi5G03HbMkGAmEEO6SUrQMJYBGoNF0W-aDGjCPlUR2GzGy-eJtaSlPU4coRHmvOHm7Tavca5q8ebNQKGrmGfKKxPJR.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/2txa4gohgHN-QFnMVzgypufNsY_JZlDrT6tbExL7dQ1riVgFciiMHTxd__bMGiXoqLUqTWrG1bqBtqEx6fwRB6rHaq39zWQyEM881zCbiqSzY1tJT3benNEWZD7QBMk3l1quMmei1HEcoN2UV6PVOBhLShoa6taOg14dLFKa816X9D1iEV8zFQXo7C9Ee-Gfyy8J-iVPvZNBkUS6mQ.png",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-4923-avatar-the-last-airbender-book-3",
+    "title": "Avatar: The Last Airbender - Book 3",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/l9Ey6bp78qXoC02_lykHyQU_t8mRGtzBugk8UU7Hdd1-PaCxE664XX1lOtt5he31FgEOMF9HLlq42l-HS5YWkbDHa0q3k3ZtFsB0oPeDV76pWibXXOxA-X133Auz6FWUQanc52VxZKdKm00YeeGar0K6vJlKHIGgoG097hGvXHhUU7nCCh-ok9sQC0UimFPQWrzWAen_wf-tWSoyBZo3-SErTaDMU68W3mhdvL1RWlQ2ysTd56aGw9Pp.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/TJundVKPEbE708c9OT2cKqszjV1D4WxRY5PxDtHdm3ibbm4KhD3tBORjAOPifPdWZ2lWqATfApO74XcUex1HFNCm-ZpoKETzFomnirKCcRlzuycgVePRe2JHUbRPZsHlMDOqZ072r7d0fDHBNexU4YfjJ0H1LyCiznuVi361cepEAheSWq_aL2OekcR_fjtmPg85bkpFedM7Kan5fg.png",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-2213-sousou-no-frieren-zQFI1c5G",
+    "title": "Sousou no Frieren",
+    "alt_titles": [
+     "Frieren: Beyond Journey’s End",
+     "葬送のフリーレン",
+     "Frieren at the Funeral",
+     "장송의 프리렌",
+     "Frieren - Oltre la Fine del Viaggio",
+     "คำอธิษฐานในวันที่จากลา Frieren",
+     "Frieren e a Jornada para o Além",
+     "Frieren – Nach dem Ende der Reise",
+     "葬送的芙莉蓮",
+     "Frieren: Más allá del final del viaje",
+     "Frieren en el funeral",
+     "Sōsō no Furīren",
+     "Frieren. U kresu drogi",
+     "Frieren - Pháp sư tiễn táng",
+     "Фрирен, провожающая в последний путь",
+     "فريرن: ما وراء نهاية الرحلة",
+     "Frieren: Tras finalizar el viaje"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/f8JJRAqU4mzfHmT2pdeyOuuEwhvliCa6aBIpc_0-ObkhE9IkaKrQbyG3R_ei7ginjdgp0nsn7y_0q8w250JJ88EXh-PXTURHMviAWc-AoBoW-BkPBqjrPR6ISAIURMHk6a8J22O335n2-bhPAdcKlIN248JKtur7cUAQVpuy9o_6--IbiXsj3yzFT6dnqmw3CGwPlHC79zFU7lm5kUk2WYenw061IsB2bl-tMIRDp3JhW6AEnw8.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/fPgVdc-aNdyowRp7BMyrZ_pxmGN1XuvedGnM_4RY96rD51IauZmgDZ7n_RwxfQzZCvIjuf20e0pN5SGSeVEuy1GOywPp-o0e8LHWwqC0i8TZbXaXeACrnDp4W80IRjcyVobTvVYeVJmX2Z0lW7KozDKZRz3uKD0sAVaJeJ355tPtQSeNblsGQdMA85Sa3U74HkF2QOLpJaPzDlTo133HiXl3PHzB-yJz5OQgGSRjylLYQsUi2A.png",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "views": 503970,
+    "favorites": 57423,
+    "available_qualities": []
+   },
+   {
+    "id": "km-4807-rezero-kara-hajimeru-isekai-seikatsu-4th-season",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+    "alt_titles": [
+     "Re:ZERO -Starting Life in Another World- Season 4",
+     "Re:ゼロから始める異世界生活 4th season",
+     "Re:ZERO รีเซทชีวิต ฝ่าวิกฤตต่างโลก ซีซั่น 4",
+     "Re:ZERO – Жизнь с нуля в альтернативном мире 4"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/jzbIlZAaTB0xr59vQfLTtJoTVpOxAT9JlObwZ29gRofL_I8LcuhIgXxD7szpem6A6m5MFAUc6nN8dcXNGjFB-fMDJMmMLmwlAtN_UPAu6Rse5CpQDACJk2l2KtY2ow8u6Oa42sqEsdcl2A5aHC7qjFj4ipTQcxcMKfZjuSqFQLVsSaa3s6tpsRYS5B6x7wpYgiVlOkBM7LOaoe4M-I-8x3qHgw9fy2zsFQaNjNtskgtgpalTfj4.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/5DBz62Wlwz9GtLRYXPMg6Jj7CdLXiwAEfEFTOhrQQxfyJjt31Dc1cbUaT5RwlBZsohQlavvtmf6nCWPhXaDvORf3K7bReJmZqlzZiGsgwG-SIfCiOpbQVmh6XA5IpfcGHIpyHpF3Fy7fq7ALlpgS-ttk_-3Oy5J1o7NOs1BbRtoJrcKp4_SAomL5STov1kLsjnYC18yO4pMzRbKgI0KCEgRpHpWq9od5Cbcm2xXMWfnvu9G-hg.png",
+    "rating": "9.2",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Psychological",
+     "Romance",
+     "Thriller"
+    ],
+    "views": 160441,
+    "favorites": 10179,
+    "available_qualities": []
+   }
+  ]
+ }
+}

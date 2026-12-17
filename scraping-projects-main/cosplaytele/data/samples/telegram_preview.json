@@ -1,0 +1,55 @@
+{
+ "request": "GET https://t.me/s/cosplaytele2",
+ "status": 200,
+ "channel": {
+  "username": "cosplaytele2",
+  "title": "Cosplaytele",
+  "subscribers_display": "167K"
+ },
+ "posts_with_text": [
+  {
+   "id": 9542,
+   "text": "黎落落 (Li Luoluo) and 汐川川 (Xichuan Chuan) cosplay Carlotta and Cantarella – Wuthering Waves\n\nhttps://cosplaytele.com/carlotta-and-cantarella/\n\n@cosplaytele2",
+   "views": "30.9K"
+  },
+  {
+   "id": 9545,
+   "text": "鹿八岁baby (baby-LuLu) cosplay Hiyuki – Wuthering Waves\n\nhttps://cosplaytele.com/hiyuki-5/\n\n@cosplaytele2",
+   "views": "19.7K"
+  },
+  {
+   "id": 9548,
+   "text": "Tokar 浵卡 (laurus0711) cosplay Yuzuriha – Jigokuraku\n\nhttps://cosplaytele.com/yuzuriha-4/\n\n@cosplaytele2",
+   "views": "21.7K"
+  },
+  {
+   "id": 9554,
+   "text": "絞肉姬 Walkure cosplay Theresa – Arknights\n\nhttps://cosplaytele.com/theresa/\n\n@cosplaytele2",
+   "views": "23.5K"
+  },
+  {
+   "id": 9557,
+   "text": "Umeko J cosplay Qingxiao – Wuthering Waves\n\nhttps://cosplaytele.com/qingxiao-2/\n\n@cosplaytele2",
+   "views": "14.9K"
+  },
+  {
+   "id": 9560,
+   "text": "Tokar 浵卡 (laurus0711) cosplay Yixuan – Zenless Zone Zero\n\nhttps://cosplaytele.com/yixuan-2/\n\n@cosplaytele2",
+   "views": "16.6K"
+  },
+  {
+   "id": 9563,
+   "text": "Machi馬吉 – Demon Sister\n\nhttps://cosplaytele.com/demon-sister/\n\n@cosplaytele2",
+   "views": "16.6K"
+  }
+ ],
+ "photo_cdn_urls_count": 57,
+ "photo_cdn_urls_sample": [
+  "https://cdn5.telesco.pe/file/O6ujNj8XEY4dy2emd7gGAdnzovpfidY6Xq6gnzIo966bFZvJOV9Ne2V9Os5Wfa9WLk2S_keJGJ5Ww_d4aGYaAFl329TgelVZPxe2UBVpmgfHxv87eU3kAriRGgjNP61ShWubqfUAn_kiHVof7eSyRaxKD0IqrW8BKizPhU7xJYT_mpxER6Yx2mrvc86rrNX6Yy5Qe4NV7kWJ0E8QtEEEsNXbxDRo3zOnnZdD5LJ1Qc3V1YFE9ySx9WXC9VfKJ-x0nCTpntTZBoBGlfwR9zEAxtjqWE6lQIoWERCvh50NhRay2D7TTg91N7JLxRrpSR_QjV4ir-P4R-_8_IAXqhimvw.jpg",
+  "https://cdn5.telesco.pe/file/UMRdIMDRadXZyqaAX8afCwEmPs5mJaYPo-MWohiY06iSBX9ksv3iTJCN0pIDIb3AV5OnGiYAHT9Y3wqOK6xThl4zsTq12-kvtozJsAUSq8qeQE5QeYSXsOUkq7k8hXBjUG7c5ZLv5eIVn3G0QMApsgeeuX9-aN_6n_1uWJWw1r_1FazH1I6PL_pp_RRbxVHHsM3etHCFykbEdQEsjL2HZ4jYA6-nuhE_dy0zGiRkeGYGYTSDIgcajZWq2sNEphFUQZAmSCApfJj0rptt0EQunYjy-EOedXQnVD-q4UhgrniCeftmtmleB0zTgvjm97q9vxwFL4nXE7q4X_dmZ5Fsiw.jpg",
+  "https://cdn5.telesco.pe/file/VDF0eCExWOfmge-nUwbbFE3Ef2B0gqlKJ40Ci2I-AwgLiVFzTSBBfuErxYJQmB0U5Poy1Zxrh-upCS9mTpGdBWU4GKRu0F856YyXZXaSimdqpx_9x_KiDWwn80fbtNId99gkyM0d3KDjn4GPGTZrAGj4RHwr0itmcb5rUYS0L8qlSgwgsCYjnEKE8nCyxGl-3B9Tjj6BEcLXZthiPnLfgeIwflr-weYyPJhL4xDtNh3VCzmIfKpZlp7S5SWS5gGFfoqTFFnSQ0KtVnbFXCI5HZNWDxnL8CU1ZriBKi5cTcZfoqbpcyRgo8_TJBGU6NdQzcY1RqX-5zSccd_jm8a3Bw.jpg",
+  "//telegram.org/img/emoji/40/E29DA4.png",
+  "//telegram.org/img/emoji/40/F09F94A5.png"
+ ],
+ "note": "Ekstraksi terstruktur dari HTML pratinjau publik; HTML mentah tersimpan di data/raw/tg_preview.html (tidak diupload). Paginasi: ?before=<id post> terverifikasi."
+}

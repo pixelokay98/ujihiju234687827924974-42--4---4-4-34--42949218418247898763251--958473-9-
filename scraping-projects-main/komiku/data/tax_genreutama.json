@@ -1,0 +1,149 @@
+[
+ {
+  "id": 91,
+  "count": 1525,
+  "link": "https://secure.komikid.org/genreutama/aksi/",
+  "name": "Aksi",
+  "slug": "aksi"
+ },
+ {
+  "id": 6308,
+  "count": 18,
+  "link": "https://secure.komikid.org/genreutama/cooking/",
+  "name": "Cooking",
+  "slug": "cooking"
+ },
+ {
+  "id": 81,
+  "count": 531,
+  "link": "https://secure.komikid.org/genreutama/drama/",
+  "name": "Drama",
+  "slug": "drama"
+ },
+ {
+  "id": 60,
+  "count": 2692,
+  "link": "https://secure.komikid.org/genreutama/fantasi/",
+  "name": "Fantasi",
+  "slug": "fantasi"
+ },
+ {
+  "id": 154,
+  "count": 87,
+  "link": "https://secure.komikid.org/genreutama/fiksi-sains/",
+  "name": "Fiksi Sains",
+  "slug": "fiksi-sains"
+ },
+ {
+  "id": 8078,
+  "count": 22,
+  "link": "https://secure.komikid.org/genreutama/harem/",
+  "name": "Harem",
+  "slug": "harem"
+ },
+ {
+  "id": 8077,
+  "count": 16,
+  "link": "https://secure.komikid.org/genreutama/historical/",
+  "name": "Historical",
+  "slug": "historical"
+ },
+ {
+  "id": 203,
+  "count": 116,
+  "link": "https://secure.komikid.org/genreutama/horor/",
+  "name": "Horor",
+  "slug": "horor"
+ },
+ {
+  "id": 118,
+  "count": 629,
+  "link": "https://secure.komikid.org/genreutama/isekai/",
+  "name": "Isekai",
+  "slug": "isekai"
+ },
+ {
+  "id": 8086,
+  "count": 4,
+  "link": "https://secure.komikid.org/genreutama/josei/",
+  "name": "Josei",
+  "slug": "josei"
+ },
+ {
+  "id": 49,
+  "count": 550,
+  "link": "https://secure.komikid.org/genreutama/komedi/",
+  "name": "Komedi",
+  "slug": "komedi"
+ },
+ {
+  "id": 55,
+  "count": 123,
+  "link": "https://secure.komikid.org/genreutama/martial-arts/",
+  "name": "Martial Arts",
+  "slug": "martial-arts"
+ },
+ {
+  "id": 152,
+  "count": 78,
+  "link": "https://secure.komikid.org/genreutama/misteri/",
+  "name": "Misteri",
+  "slug": "misteri"
+ },
+ {
+  "id": 246,
+  "count": 51,
+  "link": "https://secure.komikid.org/genreutama/olahraga/",
+  "name": "Olahraga",
+  "slug": "olahraga"
+ },
+ {
+  "id": 43,
+  "count": 1505,
+  "link": "https://secure.komikid.org/genreutama/romantis/",
+  "name": "Romantis",
+  "slug": "romantis"
+ },
+ {
+  "id": 8080,
+  "count": 7,
+  "link": "https://secure.komikid.org/genreutama/seinen/",
+  "name": "Seinen",
+  "slug": "seinen"
+ },
+ {
+  "id": 8081,
+  "count": 20,
+  "link": "https://secure.komikid.org/genreutama/shoujo/",
+  "name": "Shoujo",
+  "slug": "shoujo"
+ },
+ {
+  "id": 8079,
+  "count": 7,
+  "link": "https://secure.komikid.org/genreutama/shounen/",
+  "name": "Shounen",
+  "slug": "shounen"
+ },
+ {
+  "id": 114,
+  "count": 140,
+  "link": "https://secure.komikid.org/genreutama/slice-of-life/",
+  "name": "Slice of Life",
+  "slug": "slice-of-life"
+ },
+ {
+  "id": 73,
+  "count": 55,
+  "link": "https://secure.komikid.org/genreutama/supernatural/",
+  "name": "Supernatural",
+  "slug": "supernatural"
+ },
+ {
+  "id": 8082,
+  "count": 11,
+  "link": "https://secure.komikid.org/genreutama/thriller/",
+  "name": "Thriller",
+  "slug": "thriller"
+ }
+]

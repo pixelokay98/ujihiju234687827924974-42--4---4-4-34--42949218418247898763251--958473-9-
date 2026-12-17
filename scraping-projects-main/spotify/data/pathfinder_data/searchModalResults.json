@@ -1,0 +1,60 @@
+{
+ "data": {
+  "searchV2": {
+   "topResultsV2": {
+    "itemsV2": [
+     {
+      "item": {
+       "__typename": "ArtistResponseWrapper",
+       "data": {
+        "__typename": "Artist",
+        "profile": {
+         "name": "Taylor Swift"
+        },
+        "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+        "visuals": {
+         "avatarImage": {
+          "extractedColors": {
+           "colorDark": {
+            "hex": "#383030",
+            "isFallback": false
+           }
+          },
+          "sources": [
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+            "width": 640
+           },
+           {
+            "height": 160,
+            "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+            "width": 160
+           },
+           {
+            "height": 320,
+            "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+            "width": 320
+           }
+          ]
+         }
+        }
+       }
+      },
+      "matchedFields": []
+     }
+    ]
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "3453795d-2c00-c86e-ce63-0d573e7cbed6/y2CS"
+   },
+   "/searchV2/topResultsV2": {
+    "search-api": "3453795d-2c00-c86e-ce63-0d573e7cbed6/Px49"
+   }
+  }
+ }
+}

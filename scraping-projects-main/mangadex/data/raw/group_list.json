@@ -1,0 +1,3153 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "6f066753-22c8-4e55-83fa-72fd39819dfd",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Kasansa",
+    "altNames": [],
+    "locked": false,
+    "website": "https://instagram.com/inkasuke1?igshid=MTNiYzNiMzkwZA==",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Selamat datang bro saya suka TL komik / manga kalau lagi ada waktu senggang ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-11-23T23:01:33+00:00",
+    "updatedAt": "2023-11-30T21:15:24+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "7a6363b4-00af-453f-a203-98ece4df54a4",
+     "type": "leader"
+    },
+    {
+     "id": "7a6363b4-00af-453f-a203-98ece4df54a4",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f07005e-b477-41f7-811b-d65d645c9bff",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "ryowalker",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "A Tales of Sunshine | #أترجم لأاسعد ثلّة من العالم",
+    "twitter": "https://twitter.com/re7_walker",
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-11-02T23:45:42+00:00",
+    "updatedAt": "2023-11-02T23:45:42+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f0bfb33-9679-4a40-8d22-aa1959caef23",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Area 52",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-03-20T22:11:21+00:00",
+    "updatedAt": "2025-03-20T22:11:21+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f0d4b44-bc7a-4bad-83e7-806e8d0f267e",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Eutopia",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Represents Eutopia on e-hentai/exhentai.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-04-08T14:33:54+00:00",
+    "updatedAt": "2024-04-08T14:33:54+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f0d6142-5908-4213-9821-d7b08d033d0f",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "TheIsleOfDread",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Discoverers of the purple pearl of pinoche, and frequents to the Ilse of Bigfoot women",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-04-25T20:42:02+00:00",
+    "updatedAt": "2024-04-25T20:42:02+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f10ad2c-676f-4a37-b957-87e9b89e5ee4",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "digital color squad",
+    "altNames": [],
+    "locked": false,
+    "website": "https://discord.gg/Nq3c8K",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "Nq3c8K",
+    "contactEmail": "arienarias2017@gmail.com",
+    "description": "i'm just here making scanlation for fun at some point i will have to stop because all good things must come to end…",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f10ad9c-7096-43cd-8f5d-97b09aac33af",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Fantastic Dreamer",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "fantastic dreamer (setounin)",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-04-05T15:33:45+00:00",
+    "updatedAt": "2025-04-05T15:33:45+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f10b28d-1d0e-4c6b-93b2-d5188d76bf9c",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "baka usui team",
+    "altNames": [],
+    "locked": false,
+    "website": "https://bakausuiteam.wordpress.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "8E4E4yv",
+    "contactEmail": "bakausuiteam@gmail.com",
+    "description": "Bonjour à tous, chers fans de shojos ultra moe ! La Baka Usui Team est là pour vous servir, pour vous faire découvrir des petites perles de romance qui ne tombent pas dans le niais (enfin, pour la plupart, car des fois, on aime aussi :D), pour vous en mettre plein la vue avec des bishos (traduisez beaux gosses :héhé:), pour vous faire rêver avec des jolies filles aux personnalités diverses et variées (et qui craquent ou font craquer lesdits bishos lol). Laissez-vous porter par le baka spirit et savourez nos releases de qualité, parutions régulières garanties, et nos projet V.I.P. ultra addictifs (kya kya) !!  \nMerci de nous suivre, de nous soutenir et vive les mangas, les shojos et les bakas <3",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "fr"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "72937159-cd3f-4684-8200-f440010ba2b4",
+     "type": "leader"
+    },
+    {
+     "id": "72937159-cd3f-4684-8200-f440010ba2b4",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f13bae6-1989-48a9-b74a-ac0040984f05",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "RefillTooLate",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "The consequences of my actions.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": true,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-11-28T05:56:17+00:00",
+    "updatedAt": "2024-09-10T15:35:32+00:00",
+    "version": 4
+   },
+   "relationships": [
+    {
+     "id": "116efbb1-b4c1-4092-a0bd-17ffcf4847f2",
+     "type": "leader"
+    },
+    {
+     "id": "116efbb1-b4c1-4092-a0bd-17ffcf4847f2",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f142df8-c073-4d5d-9427-de2604bdc943",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Penguin Parade Scans",
+    "altNames": [],
+    "locked": false,
+    "website": "http://penparascans.tumblr.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Inactive group",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f17f84d-6e50-4d17-8524-1c704b7e8e70",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "tsundere",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f181e14-9cb7-4ce0-af30-67f13c3a2980",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "TYT",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-04-06T11:02:51+00:00",
+    "updatedAt": "2023-04-06T11:02:51+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f19e902-ac61-4d49-995f-ed1f2c1a4b9f",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "DKT SCAN: DARK KNIGHTS TEAM",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "dkteam1188@gmail.com",
+    "description": "Somos un equipo al que le gusta traducir y editar manhwas al idioma español, ¡disfruta de nuestro trabajo!\n\nPuedes ver nuestro trabajo en nuestra pagina de Facebook: DKT SCAN (Dark Knights Team) ¡ahí actualizamos primero!, pero hey; también contamos con spoilers y raws puedes encontrarnos en Facebook como: Knights of the Raws\n\nFacebook: [DTK SCAN](https://www.facebook.com/profile.php?id=100082938837307) | [Knights of the Raws](https://www.facebook.com/madiraws1220) | [DKT Pechugas Funadas](https://www.facebook.com/profile.php?id=100083010804837) | [DKT Malvados y Asociados](https://www.facebook.com/DKTMyA)",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-10-24T03:46:49+00:00",
+    "updatedAt": "2024-10-24T03:46:49+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f1b274b-d0c5-4de1-9edb-70ecf19cb388",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "переводчик-одиночка",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Solo Translating и не только, всё это вы найдёте здесь!",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "ru"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-05-08T19:29:37+00:00",
+    "updatedAt": "2023-05-10T05:48:09+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "29f79488-7758-4473-a9cf-449c6f4402f7",
+     "type": "leader"
+    },
+    {
+     "id": "29f79488-7758-4473-a9cf-449c6f4402f7",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f1cc61f-0002-4619-badc-423e209197f6",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "USA Manga Readers",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "USA based manga reading group. ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-01-03T15:59:15+00:00",
+    "updatedAt": "2023-01-03T15:59:15+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f1f1536-9f87-441a-8a15-881c03778815",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Sugooi",
+    "altNames": [],
+    "locked": false,
+    "website": "http://www.sugooi.org/",
+    "ircServer": "irc.irchighway.net",
+    "ircChannel": "sugooi",
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f1fd1ba-4559-4692-aa57-b8a05fb4f20a",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "kochi mochi 🍡",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-04-12T12:31:44+00:00",
+    "updatedAt": "2023-04-12T12:31:44+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f2187cc-7bb7-400a-981b-4f99fc6d30c8",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "No Name",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Do not use this group, or contact a MangaDex staff member about why you think you should.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2022-01-27T17:11:53+00:00",
+    "version": 3
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f21c054-f61b-49e7-aa62-aafe5dbd890d",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Ephemeral-Dreams",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": "irc.irchighway.net",
+    "ircChannel": "ephemeral-dreams",
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f234f45-6f7a-4108-a9eb-459c4450b6ba",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "wjaik",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "xd",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-07-21T23:02:47+00:00",
+    "updatedAt": "2025-07-21T23:02:47+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f236556-86c7-467f-8638-8d5fe2a86a9d",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Prueba Fansub",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "**PRUEBA FANSUB**",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "es-la"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f24d734-24d5-4390-b3d7-3cd7d58dfed4",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Csodakelet",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "WN3erqhu5m",
+    "contactEmail": null,
+    "description": "# Tevékenységünk\nA fordítást 2022-ben kezdtük el, hogy a Touhou mangák magyarul is elérhetőek legyenek. A későbbiekben pedig lehet, hogy kitérünk egyéb fantázia mangákra.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "hu"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2022-09-11T15:37:21+00:00",
+    "updatedAt": "2025-09-11T13:46:16+00:00",
+    "version": 6
+   },
+   "relationships": [
+    {
+     "id": "aa4951d3-fb2b-4e0d-a72f-b157c74e7006",
+     "type": "leader"
+    },
+    {
+     "id": "aa4951d3-fb2b-4e0d-a72f-b157c74e7006",
+     "type": "member"
+    },
+    {
+     "id": "ca1d2d84-ce13-4f7b-8e85-4da706fa5b03",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f24efc6-d5fd-447c-be68-4778a61c1cc8",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "losthitsu",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-05-13T03:26:56+00:00",
+    "updatedAt": "2025-05-13T03:26:56+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f262233-3c1a-405c-a155-563412b04235",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Final_Fantasy_Persian",
+    "altNames": [],
+    "locked": false,
+    "website": "https://t.me/Final_Fantasy_Persian",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "اولین تیم ترجمه فارسی فاینال فنتسی و کینگدم هارتس",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-04-27T14:15:07+00:00",
+    "updatedAt": "2025-04-27T14:15:07+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f26653f-e408-4d0f-bf50-698c651fe5ef",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "n_iel scans",
+    "altNames": [],
+    "locked": true,
+    "website": "https://ko-fi.com/n_iel",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "TTXAR6WdJw",
+    "contactEmail": null,
+    "description": "Helloo",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-10-23T20:45:55+00:00",
+    "updatedAt": "2025-11-13T14:59:09+00:00",
+    "version": 6
+   },
+   "relationships": [
+    {
+     "id": "50564562-ca38-440c-af02-5b1adde612f9",
+     "type": "leader"
+    },
+    {
+     "id": "50564562-ca38-440c-af02-5b1adde612f9",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f28784e-fc4b-41df-a2f5-3487f2943e95",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Kokusen Trad",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "fr"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2022-02-27T20:39:38+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "9dab9194-6e16-4be7-adbf-319592820fcc",
+     "type": "leader"
+    },
+    {
+     "id": "9dab9194-6e16-4be7-adbf-319592820fcc",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f294d7e-d404-4ea8-894e-fe8763f1c537",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Party Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "g44yXNHDpJ",
+    "contactEmail": null,
+    "description": "「HamaScans」  \n",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-10-06T15:13:11+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "168b0257-e03d-4f33-a1cf-3f53be172a3a",
+     "type": "leader"
+    },
+    {
+     "id": "083dcbdc-a03e-48b4-bef8-708195aec02b",
+     "type": "member"
+    },
+    {
+     "id": "168b0257-e03d-4f33-a1cf-3f53be172a3a",
+     "type": "member"
+    },
+    {
+     "id": "992da81b-a265-442b-b72e-abc29c0af067",
+     "type": "member"
+    },
+    {
+     "id": "e25b3b55-0216-4506-8b93-da1c07ec6af0",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f2aa834-16ef-41cc-880f-781b9c4930b6",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "MEGU-Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f2ab3f2-3ba2-4d2d-bd79-5893158775ef",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Nagatroro",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Nagataro uplouders",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-06-06T09:08:48+00:00",
+    "updatedAt": "2023-06-06T09:08:48+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f2ad6af-247d-4681-b5d2-17b6557e1213",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "New Scan",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-02-13T14:37:19+00:00",
+    "updatedAt": "2025-02-13T14:37:19+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f2d053d-2dac-4d70-8edc-657dd89fd819",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Floraison Cadre",
+    "altNames": [],
+    "locked": false,
+    "website": "https://floraisoncadre.wordpress.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "ZC8cbqE",
+    "contactEmail": "floraisoncadre@gmail.com",
+    "description": "Greetings from our cadre! We will do our best to provide you with scanlated chapters! Join our discord for faster updates!  \n  \nMain Projects:  \n- Clouds in the Night Sky  \nSide Projects:  \n- Villain's Merit (discontinued)",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "bf56f0b0-2936-4c1d-8d01-fb619735c8c4",
+     "type": "leader"
+    },
+    {
+     "id": "3dee455c-b27c-4552-831a-824527101939",
+     "type": "member"
+    },
+    {
+     "id": "bf56f0b0-2936-4c1d-8d01-fb619735c8c4",
+     "type": "member"
+    },
+    {
+     "id": "d455f062-274b-4468-9766-2ddf1ae8ae77",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f2e2085-7bb2-4697-b2a1-4a5963e68d75",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Sunshine in the bag",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Hallo. We are group from Deutchland. We do best translitions as we can.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en",
+     "ko",
+     "de"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2022-03-03T16:09:01+00:00",
+    "updatedAt": "2022-03-03T16:09:01+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f2f25ed-7597-43d2-bf6a-8ced32b75090",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "iTried",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "On a break, will be back\nLooking for a redrawer (Contact on Twitter)",
+    "twitter": "https://twitter.com/iTriedScans",
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2022-06-21T01:57:39+00:00",
+    "updatedAt": "2022-12-26T11:13:10+00:00",
+    "version": 8
+   },
+   "relationships": [
+    {
+     "id": "878f38f9-d1c8-416f-a036-5910be2ce822",
+     "type": "leader"
+    },
+    {
+     "id": "878f38f9-d1c8-416f-a036-5910be2ce822",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f316144-c6eb-45f1-87db-88320809caff",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Akishima Shino and Mikhailovich",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-08-16T04:18:59+00:00",
+    "updatedAt": "2025-08-16T04:18:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f3372b6-b38b-4369-8ab6-401a096b0ae3",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Spice",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-11-03T03:00:22+00:00",
+    "updatedAt": "2024-11-03T03:00:22+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f340721-4e95-4928-9ea5-dcb8970287a3",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Sy-on TL",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "more accurate translation, not a rushed and rough translation.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-02-09T05:49:56+00:00",
+    "updatedAt": "2025-02-09T05:49:56+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f35ee38-8296-4489-a40c-cb92a1a6e2bc",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Djinn and Tonic Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "We scanlate whatever we feel like! For now that's hopefully going to be the rest of The Hero Girl and the Green Magician, as well as Sophia's Torus, but we'll see!",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2022-02-20T16:44:10+00:00",
+    "updatedAt": "2023-06-16T17:49:47+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "4b5590f9-ba59-4680-a262-28d242ce0941",
+     "type": "leader"
+    },
+    {
+     "id": "4b5590f9-ba59-4680-a262-28d242ce0941",
+     "type": "member"
+    },
+    {
+     "id": "69809bf7-8f1b-4ca4-8252-debf511c9a5e",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f387596-1b5f-4b3a-9fbd-02264f9645c0",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Mazeni Translation",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "9QDYh5E",
+    "contactEmail": "mfathul799@gmail.com",
+    "description": "Grup Translation baru di buat butuh sangat di butuhkan sukarelawan buat bantu tl manga manhwa apa manhua. Yang mau bantu hubungi email saya apa join discord saya. klo udah lumayan banyak judul saya rencana mau buat web",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "id"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f3959ff-112d-4059-b174-5ea02bb7769d",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Betoland121212121",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "some one ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-01-08T19:40:09+00:00",
+    "updatedAt": "2024-01-08T19:40:09+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f3ba2a1-7a9c-4ce2-b1b3-686bfcdffbc7",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Allmanga",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "ru"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f3bb2d5-8f2d-483d-8ac1-101b1dfcd3ea",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Vekoz TLS",
+    "altNames": [],
+    "locked": false,
+    "website": "https://vekoztls.blogspot.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "es"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f3e449e-7594-4b85-964d-812139c6fab5",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Kaguyasenpail traduções",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "kaguyasenpail3@gmail.com",
+    "description": "Traduções ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-06-03T22:40:13+00:00",
+    "updatedAt": "2023-06-03T22:40:13+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f40cfe2-334c-4629-a1c9-5d8ebb41f774",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Sadana",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "I feel sick",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-11-13T11:15:41+00:00",
+    "updatedAt": "2025-09-22T20:40:17+00:00",
+    "version": 3
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f41799a-7ec6-4e0b-b298-cf5f57c6b813",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "stopped reading",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-06-02T07:36:44+00:00",
+    "updatedAt": "2025-06-02T07:36:44+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f41bbde-9d25-4530-820b-d7f2fabc40a0",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Erscans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "vvUkzB5t7h",
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-02-02T10:28:54+00:00",
+    "updatedAt": "2025-04-26T19:41:32+00:00",
+    "version": 4
+   },
+   "relationships": [
+    {
+     "id": "974df3bc-7e2f-4cff-a285-e432d2943748",
+     "type": "leader"
+    },
+    {
+     "id": "974df3bc-7e2f-4cff-a285-e432d2943748",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f434d68-bf99-45bc-8d58-f2d8d294c2f1",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Holrik",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "18543f03-8e6d-415b-9e4b-75d700b75abd",
+     "type": "leader"
+    },
+    {
+     "id": "18543f03-8e6d-415b-9e4b-75d700b75abd",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f44b9e0-92de-43a3-a076-4b0e883f43d5",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Les_survivants",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "dKKPBeV",
+    "contactEmail": "mika.zeph@gmail.com",
+    "description": "Nous sommes des Survivants et nous vous ramènerons des projets de tout univers.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "fr"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f48cd1d-72d7-4f9c-ae5a-2571e534794f",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Touch Manga",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Gruppo attivo fino al 2020 dedicatosi alla traduzione in italiano di manga non pubblicati in Italia di Mitsuru Adachi.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "it"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4a006e-db22-4e1e-8036-e8ee5977d273",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "golden slumber",
+    "altNames": [
+     {
+      "en": "yeni world domination"
+     }
+    ],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "mqRSVFC",
+    "contactEmail": null,
+    "description": "previously 'yeni world domination'",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "240f46da-6dfe-4fd4-89a5-57c095ac54b6",
+     "type": "leader"
+    },
+    {
+     "id": "240f46da-6dfe-4fd4-89a5-57c095ac54b6",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f4bc3ec-ebeb-40f4-857d-3e462a9280dd",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Intelectual_traduções",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": "#Intelectualscanlator",
+    "discord": null,
+    "contactEmail": null,
+    "description": "Um pequeno grupo de tradução ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-07-31T13:55:09+00:00",
+    "updatedAt": "2025-07-31T13:55:09+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4c13fa-6a46-40c4-9a5d-c0b6fa132812",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Gibbos",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-09-01T05:03:59+00:00",
+    "updatedAt": "2025-09-01T05:03:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4c5e66-e2c6-4287-aa7d-916e30d2e687",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Chaos1745",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-04-29T23:31:32+00:00",
+    "updatedAt": "2023-04-29T23:31:32+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4d8026-9f0a-44f2-a6fc-e8d3bc4c8344",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Afterhours",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "sosekiscans@gmail.com",
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4dd67a-62f9-451f-9350-4b7718945c78",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "HimeHina",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f4e9811-87a1-4f74-a0ec-ca8ef7c03954",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Shoot! Love Hunter Scan",
+    "altNames": [],
+    "locked": true,
+    "website": "https://twitter.com/ShootLoveHunter",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Grupo criado para lançar Bakuretsu Hunter traduzido para o Português, ocasionalmente no futuro pode ser que outros títulos sejam lançados.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pt-br"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-10-20T05:32:32+00:00",
+    "updatedAt": "2023-10-28T14:47:43+00:00",
+    "version": 4
+   },
+   "relationships": [
+    {
+     "id": "71d44be2-83e9-419c-86d1-3978e23be0a6",
+     "type": "leader"
+    },
+    {
+     "id": "71d44be2-83e9-419c-86d1-3978e23be0a6",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f4f1fef-d1af-48de-87a6-af24d62cadad",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Rainbow men's universe",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "tg: @Rainbow_mens_universe",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-06-22T21:22:56+00:00",
+    "updatedAt": "2025-06-22T21:22:56+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f507e74-c4b8-4725-9106-0b20f3e2169c",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "kmts",
+    "altNames": [
+     {
+      "en": "Korean Manga Translations"
+     }
+    ],
+    "locked": false,
+    "website": null,
+    "ircServer": "irc.irchighway.net",
+    "ircChannel": "k-manga",
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f5085e9-f537-44b3-aa0b-a3ccb477b623",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Thunder Scan",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "es-la"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f50ec55-2f28-4fb6-8424-971d5db7e2ab",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "WinTheConQuet",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Solo.\n\nDiscord: Phats#7633",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "vi"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-05-21T07:25:01+00:00",
+    "updatedAt": "2023-06-02T04:29:58+00:00",
+    "version": 8
+   },
+   "relationships": [
+    {
+     "id": "f665c5eb-1226-44e0-93cc-7e8931cc7afe",
+     "type": "leader"
+    },
+    {
+     "id": "f665c5eb-1226-44e0-93cc-7e8931cc7afe",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f528892-6808-4d17-8da2-a46291e24fe2",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Smear",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f52afcd-a890-49c0-b1bd-d66999391e6e",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Multipoke Scans",
+    "altNames": [],
+    "locked": false,
+    "website": "https://discord.gg/FPFPBfH4",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Front group created from members of Multipoke's group!",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-04-14T04:11:15+00:00",
+    "updatedAt": "2023-04-14T04:11:15+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f552210-19fe-47b0-9fea-601e7f5bab58",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Frenchies",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Trouvez-ici des traductions en français de manga populaires.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "fr"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2022-07-25T20:48:33+00:00",
+    "updatedAt": "2022-07-25T20:48:33+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f565658-96e9-4c25-9ab4-d452a0077dbd",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "KOFworld",
+    "altNames": [],
+    "locked": false,
+    "website": "http://kofworld.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f5813b7-1709-4ceb-ba72-830918e6b0fe",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Suika Scanlations",
+    "altNames": [],
+    "locked": false,
+    "website": "http://suikascans.moe",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "we back",
+    "twitter": null,
+    "mangaUpdates": "https://www.mangaupdates.com/group/k3c9cm9/suika-scanlations",
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2023-08-21T04:37:28+00:00",
+    "version": 6
+   },
+   "relationships": [
+    {
+     "id": "52095f12-c340-4de0-b6a3-09107d5cdc1b",
+     "type": "leader"
+    },
+    {
+     "id": "52095f12-c340-4de0-b6a3-09107d5cdc1b",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f59ca42-5e15-486c-ae8c-4eeab78a27da",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Valknut Fansub",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-01-31T02:56:03+00:00",
+    "updatedAt": "2025-01-31T02:56:03+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f5ad5d1-348a-4bb9-8823-beae3441ceb7",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Black Karma Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f5af9e3-e5d3-4269-8b3c-1d5bcce39bf6",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "The Colorkage",
+    "altNames": [],
+    "locked": false,
+    "website": "https://www.reddit.com/r/Naruto",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "[Links](https://www.reddit.com/r/Naruto/comments/ggx66a/updated_links_to_the_colorkage_chapters_yay/) to all the colorkage chapters.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-08-01T19:05:21+00:00",
+    "updatedAt": "2023-08-01T19:05:21+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f5cb951-1996-4ee8-8566-c0492662eacf",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "PTXScans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Made for posting scanlations made by myself (aka PTX_9017).\n\nCurrently attempting to translate \"Yankee Musume ni Natsukarete Kotoshi mo Juken ni Shippai Shisou Desu\".",
+    "twitter": "https://twitter.com/PTX_9017",
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-04-03T00:41:48+00:00",
+    "updatedAt": "2024-05-13T20:13:26+00:00",
+    "version": 5
+   },
+   "relationships": [
+    {
+     "id": "addd0b5b-935b-4062-a70f-119c13e3362d",
+     "type": "leader"
+    },
+    {
+     "id": "addd0b5b-935b-4062-a70f-119c13e3362d",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f5fb1fa-a4cd-4f3f-a155-ba1b2884a270",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Loner",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-09-19T18:33:46+00:00",
+    "updatedAt": "2021-09-19T18:33:46+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f603740-9482-4663-9163-3e3fff1af026",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Aquamiki",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f622354-0a3e-411a-95f5-ace6b55040ef",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Hexa scripts",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Dziękuję za odwiedzenie i przeczytanie moich tłumaczeń :)  \n  \nMinecraft - Anime Edition (Doujinshi) - w trakcie/priorytet  \nNan Hao & Shang Feng - w trakcie  \nMinotaurus' Sweetheart - w trakcie   \nA Story About a Droid - w trakcie  \nDorei no Onnanoko wo Guhehe suru - w trakcie  \n  \nMy Incubus Boyfriend - czeka  \nThe Rhodes Island Experiences - czeka  \nTransfer Student - czeka  \n  \nI'm in Trouble With She Who Has Too Much Libido - porzucone  \nMetropolitan System - porzucone  \nMe and My 26 Year Old Female Tenants - porzucone\n\nRaczej nie pojawią się już żadne tłumaczenia",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pl"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2022-03-02T20:48:36+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "605ddffa-3d19-4382-9c01-3979b6098194",
+     "type": "leader"
+    },
+    {
+     "id": "605ddffa-3d19-4382-9c01-3979b6098194",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f6435fb-155c-4dc9-97b8-9040203b8121",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "wehasband",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f681ea0-4dfd-4c04-9a90-b059ace0a16b",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "pissinsink",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "random reader who's tired of waiting for slow updates.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-07-14T21:26:51+00:00",
+    "updatedAt": "2023-07-14T21:26:51+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f68f293-2866-43a7-91e8-49eaab98c09c",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "ANIME ANYWAY",
+    "altNames": [],
+    "locked": true,
+    "website": "https://animeanyway.com/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "You will find the best, fast and quality translations here!",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-05-27T14:36:48+00:00",
+    "updatedAt": "2025-05-27T16:25:48+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "9a234bdd-8e2f-4973-ad26-0713b3d11f70",
+     "type": "leader"
+    },
+    {
+     "id": "9a234bdd-8e2f-4973-ad26-0713b3d11f70",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f6b2ba2-f876-4b36-a4da-8be9bb84212a",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "AYD Tərcümə",
+    "altNames": [],
+    "locked": true,
+    "website": "https://bato.to/group/20820/ayd-t-rcum",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "nA8f7vZ4",
+    "contactEmail": "animangayourdream@gmail.com",
+    "description": "\"AYD Tərcümə\" is a translation group created by Animanga - Your Dream Anime Society on 02.2023.    \n\nDavam Edən Manqalar(Translation in progress):\n\n- Houseki no Kuni\n- OUT\n- Aku no Hana\n- HEADS\n- The guy she was interested in wasn't a guy at all\n- Ponkotsu Ponko\n- Yami no Koe\n- Ningen Shikkaku\n\nTamamlanmış Manqalar (Finished):\n\n- My Capricorn Friend",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "az"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-08-15T10:18:46+00:00",
+    "updatedAt": "2023-08-17T10:55:16+00:00",
+    "version": 8
+   },
+   "relationships": [
+    {
+     "id": "4ed28f77-4b83-45f0-b19e-60599ce6c0e8",
+     "type": "leader"
+    },
+    {
+     "id": "4ed28f77-4b83-45f0-b19e-60599ce6c0e8",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f6c1195-d935-4578-9d8a-c3ab03f05a00",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Fate Brasil",
+    "altNames": [],
+    "locked": false,
+    "website": "https://www.facebook.com/FateStayNightBrasil",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pt-br"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2024-02-25T23:02:15+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "46fd83c7-6aad-4fc0-90a7-a808207f16b4",
+     "type": "leader"
+    },
+    {
+     "id": "46fd83c7-6aad-4fc0-90a7-a808207f16b4",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f6d0b3c-461e-4384-966c-f5eb652d3d13",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Emko",
+    "altNames": [],
+    "locked": true,
+    "website": "http://emiko.lt/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "Emi@emiko.lt",
+    "description": "Sveiki! Ačiū už apsilankymą! \nStengiuosi įkelinėti kiekvieną savaitę.\n\n",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "lt"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-11-11T08:45:55+00:00",
+    "updatedAt": "2025-02-03T12:28:02+00:00",
+    "version": 5
+   },
+   "relationships": [
+    {
+     "id": "19518849-6c23-4221-9646-2dd4bfb51338",
+     "type": "leader"
+    },
+    {
+     "id": "19518849-6c23-4221-9646-2dd4bfb51338",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f6e2be5-3dc7-456e-917d-686e66559d19",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "BubooSenchan",
+    "altNames": [],
+    "locked": false,
+    "website": "https://www.instagram.com/buboosenchan/?hl=en",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Note from staff; we have been told the author is fine with their works being uploaded here. If this isn't the case, bug us, and we'll take them down.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f711b1f-424b-4205-8c41-868df1770dcd",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "XBLOYT traducciones",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "xavbernlop@gmail.com",
+    "description": "Grupo destinado a traducir obras que me vaya encontrando por ahí, vea interesantes y cuya traducción esté abandonada.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "es-la"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-06-29T22:42:38+00:00",
+    "updatedAt": "2024-06-29T23:46:57+00:00",
+    "version": 2
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f73be45-4132-453c-afc0-4072d59d4eca",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Geylnidae",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f747d68-f3f1-4840-b4fc-bd3bf1dd282a",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Polskie Scany",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "GEJmNvpaEB",
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pl"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "411e213f-f9e8-4222-80fe-51978f820a89",
+     "type": "leader"
+    },
+    {
+     "id": "411e213f-f9e8-4222-80fe-51978f820a89",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f7768c4-3bb8-4710-9d51-3461b5a1b830",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Orion Scans",
+    "altNames": [],
+    "locked": true,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pt-br"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "6b6d3c3b-3326-4002-ae64-0b1c39dce21f",
+     "type": "leader"
+    },
+    {
+     "id": "6b6d3c3b-3326-4002-ae64-0b1c39dce21f",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f7818d2-d84a-4647-9add-49d9754b75c8",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Hoggy Momo Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f7b032a-9a3a-4180-b0e8-d17a11daf1fc",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Komikato",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "ryskkt28",
+    "contactEmail": null,
+    "description": "Intinya nge TL komik terutama romcom",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-01-07T17:05:37+00:00",
+    "updatedAt": "2025-01-07T17:05:37+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f7f1416-9114-476b-ab4d-c7e1bc5b2008",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Sherlyn",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "ru"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f80c000-131f-4357-a2a6-c5b2b9d95bee",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Goof Fansub",
+    "altNames": [],
+    "locked": true,
+    "website": "https://gooffansub.com.br/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Tradução de Mangás, comics e manhwas do gênero Yaoi e Shoujo!  \n  \nsiga nossas redes  \nFacebook - @GoofFansub  \nInstagram - @goofyscan  \nTwitter - @GoofFansub",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pt-br"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "25678444-aa8c-4321-9c61-36853033bf4b",
+     "type": "leader"
+    },
+    {
+     "id": "25678444-aa8c-4321-9c61-36853033bf4b",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f822351-af35-43d1-8a16-b7a23d4727db",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Lazy group",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": "spidet00u@gmail.com",
+    "description": "Translating manga with ai cuz no one picked it up for translation even though it's good😭",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-12-22T16:44:33+00:00",
+    "updatedAt": "2024-12-22T16:44:33+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f8229fc-2928-410e-b0e1-e9e5da8082c8",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Lucidity Scans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Scanlation group mainly focused on Tougen Anki. If you have any suggestions for us, feel free to DM [fatal_lucidity] or [flengo.] on Discord.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-05-04T13:08:38+00:00",
+    "updatedAt": "2025-10-24T23:55:16+00:00",
+    "version": 5
+   },
+   "relationships": [
+    {
+     "id": "792c78e7-775d-4fc5-a238-4cad7b71f660",
+     "type": "leader"
+    },
+    {
+     "id": "34638f76-da67-4d57-8098-0d90e95c1789",
+     "type": "member"
+    },
+    {
+     "id": "792c78e7-775d-4fc5-a238-4cad7b71f660",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f82aa28-e17d-419d-8cc9-d7888c7ea7e1",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Meomeo team",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-10-21T05:21:44+00:00",
+    "updatedAt": "2024-10-21T05:21:44+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f82bc6e-ed3c-4bbc-b235-c5fe03124912",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Pedokenshi",
+    "altNames": [],
+    "locked": false,
+    "website": "https://www.facebook.com/PedoKenshi",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-10-06T05:02:15+00:00",
+    "updatedAt": "2025-04-03T14:49:30+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "23cce7d8-f2b5-47f2-acf5-713675d0df57",
+     "type": "leader"
+    },
+    {
+     "id": "23cce7d8-f2b5-47f2-acf5-713675d0df57",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f83fbc8-d6df-499b-b273-ee34e16eba6b",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "bobscans",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f846353-078e-4fb1-9eb4-c2e450b9858d",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Dude Subs",
+    "altNames": [],
+    "locked": false,
+    "website": "http://www.dudesubs.de/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "de"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f84df7a-7250-4952-93b2-d598c778333f",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "ChungMinhCayDen3AM",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": "8gDUYnR",
+    "contactEmail": "chungminhcayden3am@gmail.com",
+    "description": "Xin chào! Chúng mình là nhóm dịch Việt Nam, chuyên dịch thể loại boylove, yaoi, shounen ai.  \nHello! We are Vietnamese Translation Team, we translate mangas, doujinshi about boylove, yaoi, shounen ai",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "vi"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f85f6ba-12d8-40c3-a3d1-277a8ba9dc65",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Atlantis Translation",
+    "altNames": [],
+    "locked": false,
+    "website": "https://atlantisscan.com.br",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-01-03T00:57:00+00:00",
+    "updatedAt": "2024-01-03T00:57:00+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f86bad2-7198-478b-9adf-bf3e9eaa26d5",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Fairy Knight University",
+    "altNames": [],
+    "locked": true,
+    "website": "https://github.com/blankaex/fku-scripts",
+    "ircServer": "irc.rizon.net",
+    "ircChannel": "FKU",
+    "discord": null,
+    "contactEmail": null,
+    "description": "Hey, we're FKU. We pick up series entirely on staff interest and do whatever we feel like. You're welcome to use our releases however you want, but don't expect any help; our responsibilities lie with our work, not yours. We're not recruiting. Enjoy.",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": [
+    {
+     "id": "c4525973-42e7-4527-9a0f-47ebcf9b1ab1",
+     "type": "leader"
+    },
+    {
+     "id": "0a5acace-cbae-427b-8051-7d4a2fb71e55",
+     "type": "member"
+    },
+    {
+     "id": "246ed0ce-55ad-416d-92d8-7bee46a1cd7f",
+     "type": "member"
+    },
+    {
+     "id": "c4525973-42e7-4527-9a0f-47ebcf9b1ab1",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f86c4ce-1e4e-458c-b229-e4ef9bc9d1b9",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Dunderheads",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "en"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2021-04-19T21:45:59+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f86dae9-0a71-4537-a201-5571a61e10ae",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Hatim",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-03-07T03:55:34+00:00",
+    "updatedAt": "2024-03-07T03:55:34+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f88c7d8-8db6-44b1-93b9-46d2fc73a6c1",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Baka Neko",
+    "altNames": [],
+    "locked": false,
+    "website": "https://web.archive.org/web/20181221092652/https://bakaneko.com.br/",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": null,
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [
+     "pt-br"
+    ],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2021-04-19T21:45:59+00:00",
+    "updatedAt": "2024-02-21T17:10:27+00:00",
+    "version": 3
+   },
+   "relationships": [
+    {
+     "id": "fb9965dc-9146-4638-9e4f-0a2ee972ac6d",
+     "type": "leader"
+    },
+    {
+     "id": "d69fe458-1d1c-497f-bdb8-8baee865a984",
+     "type": "member"
+    },
+    {
+     "id": "fb9965dc-9146-4638-9e4f-0a2ee972ac6d",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f893b19-096d-4511-bde8-b4e176e86519",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "boss readers",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "gang shit and tomfoolery",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-05-17T23:17:27+00:00",
+    "updatedAt": "2025-05-17T23:17:27+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f894e58-7655-44e9-b61d-fff43361586e",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Brasil",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2024-07-05T23:21:03+00:00",
+    "updatedAt": "2024-07-05T23:21:03+00:00",
+    "version": 1
+   },
+   "relationships": []
+  }
+ ],
+ "limit": 100,
+ "offset": 0,
+ "total": 51953
+}

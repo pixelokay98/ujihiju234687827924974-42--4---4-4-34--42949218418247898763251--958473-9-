@@ -1,0 +1,18 @@
+{
+  "endpoint": "/v2.8/search-history",
+  "httpStatus": 404,
+  "meta": {
+    "httpStatusCode": 404,
+    "errorCode": "404003",
+    "errorMessage": "Page not found"
+  },
+  "resultKeys": [],
+  "response": {
+    "meta": {
+      "requestId": "kqgm-REQ-6b136b1d80b18",
+      "httpStatusCode": 404,
+      "errorMessage": "Page not found",
+      "errorCode": "404003"
+    }
+  }
+}

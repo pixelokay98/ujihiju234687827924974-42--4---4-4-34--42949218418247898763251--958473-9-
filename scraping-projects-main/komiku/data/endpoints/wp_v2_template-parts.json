@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_manage_templates",
+ "message": "Maaf, Anda tak diizinkan mengakses templat pada situs ini.",
+ "data": {
+  "status": 401
+ }
+}

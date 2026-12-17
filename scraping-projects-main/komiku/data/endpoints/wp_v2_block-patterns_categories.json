@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_view",
+ "message": "Maaf, Anda tidak diizinkan melihat kategori pola blok yang terdaftar.",
+ "data": {
+  "status": 401
+ }
+}

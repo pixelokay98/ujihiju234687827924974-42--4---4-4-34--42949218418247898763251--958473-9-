@@ -1,0 +1,1221 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "relatedContent": {
+    "discoveredOnV2": {
+     "items": [
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The essential tracks, all in one playlist.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002fb24bccb89a4fbbd3fdf201b",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "This Is Taylor Swift",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX5KpP2LN299J"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "ALL TAYLOR SWIFT SONGS in order. All taylors versions included. \ud83e\udd0d",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c5ab505a1843fa09c168293aa",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "All Taylor Swift Songs",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Giselle \u2e06\u2e09"
+         }
+        },
+        "uri": "spotify:playlist:1mwIluT6YC7UOrVfMNoowr"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Everything <a href=\"https://www.taylorswift.com/\">Taylor Swift</a> Right Here",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c50c3581c282b1b2871248e85",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift Complete Collection",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Taylor Swift"
+         }
+        },
+        "uri": "spotify:playlist:4GtQVhGjAwcHFz82UKy3Ca"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "*Not offical playlist or album* greatest songs of Taylor\u2019s version &amp; original songs",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://mosaic.scdn.co/640/ab67616d00001e025076e4160d018e378f488c33ab67616d00001e02bb54dde68cd23e2a268ae0f5ab67616d00001e02d7812467811a7da6e6a44902ab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 640
+            },
+            {
+             "height": 300,
+             "url": "https://mosaic.scdn.co/300/ab67616d00001e025076e4160d018e378f488c33ab67616d00001e02bb54dde68cd23e2a268ae0f5ab67616d00001e02d7812467811a7da6e6a44902ab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 300
+            },
+            {
+             "height": 60,
+             "url": "https://mosaic.scdn.co/60/ab67616d00001e025076e4160d018e378f488c33ab67616d00001e02bb54dde68cd23e2a268ae0f5ab67616d00001e02d7812467811a7da6e6a44902ab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 60
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift: Hits and Best of",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Chris Brough"
+         }
+        },
+        "uri": "spotify:playlist:0Y44bc2Fd2IfbhqSPnNlTC"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The biggest Christmas songs of all time.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000025a331885c91cb868d17c3059",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Christmas Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0Yxoavh5qJV"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "pov: all of them :)",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c435c7ca78f2c0d39b8de61a9",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "best taylor swift bridges to scream at (hitting strong at 3am)",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "san"
+         }
+        },
+        "uri": "spotify:playlist:1JLB7C9BQlZXixHWssD8m1"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://mosaic.scdn.co/640/ab67616d00001e0252b2a3824413eefe9e33817aab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 640
+            },
+            {
+             "height": 300,
+             "url": "https://mosaic.scdn.co/300/ab67616d00001e0252b2a3824413eefe9e33817aab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 300
+            },
+            {
+             "height": 60,
+             "url": "https://mosaic.scdn.co/60/ab67616d00001e0252b2a3824413eefe9e33817aab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 60
+            }
+           ]
+          }
+         ]
+        },
+        "name": "taylor swift playlist ( a really good  playlist )",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "ayeee"
+         }
+        },
+        "uri": "spotify:playlist:03nRwOD94aCJny6DEHMda4"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "A mega mix of 75 favorites from the last few years! ",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002a3ea328f2589a7abf1ef46ca",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Mega Hit Mix",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXbYM3nMM0oPk"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://mosaic.scdn.co/640/ab67616d00001e020b04da4f224b51ff86e0a481ab67616d00001e024110bfab1185fdfc9dfc2cf0ab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 640
+            },
+            {
+             "height": 300,
+             "url": "https://mosaic.scdn.co/300/ab67616d00001e020b04da4f224b51ff86e0a481ab67616d00001e024110bfab1185fdfc9dfc2cf0ab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 300
+            },
+            {
+             "height": 60,
+             "url": "https://mosaic.scdn.co/60/ab67616d00001e020b04da4f224b51ff86e0a481ab67616d00001e024110bfab1185fdfc9dfc2cf0ab67616d00001e02a48964b5d9a3d6968ae3e0deab67616d00001e02e787cffec20aa2a396a61647",
+             "width": 60
+            }
+           ]
+          }
+         ]
+        },
+        "name": "best (most popular/well known) taylor swift songs",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "ila gayatri"
+         }
+        },
+        "uri": "spotify:playlist:1j94hyUHVrN276VTfuDx5Y"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "mix of tv and originals!",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cc89cedb88d5cf03e31f7d1f2",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "all taylor swift songs",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "semma"
+         }
+        },
+        "uri": "spotify:playlist:3dgpO6mDWzdpMhyttrVi9t"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Folklore + Red + evermore + renegade + midnights",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c9360bc0356db248a6e968258",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "taylor swift but only fall vibes \ud83c\udf42",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "arya"
+         }
+        },
+        "uri": "spotify:playlist:1akCBoMqY7IlwBXRHClRe0"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The hottest 50. Cover: Jamie Miller",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002e348e0feea8739b7d101c3d2",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Today\u2019s Top Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "All the songs from the new setlist for Taylor Swift | The Eras Tour.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000027763f39f192262f9cc088529",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift | The Eras Tour Official Setlist",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0D996ZXujBy"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "a collection of taylor\u2019s most heartbreaking songs for nights when the tears won\u2019t stop",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84010373b86afd18d853206950",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "saddest and deepest taylor swift songs to cry to",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "mal"
+         }
+        },
+        "uri": "spotify:playlist:1igeJibgfHrPXCDZ3hY6BT"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "You can listen new playlist Taylor Swift Trending Songs. Also add your own song in playlist: Contact \ud83d\udc47 ricky@mail2musician.com",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cf15b8339fecb65f9b050e3b3",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "TAYLOR SWIFT : TOP 50 SONGS",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Music Lovers"
+         }
+        },
+        "uri": "spotify:playlist:7L6mdgEKVTpXlr4UCuG6dt"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "lagu inggris tiktok 2026 -  sad &amp; love songs - lagi viral - best tiktok sad songs - lagu galau inggris viral - viral hits \ud83c\udfb5",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c3f8567bcf0891090934fd4ed",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "lagu inggris tiktok viral 2026",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "silvannisa"
+         }
+        },
+        "uri": "spotify:playlist:3C7riAhjnwljwBNe8MSGrI"
+       }
+      },
+      {
+       "data": {
+        "__typename": "GenericError"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Lo mejor en ingl\u00e9s de los \u00faltimos a\u00f1os. Para novedades, escucha <a href=\"spotify:playlist:37i9dQZF1DX6aTaZa0K6VA\">Pop Up</a>.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002a55a2460abc3810af9e7ea1d",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Pop Internacional 2026",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX1ngEVM0lKrb"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "para deprimirse",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da843ee1e6b0bba2afcec23e6687",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "taylor swift but you're sad.",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "chiara"
+         }
+        },
+        "uri": "spotify:playlist:6I0lZXez7cfVbtrCHc8T5V"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Rachael from @heysleepybaby shares her favorite songs to help your baby or toddler fall asleep! Baby Swifties only.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://mosaic.scdn.co/640/ab67616d00001e0225751b4b32829d6bbfe6be7fab67616d00001e023f7e3672f0a294f7d9f03f9eab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02e0b60c608586d88252b8fbc0",
+             "width": 640
+            },
+            {
+             "height": 300,
+             "url": "https://mosaic.scdn.co/300/ab67616d00001e0225751b4b32829d6bbfe6be7fab67616d00001e023f7e3672f0a294f7d9f03f9eab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02e0b60c608586d88252b8fbc0",
+             "width": 300
+            },
+            {
+             "height": 60,
+             "url": "https://mosaic.scdn.co/60/ab67616d00001e0225751b4b32829d6bbfe6be7fab67616d00001e023f7e3672f0a294f7d9f03f9eab67616d00001e0295f754318336a07e85ec59bcab67616d00001e02e0b60c608586d88252b8fbc0",
+             "width": 60
+            }
+           ]
+          }
+         ]
+        },
+        "name": "The Taylor Swift Method \ud83d\udc76\ud83c\udffd\ud83d\udca4",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Heysleepybaby"
+         }
+        },
+        "uri": "spotify:playlist:00b15yTm9B0kru8DaPvkB8"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Best tracks from the world of OPM and pop. Cover: RAPROJECT SIX",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002384a4955bfc03c0646055f8d",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Hot Hits Philippines",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXcZQSjptOQtk"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Taylor Swift songs to listen to when you&#x27;re in love or dreaming of love",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c01dcf151bfb86e08dda6962e",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift, but you're in love",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "bdptac"
+         }
+        },
+        "uri": "spotify:playlist:6fI9fYADvmycqKl7HDVIBq"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "But I knew it, I knew you. (Cover: Taylor Swift)",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72ccc272e31a03f3cc369d407d3",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift: Best Of The Best",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Best Of The Best"
+         }
+        },
+        "uri": "spotify:playlist:6kh8X00EqGovzCJeYyWVTJ"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Every Taylor Swift music video. Watch now.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000025890bd4d55b86496f936f463",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift - The Videos",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXe7fP0uj1s1D"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Find your favorite Disney hits all in one place. Iconic jams from Moana, Frozen, Encanto, Toy Story and more are here!",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f0000000259466c5f516e22f9029c3549",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Disney Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX8C9xQcOrE6T"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Every Taylor Swift song in order, excluding her christmas songs, remixes, and live recordings.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c995f64a49bbabf805060abf5",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "every taylor swift song (without remixes or lives)",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Maddy"
+         }
+        },
+        "uri": "spotify:playlist:30FhCIJEmgZPM4Kupy50qj"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c6993bbad9ddeb81c11234b17",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "folklore & evermore",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "anna richardson"
+         }
+        },
+        "uri": "spotify:playlist:2lEP7FPdvEoRtPwaVbjEPA"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "All the best in new and classic Christmas Pop! Cover: Ariana Grande",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002bedba1620775f89d38ef79ad",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Christmas Pop",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX0A8zVl7p82B"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The biggest songs of the 2010s. Cover: Justin Bieber",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002ddeb90231491c14812b062ff",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "All Out 2010s",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX5Ejj0EkURtP"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Current favorites and exciting new music. Cover: AD\u00c9LA",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f0000000282ad0343312d18c1f2937018",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "just hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DXcRXFNfZr7Tp"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ef354f26366fdf11e1cee65b",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "folklore, evermore and ttpd",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "stacia"
+         }
+        },
+        "uri": "spotify:playlist:5qM5efBkzQnbihgRiR5QXf"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The biggest global hits of the past two decades       Clean Pop Mix &#x2F; 2015-2026 &#x2F; Pop Hits 2000&#x27;s - Throwback songs TBT &#x2F; Pop ingl\u00e9s 2010\u20142015 &#x2F; O melhor do pop Internacional &#x2F; Pop mix 2010-2026 &#x2F; 100 Greatest Pop Songs Ever &#x2F; POP ANIMADO(INTERNACIONAL) &#x2F; 2000-2010&#x27;s pop car",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846c1df9f5dbb68c477b08bd05",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "POP INTERNACIONAL  2000 A 2026",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Dj poppy"
+         }
+        },
+        "uri": "spotify:playlist:7bicf3a9HxuypMGJljxZYk"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Country music's 50 most played songs in the world. Updated weekly. Cover: Ella Langley",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000028ba3ea969ae1c468d2793fd6",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Country Top 50",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX7aUUBCKwo4Y"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c8a9688c95b7cb25a2a1e790b",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift as melhores\u2b50",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "\u2606"
+         }
+        },
+        "uri": "spotify:playlist:4oAeRjfJwTmiMbvo9LTEuX"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Super mega hits!  Foto: Dua Lipa",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000026e27b3b3383a2fa656395812",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Pop Up",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX6aTaZa0K6VA"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Sing along and enjoy the drive",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f0000000292af799a11403259b8474500",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Songs to Sing in the Car",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DWWMOmoXKqHTD"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c62449ae3836e29fa8b5f5508",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "taylor swift fall playlist \ud83c\udf42",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "sissi_anniina"
+         }
+        },
+        "uri": "spotify:playlist:2yrQ4XR6zf61rI4mnwVvHh"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Kick back to the best new and recent chill hits.",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f000000020408713c731caaf1f800615a",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Chill Hits",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX4WYpdgoIcn6"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "eras tour setlist || \ud83e\udd8b\ud83e\udef6\ud83c\udf86\ud83e\udde3\ud83c\udfd9\ufe0f\ud83d\udc0d\ud83d\udc95\ud83e\udea9\ud83c\udf32\ud83d\udd70\ufe0f\ud83e\udeb6",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c2696197ccfbf11494ff146f6",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "ERAS TOUR SETLIST",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "addie"
+         }
+        },
+        "uri": "spotify:playlist:6qSYIKJihVKpWr2HDeHjxS"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": 640,
+             "url": "https://mosaic.scdn.co/640/ab67616d00001e021192ae62dfe52262a3cc3fedab67616d00001e021b11100917617bd2a75396afab67616d00001e02459d675aa0b6f3b211357370ab67616d00001e02626fb1736f04466054ff7dd4",
+             "width": 640
+            },
+            {
+             "height": 300,
+             "url": "https://mosaic.scdn.co/300/ab67616d00001e021192ae62dfe52262a3cc3fedab67616d00001e021b11100917617bd2a75396afab67616d00001e02459d675aa0b6f3b211357370ab67616d00001e02626fb1736f04466054ff7dd4",
+             "width": 300
+            },
+            {
+             "height": 60,
+             "url": "https://mosaic.scdn.co/60/ab67616d00001e021192ae62dfe52262a3cc3fedab67616d00001e021b11100917617bd2a75396afab67616d00001e02459d675aa0b6f3b211357370ab67616d00001e02626fb1736f04466054ff7dd4",
+             "width": 60
+            }
+           ]
+          }
+         ]
+        },
+        "name": "TOP ENGLISH SONGS OF ALL TIME\ud83d\udd25\u2665\ufe0f\ud83d\ude0d\u203c",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Nisha\ud83e\udd40\ud83c\udf19"
+         }
+        },
+        "uri": "spotify:playlist:5muSk2zfQ3LI70S64jbrX7"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "This is TAYLOR SWIFT radio mixtape with the latest release single. 2026 playlist all songs setlist tour old discography lo mejor de exitos last new album todas las canciones viejitas. Similar artists too. x",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84b9dd1312d6134275b0c69a9d",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "BEST OF TAYLOR SWIFT\ud83d\udc9aHITS",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "\ud83d\udc9a Best of POP \ud83d\udc9a"
+         }
+        },
+        "uri": "spotify:playlist:1iRg834OI17jMCbrTtR0wt"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "autumn leaves falling down like pieces into place",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://i.scdn.co/image/ab67706f00000002df756f61b7b5cdc819460792",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "scarf season",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Spotify"
+         }
+        },
+        "uri": "spotify:playlist:37i9dQZF1DX1WY4wcXo9Hn"
+       }
+      }
+     ],
+     "totalCount": 100
+    }
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "request": "GET /wp-json/wp/v2/media/536001",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=UTF-8",
+  "link": "<https://cosplaytele.com/demon-sister/machi-demon-sister-101_result/#main>; rel=\"alternate\"; type=text/html"
+ },
+ "body": {
+  "id": 536001,
+  "date": "2026-12-05T21:43:35",
+  "date_gmt": "2026-12-05T13:43:35",
+  "guid": {
+   "rendered": "https://cosplaytele.com/wp-content/uploads/2026/12/Machi-Demon-Sister-101_result.webp"
+  },
+  "modified": "2026-12-05T21:43:35",
+  "modified_gmt": "2026-12-05T13:43:35",
+  "slug": "machi-demon-sister-101_result",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://cosplaytele.com/demon-sister/machi-demon-sister-101_result/#main",
+  "title": {
+   "rendered": "Machi &#8211; Demon Sister (101)_result"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-536001",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://cosplaytele.com/wp-content/uploads/2026/12/Machi-Demon-Sister-101_result.webp'><img loading=\"lazy\" decoding=\"async\" width=\"1600\" height=\"1200\" src=\"https://cosplaytele.com/wp-content/uploads/2026/12/Machi-Demon-Sister-101_result.webp\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/webp",
+  "media_details": {
+   "width": 1600,
+   "height": 1200,
+   "file": "2026/12/Machi-Demon-Sister-101_result.webp",
+   "filesize": 190442,
+   "sizes": {},
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": [],
+    "alt": ""
+   }
+  },
+  "post": 535890,
+  "source_url": "https://cosplaytele.com/wp-content/uploads/2026/12/Machi-Demon-Sister-101_result.webp",
+  "filename": "Machi-Demon-Sister-101_result.webp",
+  "filesize": 190442,
+  "_links": {
+   "self": [
+    {
+     "href": "https://cosplaytele.com/wp-json/wp/v2/media/536001",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://cosplaytele.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://cosplaytele.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://cosplaytele.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://cosplaytele.com/wp-json/wp/v2/comments?post=536001"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "post",
+     "id": 535890,
+     "href": "https://cosplaytele.com/wp-json/wp/v2/posts/535890"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+}

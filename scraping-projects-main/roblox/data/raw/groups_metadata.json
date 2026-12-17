@@ -1,0 +1,10 @@
+{
+ "groupLimit": 0,
+ "currentGroupCount": 0,
+ "groupStatusMaxLength": 255,
+ "areProfileGroupsHidden": false,
+ "isGroupDetailsPolicyEnabled": true,
+ "showPreviousGroupNames": true,
+ "areGroupBansEnabled": false,
+ "canEnableGroupNotifications": true
+}

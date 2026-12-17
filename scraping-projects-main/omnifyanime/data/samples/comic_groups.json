@@ -1,0 +1,80 @@
+{
+ "request": "GET /comic/groups?period=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808799"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 99,
+   "total_pages": 20,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": {
+   "period": "all",
+   "available_periods": [
+    {
+     "id": "all",
+     "label": "All time"
+    },
+    {
+     "id": "2026-12",
+     "label": "Dec 2026"
+    },
+    {
+     "id": "2026-11",
+     "label": "Nov 2026"
+    },
+    {
+     "id": "2026-10",
+     "label": "Oct 2026"
+    },
+    {
+     "id": "2026-09",
+     "label": "Sep 2026"
+    }
+   ],
+   "groups": [
+    {
+     "id": 9375,
+     "name": "WebToon",
+     "views": 472190317
+    },
+    {
+     "id": 9934,
+     "name": "Tapas",
+     "views": 386092167
+    },
+    {
+     "id": 10485,
+     "name": "Lezhin",
+     "views": 305135911
+    },
+    {
+     "id": 4725,
+     "name": "Asura Scans",
+     "views": 217550218
+    },
+    {
+     "id": 4217,
+     "name": "The Blank",
+     "views": 126617547
+    }
+   ]
+  }
+ }
+}

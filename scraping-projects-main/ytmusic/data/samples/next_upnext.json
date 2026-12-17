@@ -1,0 +1,282 @@
+{
+ "responseContext": {
+  "visitorData": "CgtxbXZpSjdVUkZ6SSjMlMbYBjIKCgJVUxIEGgAgXw%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMInLuVpMa3mAMVUhEHAx3NtxCX"
+ },
+ "contents": {
+  "singleColumnMusicWatchNextResultsRenderer": {
+   "tabbedRenderer": {
+    "watchNextTabbedResultsRenderer": {
+     "tabs": [
+      {
+       "tabRenderer": {
+        "title": "Up next",
+        "content": {
+         "musicQueueRenderer": "..."
+        },
+        "trackingParams": "CBcQn7QFGAciEwicu5WkxreYAxVSEQcDHc23EJc="
+       }
+      },
+      {
+       "tabRenderer": {
+        "endpoint": {
+         "clickTrackingParams": "...",
+         "browseEndpoint": "..."
+        },
+        "title": "Lyrics",
+        "trackingParams": "CBYQpLQFGAgiEwicu5WkxreYAxVSEQcDHc23EJc="
+       }
+      },
+      {
+       "tabRenderer": {
+        "title": "Comments",
+        "content": {
+         "sectionListRenderer": "..."
+        },
+        "trackingParams": "CBMQpIARGAkiEwicu5WkxreYAxVSEQcDHc23EJc="
+       }
+      },
+      "... (4 items total)"
+     ]
+    }
+   }
+  }
+ },
+ "currentVideoEndpoint": {
+  "clickTrackingParams": "CAAQg2ciEwicu5WkxreYAxVSEQcDHc23EJfKAQRRlS-E",
+  "watchEndpoint": {
+   "videoId": "7nVctvQVz0U",
+   "ustreamerConfig": "GgIIBQ=="
+  }
+ },
+ "trackingParams": "CAAQg2ciEwicu5WkxreYAxVSEQcDHc23EJfKAQRRlS-E",
+ "playerOverlays": {
+  "playerOverlayRenderer": {
+   "actions": [
+    {
+     "likeButtonRenderer": {
+      "target": {
+       "videoId": "7nVctvQVz0U"
+      },
+      "likeStatus": "INDIFFERENT",
+      "trackingParams": "CA8QpUEYASITCJy7laTGt5gDFVIRBwMdzbcQlw==",
+      "likesAllowed": true,
+      "dislikeNavigationEndpoint": {
+       "clickTrackingParams": "CA8QpUEYASITCJy7laTGt5gDFVIRBwMdzbcQl8oBBFGVL4Q=",
+       "modalEndpoint": {
+        "modal": {
+         "modalWithTitleAndButtonRenderer": "..."
+        }
+       }
+      },
+      "likeCommand": {
+       "clickTrackingParams": "CA8QpUEYASITCJy7laTGt5gDFVIRBwMdzbcQl8oBBFGVL4Q=",
+       "modalEndpoint": {
+        "modal": {
+         "modalWithTitleAndButtonRenderer": "..."
+        }
+       }
+      }
+     }
+    }
+   ],
+   "browserMediaSession": {
+    "browserMediaSessionRenderer": {
+     "album": {
+      "runs": [
+       {
+        "text": "The Life of a Showgirl"
+       }
+      ]
+     },
+     "thumbnailDetails": {
+      "thumbnails": [
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w60-h60-l90-rj",
+        "width": 60,
+        "height": 60
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w120-h120-l90-rj",
+        "width": 120,
+        "height": 120
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w226-h226-l90-rj",
+        "width": 226,
+        "height": 226
+       },
+       "... (4 items total)"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "videoReporting": {
+  "reportFormModalRenderer": {
+   "optionsSupportedRenderers": {
+    "optionsRenderer": {
+     "items": [
+      {
+       "optionSelectableItemRenderer": {
+        "text": {
+         "runs": "..."
+        },
+        "trackingParams": "CA4Q7ZMBGAAiEwicu5WkxreYAxVSEQcDHc23EJc=",
+        "submitEndpoint": {
+         "clickTrackingParams": "...",
+         "flagEndpoint": "..."
+        }
+       }
+      },
+      {
+       "optionSelectableItemRenderer": {
+        "text": {
+         "runs": "..."
+        },
+        "trackingParams": "CA0Q7ZMBGAEiEwicu5WkxreYAxVSEQcDHc23EJc=",
+        "submitEndpoint": {
+         "clickTrackingParams": "...",
+         "flagEndpoint": "..."
+        }
+       }
+      },
+      {
+       "optionSelectableItemRenderer": {
+        "text": {
+         "runs": "..."
+        },
+        "trackingParams": "CAwQ7ZMBGAIiEwicu5WkxreYAxVSEQcDHc23EJc=",
+        "submitEndpoint": {
+         "clickTrackingParams": "...",
+         "flagEndpoint": "..."
+        }
+       }
+      },
+      "... (10 items total)"
+     ],
+     "trackingParams": "CAQQ9EoiEwicu5WkxreYAxVSEQcDHc23EJc="
+    }
+   },
+   "trackingParams": "CAEQ55sBIhMInLuVpMa3mAMVUhEHAx3NtxCX",
+   "title": {
+    "runs": [
+     {
+      "text": "Report video"
+     }
+    ]
+   },
+   "submitButton": {
+    "buttonRenderer": {
+     "style": "STYLE_BRAND",
+     "isDisabled": true,
+     "text": {
+      "runs": [
+       {
+        "text": "Report"
+       }
+      ]
+     },
+     "trackingParams": "CAMQ8FsiEwicu5WkxreYAxVSEQcDHc23EJc="
+    }
+   },
+   "cancelButton": {
+    "buttonRenderer": {
+     "style": "STYLE_TEXT",
+     "isDisabled": false,
+     "text": {
+      "runs": [
+       {
+        "text": "Cancel"
+       }
+      ]
+     },
+     "trackingParams": "CAIQ8FsiEwicu5WkxreYAxVSEQcDHc23EJc="
+    }
+   },
+   "footer": {
+    "runs": [
+     {
+      "text": "If you are the copyright owner of this video and believe it has been uploaded without your permission, please follow "
+     },
+     {
+      "text": "these directions",
+      "navigationEndpoint": {
+       "clickTrackingParams": "CAEQ55sBIhMInLuVpMa3mAMVUhEHAx3NtxCXygEEUZUvhA==",
+       "urlEndpoint": {
+        "url": "//support.google.com/youtube/answer/2807622?hl=en"
+       }
+      }
+     },
+     {
+      "text": " to submit a copyright infringement notice."
+     }
+    ]
+   }
+  }
+ },
+ "queueContextParams": "CAEaEVJEQU1WTTduVmN0dlFWejBVIJXXlaTGt5gDMgs3blZjdHZRVnowVUoLN25WY3R2UVZ6MFVQAFoECAAQAXgB",
+ "frameworkUpdates": {
+  "entityBatchUpdate": {
+   "mutations": [
+    {
+     "entityKey": "EihtdXNpY19wbGF5X25leHRfdmlzaWJsZV9zdGF0ZV9lbnRpdHlfa2V5ILMCKAE%3D",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "booleanEntity": {
+       "key": "EihtdXNpY19wbGF5X25leHRfdmlzaWJsZV9zdGF0ZV9lbnRpdHlfa2V5ILMCKAE%3D",
+       "value": true
+      }
+     }
+    }
+   ],
+   "timestamp": {
+    "seconds": "1796311628",
+    "nanos": 529606548
+   }
+  }
+ }
+}

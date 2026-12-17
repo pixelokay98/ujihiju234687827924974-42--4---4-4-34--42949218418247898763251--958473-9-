@@ -1,0 +1,89 @@
+{
+ "note": "Probe tanpa autentikasi dari lingkungan proyek, 2026-12-05. Tidak ada nomor telepon yang pernah dikirim ke endpoint mana pun.",
+ "hosts": [
+  {
+   "host": "getcontact.com",
+   "path": "/",
+   "status": 200,
+   "note": "Situs resmi (nginx, aplikasi PHP), 25 locale"
+  },
+  {
+   "host": "web.getcontact.com",
+   "path": "/",
+   "status": 200,
+   "note": "Panel web: halaman pairing QR ke aplikasi; tanpa pairing tidak ada data"
+  },
+  {
+   "host": "premium.getcontact.com",
+   "path": "/en/",
+   "status": 200,
+   "note": "Landing Premium + login langganan web; tarif terpublikasi"
+  },
+  {
+   "host": "support.getcontact.com",
+   "path": "/",
+   "status": 302,
+   "note": "Redirect ke /hc (help center bergaya Zendesk); /api/v2/help_center/categories.json membalas 301, bukan JSON terbuka"
+  },
+  {
+   "host": "blog.getcontact.com",
+   "path": "/",
+   "status": 302,
+   "note": "Redirect ke /en/"
+  },
+  {
+   "host": "getcontact.faq.desk360.com",
+   "path": "/",
+   "status": 200,
+   "note": "FAQ di platform Desk360 (shell JS 1.067 byte)"
+  },
+  {
+   "host": "api.getcontact.com",
+   "path": "/, /v1, /api, /swagger, /health",
+   "status": 403,
+   "note": "Seragam 403 untuk semua path yang dicoba dari klien ini"
+  },
+  {
+   "host": "lookup.getcontact.com",
+   "path": "/",
+   "status": 301,
+   "note": "Alias -> getcontact.com/number-lookup/"
+  },
+  {
+   "host": "lookupapi.getcontact.com",
+   "path": "/",
+   "status": 403,
+   "note": "nginx 403 polos di root; base URL terkonfirmasi dari bundle JS produksi situs lookup"
+  },
+  {
+   "host": "lkp-cdn.getcontact.com",
+   "path": "/_next/static/chunks/*",
+   "status": 200,
+   "note": "CDN aset Next.js aplikasi web Number Lookup"
+  },
+  {
+   "host": "web.cdngtc.com",
+   "path": "/assets/*",
+   "status": 200,
+   "note": "CDN aset situs utama"
+  },
+  {
+   "host": "pbssrv-centralevents.com",
+   "path": "/",
+   "status": 403,
+   "note": "JSON meta errorCode 403001 'Authentication failed.'"
+  },
+  {
+   "host": "pbssrv-centralevents.com",
+   "path": "POST /v2.8/search (body {})",
+   "status": 403,
+   "note": "JSON yang sama; tersimpan di data/raw/pbssrv_search_unauth.json"
+  },
+  {
+   "host": "app/panel/business/developer(s)/portal/help/verify.getcontact.com",
+   "path": "/",
+   "status": "000",
+   "note": "Tidak terhubung/tidak ada dari lingkungan ini"
+  }
+ ]
+}

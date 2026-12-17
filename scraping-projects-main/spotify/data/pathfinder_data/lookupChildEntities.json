@@ -1,0 +1,60 @@
+{
+ "data": {
+  "lookupEntities": [
+   {
+    "__typename": "Entity",
+    "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+    "visualIdentityTrait": {
+     "__typename": "VisualIdentityTrait",
+     "squareCoverImage": {
+      "image": {
+       "data": {
+        "__typename": "ImageV2",
+        "sources": [
+         {
+          "imageFormat": "WEBP",
+          "maxHeight": 640,
+          "maxWidth": 640,
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a0877ea8fa223c26f19aaef92d"
+         },
+         {
+          "imageFormat": "WEBP",
+          "maxHeight": 64,
+          "maxWidth": 64,
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d5877ea8fa223c26f19aaef92d"
+         },
+         {
+          "imageFormat": "WEBP",
+          "maxHeight": 300,
+          "maxWidth": 300,
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab87877ea8fa223c26f19aaef92d"
+         }
+        ]
+       }
+      },
+      "originalInstances": [
+       {
+        "flatFile": {
+         "cdnUrl": "https://i.scdn.co/image/ab67616d00004851877ea8fa223c26f19aaef92d"
+        },
+        "size": "IMAGE_SIZE_SMALL"
+       },
+       {
+        "flatFile": {
+         "cdnUrl": "https://i.scdn.co/image/ab67616d00001e02877ea8fa223c26f19aaef92d"
+        },
+        "size": "IMAGE_SIZE_DEFAULT"
+       },
+       {
+        "flatFile": {
+         "cdnUrl": "https://i.scdn.co/image/ab67616d0000b273877ea8fa223c26f19aaef92d"
+        },
+        "size": "IMAGE_SIZE_LARGE"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

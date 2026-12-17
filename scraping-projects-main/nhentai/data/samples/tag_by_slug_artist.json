@@ -1,0 +1,17 @@
+{
+ "_request": "GET /api/v2/tags/artist/ankoman",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "id": 74016,
+  "type": "artist",
+  "name": "ankoman",
+  "slug": "ankoman",
+  "url": "/artist/ankoman/",
+  "count": 1108,
+  "description": null,
+  "is_community": null,
+  "pending_describe_id": "9fe7e0c8-1c93-4945-bf5e-a611f17bb44b",
+  "links": []
+ }
+}

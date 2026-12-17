@@ -1,0 +1,75 @@
+{
+ "request": "GET /comic/chapters?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489&lang=id&page=1&per_page=5&order=desc",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "63",
+  "x-ratelimit-reset": "1796808817"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 197,
+   "total_pages": 40,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-adb322f2-8cb8-41b1-afe1-2b4f049ce409",
+    "chapter": 191,
+    "volume": 0,
+    "title": "",
+    "language": "id",
+    "uploaded_ago": "17h ago",
+    "votes": 0
+   },
+   {
+    "id": "c2-e698db44-29cf-4b6f-88c7-a24294e7b8c1",
+    "chapter": 190,
+    "volume": 0,
+    "title": "",
+    "language": "id",
+    "uploaded_ago": "7d ago",
+    "votes": 0
+   },
+   {
+    "id": "c2-bc1cece0-2219-432e-8ea4-c3a22ad83a2c",
+    "chapter": 189,
+    "volume": 0,
+    "title": "",
+    "language": "id",
+    "uploaded_ago": "14d ago",
+    "votes": 0
+   },
+   {
+    "id": "c2-789d009e-3b94-492e-a648-d41780206bd6",
+    "chapter": 188,
+    "volume": 0,
+    "title": "",
+    "language": "id",
+    "uploaded_ago": "21d ago",
+    "votes": 0
+   },
+   {
+    "id": "c2-ef819c62-01f0-460b-868d-2116023bf702",
+    "chapter": 187,
+    "volume": 0,
+    "title": "",
+    "language": "id",
+    "uploaded_ago": "28d ago",
+    "votes": 0
+   }
+  ]
+ }
+}

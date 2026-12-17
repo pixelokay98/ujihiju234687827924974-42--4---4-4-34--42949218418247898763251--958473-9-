@@ -1,0 +1,133 @@
+{
+ "namespace": "oembed/1.0",
+ "routes": {
+  "/oembed/1.0": {
+   "namespace": "oembed/1.0",
+   "methods": [
+    "GET"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "GET"
+     ],
+     "args": {
+      "namespace": {
+       "default": "oembed/1.0",
+       "required": false
+      },
+      "context": {
+       "default": "view",
+       "required": false
+      }
+     }
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/oembed/1.0"
+     }
+    ]
+   }
+  },
+  "/oembed/1.0/embed": {
+   "namespace": "oembed/1.0",
+   "methods": [
+    "GET"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "GET"
+     ],
+     "args": {
+      "url": {
+       "description": "URL dari sumber dimana data oEmbed akan diperoleh.",
+       "type": "string",
+       "format": "uri",
+       "required": true
+      },
+      "format": {
+       "default": "json",
+       "required": false
+      },
+      "maxwidth": {
+       "default": 600,
+       "required": false
+      }
+     }
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/oembed/1.0/embed"
+     }
+    ]
+   }
+  },
+  "/oembed/1.0/proxy": {
+   "namespace": "oembed/1.0",
+   "methods": [
+    "GET"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "GET"
+     ],
+     "args": {
+      "url": {
+       "description": "URL dari sumber dimana data oEmbed akan diperoleh.",
+       "type": "string",
+       "format": "uri",
+       "required": true
+      },
+      "format": {
+       "description": "Format oEmbed yang akan digunakan.",
+       "type": "string",
+       "default": "json",
+       "enum": [
+        "json",
+        "xml"
+       ],
+       "required": false
+      },
+      "maxwidth": {
+       "description": "Lebar maksimal frame sematan dalam satuan piksel.",
+       "type": "integer",
+       "default": 600,
+       "required": false
+      },
+      "maxheight": {
+       "description": "Ketinggian maksimal frame sematan dalam satuan piksel.",
+       "type": "integer",
+       "required": false
+      },
+      "discover": {
+       "description": "Penentuan jika akan melakukan permintaan penemuan oEmbed untuk penyedia yang tidak diizinkan. ",
+       "type": "boolean",
+       "default": true,
+       "required": false
+      }
+     }
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/oembed/1.0/proxy"
+     }
+    ]
+   }
+  }
+ },
+ "_links": {
+  "up": [
+   {
+    "href": "https://secure.komikid.org/wp-json/"
+   }
+  ]
+ }
+}

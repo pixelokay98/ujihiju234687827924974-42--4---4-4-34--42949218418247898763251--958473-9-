@@ -1,0 +1,186 @@
+[
+ {
+  "id": 10,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/upload/failed/",
+  "name": "failed",
+  "slug": "failed",
+  "taxonomy": "upload",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload/10",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/upload"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?upload=10"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "count": 439679,
+  "description": "",
+  "link": "https://secure.komikid.org/upload/finish/",
+  "name": "finish",
+  "slug": "finish",
+  "taxonomy": "upload",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload/9",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/upload"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?upload=9"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/upload/pending/",
+  "name": "pending",
+  "slug": "pending",
+  "taxonomy": "upload",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload/7",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/upload"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?upload=7"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/upload/process/",
+  "name": "process",
+  "slug": "process",
+  "taxonomy": "upload",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload/8",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/upload"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?upload=8"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

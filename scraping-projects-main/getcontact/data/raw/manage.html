@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <script>
+        (function () {
+            try {
+                var url = location.protocol + '//' + location.host + '/web/track-event';
+                var pv = ('p' + Math.random().toString(36).slice(2) + Date.now().toString(36))
+                    .replace(/[^a-z0-9]/gi, '').slice(0, 24);
+                var host = "web.cdngtc.com";
+                var sent = false;
+                var elapsed = function () {
+                    try {
+                        return Math.round(performance.now());
+                    } catch (e) {
+                        return null;
+                    }
+                };
+                var cssError = false;
+                try {
+                    window.addEventListener('error', function (e) {
+                        var t = e && e.target;
+                        if (t && t.tagName === 'LINK'
+                            && (String(t.rel).indexOf('stylesheet') !== -1 || t.getAttribute('as') === 'style')) {
+                            cssError = true;
+                        }
+                    }, true);
+                } catch (e) {}
+                var cssLoaded = function () {
+                    if (cssError) {
+                        return 0;
+                    }
+                    var links = document.querySelectorAll('link[rel="stylesheet"], link[as="style"]');
+                    if (!links.length) {
+                        return null;
+                    }
+                    return Array.prototype.every.call(links, function (l) {
+                        return String(l.rel).indexOf('stylesheet') !== -1 && !!l.sheet;
+                    }) ? 1 : null;
+                };
+                var send = function (name, extra, sync) {
+                    var details = {p: location.pathname, pv: pv, a: host, t: elapsed()};
+                    for (var key in extra) {
+                        details[key] = extra[key];
+                    }
+                    var body = 'event=' + name + '&details=' + encodeURIComponent(JSON.stringify(details));
+                    try {
+                        if (navigator.sendBeacon
+                            && navigator.sendBeacon(url, new Blob([body], {type: 'application/x-www-form-urlencoded'}))) {
+                            return;
+                        }
+                    } catch (e) {}
+                    try {
+                        var xhr = new XMLHttpRequest();
+                        xhr.open('POST', url, !sync);
+                        xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                        xhr.send(body);
+                    } catch (e) {}
+                };
+                var ready = function (source) {
+                    if (sent) {
+                        return;
+                    }
+                    if (!(window.Getcontact && window.Getcontact.Main)) {
+                        if (source !== 'pagehide') {
+                            return;
+                        }
+                        sent = true;
+                        send('WebAppReady', {c: cssLoaded(), s: 'unloaded'}, true);
+                        return;
+                    }
+                    sent = true;
+                    send('WebAppReady', {c: cssLoaded(), s: source}, source === 'pagehide');
+                };
+                send('WebShellLoaded');
+                try { document.addEventListener('DOMContentLoaded', function () { ready('dcl'); }); } catch (e) {}
+                try { window.addEventListener('pagehide', function () { ready('pagehide'); }); } catch (e) {}
+            } catch (e) {}
+        })();
+    </script>
+    <title>Manage Your Privacy Profile</title>
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0, shrink-to-fit=no">
+
+<!-- HTML Meta Tags -->
+<meta name="keywords"
+      content="getcontact, гетконтакт, spam, calls, spam calls, spam protection, spam call blocking, call identification">
+<meta name="description" content="Getcontact is a great 'Spam Blocking' and 'Caller Identification' app for you. Getcontact filters disturbing calls and allows only the people you prefer to communicate with you">
+<meta name="author" content="Getcontact">
+<meta name="copyright" content="getcontact.com">
+
+<meta itemprop="name" content="Manage Your Privacy Profile">
+<meta itemprop="description" content="Getcontact is a great 'Spam Blocking' and 'Caller Identification' app for you. Getcontact filters disturbing calls and allows only the people you prefer to communicate with you">
+<meta itemprop="image" content="https://web.cdngtc.com/assets/img/gtc-image.jpg">
+
+<meta property="og:site_name" content="Getcontact">
+<meta property="og:url" content="https://getcontact.com/manage">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manage Your Privacy Profile">
+<meta property="og:description" content="Getcontact is a great 'Spam Blocking' and 'Caller Identification' app for you. Getcontact filters disturbing calls and allows only the people you prefer to communicate with you">
+<meta property="og:image" content="https://web.cdngtc.com/assets/img/gtc-image.jpg">
+<meta property="og:image:type" content="image/jpeg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en">
+
+<meta property="fb:app_id" content="1129616953729755"/>
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@getcontact">
+<meta name="twitter:title" content="Manage Your Privacy Profile">
+<meta name="twitter:description" content="Getcontact is a great 'Spam Blocking' and 'Caller Identification' app for you. Getcontact filters disturbing calls and allows only the people you prefer to communicate with you">
+<meta name="twitter:image"
+      content="https://web.cdngtc.com/assets/img/gtc-image.jpg">
+
+<!-- meta tags end -->
+
+    <base href="https://getcontact.com"/>
+
+    <link rel="canonical" href="https://getcontact.com/manage"/>
+
+    <!-- favicons -->
+<link type="image/x-icon" href="https://web.cdngtc.com/assets/img/favicon/favicon-59caaa8e.ico" rel="icon">
+<!-- favicons end -->
+<!-- styles-->
+<link href="https://web.cdngtc.com/assets/css/getcontact.min.css?v=82" rel="stylesheet"><link href="https://web.cdngtc.com/assets/css/custom.css?v=82" rel="stylesheet"><!-- styles end --><!-- scripts-->
+<!--[if lt IE 9]><script src="https://web.cdngtc.com/assets/lib/html5shiv/dist/html5shiv.min.js" integrity="sha384-qFIkRsVO/J5orlMvxK1sgAt2FXT67og+NyFTITYzvbIP1IJavVEKZM7YWczXkwpB" crossorigin="anonymous" type="text/javascript"></script><![endif]-->
+<!--[if lt IE 9]><script src="https://web.cdngtc.com/assets/lib/respond/dest/respond.min.js" integrity="sha384-ZoaMbDF+4LeFxg6WdScQ9nnR1QC2MIRxA1O9KWEXQwns1G8UNyIEZIQidzb0T1fo" crossorigin="anonymous" type="text/javascript"></script><![endif]-->
+<script src="https://web.cdngtc.com/assets/js/getcontact.min.js?v=82" type="text/javascript"></script>
+<script src="https://web.cdngtc.com/assets/js/custom.js?v=82" type="text/javascript"></script>
+<script src="https://web.cdngtc.com/assets/js/jquery_cookie.min.js?v=82" type="text/javascript"></script>
+<!-- scripts end -->    <link rel="alternate" href="https://getcontact.com/manage" hreflang="x-default">
+    <link rel="alternate" href="https://getcontact.com/en/manage" hreflang="en">
+    <link rel="alternate" href="https://getcontact.com/tr/manage" hreflang="tr">
+    <link rel="alternate" href="https://getcontact.com/az/manage" hreflang="az">
+    <link rel="alternate" href="https://getcontact.com/hy/manage" hreflang="hy">
+    <link rel="alternate" href="https://getcontact.com/ar/manage" hreflang="ar">
+    <link rel="alternate" href="https://getcontact.com/fr/manage" hreflang="fr">
+    <link rel="alternate" href="https://getcontact.com/ka/manage" hreflang="ka">
+    <link rel="alternate" href="https://getcontact.com/id/manage" hreflang="id">
+    <link rel="alternate" href="https://getcontact.com/hi/manage" hreflang="hi">
+    <link rel="alternate" href="https://getcontact.com/kk/manage" hreflang="kk">
+    <link rel="alternate" href="https://getcontact.com/ky/manage" hreflang="ky">
+    <link rel="alternate" href="https://getcontact.com/mn/manage" hreflang="mn">
+    <link rel="alternate" href="https://getcontact.com/ms/manage" hreflang="ms">
+    <link rel="alternate" href="https://getcontact.com/ne/manage" hreflang="ne">
+    <link rel="alternate" href="https://getcontact.com/pt/manage" hreflang="pt">
+    <link rel="alternate" href="https://getcontact.com/pt-br/manage" hreflang="pt-br">
+    <link rel="alternate" href="https://getcontact.com/ru/manage" hreflang="ru">
+    <link rel="alternate" href="https://getcontact.com/es/manage" hreflang="es">
+    <link rel="alternate" href="https://getcontact.com/th/manage" hreflang="th">
+    <link rel="alternate" href="https://getcontact.com/tg/manage" hreflang="tg">
+    <link rel="alternate" href="https://getcontact.com/tl/manage" hreflang="tl">
+    <link rel="alternate" href="https://getcontact.com/uk/manage" hreflang="uk">
+    <link rel="alternate" href="https://getcontact.com/uz/manage" hreflang="uz">
+    <link rel="alternate" href="https://getcontact.com/vi/manage" hreflang="vi">
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'functionality_storage': 'denied',
+            'personalization_storage': 'denied',
+            'security_storage': 'granted',
+            'wait_for_update': 500,        });
+        // GD-732: footer'daki yedek default push'u bu bayragi görünce atlar. Bu partial
+        // isGoogleTagManagerCodeUsable ile gate'li, footer'daki blok ise degil — bayrak
+        // olmadan ya duplicate consent_default olusur ya da partial kapali sayfalarda
+        // (StaticController freeDownload/androidDownload/qrDownload) hic default gitmez.
+        window.__gtcConsentDefaultSent = true;
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MN6N9BP');</script>
+    <!-- End Google Tag Manager -->
+
+    <script>
+        gtag('js', new Date());
+    </script>
+
+</head><body class="" >
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MN6N9BP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+<div class="loading">
+    <div class="spinner">
+        <div class="double-bounce1"></div>
+        <div class="double-bounce2"></div>
+    </div>
+</div>
+<main>
+    <!-- header -->
+<header class="header">
+    <div class="container">
+        <!-- header logo -->
+        <div class="h-logo flex-1">
+            <a class="logo-white logo-small" href="https://getcontact.com/"
+               title="Getcontact">Getcontact</a>
+        </div>
+        <!-- header logo end-->
+        <!-- header nav-->
+        <div class="h-nav">
+
+            <!-- nav-->
+            <nav class="hn-link">
+                <ul>
+                    <li>
+                        <a href="/en/features"
+                           title="Features">Features</a>
+                    </li>
+                    <li>
+                        <a href="https://premium.getcontact.com/en/"
+                           title="PREMIUM"
+                           target="_blank">PREMIUM</a>
+                    </li>
+                                                            <li>
+                        <a class="header-lookup-menu-item" href="https://getcontact.com/number-lookup/"
+                           title="Number Lookup"
+                           data-lookup-menu-source="header"
+                           target="_blank">Number Lookup</a>
+                    </li>
+                                        <!-- #TODO View Refactor -->
+                                            <li>
+                            <a style="text-transform: none !important;"
+                               href="https://esim.io/"
+                               title="eSIM"
+                               target="_blank">eSIM</a>
+                        </li>
+                                        <li>
+                        <a href="https://web.getcontact.com/en/"
+                           title="GETCONTACT WEB"
+                           target="_blank">GETCONTACT WEB</a>
+                    </li>
+                    <li>
+                        <a href="https://blog.getcontact.com//"
+                           title="Blog"
+                           target="_blank">Blog</a>
+                    </li>
+
+                </ul>
+            </nav><!-- nav end -->
+
+            <div class="dropdown hn-lang">
+                <a class="dropdown-toggle hnl-button" href="javascript:;" data-toggle="dropdown"
+                   aria-haspopup="true" aria-expanded="false" data-display="static">
+                    en                </a>
+                <div class="dropdown-menu dropdown-menu-right hnl-dropdown">
+                    <div class="dropdown-scroll">
+                        <!-- lang list-->
+                                                    <a class="dropdown-item hnld-item active"
+                               href="https://getcontact.com/en/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/en.svg"
+                                     alt="English" width="38"
+                                     height="38">English</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/tr/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/tr.svg"
+                                     alt="Türkçe" width="38"
+                                     height="38">Türkçe</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/az/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/az.svg"
+                                     alt="Azerbaijani" width="38"
+                                     height="38">Azerbaijani</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/hy/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/hy.svg"
+                                     alt="Armenian" width="38"
+                                     height="38">Armenian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ar/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ar.svg"
+                                     alt="Arabic" width="38"
+                                     height="38">Arabic</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/fr/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/fr.svg"
+                                     alt="French" width="38"
+                                     height="38">French</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ka/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ka.svg"
+                                     alt="Georgian" width="38"
+                                     height="38">Georgian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/id/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/id.svg"
+                                     alt="Indonesian" width="38"
+                                     height="38">Indonesian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/hi/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/hi.svg"
+                                     alt="Hindi" width="38"
+                                     height="38">Hindi</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/kk/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/kk.svg"
+                                     alt="Kazakh" width="38"
+                                     height="38">Kazakh</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ky/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ky.svg"
+                                     alt="Kyrgyz" width="38"
+                                     height="38">Kyrgyz</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/mn/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/mn.svg"
+                                     alt="Mongolian" width="38"
+                                     height="38">Mongolian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ms/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ms.svg"
+                                     alt="Malay" width="38"
+                                     height="38">Malay</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ne/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ne.svg"
+                                     alt="Nepali" width="38"
+                                     height="38">Nepali</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/pt/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/pt.svg"
+                                     alt="Portuguese" width="38"
+                                     height="38">Portuguese</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/pt-br/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/pt_br.svg"
+                                     alt="Portuguese (BR)" width="38"
+                                     height="38">Portuguese (BR)</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/ru/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/ru.svg"
+                                     alt="Russian" width="38"
+                                     height="38">Russian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/es/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/es.svg"
+                                     alt="Spanish" width="38"
+                                     height="38">Spanish</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/th/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/th.svg"
+                                     alt="Thai" width="38"
+                                     height="38">Thai</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/tg/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/tg.svg"
+                                     alt="Tajik" width="38"
+                                     height="38">Tajik</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/tl/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/tl.svg"
+                                     alt="Tagalog" width="38"
+                                     height="38">Tagalog</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/uk/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/uk.svg"
+                                     alt="Ukrainian" width="38"
+                                     height="38">Ukrainian</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/uz/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/uz.svg"
+                                     alt="Uzbek" width="38"
+                                     height="38">Uzbek</a>
+                                                        <a class="dropdown-item hnld-item "
+                               href="https://getcontact.com/vi/manage">
+                                <img src="https://web.cdngtc.com/assets/img/lang/vi.svg"
+                                     alt="Vietnamese" width="38"
+                                     height="38">Vietnamese</a>
+                                                    <!-- lang list end-->
+                    </div>
+                </div>
+            </div>
+            <a class="hn-btn hn-menu" href="javascript:;"></a>
+        </div>
+        <!-- header nav end -->
+    </div>
+</header>
+<!-- header end -->    <!-- content -->
+    <div id="content">
+        <div id="messageArea">
+                    </div>
+        
+<div class="container">
+    <!--content -->
+    <div class="content">
+
+                    <div id="alertAreaCode" class="mt-3"></div>
+<div id="verifykit_iframe" style="height: 800px"></div>
+                <div class="clear"></div>
+    </div>
+    <!-- content end -->
+</div>
+
+<script id="messageTemplate" type="text/template">
+    <div class="alert alert-{TYPE} alert-dismissible fade show" role="alert">
+        <p class="mb-0">{MESSAGE}</p>
+        <button class="close" type="button" data-dismiss="alert" aria-label="×">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+</script>
+
+    <script type="text/javascript"
+        src="https://gtc-manage.verifykit.com/v3.0/script.js?token=dmae4af85d8ff1e63401b4c9d8d5c6350936dafee28c71f628d170f8afcdd&lang=en"></script>
+
+<script type="text/javascript">
+    function scrollTop() {
+        // This prevents the page from scrolling down to where it was previously.
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        // This is needed if the user scrolls down during page load and you want to make sure the page is scrolled to the top once it's fully loaded. This has Cross-browser support.
+        window.scrollTo(0, 0);
+    }
+
+    function alertMessageCode(message, type) {
+        if (!type) {
+            type = 'success';
+        }
+
+        var html = $('#messageTemplate').html().replace('{MESSAGE}', message).replace('{TYPE}', type);
+
+        $('#alertAreaCode').html(html);
+        scrollTop();
+    }
+
+
+    $(document).ready(function () {
+            initVerifyKit(function () {
+
+                if (sessionId !== "") {
+                    $.post('/validation-verifykit-check', {
+                        "hash": '4b02c8bc007cbedd3998926afd45e6e64abd48cefb006b6428d63d5a62005692',
+                        "sessionId": sessionId
+                    }, function (data) {
+                        if (data.success === true) {
+                                                        gtag('event', 'login', {'method': 'VerifyKit'});
+                                                        if (data.redirect_url) {
+                                location.href = data.redirect_url;
+                                return;
+                            }
+                            location.reload();
+                        } else {
+                            alertMessageCode(data.message, 'danger');
+                        }
+                    }, 'json').fail(function (response) {
+                        if (response.message)
+                            alertMessageCode(response.message, 'danger');
+                    });
+                }
+            })
+        }
+    );
+</script>
+    </div>
+    <!-- content end -->
+    <!-- footer -->
+<footer class="footer">
+    <div class="container">
+        <!-- footer top-->
+        <div class="f-top">
+            <nav class="f-nav">
+                <ul>
+                    <li><strong>GETCONTACT</strong>
+                        <ul>
+                            <li>
+                                <a href="/en/features"
+                                   title="Features">Features</a>
+                            </li>
+                            <li>
+                                <a href="https://premium.getcontact.com/en/"
+                                   title="Premium and Tariffs "
+                                   target="_blank">Premium and Tariffs </a>
+                            </li>
+                                                                                    <li>
+                                                                                                                                <a href="https://getcontact.com/number-lookup/en" data-lookup-menu-source="footer"
+                                   title="Number Lookup"
+                                   target="_blank">Number Lookup</a>
+                            </li>
+                                                                                    <li>
+                                <a href="https://esim.io/"
+                                   title="Getcontact eSIM"
+                                   target="_blank">Getcontact eSIM</a>
+                            </li>
+                                                        <li>
+                                <a href="https://web.getcontact.com/en/"
+                                   title="Getcontact Web"
+                                   target="_blank">Getcontact Web</a>
+                            </li>
+                            <li>
+                                <a href="https://blog.getcontact.com//"
+                                   title="Blog"
+                                   target="_blank">Blog</a>
+                            </li>
+                            <li>
+                                <a href="/en/stories"
+                                   title="Success Stories">Success Stories</a>
+                            </li>
+                            <li>
+                                <a href="/en/about"
+                                   title="About Us">About Us</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><strong>HELP</strong>
+                        <ul>
+                            <li>
+                                <a href="https://getcontact.faq.desk360.com/" target="_blank"
+                                   title="FAQ">FAQ</a>
+                            </li>
+                            <li>
+                                <a href="/en/manage"
+                                   title="Manage Your Privacy Profile">Manage Your Privacy Profile</a>
+                            </li>
+                            <li>
+                                <a href="/en/send-report"
+                                   title="Report a Problem">Report a Problem</a>
+                            </li>
+                            <li>
+                                <a href="/en/contact"
+                                   title="Contact Us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><strong>LEGAL</strong>
+                        <ul>
+                            <li>
+                                <a href="/en/privacy-overview"
+                                   title="Privacy Policy / GDPR">Privacy Policy / GDPR</a>
+                            </li>
+                            <li>
+                                <a href="/en/terms"
+                                   title="Terms of Service">Terms of Service</a>
+                            </li>
+                            <li>
+                                <a href="/en/purchases-policy"
+                                   title="Purchase Policy">Purchase Policy</a>
+                            </li>
+                                                    </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="f-social">
+                <ul class="social-link">
+                    <li>
+                        <a class="ico-social_logo-fb-simple" href="https://www.facebook.com/getcontactapp/"
+                           title="Facebook" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-instagram" href="https://www.instagram.com/getcontact/"
+                           title="Instagram" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-twitter" href="https://twitter.com/getcontact/" title="Twitter"
+                           target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-linkedin" href="https://www.linkedin.com/company/getcontact/"
+                           title="Linkedin" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-youtube"
+                           href="https://www.youtube.com/channel/UC1VAFczaHY9WzAa6VgHhdtg" title="Youtube"
+                           target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer top end -->
+        <!-- footer bottom -->
+        <div class="f-bottom">
+            <div class="f-copyright">Copyright © 2016-2025 Getverify LDA. All rights reserved. Getcontact™ is a registered trademark.</div>
+        </div>
+        <!-- footer bottom end -->
+    </div>
+</footer>
+<!-- footer end-->
+    <!-- mobile panel-->
+<div class="mobile-panel" id="mobilePanel">
+    <a class="mp-close" href="javascript:;" title="X"></a>
+    <div class="mp-content">
+        <!-- mp logo-->
+        <div class="mp-logo">
+            <a class="logo-white logo-small" href="https://getcontact.com/"
+               title="Getcontact">Getcontact</a>
+        </div>
+        <!-- mp logo end -->
+        <!-- mp menu-->
+        <nav class="mp-menu">
+            <ul>
+                <li>
+                    <a href="/en/features"
+                       title="Features">Features</a>
+                </li>
+                <li>
+                    <a href="https://premium.getcontact.com/en/"
+                       title="Premium"
+                       target="_blank">Premium</a>
+                </li>
+                                                <li>
+                    <a class="header-lookup-menu-item" href="https://getcontact.com/number-lookup/"
+                       title="Number Lookup"
+                       data-lookup-menu-source="mobile_panel"
+                       target="_blank">Number Lookup</a>
+                </li>
+                                <li>
+                    <a style="text-transform: none !important;"
+                       href="https://esim.io/"
+                       title="eSIM"
+                       target="_blank">eSIM</a>
+                </li>
+                <li>
+                    <a href="https://web.getcontact.com/en/"
+                       title="Getcontact Web"
+                       target="_blank">Getcontact Web</a>
+                </li>
+                <li>
+                    <a href="https://blog.getcontact.com//"
+                       title="Blog"
+                       target="_blank">Blog</a>
+                </li>
+                <li>
+                    <a href="https://getcontact.go.link?adj_t=22yqshy3&adj_engagement_type=fallback_click&adj_campaign=manage&adj_adgroup=mobile_panel&adj_redirect=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dapp.source.getcontact" title="Android" target="_blank"
+                       rel="nofollow">
+                            <span class="ico-design-2_android">
+                            </span>
+                        Android</a>
+                </li>
+                <li>
+                    <a href="https://getcontact.go.link?adj_t=22yqshy3&adj_engagement_type=fallback_click&adj_campaign=manage&adj_adgroup=mobile_panel&adj_redirect=https%3A%2F%2Fapps.apple.com%2Fapp%2Fgetcontact%2Fid1010631459" title="iPhone" target="_blank"
+                       rel="nofollow">
+                            <span class="ico-design-2_apple">
+                            </span>
+                        iPhone</a>
+                </li>
+                <li>
+                    <a href="https://app.adjust.com/22q859sq?engagement_type=fallback_click&campaign=manage&adgroup=mobile_panel" title="Huawei" target="_blank"
+                       rel="nofollow">
+                            <span class="ico-design-2_huawei">
+                            </span>
+                        Huawei</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- mp menu end -->
+        <!-- mp lang-->
+        <div class="dropdown dropup mp-lang"><a class="dropdown-toggle mpl-button" href="javascript:;"
+                                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                                                data-display="static">
+                    <span
+                        class="mpl-img">
+                        <img src="https://web.cdngtc.com/assets/img/lang/en.svg"
+                             alt="" width="38" height="38">
+                    </span>
+                <span
+                    class="mpl-text"> English</span>
+            </a>
+            <div class="dropdown-menu mpl-dropdown dropdown-menu-right">
+                <div class="dropdown-scroll">
+                    <!-- lang list-->
+                                            <a class="dropdown-item mpld-item active"
+                           href="https://getcontact.com/en/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/en.svg"
+                                 alt="English" width="38"
+                                 height="38">English</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/tr/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/tr.svg"
+                                 alt="Türkçe" width="38"
+                                 height="38">Türkçe</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/az/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/az.svg"
+                                 alt="Azerbaijani" width="38"
+                                 height="38">Azerbaijani</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/hy/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/hy.svg"
+                                 alt="Armenian" width="38"
+                                 height="38">Armenian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ar/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ar.svg"
+                                 alt="Arabic" width="38"
+                                 height="38">Arabic</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/fr/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/fr.svg"
+                                 alt="French" width="38"
+                                 height="38">French</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ka/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ka.svg"
+                                 alt="Georgian" width="38"
+                                 height="38">Georgian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/id/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/id.svg"
+                                 alt="Indonesian" width="38"
+                                 height="38">Indonesian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/hi/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/hi.svg"
+                                 alt="Hindi" width="38"
+                                 height="38">Hindi</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/kk/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/kk.svg"
+                                 alt="Kazakh" width="38"
+                                 height="38">Kazakh</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ky/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ky.svg"
+                                 alt="Kyrgyz" width="38"
+                                 height="38">Kyrgyz</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/mn/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/mn.svg"
+                                 alt="Mongolian" width="38"
+                                 height="38">Mongolian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ms/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ms.svg"
+                                 alt="Malay" width="38"
+                                 height="38">Malay</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ne/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ne.svg"
+                                 alt="Nepali" width="38"
+                                 height="38">Nepali</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/pt/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/pt.svg"
+                                 alt="Portuguese" width="38"
+                                 height="38">Portuguese</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/pt-br/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/pt_br.svg"
+                                 alt="Portuguese (BR)" width="38"
+                                 height="38">Portuguese (BR)</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/ru/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/ru.svg"
+                                 alt="Russian" width="38"
+                                 height="38">Russian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/es/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/es.svg"
+                                 alt="Spanish" width="38"
+                                 height="38">Spanish</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/th/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/th.svg"
+                                 alt="Thai" width="38"
+                                 height="38">Thai</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/tg/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/tg.svg"
+                                 alt="Tajik" width="38"
+                                 height="38">Tajik</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/tl/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/tl.svg"
+                                 alt="Tagalog" width="38"
+                                 height="38">Tagalog</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/uk/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/uk.svg"
+                                 alt="Ukrainian" width="38"
+                                 height="38">Ukrainian</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/uz/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/uz.svg"
+                                 alt="Uzbek" width="38"
+                                 height="38">Uzbek</a>
+                                                <a class="dropdown-item mpld-item "
+                           href="https://getcontact.com/vi/manage">
+                            <img src="https://web.cdngtc.com/assets/img/lang/vi.svg"
+                                 alt="Vietnamese" width="38"
+                                 height="38">Vietnamese</a>
+                                            <!-- lang list end-->
+                </div>
+            </div>
+        </div>
+        <!-- mp lang end -->
+        <!-- mp social-->
+        <div class="mp-social">
+            <ul class="social-link">
+                <li>
+                    <a class="ico-social_logo-fb-simple" href="https://www.facebook.com/getcontactapp/"
+                       title="Facebook" target="_blank" rel="nofollow"></a>
+                </li>
+                <li>
+                    <a class="ico-social_logo-instagram" href="https://www.instagram.com/getcontact/"
+                       title="Instagram" target="_blank" rel="nofollow"></a>
+                </li>
+                <li>
+                    <a class="ico-social_logo-twitter" href="https://twitter.com/getcontact/" title="Twitter"
+                       target="_blank" rel="nofollow"></a>
+                </li>
+                <li>
+                    <a class="ico-social_logo-linkedin" href="https://www.linkedin.com/company/getcontact/"
+                       title="Linkedin" target="_blank" rel="nofollow"></a>
+                </li>
+                <li>
+                    <a class="ico-social_logo-youtube"
+                       href="https://www.youtube.com/channel/UC1VAFczaHY9WzAa6VgHhdtg" title="Youtube"
+                       target="_blank" rel="nofollow"></a>
+                </li>
+            </ul>
+        </div>
+        <!-- mp social-->
+    </div>
+</div>
+<!-- mobile panel end-->
+        <script>
+    (function () {
+        'use strict';
+        var links = document.querySelectorAll('[data-lookup-menu-source]');
+        if (!links.length) { return; }
+
+        function pushEvent(name, props) {
+            window.dataLayer = window.dataLayer || [];
+            var payload = { event: name, page_url: location.href };
+            for (var k in props) { if (props.hasOwnProperty(k)) { payload[k] = props[k]; } }
+            window.dataLayer.push(payload);
+            // Kafka mirror (TrackController). target=_blank olduğundan sayfa
+            // yerinde kalıyor; keepalive yine de middle-click/yeni-pencere
+            // kenar durumları için zararsız bir güvence.
+            try {
+                var details = { page_url: payload.page_url };
+                for (var d in props) { if (props.hasOwnProperty(d)) { details[d] = props[d]; } }
+                var data = new FormData();
+                data.append('event', name);
+                data.append('details', JSON.stringify(details));
+                fetch('/web/track-event', { method: 'POST', body: data, keepalive: true })
+                    .catch(function () { /* best-effort; GA4 push already happened */ });
+            } catch (e) { /* analytics must never break navigation */ }
+        }
+
+        for (var i = 0; i < links.length; i++) {
+            links[i].addEventListener('click', function (e) {
+                pushEvent('web_lookup_menu_clicked', {
+                    source: e.currentTarget.getAttribute('data-lookup-menu-source') || 'header'
+                });
+            });
+        }
+    })();
+</script>
+        <div class="cookies">
+        <p> Your personal data is processed through cookies on our website. While necessary cookies are used for website functionality and security, other cookies are used for customization and analysis purposes. You can visit our <a target="_blank" href="/privacy">cookie</a> page to manage your cookie preferences and for more information.</p>
+        <div class="buttons">
+            <button data-value="false">Reject</button>
+            <button data-value="true">Accept</button>
+        </div><span class="hide">✕</span>
+    </div>
+        </main>
+<!-- scripts -->
+
+
+<script id="messageScheme" type="text/template">
+    <div class="alert alert-{TYPE} alert-dismissible fade show" role="alert">
+        <p class="mb-0 text-center">{MESSAGE}</p>
+        <button class="close" type="button" data-dismiss="alert" aria-label="×">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div>
+</script>
+
+<script type="text/javascript">
+
+    function showMessage(message, type) {
+        if (!type) {
+            type = 'success';
+        }
+
+        var html = $('#messageScheme').html().replace('{MESSAGE}', message).replace('{TYPE}', type);
+
+        $('#messageArea').html(html);
+    }
+
+    $(function () {
+
+        // validate defualt messages
+        $.extend($.validator.messages, {
+            required: "This field is required.",
+            remote: "Please fix this field.",
+            email: "Please enter a valid email address.",
+            url: "Please enter a valid URL.",
+            date: "Please enter a valid date.",
+            dateISO: "Please enter a valid date (ISO).",
+            number: "Please enter a valid number.",
+            digits: "Please enter only digits.",
+            equalTo: "Please enter the same value again.",
+            maxlength: $.validator.format("Please enter no more than {0} characters."),
+            minlength: $.validator.format("Please enter at least {0} characters."),
+            rangelength: $.validator.format("Please enter a value between {0} and {1} characters long."),
+            range: $.validator.format("Please enter a value between {0} and {1}."),
+            max: $.validator.format("Please enter a value less than or equal to {0}."),
+            min: $.validator.format("Please enter a value greater than or equal to {0}."),
+            step: $.validator.format("Please enter a multiple of {0}."),
+            extension: "Please enter a value with a valid extension. ({0})",
+            maxsize: "File size must not exceed {0} mb."
+        });
+    });
+
+    </script>
+
+<script type="text/javascript">
+    if (1) {
+        $(function () {
+            var cookieName = 'cookie-state';
+            var cookieValue = 'hidden';
+            var el = $('.cookie-policy-notification');
+
+            $('#closeCookiePolicy').click(closeCookiePolicy);
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY >= 150) hideCookiePopup();
+            });
+
+            if (!isCookiePolicyAccepted()) {
+                el.show();
+            }
+
+            function closeCookiePolicy() {
+                hideCookiePopup();
+
+                var expirationDate = new Date();
+                expirationDate.setFullYear((new Date()).getFullYear() + 100);
+
+                const options = [
+                    cookieName + "=" + cookieValue,
+                    "expires=" + expirationDate.toUTCString(),
+                    "path=/",
+                    "domain=getcontact.com",
+                    "secure"
+                ].filter(function (part) { return part !== "domain="; });
+
+                document.cookie = options.join(';');
+            }
+
+            function isCookiePolicyAccepted() {
+                var name = cookieName + "=";
+
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${cookieName}=`);
+                if (parts.length === 2) {
+                    return parts.pop().split(';').shift() === cookieValue
+                }
+
+                return false;
+            }
+
+            function hideCookiePopup() {
+                el.fadeOut(300);
+            }
+        });
+    }
+    function gtag(){dataLayer.push(arguments);}
+
+    // consent default push'u head'de tek sefer yapılır (googleTagManagerCode.phtml);
+    // burada tekrar "default" gönderme — dataLayer'da duplicate consent_default oluşur (GD-732)
+    function cookieConsentSet(property, value) {
+        window.dataLayer = window.dataLayer || [];
+        gtag("consent", property, {
+            ad_storage: value,
+            ad_user_data: value,
+            ad_personalization: value,
+            analytics_storage: value,
+            functionality_storage: value,
+            personalization_storage: value,
+            // GD-732: security_storage reddedilebilir bir kategori degil (Google Consent
+            // Mode); head partial'i de her zaman 'granted' basiyor. value'ya baglanirsa
+            // EEA'da "reddet" bunu granted -> denied'a dusuruyor ve yeni consent_update
+            // event'i yanlis degeri dataLayer'a tasiyordu.
+            security_storage: "granted",
+        });
+        if (property === "update") {
+            window.dataLayer.push({
+                event: "consent_update",
+                ad_storage: value,
+                ad_user_data: value,
+                ad_personalization: value,
+                analytics_storage: value,
+                functionality_storage: value,
+                personalization_storage: value,
+                // GD-732: security_storage reddedilebilir bir kategori degil (Google Consent
+            // Mode); head partial'i de her zaman 'granted' basiyor. value'ya baglanirsa
+            // EEA'da "reddet" bunu granted -> denied'a dusuruyor ve yeni consent_update
+            // event'i yanlis degeri dataLayer'a tasiyordu.
+            security_storage: "granted",
+            });
+        }
+    }
+
+    window.addEventListener('load', () => {
+        var isEEA = true;
+
+        // GD-732: head partial'i kapali olan sayfalarda (StaticController'in
+        // isGoogleTagManagerCodeUsable=false verdigi freeDownload/androidDownload/
+        // qrDownload — bunlar setLayout('') CAGIRMADIGI icin bu layout'u render eder)
+        // default hic gitmiyordu; GTM footer'dan yuklenip consent default'suz kaliyordu.
+        // Bayrak varsa head zaten atmistir, tekrar atma.
+        if (!window.__gtcConsentDefaultSent) {
+            var informCookie = $.cookie('cookieInform');
+            cookieConsentSet("default", (!isEEA || informCookie === 'accept') ? "granted" : "denied");
+            window.__gtcConsentDefaultSent = true;
+        }
+
+        if (isEEA) {
+            if (!$.cookie('cookieInform')) {
+                $(".cookies").css("display", "flex");
+            }
+            $(".cookies .buttons button").on("click", function (e) {
+                var expireDate = new Date();
+                var value = $(this).data("value");
+                if (value) {
+                    cookieConsentSet("update", "granted");
+                    expireDate.setTime(expireDate.getTime() + 6 * 30 * 24 * 60 * 60 * 1000); // 6 months
+                } else {
+                    cookieConsentSet("update", "denied");
+                    expireDate.setTime(expireDate.getTime() + 259200000); // 3 days
+                }
+                // Rıza kararı tüm *.getcontact.com subdomain'lerinde geçerli olsun diye
+                // cookie root domain'e yazılıyor (host-only kalırsa subdomain okuyamaz).
+                $.cookie("cookieInform", value ? "accept" : "reject",
+                    {
+                        path: "/",
+                        domain: "getcontact.com",
+                        expires: expireDate,
+                        // Diğer subdomain ekiplerine verilen referans kontrat da `secure` içeriyor;
+                        // uygulama onunla aynı olsun. Tüm yüzeyler HTTPS, davranış değişmiyor.
+                        secure: true,
+                    });
+                $(".cookies").hide();
+            })
+            $(".cookies .hide").on("click", function () {
+                $(".cookies").hide();
+            })
+        } else {
+            // Eski cookie pop-up'ını göster
+            var isHidden = !!window.localStorage.getItem('hiddenCookie');
+            var el = $('.cookie-policy-notification');
+            if (!isHidden) {
+                el.show();
+                window.localStorage.setItem('hiddenCookie', "hidden");
+            }
+            $(".btn-close-cookie-policy").on("click", function () {
+                el.fadeOut(300);
+            })
+            window.addEventListener('scroll', () => {
+                if (window.scrollY >= 150) el.fadeOut(300);
+            });
+        }
+    });
+</script>
+</body>
+</html>

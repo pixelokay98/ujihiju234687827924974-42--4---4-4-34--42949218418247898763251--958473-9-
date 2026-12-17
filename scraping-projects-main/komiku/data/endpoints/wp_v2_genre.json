@@ -1,0 +1,9587 @@
+[
+ {
+  "id": 9736,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/4-koma/",
+  "name": "4-Koma",
+  "slug": "4-koma",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9736",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9736"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8129,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/academy/",
+  "name": "Academy",
+  "slug": "academy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8129",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8129"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "count": 4241,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/action/",
+  "name": "Action",
+  "slug": "action",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/50",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=50"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8104,
+  "count": 6,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/adaptation/",
+  "name": "Adaptation",
+  "slug": "adaptation",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8104",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8104"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 311,
+  "count": 93,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/adult/",
+  "name": "Adult",
+  "slug": "adult",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/311",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=311"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11057,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/advanture/",
+  "name": "Advanture",
+  "slug": "advanture",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11057",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11057"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "count": 2328,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/adventure/",
+  "name": "Adventure",
+  "slug": "adventure",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/51",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=51"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10169,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/age-gap/",
+  "name": "Age Gap",
+  "slug": "age-gap",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10169",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10169"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11453,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/animals/",
+  "name": "Animals",
+  "slug": "animals",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11453",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11453"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10475,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/anthology/",
+  "name": "Anthology",
+  "slug": "anthology",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10475",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10475"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8028,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/apocalypse/",
+  "name": "apocalypse",
+  "slug": "apocalypse",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8028",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8028"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10057,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/aristocracy/",
+  "name": "Aristocracy",
+  "slug": "aristocracy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10057",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10057"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11070,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/based-on-a-novel/",
+  "name": "Based on a Novel",
+  "slug": "based-on-a-novel",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11070",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11070"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10074,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/bdsm/",
+  "name": "BDSM",
+  "slug": "bdsm",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10074",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10074"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7238,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/beasts/",
+  "name": "Beasts",
+  "slug": "beasts",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7238",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7238"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10010,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/big-ass/",
+  "name": "Big Ass",
+  "slug": "big-ass",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10010",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10010"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10011,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/big-breast/",
+  "name": "Big Breast",
+  "slug": "big-breast",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10011",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10011"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10075,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/big-breasts/",
+  "name": "Big Breasts",
+  "slug": "big-breasts",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10075",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10075"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10012,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/big-penis/",
+  "name": "Big Penis",
+  "slug": "big-penis",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10012",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10012"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7358,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/blacksmith/",
+  "name": "Blacksmith",
+  "slug": "blacksmith",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7358",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7358"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11964,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/bloody/",
+  "name": "Bloody",
+  "slug": "bloody",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11964",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11964"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10295,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/blowjob/",
+  "name": "Blowjob",
+  "slug": "blowjob",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10295",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10295"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10722,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/bocil/",
+  "name": "Bocil",
+  "slug": "bocil",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10722",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10722"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12271,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/bodyswap/",
+  "name": "Bodyswap",
+  "slug": "bodyswap",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12271",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12271"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10076,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/bondage/",
+  "name": "Bondage",
+  "slug": "bondage",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10076",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10076"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10058,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/borderline-h/",
+  "name": "Borderline H",
+  "slug": "borderline-h",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10058",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10058"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11401,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/boys/",
+  "name": "Boys",
+  "slug": "boys",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11401",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11401"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9364,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/businessman/",
+  "name": "Businessman",
+  "slug": "businessman",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9364",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9364"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10008,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/cddh/",
+  "name": "CDDH",
+  "slug": "cddh",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10008",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10008"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10013,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/cheating/",
+  "name": "Cheating",
+  "slug": "cheating",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10013",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10013"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10263,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/cheating-infidelity/",
+  "name": "Cheating/Infidelity",
+  "slug": "cheating-infidelity",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10263",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10263"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10017,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/childhood-friends/",
+  "name": "Childhood Friends",
+  "slug": "childhood-friends",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10017",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10017"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10077,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/cohabitation/",
+  "name": "Cohabitation",
+  "slug": "cohabitation",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10077",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10077"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10188,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/college-life/",
+  "name": "College life",
+  "slug": "college-life",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10188",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10188"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "count": 3187,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/comedy/",
+  "name": "Comedy",
+  "slug": "comedy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/52",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=52"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7876,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/comic/",
+  "name": "Comic",
+  "slug": "comic",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7876",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7876"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10297,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/condom/",
+  "name": "Condom",
+  "slug": "condom",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10297",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10297"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 187,
+  "count": 59,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/cooking/",
+  "name": "Cooking",
+  "slug": "cooking",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/187",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=187"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 411,
+  "count": 13,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/crime/",
+  "name": "Crime",
+  "slug": "crime",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/411",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=411"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9971,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/crossdress/",
+  "name": "Crossdress",
+  "slug": "crossdress",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9971",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9971"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8762,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/crossdressing/",
+  "name": "Crossdressing",
+  "slug": "crossdressing",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8762",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8762"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7293,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/dark-fantasy/",
+  "name": "Dark Fantasy",
+  "slug": "dark-fantasy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7293",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7293"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11754,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/delinguents/",
+  "name": "Delinguents",
+  "slug": "delinguents",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11754",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11754"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12499,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/dementia/",
+  "name": "Dementia",
+  "slug": "dementia",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12499",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12499"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9085,
+  "count": 12,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/demon/",
+  "name": "Demon",
+  "slug": "demon",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9085",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9085"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 297,
+  "count": 130,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/demons/",
+  "name": "Demons",
+  "slug": "demons",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/297",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=297"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10096,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/detectives/",
+  "name": "Detectives",
+  "slug": "detectives",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10096",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10096"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7895,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/doujinshi/",
+  "name": "Doujinshi",
+  "slug": "doujinshi",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7895",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7895"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "count": 2869,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/drama/",
+  "name": "Drama",
+  "slug": "drama",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/56",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=56"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11315,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/dungeons/",
+  "name": "Dungeons",
+  "slug": "dungeons",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11315",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11315"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 263,
+  "count": 920,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/ecchi/",
+  "name": "Ecchi",
+  "slug": "ecchi",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/263",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=263"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10289,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/emperors-daughter/",
+  "name": "Emperor's daughter",
+  "slug": "emperors-daughter",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10289",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10289"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7370,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/entertainment/",
+  "name": "Entertainment",
+  "slug": "entertainment",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7370",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7370"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9982,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/explicit-sex/",
+  "name": "Explicit Sex",
+  "slug": "explicit-sex",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9982",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9982"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11850,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/fantas/",
+  "name": "Fantas",
+  "slug": "fantas",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11850",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11850"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "count": 4587,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/fantasy/",
+  "name": "Fantasy",
+  "slug": "fantasy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/53",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=53"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10059,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/far-east/",
+  "name": "Far East",
+  "slug": "far-east",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10059",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10059"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9983,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/fetish/",
+  "name": "Fetish",
+  "slug": "fetish",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9983",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9983"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9252,
+  "count": 9,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/fight/",
+  "name": "Fight",
+  "slug": "fight",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9252",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9252"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9795,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/fighting/",
+  "name": "Fighting",
+  "slug": "fighting",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9795",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9795"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10571,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/finance/",
+  "name": "Finance",
+  "slug": "finance",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10571",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10571"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10060,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/forbidden-love/",
+  "name": "Forbidden Love",
+  "slug": "forbidden-love",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10060",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10060"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10078,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/friends/",
+  "name": "Friends",
+  "slug": "friends",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10078",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10078"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9984,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/full-color/",
+  "name": "Full Color",
+  "slug": "full-color",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9984",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9984"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9394,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/furry/",
+  "name": "Furry",
+  "slug": "furry",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9394",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9394"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 450,
+  "count": 58,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/game/",
+  "name": "Game",
+  "slug": "game",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/450",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=450"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9951,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/games/",
+  "name": "Games",
+  "slug": "games",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9951",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9951"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 150,
+  "count": 146,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/gender-bender/",
+  "name": "Gender Bender",
+  "slug": "gender-bender",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/150",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=150"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8266,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/genderswap/",
+  "name": "Genderswap",
+  "slug": "genderswap",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8266",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8266"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8030,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/genius/",
+  "name": "Genius",
+  "slug": "genius",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8030",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8030"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3032,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/ghosts/",
+  "name": "Ghosts",
+  "slug": "ghosts",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/3032",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=3032"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11774,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/girls/",
+  "name": "Girls",
+  "slug": "girls",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11774",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11774"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9377,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/girls-love/",
+  "name": "Girls' Love",
+  "slug": "girls-love",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9377",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9377"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10061,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/global-release/",
+  "name": "Global Release",
+  "slug": "global-release",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10061",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10061"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 126,
+  "count": 56,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/gore/",
+  "name": "Gore",
+  "slug": "gore",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/126",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=126"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10246,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/group/",
+  "name": "Group",
+  "slug": "group",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10246",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10246"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8105,
+  "count": 6,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/gyaru/",
+  "name": "Gyaru",
+  "slug": "gyaru",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8105",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8105"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "count": 850,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/harem/",
+  "name": "Harem",
+  "slug": "harem",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/66",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=66"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7810,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/hentai/",
+  "name": "Hentai",
+  "slug": "hentai",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7810",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7810"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11067,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/hidden-power/",
+  "name": "Hidden Power",
+  "slug": "hidden-power",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11067",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11067"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 123,
+  "count": 438,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/historical/",
+  "name": "Historical",
+  "slug": "historical",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/123",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=123"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "count": 322,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/horror/",
+  "name": "Horror",
+  "slug": "horror",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/94",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=94"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10250,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/humiliation/",
+  "name": "Humiliation",
+  "slug": "humiliation",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10250",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10250"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 110,
+  "count": 794,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/isekai/",
+  "name": "Isekai",
+  "slug": "isekai",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/110",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=110"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9990,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/jjlc/",
+  "name": "JJLC",
+  "slug": "jjlc",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9990",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9990"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9995,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/jojo-part-8/",
+  "name": "Jojo part 8",
+  "slug": "jojo-part-8",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9995",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9995"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "count": 233,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/josei/",
+  "name": "Josei",
+  "slug": "josei",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/44",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=44"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10016,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/joseiw/",
+  "name": "Josei(W)",
+  "slug": "joseiw",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10016",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10016"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9416,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/kids/",
+  "name": "Kids",
+  "slug": "kids",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9416",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9416"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8584,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/knight/",
+  "name": "Knight",
+  "slug": "knight",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8584",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8584"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9976,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/leveling/",
+  "name": "Leveling",
+  "slug": "leveling",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9976",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9976"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10079,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/living-together/",
+  "name": "Living Together",
+  "slug": "living-together",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10079",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10079"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8700,
+  "count": 7,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/long-strip/",
+  "name": "Long Strip",
+  "slug": "long-strip",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8700",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8700"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10080,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/love-triangle/",
+  "name": "Love Triangle",
+  "slug": "love-triangle",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10080",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10080"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 127,
+  "count": 395,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/magic/",
+  "name": "Magic",
+  "slug": "magic",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/127",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=127"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8267,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/magical-girls/",
+  "name": "Magical Girls",
+  "slug": "magical-girls",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8267",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8267"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7154,
+  "count": 4,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/manga/",
+  "name": "Manga",
+  "slug": "manga",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7154",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7154"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8085,
+  "count": 7,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mangatoon/",
+  "name": "Mangatoon",
+  "slug": "mangatoon",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8085",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8085"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7239,
+  "count": 5,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/manhwa/",
+  "name": "Manhwa",
+  "slug": "manhwa",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7239",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7239"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10062,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/manipulative/",
+  "name": "Manipulative",
+  "slug": "manipulative",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10062",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10062"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7904,
+  "count": 8,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/martial-art/",
+  "name": "Martial Art",
+  "slug": "martial-art",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7904",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7904"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "count": 974,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/martial-arts/",
+  "name": "Martial Arts",
+  "slug": "martial-arts",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/57",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=57"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10249,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/masturbation/",
+  "name": "Masturbation",
+  "slug": "masturbation",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10249",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10249"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "count": 204,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mature/",
+  "name": "Mature",
+  "slug": "mature",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/78",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=78"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8031,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mc-rebirth/",
+  "name": "MC Rebirth",
+  "slug": "mc-rebirth",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8031",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8031"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1303,
+  "count": 35,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mecha/",
+  "name": "Mecha",
+  "slug": "mecha",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/1303",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=1303"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 587,
+  "count": 20,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/medical/",
+  "name": "Medical",
+  "slug": "medical",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/587",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=587"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10014,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/milf/",
+  "name": "MILF",
+  "slug": "milf",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10014",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10014"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 315,
+  "count": 50,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/military/",
+  "name": "Military",
+  "slug": "military",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/315",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=315"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11616,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mirror/",
+  "name": "Mirror",
+  "slug": "mirror",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11616",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11616"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9330,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/modern/",
+  "name": "Modern",
+  "slug": "modern",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9330",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9330"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8813,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/monster/",
+  "name": "Monster",
+  "slug": "monster",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8813",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8813"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7884,
+  "count": 4,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/monster-girls/",
+  "name": "Monster girls",
+  "slug": "monster-girls",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7884",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7884"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 213,
+  "count": 25,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/monsters/",
+  "name": "Monsters",
+  "slug": "monsters",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/213",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=213"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11968,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mtl/",
+  "name": "MTL",
+  "slug": "mtl",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11968",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11968"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8243,
+  "count": 17,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/murim/",
+  "name": "Murim",
+  "slug": "murim",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8243",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8243"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 556,
+  "count": 28,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/music/",
+  "name": "Music",
+  "slug": "music",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/556",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=556"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "count": 455,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mystery/",
+  "name": "Mystery",
+  "slug": "mystery",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/99",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=99"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9393,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/mythology/",
+  "name": "Mythology",
+  "slug": "mythology",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9393",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9393"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10247,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/nakadashi/",
+  "name": "Nakadashi",
+  "slug": "nakadashi",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10247",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10247"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10091,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/netori/",
+  "name": "Netori",
+  "slug": "netori",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10091",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10091"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12473,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/non-human/",
+  "name": "Non-human",
+  "slug": "non-human",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12473",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12473"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10063,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/nonhuman/",
+  "name": "Nonhuman",
+  "slug": "nonhuman",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10063",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10063"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12096,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/obsession/",
+  "name": "Obsession",
+  "slug": "obsession",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12096",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12096"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10064,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/obsessive-love/",
+  "name": "Obsessive Love",
+  "slug": "obsessive-love",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10064",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10064"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10211,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/office/",
+  "name": "Office",
+  "slug": "office",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10211",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10211"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7417,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/office-workers/",
+  "name": "Office Workers",
+  "slug": "office-workers",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7417",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7417"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11410,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/omegaverse/",
+  "name": "Omegaverse",
+  "slug": "omegaverse",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11410",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11410"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 428,
+  "count": 18,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/one-shot/",
+  "name": "One Shot",
+  "slug": "one-shot",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/428",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=428"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7711,
+  "count": 7,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/oneshot/",
+  "name": "Oneshot",
+  "slug": "oneshot",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7711",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7711"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10065,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/outcast/",
+  "name": "Outcast",
+  "slug": "outcast",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10065",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10065"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11069,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/overpowered-protagonist/",
+  "name": "Overpowered Protagonist",
+  "slug": "overpowered-protagonist",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11069",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11069"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10037,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/person-in-a-strange-world/",
+  "name": "Person in a Strange World",
+  "slug": "person-in-a-strange-world",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10037",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10037"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10476,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/philosophical/",
+  "name": "Philosophical",
+  "slug": "philosophical",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10476",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10476"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1703,
+  "count": 15,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/police/",
+  "name": "Police",
+  "slug": "police",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/1703",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=1703"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10251,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/possession/",
+  "name": "Possession",
+  "slug": "possession",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10251",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10251"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12218,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/post-apocalyptic/",
+  "name": "Post-Apocalyptic",
+  "slug": "post-apocalyptic",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12218",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12218"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12108,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/project/",
+  "name": "Project",
+  "slug": "project",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12108",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12108"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "count": 343,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/psychological/",
+  "name": "Psychological",
+  "slug": "psychological",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/103",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=103"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10252,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/rape/",
+  "name": "Rape",
+  "slug": "rape",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10252",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10252"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7357,
+  "count": 11,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/regression/",
+  "name": "Regression",
+  "slug": "regression",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7357",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7357"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 141,
+  "count": 277,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/reincarnation/",
+  "name": "Reincarnation",
+  "slug": "reincarnation",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/141",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=141"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10534,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/returner/",
+  "name": "Returner",
+  "slug": "returner",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10534",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10534"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7881,
+  "count": 6,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/revenge/",
+  "name": "Revenge",
+  "slug": "revenge",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7881",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7881"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9324,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/reverse-harem/",
+  "name": "Reverse Harem",
+  "slug": "reverse-harem",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9324",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9324"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10190,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/rofan/",
+  "name": "Rofan",
+  "slug": "rofan",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10190",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10190"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "count": 3188,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/romance/",
+  "name": "Romance",
+  "slug": "romance",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/45",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=45"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10044,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/romance-comedy/",
+  "name": "Romance Comedy",
+  "slug": "romance-comedy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10044",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10044"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11099,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/royal-family/",
+  "name": "Royal Family",
+  "slug": "royal-family",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11099",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11099"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11100,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/royalty/",
+  "name": "Royalty",
+  "slug": "royalty",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11100",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11100"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10002,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sbr/",
+  "name": "SBR",
+  "slug": "sbr",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10002",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10002"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 471,
+  "count": 46,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/school/",
+  "name": "School",
+  "slug": "school",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/471",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=471"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "count": 1475,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/school-life/",
+  "name": "School life",
+  "slug": "school-life",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/71",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=71"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 242,
+  "count": 344,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sci-fi/",
+  "name": "Sci-fi",
+  "slug": "sci-fi",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/242",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=242"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "count": 1250,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/seinen/",
+  "name": "Seinen",
+  "slug": "seinen",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/74",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=74"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10033,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/seinenm/",
+  "name": "Seinen(M)",
+  "slug": "seinenm",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10033",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10033"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9985,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sexual-abuse/",
+  "name": "Sexual Abuse",
+  "slug": "sexual-abuse",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9985",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9985"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7188,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sexual-violence/",
+  "name": "Sexual Violence",
+  "slug": "sexual-violence",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7188",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7188"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7561,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shotacon/",
+  "name": "Shotacon",
+  "slug": "shotacon",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7561",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7561"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 172,
+  "count": 551,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shoujo/",
+  "name": "Shoujo",
+  "slug": "shoujo",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/172",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=172"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 327,
+  "count": 101,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shoujo-ai/",
+  "name": "Shoujo Ai",
+  "slug": "shoujo-ai",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/327",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=327"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7877,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shoujog/",
+  "name": "Shoujo(G)",
+  "slug": "shoujog",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7877",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7877"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "count": 2691,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shounen/",
+  "name": "Shounen",
+  "slug": "shounen",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/61",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=61"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1489,
+  "count": 13,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shounen-ai/",
+  "name": "Shounen Ai",
+  "slug": "shounen-ai",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/1489",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=1489"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10039,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/shounenb/",
+  "name": "Shounen(B)",
+  "slug": "shounenb",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10039",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10039"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11272,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/showbiz/",
+  "name": "Showbiz",
+  "slug": "showbiz",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11272",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11272"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "count": 1452,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/slice-of-life/",
+  "name": "Slice of Life",
+  "slug": "slice-of-life",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/46",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=46"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8251,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/slow-life/",
+  "name": "Slow Life",
+  "slug": "slow-life",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8251",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8251"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7615,
+  "count": 10,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/smut/",
+  "name": "Smut",
+  "slug": "smut",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7615",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7615"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10298,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sole-female/",
+  "name": "Sole Female",
+  "slug": "sole-female",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10298",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10298"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 5347,
+  "count": 10,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sport/",
+  "name": "Sport",
+  "slug": "sport",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/5347",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=5347"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 247,
+  "count": 87,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sports/",
+  "name": "Sports",
+  "slug": "sports",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/247",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=247"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11068,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sports-growth/",
+  "name": "Sports Growth",
+  "slug": "sports-growth",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11068",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11068"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12342,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/status-window/",
+  "name": "Status Window",
+  "slug": "status-window",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12342",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12342"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10066,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/steamy/",
+  "name": "Steamy",
+  "slug": "steamy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10066",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10066"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10031,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/stone-ocean/",
+  "name": "Stone Ocean",
+  "slug": "stone-ocean",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10031",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10031"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10049,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/story-arc/",
+  "name": "Story Arc",
+  "slug": "story-arc",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10049",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10049"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8467,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/strategy/",
+  "name": "Strategy",
+  "slug": "strategy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8467",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8467"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 745,
+  "count": 27,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/super-power/",
+  "name": "Super Power",
+  "slug": "super-power",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/745",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=745"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12278,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/superhero/",
+  "name": "Superhero",
+  "slug": "superhero",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12278",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12278"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "count": 1117,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/supernatural/",
+  "name": "Supernatural",
+  "slug": "supernatural",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/64",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=64"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9797,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/supranatural/",
+  "name": "Supranatural",
+  "slug": "supranatural",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9797",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9797"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8298,
+  "count": 4,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/survival/",
+  "name": "Survival",
+  "slug": "survival",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8298",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8298"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8583,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sword-fight/",
+  "name": "Sword Fight",
+  "slug": "sword-fight",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8583",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8583"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8585,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/sword-master/",
+  "name": "Sword Master",
+  "slug": "sword-master",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8585",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8585"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7869,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/swormanship/",
+  "name": "Swormanship",
+  "slug": "swormanship",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7869",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7869"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8053,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/system/",
+  "name": "System",
+  "slug": "system",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8053",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8053"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10099,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/tess/",
+  "name": "tess",
+  "slug": "tess",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10099",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10099"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "count": 75,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/thriller/",
+  "name": "Thriller",
+  "slug": "thriller",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/75",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=75"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9115,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/time-travel/",
+  "name": "Time Travel",
+  "slug": "time-travel",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9115",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9115"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12554,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/tower/",
+  "name": "Tower",
+  "slug": "tower",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12554",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12554"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "count": 246,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/tragedy/",
+  "name": "Tragedy",
+  "slug": "tragedy",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/79",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=79"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10587,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/transmigration/",
+  "name": "Transmigration",
+  "slug": "transmigration",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10587",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10587"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7875,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/trauma/",
+  "name": "Trauma",
+  "slug": "trauma",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7875",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7875"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10067,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/uncensored/",
+  "name": "Uncensored",
+  "slug": "uncensored",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10067",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10067"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7352,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/vampire/",
+  "name": "Vampire",
+  "slug": "vampire",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7352",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7352"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 12428,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/vampires/",
+  "name": "Vampires",
+  "slug": "vampires",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/12428",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=12428"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8944,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/video-games/",
+  "name": "Video Games",
+  "slug": "video-games",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8944",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8944"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11848,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/villain/",
+  "name": "Villain",
+  "slug": "villain",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11848",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11848"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 232,
+  "count": 16,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/villainess/",
+  "name": "Villainess",
+  "slug": "villainess",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/232",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=232"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 8611,
+  "count": 7,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/violence/",
+  "name": "Violence",
+  "slug": "violence",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/8611",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=8611"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7189,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/web-comic/",
+  "name": "Web Comic",
+  "slug": "web-comic",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7189",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7189"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7878,
+  "count": 2,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/webtoon/",
+  "name": "Webtoon",
+  "slug": "webtoon",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7878",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7878"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7227,
+  "count": 38,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/webtoons/",
+  "name": "Webtoons",
+  "slug": "webtoons",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7227",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7227"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10046,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/wps/",
+  "name": "wps",
+  "slug": "wps",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10046",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10046"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10307,
+  "count": 1,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/wuxia/",
+  "name": "Wuxia",
+  "slug": "wuxia",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10307",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10307"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10248,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/x-ray/",
+  "name": "X-Ray",
+  "slug": "x-ray",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10248",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10248"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7721,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/xianxia/",
+  "name": "Xianxia",
+  "slug": "xianxia",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7721",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7721"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7723,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/xuanhuan/",
+  "name": "Xuanhuan",
+  "slug": "xuanhuan",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/7723",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=7723"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 11142,
+  "count": 3,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/yaoi/",
+  "name": "Yaoi",
+  "slug": "yaoi",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/11142",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=11142"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 9993,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/yaoibl/",
+  "name": "Yaoi(BL)",
+  "slug": "yaoibl",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/9993",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=9993"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 10041,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/youzitsu-osd/",
+  "name": "Youzitsu OSD",
+  "slug": "youzitsu-osd",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/10041",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=10041"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1130,
+  "count": 126,
+  "description": "",
+  "link": "https://secure.komikid.org/genre/yuri/",
+  "name": "Yuri",
+  "slug": "yuri",
+  "taxonomy": "genre",
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre/1130",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/genre"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?genre=1130"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

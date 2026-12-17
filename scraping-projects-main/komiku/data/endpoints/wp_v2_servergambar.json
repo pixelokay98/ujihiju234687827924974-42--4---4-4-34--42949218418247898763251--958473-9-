@@ -1,0 +1,186 @@
+[
+ {
+  "id": 8794,
+  "count": 376932,
+  "description": "",
+  "link": "https://secure.komikid.org/servergambar/biznetgio/",
+  "name": "biznetgio",
+  "slug": "biznetgio",
+  "taxonomy": "servergambar",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar/8794",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/servergambar"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?servergambar=8794"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7368,
+  "count": 304367,
+  "description": "",
+  "link": "https://secure.komikid.org/servergambar/id1/",
+  "name": "id1",
+  "slug": "id1",
+  "taxonomy": "servergambar",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar/7368",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/servergambar"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?servergambar=7368"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7367,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/servergambar/idrive1/",
+  "name": "idrive1",
+  "slug": "idrive1",
+  "taxonomy": "servergambar",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar/7367",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/servergambar"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?servergambar=7367"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 7366,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/servergambar/wasabi1/",
+  "name": "wasabi1",
+  "slug": "wasabi1",
+  "taxonomy": "servergambar",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar/7366",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/servergambar"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?servergambar=7366"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

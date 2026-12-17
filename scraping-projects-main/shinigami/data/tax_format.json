@@ -1,0 +1,20 @@
+[
+ {
+  "taxonomy_id": 9,
+  "slug": "manga",
+  "name": "Manga",
+  "type": "Format"
+ },
+ {
+  "taxonomy_id": 11,
+  "slug": "manhua",
+  "name": "Manhua",
+  "type": "Format"
+ },
+ {
+  "taxonomy_id": 10,
+  "slug": "manhwa",
+  "name": "Manhwa",
+  "type": "Format"
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "request": "GET /comic/recent?type=manhua&lang=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 38,
+   "total_pages": 8,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-f185b9f3-21d9-4652-914a-2e92a87fabb5",
+    "title": "Global Job Change: Starting With the Hidden Class Necromancer Lord",
+    "alt_titles": [
+     "全民转职：开局隐藏职业亡灵君主"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 716,
+    "rank": 334,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/k2myESR87H7njUxdYPvhWYoOnkFzBwHm9XN_cBWnfYi3g7kL7ROTFu4ky4m918nf8_pGceewk_ZiGf9a94reVUd-OHoW088Ia9vFGC83KQKySDeZLBhpbXfPlhK4BHQtG7-U6kRjcJWRhMZ-arS8Z0e2Jxq7T5qipbcxXX9wmLUBQNlXMQ.png",
+    "synopsis": "Sebuah bencana global melanda dunia, monster-monster mengacaukan daratan, dan setiap orang yang menginjak usia delapan belas tahun harus menjalani proses kebangkitan untuk memilih antara kelas tempur atau kelas pendukung. Lü Yan membangkitkan kelas tempur terlemah—\\*necromancer\\*—dan diam-diam pergi di tengah cemoohan orang lain. Tak lama kemudian, Lü Yan muncul kembali dengan mengenakan zirah \\*undead\\*, menggenggam Sabit Dunia Bawah (\\*Netherworld Scythe\\*), serta memimpin pasukan yang terdiri dari 100.000 \\*undead\\*, sembari dengan santai membelah monster tingkat \\*epic\\* menjadi dua bagian. “Kalian bilang \\*necromancer\\* itu lemah? Apa urusannya denganku, sang Penguasa \\*Undead\\*?”",
+    "latest_chapter": 21,
+    "chapter_updated_at": "4d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-e9f03eb3-7cc2-4154-870e-cb023a6528fc",
+    "title": "Global Job Change: Shadow Monarch, I’m Invincible, Do Whatever You Want",
+    "alt_titles": [
+     "全民转职：暗影君主我无敌你随意"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 848,
+    "rank": 387,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/zgoQSnCF6YlK9FDd2MOKrHvk1b2GHj6rp5yAFke397RaaIi-_vGxMzjWHilqcy9l1E6ywDwqgY1Rx9dlBayAAAu2PXr6EBcsNMyae1He1sTtoE9OfS83gn0RG8PG4u0e6bqH4IJ91X-EJsoZeaIDzZpFXbLnsRzl6Y9eHCZ2NqgqCgBD.png",
+    "synopsis": "Lima ratus tahun lalu, game menyerbu dunia nyata dan membuat dunia tersusun ulang dari awal. Manusia memasuki era kebangkitan, sementara monster, binatang buas, dungeon, alam rahasia, dan jurang gelap bermunculan di mana-mana. Di dunia seperti itu, hanya mereka yang menjadi petarung profesi dan terus naik level yang bisa mencapai puncak kekuatan. Pada hari kebangkitannya, Wang Xingyu memperoleh profesi tersembunyi sebagai Shadow Mage serta bakat unik tingkat dewa, Shadow Monarch",
+    "latest_chapter": 10,
+    "chapter_updated_at": "6d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-eae1154c-2bf1-44db-9e53-7dc1f42ed959",
+    "title": "The Return of the Scorned Genius",
+    "alt_titles": [
+     "深淵の主～蔑まれた天才の帰還～"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 2313,
+    "rank": 125,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ky_9nxAkw0Lm5Y2qmKiRodFugEB5p-o7vT_HLuQVbspLpzw8Ghy70IaDTlCyrIXPkS4ixYZY_hwXVBJ41O-dAkuo4AUMpz3ZU0hB18g7tdSXW_PFkpXLr1zhLKVzLXS8b8bY3HiaX7QcyHdAep5dsY1VsiSlDhB4sB3vpz4SNBXkLYgv.png",
+    "synopsis": "Di dunia di mana kemampuan khusus yang disebut \\*\\*“Job”\\*\\* menentukan seluruh nasib seseorang, Chiyuan Suou pernah dikenal sebagai seorang jenius tak tertandingi setelah berhasil mencapai tingkat resonansi yang bahkan melampaui 100%. Namun, sebuah tragedi mendadak membuat seluruh kekuatannya tersegel. Ia kehilangan semua kemampuannya dan harus menjalani hidup di atas kursi roda. Tiga tahun kemudian, saat upacara kebangkitan suci berlangsung, segel yang membelenggunya akhirnya hancur. Chiyuan pun membangkitkan Job misterius bernama \\*\\*Lord of the Abyss\\*\\*, seorang pemanggil yang mampu memimpin pasukan dari jurang kegelapan. Dengan kekuatan barunya dan para prajurit Abyss di bawah komandonya, Chiyuan memulai perjalanan untuk kembali menuju puncak. Tujuannya hanya satu: menemukan ayahnya yang menghilang dan merebut kesempatan untuk memasuki \\*\\*Divine Realm\\*\\*.",
+    "latest_chapter": 34,
+    "chapter_updated_at": "3d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-929a6638-fe84-462c-ad54-4a0902ddb70e",
+    "title": "Fate Reroll: Toppler of Kings",
+    "alt_titles": [
+     "命运重掷：颠覆王权者"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 1328,
+    "rank": 427,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/2Uxv02NXzAeNRXoD_tfGCbX2jLOUBNhP__nM3-5qBFbzQqRHv26G-ITuktZncXohhOR1t7UD85PkiS8BIcCeo5wTTQyS2rbDq-Ws1aOp8RNqmLFBzpbrOUik65EldmfVzKiTN-T5ZOw-WKbCQdpDYn3JhcVcpNu61mHSM3sJRP1jtqKHVg.png",
+    "synopsis": "Ke Ye selalu setia mengabdi pada klan Jingke, tetapi dia justru dituduh memberontak dan dieksekusi oleh ayah angkatnya sendiri, Ke Jin. Tanda Takdir membawanya kembali ke usia satu tahun, dengan seluruh ingatan dari kehidupan sebelumnya tetap utuh. Kali ini, Ke Ye menolak hanya menjadi pion. Dia bertekad membalas dendam kepada semua orang yang telah memanfaatkannya.",
+    "latest_chapter": 23,
+    "chapter_updated_at": "11d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-61b5374b-10ef-4e76-ab4a-138e74082402",
+    "title": "The illegitimate son became a monster summoner",
+    "alt_titles": [
+     "庶子成为了魔物召唤师"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 1379,
+    "rank": 252,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/gXoWvHHLIFl38ho9nL3nAogd5VjqcluYSKoJ-Fr-DUmiI_F65RPvwk0Fk8BWetOnTRkH3GC0gSqucpzuJAvb9waBzPfVN0lBpDiZ-iXoZYRbRzP9Oc6_p2AU1Zy0fxlg-BVHWD1mhDEoTiCShvA-dnJa9wWljoS9EPUc1PDN_VbgZwNtlg.png",
+    "synopsis": "Kain, seorang anak haram yang dianggap sebagai sampah oleh keluarganya, dibuang ke dalam jurang maut oleh saudara-saudara kandungnya sendiri. Saat berada di ambang kematian, ia mendengar gema kegelapan yang berasal dari dasar jurang. Dalam situasi putus asa tersebut, Kain membangkitkan bakat ilahi 【Gema Gerhana Kegelapan】 dan berhasil hidup kembali. Bersama seekor monster panggilan yang berevolusi dari monster biasa menjadi bencana tingkat epik, Kain berhasil bertahan hidup di dalam jurang maut dan memulai perjalanan kebangkitannya yang kelam demi merebut kembali kejayaan yang pernah direnggut darinya!",
+    "latest_chapter": 12,
+    "chapter_updated_at": "6d ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 144374,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:58U47mHjyLwUwJZ7voUt15",
+     "spotify_url": "https://open.spotify.com/track/58U47mHjyLwUwJZ7voUt15?si=96DByMBERy-KpzOzHF5zzg",
+     "subtitle": "156,488,023",
+     "title": "One Day",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 229666,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0dHrsj0QV3lFvBRh6QqcPM",
+     "spotify_url": "https://open.spotify.com/track/0dHrsj0QV3lFvBRh6QqcPM?si=haJoelXbQfKxI3ovL0xCLg",
+     "subtitle": "7,270,781",
+     "title": "Pay & Display",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 246124,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5hNLVoNAD4OTWKeGFUDXwc",
+     "spotify_url": "https://open.spotify.com/track/5hNLVoNAD4OTWKeGFUDXwc?si=elKlrTrRTI2ag2xmoytFHA",
+     "subtitle": "117,120,940",
+     "title": "Sex Sells",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 226960,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:21rYCEejlfM0LYRlfzxGeM",
+     "spotify_url": "https://open.spotify.com/track/21rYCEejlfM0LYRlfzxGeM?si=2iIqjxMSSDS3Sz4QX-QwWQ",
+     "subtitle": "73,046,280",
+     "title": "Call Me What You Like",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 227546,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7505qe0xzCuDPaILCURnOC",
+     "spotify_url": "https://open.spotify.com/track/7505qe0xzCuDPaILCURnOC?si=fNc3BOjCRr2AqtlBXDzvXA",
+     "subtitle": "46,414,086",
+     "title": "Portrait of a Blank Slate",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 207009,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7ITzf6TxMKnUwgXfNRfMxI",
+     "spotify_url": "https://open.spotify.com/track/7ITzf6TxMKnUwgXfNRfMxI?si=PDRKU26MSG--bXD22LPreQ",
+     "subtitle": "93,448,265",
+     "title": "Perfume",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 178185,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3ZAE2wBzX8EBOajDnYARok",
+     "spotify_url": "https://open.spotify.com/track/3ZAE2wBzX8EBOajDnYARok?si=L2VZzItRRmSSRL5TtkAiaA",
+     "subtitle": "1,408,518",
+     "title": "Curse These Metal Hands",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 133000,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7sYMyRZ4bMyuIY5N3vbA6q",
+     "spotify_url": "https://open.spotify.com/track/7sYMyRZ4bMyuIY5N3vbA6q?si=gbYJFCN8SJSV8cbmQpkXiA",
+     "subtitle": "112,573,813",
+     "title": "Taunt",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 283933,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0NnRAEXyHbn6xJACYVFnb0",
+     "spotify_url": "https://open.spotify.com/track/0NnRAEXyHbn6xJACYVFnb0?si=fh__U56wTYGH5-i_8yDITQ",
+     "subtitle": "2,002,262",
+     "title": "Alphabet (Wasted Summer)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 214969,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:6r7rWLHT7fZVrAmtSkUxNL",
+     "spotify_url": "https://open.spotify.com/track/6r7rWLHT7fZVrAmtSkUxNL?si=OTdil0nKQgaoBEeVgBwgqA",
+     "subtitle": "1,177,526",
+     "title": "Snake Oil",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Top Tracks",
+   "total_items": null
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:album:3mK0jqmMbU0qXx0bnkirpU",
+     "spotify_url": "https://open.spotify.com/album/3mK0jqmMbU0qXx0bnkirpU?si=-fTbOuTyTtiHA7sR0c3V5A",
+     "subtitle": "2025 • ALBUM",
+     "title": "One Simple Trick",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Albums",
+   "total_items": 11
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Wilbur Soot",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "James Marriott",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Los Campesinos!",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "I DONT KNOW HOW BUT THEY FOUND ME",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "The Brobecks",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Lemon Demon",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Tally Hall",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Good Kid",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Peter McPoland",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Cavetown",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Fans also like",
+   "total_items": null
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "From Studio 4",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Appears On",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Lovejoy"
+}

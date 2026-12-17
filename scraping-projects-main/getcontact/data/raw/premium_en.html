@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <script>
+        (function () {
+            try {
+                var url = location.protocol + '//' + location.host + '/track-event';
+                var pv = ('p' + Math.random().toString(36).slice(2) + Date.now().toString(36))
+                    .replace(/[^a-z0-9]/gi, '').slice(0, 24);
+                var host = "premium.cdngtc.com";
+                var sent = false;
+                var elapsed = function () {
+                    try {
+                        return Math.round(performance.now());
+                    } catch (e) {
+                        return null;
+                    }
+                };
+                var cssError = false;
+                try {
+                    window.addEventListener('error', function (e) {
+                        var t = e && e.target;
+                        if (t && t.tagName === 'LINK'
+                            && (String(t.rel).indexOf('stylesheet') !== -1 || t.getAttribute('as') === 'style')) {
+                            cssError = true;
+                        }
+                    }, true);
+                } catch (e) {}
+                var cssLoaded = function () {
+                    if (cssError) {
+                        return 0;
+                    }
+                    var links = document.querySelectorAll('link[rel="stylesheet"], link[as="style"]');
+                    if (!links.length) {
+                        return null;
+                    }
+                    return Array.prototype.every.call(links, function (l) {
+                        return String(l.rel).indexOf('stylesheet') !== -1 && !!l.sheet;
+                    }) ? 1 : null;
+                };
+                var send = function (name, extra, sync) {
+                    var details = {p: location.pathname, pv: pv, a: host, t: elapsed()};
+                    for (var key in extra) {
+                        details[key] = extra[key];
+                    }
+                    var body = 'event=' + name + '&details=' + encodeURIComponent(JSON.stringify(details));
+                    try {
+                        if (navigator.sendBeacon
+                            && navigator.sendBeacon(url, new Blob([body], {type: 'application/x-www-form-urlencoded'}))) {
+                            return;
+                        }
+                    } catch (e) {}
+                    try {
+                        var xhr = new XMLHttpRequest();
+                        xhr.open('POST', url, !sync);
+                        xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                        xhr.send(body);
+                    } catch (e) {}
+                };
+                var ready = function (source) {
+                    if (sent) {
+                        return;
+                    }
+                    if (!(window.GetcontactPremium && window.GetcontactPremium.Main)) {
+                        if (source !== 'pagehide') {
+                            return;
+                        }
+                        sent = true;
+                        send('WebAppReady', {c: cssLoaded(), s: 'unloaded'}, true);
+                        return;
+                    }
+                    sent = true;
+                    send('WebAppReady', {c: cssLoaded(), s: source}, source === 'pagehide');
+                };
+                send('WebShellLoaded');
+                try { document.addEventListener('DOMContentLoaded', function () { ready('dcl'); }); } catch (e) {}
+                try { window.addEventListener('pagehide', function () { ready('pagehide'); }); } catch (e) {}
+            } catch (e) {}
+        })();
+    </script>
+    <title>Getcontact Premium</title>
+    <link rel="preconnect" href="https://premium.cdngtc.com/" crossorigin>
+    <link rel="preconnect" href="www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="www.googleoptimize.com" crossorigin>
+    <link rel="preconnect" href="analytics.tiktok.com" crossorigin>
+    <link rel="preload"
+          href="https://premium.cdngtc.com/assets/font/gotham/gotham-book.woff2"
+          as="font" type="font/woff2" crossorigin>
+    <link rel="preload"
+          href="https://premium.cdngtc.com/assets/font/gotham/gotham-black.woff2"
+          as="font" type="font/woff2" crossorigin>
+    <link rel="preload"
+          href="https://premium.cdngtc.com/assets/font/gotham/gotham-bold.woff2"
+          as="font" type="font/woff2" crossorigin>
+    <link rel="preload"
+          href="https://premium.cdngtc.com/assets/font/frisbee-icon/frisbee-icon.ttf"
+          as="font" type="font/ttf" crossorigin>
+
+    <script src="https://premium.cdngtc.com/assets/js/jquery.min.js?v=97"
+            type="text/javascript"></script>
+
+            <!-- anti-flicker snippet (recommended)  -->
+    <style>.async-hide {
+            opacity: 0 !important
+        } </style>
+    <script>(function (a, s, y, n, c, h, i, d, e) {
+            s.className += ' ' + y;
+            h.start = 1 * new Date;
+            h.end = i = function () {
+                s.className = s.className.replace(RegExp(' ?' + y), '')
+            };
+            (a[n] = a[n] || []).hide = h;
+            setTimeout(function () {
+                i();
+                h.end = null
+            }, c);
+            h.timeout = c;
+        })(window, document.documentElement, 'async-hide', 'dataLayer', 4000,
+            {'GTM-MN6N9BP': true});</script>
+
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'functionality_storage': 'denied',
+            'personalization_storage': 'denied',
+            'security_storage': 'granted',
+            'wait_for_update': 500,        });
+        // GD-732: footer'daki yedek default push'u bu bayragi görünce atlar (bkz. web
+        // tarafindaki ayni not) — bu partial gtmEnabled ile gate'li, footer degil.
+        window.__gtcConsentDefaultSent = true;
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-MN6N9BP');</script><!-- End Google Tag Manager -->
+
+    <script>
+        
+        gtag('js', new Date());
+
+                    
+        window.onload = function () {
+            window.selectedLanguage = "en";
+            if (window.jQuery) {
+                jQuery(document).bind("ajaxComplete", function (event, xhr, settings) {
+                    let response = null;
+                    try {
+                        response = JSON.parse(xhr.responseText);
+                    } catch (e) {
+                        response = null;
+                    }
+                    if (settings.url === '/validation-otp-check' && response) {
+                        if (!response.success) {
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                "event": "GAEvent",
+                                "eventCategory": "Login",
+                                "eventAction": "Fail",
+                                "eventLabel": response.message
+                            });
+
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                "event": "login",
+                                "loginState": response.message
+                            });
+                        }
+                        if (response.success) {
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                "event": "GAEvent",
+                                "eventCategory": "Login",
+                                "eventAction": "Success",
+                                "eventLabel": ""
+                            });
+
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                "event": "login",
+                                "loginState": "Success"
+                            });
+                        }
+                    }
+
+                    if (
+                        settings.url.replace(event.currentTarget.baseURI, '') === window.selectedLanguage + '/add' &&
+                        response
+                    ) {
+                        if (response.status === "success") {
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                "event": "GAEvent",
+                                "eventCategory": "Package",
+                                "eventAction": response.selectedPackage,
+                                "eventLabel": response.countryCode
+                            });
+                        }
+                    }
+
+                    if (response && !response.success && response.message !== '') {
+                        window.dataLayer = window.dataLayer || [];
+                        window.dataLayer.push({
+                            event: "error",
+                            error_message: response.message,
+                            country: "US"
+                        });
+                    }
+                });
+            }
+        }
+
+        
+    </script>
+
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0, shrink-to-fit=no">-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="description" content="Getcontact is a great 'Spam Blocking' and 'Caller Identification' app for you. Getcontact filters disturbing calls and allows only the people you prefer to communicate with you">
+    <meta name="canonical" content="">
+    <meta name="author" content="">
+    <meta name="copyright" content="Getcontact.com">
+    <meta name="robots" content="index, follow">
+    <base href=""/><!-- favicons -->
+
+<link type="image/x-icon" href="https://premium.cdngtc.com/assets/img/favicon/favicon-59caaa8e.ico" rel="icon">
+<!-- favicons end -->
+<link href="https://premium.cdngtc.com/assets/css/getcontactpremium.min.css?v=97" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://premium.cdngtc.com/assets/css/getcontactpremium.min.css?v=97"></noscript>
+
+<style>@charset "UTF-8";@media (max-width: 990px){.plans-container .plans-content section{padding: 52px 30px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper{grid-template-columns: repeat(auto-fill, minmax(204px, 1fr));gap: 20px;justify-items: center}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget{max-width: 249px;width: 100%}}*,::after,::before{box-sizing: border-box}html{font-family: sans-serif;line-height: 1.15;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100%;-ms-overflow-style: scrollbar}header,main,section{display: block}body{margin: 0;font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol","Noto Color Emoji";font-size: 1rem;font-weight: 400;line-height: 1.5;color: #212529;text-align: left;background-color: #fff}h1,h3{margin-top: 0;margin-bottom: 0.5rem}p{margin-top: 0;margin-bottom: 1rem}ul{margin-top: 0;margin-bottom: 1rem}small{font-size: 80%}a{color: #007bff;text-decoration: none;background-color: transparent;-webkit-text-decoration-skip: objects}img{vertical-align: middle;border-style: none}button{border-radius: 0;margin: 0;font-family: inherit;font-size: inherit;line-height: inherit}button{overflow: visible}button{text-transform: none}button{-webkit-appearance: button}button::-moz-focus-inner{padding: 0;border-style: none}::-webkit-file-upload-button{font: inherit;-webkit-appearance: button}h1,h3{margin-bottom: 0.5rem;font-family: inherit;font-weight: 500;line-height: 1.2;color: inherit}h1{font-size: 2.5rem}h3{font-size: 1.75rem}small{font-size: 80%;font-weight: 400}.container{width: 100%;padding-right: 15px;padding-left: 15px;margin-right: auto;margin-left: auto}@media (min-width: 576px){.container{max-width: 540px}}@media (min-width: 768px){.container{max-width: 720px}}@media (min-width: 992px){.container{max-width: 960px}}@media (min-width: 1200px){.container{max-width: 1140px}}.collapse:not(.show){display: none}.dropdown{position: relative}.dropdown-toggle::after{display: inline-block;width: 0;height: 0;margin-left: 0.255em;vertical-align: 0.255em;content: "";border-top: 0.3em solid;border-right: 0.3em solid transparent;border-bottom: 0;border-left: 0.3em solid transparent}.dropdown-menu{position: absolute;top: 100%;left: 0;z-index: 1000;display: none;float: left;min-width: 10rem;padding: 0.5rem 0;margin: 0.125rem 0 0;font-size: 1rem;color: #212529;text-align: left;list-style: none;background-color: #fff;background-clip: padding-box;border: 1px solid rgba(0, 0, 0, 0.15);border-radius: 0.25rem}.dropdown-menu-right{right: 0;left: auto}.dropdown-item{display: block;width: 100%;padding: 0.25rem 1.5rem;clear: both;font-weight: 400;color: #212529;text-align: inherit;white-space: nowrap;background-color: transparent;border: 0}.dropdown-item.active{color: #fff;text-decoration: none;background-color: #007bff}.dropdown-scroll{-webkit-overflow-scrolling: touch;max-height: 246px;overflow-y: auto;padding: 0 5px 5px}header .hn-lang .hnl-dropdown:before{font-family: frisbee-icon !important;speak: none;font-style: normal;font-weight: 400;font-variant: normal;text-transform: none;line-height: 1;text-decoration: none;display: inline-block;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale}header .hn-lang .hnl-dropdown:before{content: "\e93e"}body,html{min-height: 100%;-webkit-overflow-scrolling: touch}*{-webkit-font-smoothing: antialiased;-webkit-overflow-scrolling: touch}body{background-color: #eee;font-family: Gotham, Tahoma, "Helvetica Neue", Helvetica, Arial;font-size: 16px;font-weight: 400;color: #333;min-width: 320px;line-height: 1.3}main{min-height: 100%;min-width: 320px;overflow: hidden;display: flex;min-height: 100vh;flex-direction: column;-webkit-overflow-scrolling: touch}:root main{display: block;min-height: 100%;flex-direction: inherit}a{color: #333;outline: 0 !important;text-decoration: none}p{font-size: 16px;line-height: 20px;margin-bottom: 20px;color: #333}::-webkit-scrollbar{width: 8px;height: 8px;margin-left: 5px}::-webkit-scrollbar-button{width: 0;height: 0}::-webkit-scrollbar-thumb{background: #c8c8c8;border: 0 #c8c8c8;border-radius: 42px}::-webkit-scrollbar-thumb:hover{background: #c8c8c8}::-webkit-scrollbar-thumb:active{background: #c8c8c8}::-webkit-scrollbar-track{background: #eee;border: 0 #eee;border-radius: 42px}::-webkit-scrollbar-track:hover{background: #eee}::-webkit-scrollbar-track:active{background: #eee}::-webkit-scrollbar-corner{background: 0 0}#content{padding: 0;margin: 0;flex: 1;background-color: #eee}#content:after,#content:before{display: table;content: "";line-height: 0}#content:after{clear: both}#content > .container{padding: 0}:root #content{display: block;min-height: 100%;flex-direction: inherit}header.header-fixed #content{margin-top: 80px}header{background-color: #fafafa;box-shadow: 0 0 10px 0 rgba(255, 255, 255, 0.22)}header .container{position: relative;padding: 25px 0;height: 80px}header .container:after,header .container:before{display: table;content: "";line-height: 0}header .container:after{clear: both}header .h-logo{float: left;width: 240px;display: block}header .h-logo .logo{width: 129px;height: 21px;background-size: cover}@media only screen and (max-width: 991px){p{font-size: 15px;line-height: 20px;margin-bottom: 15px}header.header-fixed #content{margin-top: 80px}header .container{padding: 16px 0;height: 80px}header .h-logo{width: 130px}header .h-logo .logo{width: 129px;height: 21px;background-size: cover}}header .h-nav{float: right;width: auto;display: block;text-align: right;margin: -3px 0 0;z-index: 101;position: relative}@media only screen and (max-width: 991px){header .h-nav{width: auto;margin: 0}}header .hn-lang{display: inline-block;margin: 8px 0 0 6px}header .hn-lang .hnl-button{position: relative;width: 40px;height: 40px;border: 3px solid #e1e1e1;background-color: #e1e1e1;display: block;border-radius: 50%}header .hn-lang .hnl-button:after{display: none}header .hn-lang .hnl-button img{width: 100%;height: 100%;border-radius: 50%}header .hn-lang .hnl-dropdown{padding: 15px 15px 15px 10px;border-radius: 6px !important;background-color: #fff;border: none !important;box-shadow: 0 -3px 32px 0 rgba(0, 0, 0, 0.15);margin-top: 18px;min-width: 240px;margin-right: -15px}header .hn-lang .hnl-dropdown:before{font-size: 35px;position: absolute;top: -23px;right: 20px;color: #fff}header .hn-lang .hnl-dropdown .dropdown-item{font-size: 14px;font-weight: 500;color: #333;padding: 7.5px 10px !important;border-radius: 15px}header .hn-lang .hnl-dropdown .dropdown-item.active{background-color: #eee}header .hn-lang .hnl-dropdown .dropdown-item img{width: 28px;height: 28px;border: 2px solid #e1e1e1;border-radius: 50%;margin: -2px 10px 0 0}header.header-fixed{position: fixed;z-index: 999;top: 0;right: 0;left: 0;box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.22)}header.header-fixed .container{padding: 12px 0;height: 80px}header.header-fixed .h-logo{width: 195px; margin: 17px 0px}header.header-fixed .h-logo .logo{width: 130px;height: 21px;background-size: cover}@media only screen and (max-width: 991px){header .hn-lang{margin: 5px 0 0 6px}header.header-fixed .container{padding: 15px 0;height: 80px}header.header-fixed .h-logo{width: 130px}header.header-fixed .h-logo .logo{width: 130px;height: 21px}header.header-fixed .h-nav{width: auto}}header.header-fixed .h-nav{width: auto}.accordion-list .alb-detail{padding: 0 15px 25px 45px}@media only screen and (max-width: 767px){.dropdown-scroll{max-height: 205px}p{font-size: 15px;line-height: 20px;margin-bottom: 15px}.accordion-list .alb-detail{padding: 0 10px 20px 40px}}.accordion-list .alb-detail p:last-child{margin-bottom: 0}.content-text{overflow: hidden}.content-text:after,.content-text:before{display: table;content: "";line-height: 0}.content-text:after{clear: both}.content-text p{color: #333;font-size: 14px;line-height: 24px;font-weight: 400;margin-bottom: 20px}@media only screen and (max-width: 991px){.content-text p{margin-bottom: 15px}}.content{width: 100%;padding: 30px 0;margin: 0;overflow: inherit}.content:after,.content:before{display: table;content: "";line-height: 0}.content:after{clear: both}@media only screen and (max-width: 575px){header.header-fixed #content{margin-top: 80px}header .container{padding: 16px 20px;height: 80px}header.header-fixed .container{padding: 15px 20px;height: 80px}.content{padding: 20px}}@media only screen and (max-width: 374px){header.header-fixed #content{margin-top: 72px}header .container{padding: 12px 15px;height: 72px}header.header-fixed .container{padding: 12px 15px;height: 72px}.content{padding: 15px}}.cookie-policy-notification{display: none;position: fixed;max-width: 380px;padding: 20px 54px 19px 24px;z-index: 99;bottom: 24px;left: 24px;-o-object-fit: contain;object-fit: contain;border-radius: 5px;background-color: rgba(0, 0, 0, 0.7)}.cookie-policy-notification .btn-close-cookie-policy{background: url(https://premium.cdngtc.com/assets/img/cookie-policy-close.svg)center no-repeat;background-size: contain;width: 10px;height: 10px;right: 16px;border: none;position: absolute;top: 16px}.cookie-policy-notification__content p{font-family: Arial;font-size: 14px;line-height: 1.29;color: #fff;margin-bottom: 0;letter-spacing: normal}.cookie-policy-notification__content p a{color: #fff;font-weight: 500;text-decoration: underline}@media (min-width: 576px){.cookie-policy-notification__content .cookie-policy-mobile{display: none}}@media (max-width: 575px){.cookie-policy-notification{padding: 9px 29px;text-align: center}.cookie-policy-notification .btn-close-cookie-policy{right: 14px;top: 12px}.cookie-policy-notification__content .cookie-policy-desktop{display: none}.cookie-policy-notification{max-width: inherit;width: calc(100% - 34px);left: 17px;bottom: 20px}}button{outline: 0 !important}.loading{background-color: #fafafa;position: fixed;top: 0;left: 0;max-width: 100%;width: 100%;width: 100vw;height: 100%;height: 100vh;z-index: 9999;display: flex;justify-content: center;justify-items: center;align-content: center;align-items: center}.loading .spinner{width: 144px;height: 144px;position: relative;margin-top: 100px;margin-bottom: 100px}.loading .double-bounce1{width: 100%;height: 100%;border-radius: 50%;background-repeat: no-repeat;opacity: 1;position: absolute;top: 0;left: 0}.loading .double-bounce1{background-image: url(https://premium.cdngtc.com/assets/img/getcontact-icon.png);background-position: center center;animation: 2s ease-in-out infinite loading-bounce}@keyframes loading-bounce{0%,100%{transform: scale(0.7)}50%{transform: scale(0.8);opacity: 0}}.logo{display: inline-block;text-indent: -9999px;background-image: url(https://premium.cdngtc.com/assets/img/getcontact-logo.png);background-position: 0 0;width: 130px;height: 21px}@media only screen and (-webkit-min-device-pixel-ratio: 2),only screen and (min-device-pixel-ratio: 2),only screen and (min-resolution: 192dpi),only screen and (min-resolution: 2dppx){.logo{background-image: url(https://premium.cdngtc.com/assets/img/getcontact-logo@2x.png);background-size: 130px 21px}}.clear-overflow{overflow: inherit}.plans-container::before{content: "";height: 88px;background-color: #aecff2;position: absolute;left: 0;width: 100%;top: 80px;z-index: 1}.plans-container .plans-content{border-radius: 4px;box-shadow: 0 2px 34px 0 rgba(0, 0, 0, 0.17);background-color: #fff;position: relative;z-index: 9;margin-top: 13px;border-bottom: 30px solid #0572e9}.plans-container .plans-content section{max-width: 889px;margin: auto;width: 100%;padding: 52px 0 0}.plans-container .plans-content section h1{font-size: 41px;font-weight: 900;font-stretch: normal;font-style: normal;line-height: 1.07;letter-spacing: -0.66px;color: #000}.plans-container .plans-content section .selected-plan{font-size: 24px;font-weight: 700;font-stretch: normal;font-style: normal;line-height: 1.83;letter-spacing: -0.38px;color: #6f6f6f}.plans-container .plans-content section .premium-plans-wrapper{display: block;margin-top: 27px}.plans-container .plans-content section .premium-plans-wrapper h3{font-size: 31px;font-weight: 700;font-stretch: normal;font-style: normal;line-height: 1.42;letter-spacing: -0.5px;color: #000}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper{margin-top: 29px;display: grid;grid-template-columns: repeat(auto-fill, minmax(249px, 1fr));gap: 70px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget{max-width: 249px;width: 100%;height: auto;border-radius: 9.8px;background-color: #fff;box-shadow: 0 4px 17px -12px rgba(0, 0, 0, 0.75);position: relative;padding: 26px 17px 53px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget::before{content: "";height: 9px;background-color: #6a6c7e;border-top-left-radius: 9px;border-top-right-radius: 9px;position: absolute;left: 0;width: 100%;top: 0}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgeth6{font-size: 16px;font-weight: 900;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.14px;color: #0372e9;margin-bottom: 4px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetp{font-size: 12px;font-weight: 400;font-stretch: normal;font-style: normal;line-height: 1.34;letter-spacing: 0.1px;color: #222;margin-bottom: 11px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.plan-price-box{display: grid;justify-content: inherit;align-items: baseline;grid-template-columns: 99px 100px;min-height: 100px;max-height: 100px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.plan-price-box.plan-price{font-size: 18px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.25px;color: #222}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.plan-price-box.plan-pricesmall{font-size: 14px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.12px;color: #222}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.plan-price-boxp{font-size: 12px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.1px;color: #b0aeb4;margin: 0 !important}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.plan-price-box.discount-text{font-size: 15.4px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.13px;text-align: center;color: #fff;width: 146px;height: 31px;border-radius: 2.1px;background-color: #19cf37;display: flex;align-items: center;justify-content: center;margin: 28px 0 0}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetarticle{margin: 0 0 23px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetarticle.get-the-basics{font-size: 12px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: 1.34;letter-spacing: 0.1px;color: #222;margin-bottom: 10px;display: block}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetarticleul{list-style-type: none;margin: 0;padding: 0}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetarticleulli{font-size: 12px;font-weight: 400;font-stretch: normal;font-style: normal;line-height: 2.04;letter-spacing: 0.1px;color: #222;position: relative;display: flex;-webkit-box-align: center;-webkit-align-items: center;-moz-box-align: center;-ms-flex-align: center;padding-left: 16px;align-items: flex-start}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widgetarticleulli::before{content: "";background-image: url(https://premium.cdngtc.com/assets/img/the-basics-list-icon.svg);top: 7.5px;left: 0;width: 8px;height: 6px;position: absolute;background-size: contain}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.btn-selected-plan{font-size: 16px;font-weight: 500;font-stretch: normal;font-style: normal;line-height: normal;letter-spacing: 0.14px;text-align: center;color: #fff;width: 100%;border-radius: 2.1px;background-color: #0372e9;display: block;padding: 15px 0;border: none;position: absolute;bottom: 15px;max-width: 216px}.plans-container .plans-content section .tariffs-plans-wrapper{display: block;margin-top: 57px}.plans-container .plans-content section .tariffs-plans-wrapper h3{font-size: 31px;font-weight: 700;font-stretch: normal;font-style: normal;line-height: 1.42;letter-spacing: -0.5px;color: #000}@media (max-width: 990px){.plans-container .plans-content section{padding: 52px 30px}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper{grid-template-columns: repeat(auto-fill, minmax(204px, 1fr));gap: 20px;justify-items: center}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget{max-width: 249px;width: 100%}.plans-container.plans-contentsection.premium-plans-wrapper.plans-widget-wrapper.plans-widget.btn-selected-plan{max-width: 196px}}header .hn-lang .hnl-button{width: 30px;height: 30px}header .h-nav.user-section{margin-top: 5px}</style>    <!-- Custom CSS Inline Minified -->
+    <style id="custom-css-inline">
+.accordion-list .alb-title u{display:none;}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;-moz-appearance:none;appearance:none;margin:0;}#countdown div{font-size:22px !important;font-weight:bold;text-align:center;}@media only screen and (max-width:767px){.premium-thanks h3{font-size:14px !important;}}#faq .alb-detail a{overflow-wrap:break-word;word-break:break-word;word-wrap:break-word;}#exclusive .content{max-width:100%;}.balance-loading .card-content #saved-card .card-box::before, .balance-loading .card-content #saved-card .card-box::after{content:none;display:none;}.error-checkbox .ci-effect{border:1px solid red !important;box-shadow:0 3px 7px 0 rgba(208, 30, 30, .21);}header .hn-lang .hnl-button, header .hn-user .hnu-button{width:30px;height:30px;}header .h-nav.user-section{margin-top:5px;}.balance-loading #saved-card .check-icon{position:absolute;right:30px;font-size:22px;margin-top:5px;}.balance-loading{max-width:100%;}.balance-loading #show-new-card-form .add-new-card{text-align:right;color:#045ec1;font-weight:600;}.balance-loading #show-new-card-form .add-new-card i{margin-right:10px;}#application-create-form button{font-size:14px !important;line-height:16px !important;min-height:auto !important;padding:10px 15px 9px 15px !important;height:auto !important;border-radius:25px !important;}#application-create-form button::before, #application-create-form button::after{content:none !important;}.pro-page-content .success-stories{margin-top:70px !important;}#prolanding_page .pro-page-content .success-stories .swiper-wrapper .swiper-slide .comment-info .name{font-size:18px !important;}#prolanding_page .pro-page-content .success-stories .swiper-wrapper .swiper-slide .comment-info .date{font-size:12px !important;}#prolanding_page .google-play-icon{width:100px !important;height:auto !important;}#prolanding_page .pro-page-content h1{line-height:1.4;}#prolanding_page .pro-page-content .success-stories .swiper-wrapper .swiper-slide p{margin-bottom:10px;}#prolanding_page .pro-page-content .success-stories .swiper-pagination .swiper-pagination-bullet{width:11px;height:11px;}/#prolanding_page .pro-page-content .getcontact-spam .professional-plan-link{font-size:18px !important;padding-right:44px !important;text-align:center !important;line-height:1.5em !important}#prolanding_page .pro-page-content .idea-content ul li{height:40px;background-color:#a4b2df;justify-content:left;padding-left:20px;opacity:1;}#prolanding_page .pro-page-content .idea-content ul li span{text-align:left;}#prolanding_page #content{background:#FFF}@media only screen and (max-width:767px){.login h2{font-size:18px;line-height:26px;}.login .l-header{text-align:center;}#prolanding_page .pro-page-content p{margin-top:60px !important;}/* #login_page .header-fixed{display:none;visibility:visible;}#login_page header.header-fixed + #content{margin-top:0}*/ .pro-page-content h1{font-size:24px !important;line-height:1.4 !important;}.pro-page-content .getcontact-professional h2{font-size:20px !important;}#prolanding_page .getcontact-professional ul li article span{font-size:16px !important;}.pro-page-content .getcontact-professional ul li article small{font-size:16px !important;}.pro-page-content .getcontact-professional ul li{height:70px !important;}.pro-page-content .success-stories h3{font-size:20px !important;}#prolanding_page .swiper-slide article img{width:35px !important;}#prolanding_page .pro-page-content .success-stories .swiper-wrapper .swiper-slide .comment-info .name{font-size:18px !important;}#prolanding_page .pro-page-content .success-stories .swiper-wrapper .swiper-slide .comment-info .date{font-size:12px !important;}#prolanding_page .google-play-icon{width:100px !important;height:auto !important;}.pro-page-content .success-stories .swiper-pagination{margin-top:0 !important;}.pro-page-content .success-stories .swiper-pagination .swiper-pagination-bullet{width:10px !important;height:10px !important;margin-right:10px !important;}.pro-page-content .success-stories{margin-top:50px !important;}.pro-page-content .success-stories{margin-top:50px !important;}}.premium-ios-fix input,.premium-ios-fix select,.premium-ios-fix textarea{font-size:16px;/ -webkit-appearance:none;/}.premium-ios-fix button,.premium-ios-fix input,.premium-ios-fix select{min-height:44px;/ min-width:44px;-webkit-tap-highlight-color:transparent;}.premium-ios-fix .modal{position:absolute;-webkit-overflow-scrolling:touch;}.premium-ios-fix .payment-page{padding-bottom:env(safe-area-inset-bottom);}/.premium-android-fix .payment-page{min-height:100vh;min-height:-webkit-fill-available;}/.premium-android-fix button, a, input{touch-action:manipulation;/}/.premium-android-fix *{-webkit-backface-visibility:hidden;-webkit-transform:translateZ(0);}/.premium-android-fix @media (max-width:360px){.payment-page{padding:10px;}input{font-size:16px !important;/}}</style>
+
+        <link rel="alternate" href="https://premium.getcontact.com/" hreflang="x-default">
+    <link rel="alternate" href="https://premium.getcontact.com/en/" hreflang="en">
+    <link rel="alternate" href="https://premium.getcontact.com/tr/" hreflang="tr">
+    <link rel="alternate" href="https://premium.getcontact.com/az/" hreflang="az">
+    <link rel="alternate" href="https://premium.getcontact.com/hy/" hreflang="hy">
+    <link rel="alternate" href="https://premium.getcontact.com/ar/" hreflang="ar">
+    <link rel="alternate" href="https://premium.getcontact.com/fr/" hreflang="fr">
+    <link rel="alternate" href="https://premium.getcontact.com/ka/" hreflang="ka">
+    <link rel="alternate" href="https://premium.getcontact.com/id/" hreflang="id">
+    <link rel="alternate" href="https://premium.getcontact.com/hi/" hreflang="hi">
+    <link rel="alternate" href="https://premium.getcontact.com/kk/" hreflang="kk">
+    <link rel="alternate" href="https://premium.getcontact.com/ky/" hreflang="ky">
+    <link rel="alternate" href="https://premium.getcontact.com/mn/" hreflang="mn">
+    <link rel="alternate" href="https://premium.getcontact.com/ms/" hreflang="ms">
+    <link rel="alternate" href="https://premium.getcontact.com/ne/" hreflang="ne">
+    <link rel="alternate" href="https://premium.getcontact.com/pt/" hreflang="pt">
+    <link rel="alternate" href="https://premium.getcontact.com/pt-br/" hreflang="pt-br">
+    <link rel="alternate" href="https://premium.getcontact.com/ru/" hreflang="ru">
+    <link rel="alternate" href="https://premium.getcontact.com/es/" hreflang="es">
+    <link rel="alternate" href="https://premium.getcontact.com/th/" hreflang="th">
+    <link rel="alternate" href="https://premium.getcontact.com/tg/" hreflang="tg">
+    <link rel="alternate" href="https://premium.getcontact.com/tl/" hreflang="tl">
+    <link rel="alternate" href="https://premium.getcontact.com/uk/" hreflang="uk">
+    <link rel="alternate" href="https://premium.getcontact.com/uz/" hreflang="uz">
+    <link rel="alternate" href="https://premium.getcontact.com/vi/" hreflang="vi">
+    <script src="https://premium.cdngtc.com/assets/js/resource-monitor.js?v=97" ></script>
+    <script src="https://premium.cdngtc.com/assets/js/device-fix.js?v=97" ></script>
+</head>
+<body  id="main_page">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MN6N9BP"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+<main>
+    <!-- loading-->
+    <div class="loading">
+        <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+        </div>
+    </div>
+    <!-- loading end-->
+
+    <!-- header -->
+<header class="header-fixed" style="">
+
+    <div class="container">
+        <!-- header logo -->
+        <div class="h-logo"><a class="logo" href="https://premium.getcontact.com/en/"
+                               title="Getcontact">Getcontact</a></div><!-- header logo end-->
+        <!-- header nav-->
+        <div class="h-nav user-section">
+                            <a style="font-size: 14px"
+                   href="https://premium.getcontact.com/en/login">Login</a>
+                        <div class="dropdown hn-lang">
+                <a class="dropdown-toggle hnl-button" href="javascript:;" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" onclick="document.querySelector('.hnl-dropdown').classList.toggle('show')">
+                    <img src="https://premium.cdngtc.com/assets/img/lang/en.svg" alt="" width="38" height="38">
+                </a>
+                <div class="dropdown-menu dropdown-menu-right hnl-dropdown">
+                    <div class="dropdown-scroll">
+                        <!-- lang list-->
+                                                    <a class="dropdown-item hnld-item active" href="https://premium.getcontact.com/en/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/en.svg" alt="English" width="38" height="38">English                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/tr/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/tr.svg" alt="Türkçe" width="38" height="38">Türkçe                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/az/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/az.svg" alt="Azerbaijani" width="38" height="38">Azerbaijani                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/hy/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/hy.svg" alt="Armenian" width="38" height="38">Armenian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ar/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ar.svg" alt="Arabic" width="38" height="38">Arabic                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/fr/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/fr.svg" alt="French" width="38" height="38">French                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ka/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ka.svg" alt="Georgian" width="38" height="38">Georgian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/id/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/id.svg" alt="Indonesian" width="38" height="38">Indonesian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/hi/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/hi.svg" alt="Hindi" width="38" height="38">Hindi                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/kk/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/kk.svg" alt="Kazakh" width="38" height="38">Kazakh                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ky/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ky.svg" alt="Kyrgyz" width="38" height="38">Kyrgyz                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/mn/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/mn.svg" alt="Mongolian" width="38" height="38">Mongolian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ms/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ms.svg" alt="Malay" width="38" height="38">Malay                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ne/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ne.svg" alt="Nepali" width="38" height="38">Nepali                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/pt/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/pt.svg" alt="Portuguese" width="38" height="38">Portuguese                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/pt-br/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/pt_br.svg" alt="Portuguese (BR)" width="38" height="38">Portuguese (BR)                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/ru/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/ru.svg" alt="Russian" width="38" height="38">Russian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/es/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/es.svg" alt="Spanish" width="38" height="38">Spanish                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/th/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/th.svg" alt="Thai" width="38" height="38">Thai                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/tg/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/tg.svg" alt="Tajik" width="38" height="38">Tajik                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/tl/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/tl.svg" alt="Tagalog" width="38" height="38">Tagalog                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/uk/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/uk.svg" alt="Ukrainian" width="38" height="38">Ukrainian                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/uz/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/uz.svg" alt="Uzbek" width="38" height="38">Uzbek                            </a>
+                                                        <a class="dropdown-item hnld-item " href="https://premium.getcontact.com/vi/">
+                                <img src="https://premium.cdngtc.com/assets/img/lang/vi.svg" alt="Vietnamese" width="38" height="38">Vietnamese                            </a>
+                            
+                                                <!-- lang list end-->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- header nav end -->
+    </div>
+</header><!-- header end -->
+<!-- header end -->
+    <!-- content -->
+    <div id="content">
+        <!-- banner-->
+<div class="container">
+    <div class="content content-medium-width clear-overflow">
+        <!-- plans and schedules code-->
+        <div class="plans-container">
+            <div class="plans-content">
+                <section>
+
+                    <h1>Plans and Tariffs</h1>
+                    <h3 class="selected-plan">Pick the best one for you!</h3>
+
+                    
+                        <!--Premium Plan-->
+                        <div class="premium-plans-wrapper">
+                            <h3>Premium Plan</h3>
+                            <div class="plans-widget-wrapper">
+
+                                                                    <div class="plans-widget">
+                                        <h6>Getcontact Premium</h6>
+                                        <p>Find out who has viewed your tags.</p>
+                                        <div class="plan-price-box" style="position: relative;display: block;">
+                                            <span class="plan-price">$6.99<small>/week</small></span>
+                                            <p style="position: absolute;top: 30px;left: 0;margin-left: 5px;">total: $6.99</p>                                                                                    </div>
+                                        <article>
+                                            <span class="get-the-basics">STARTER</span>
+                                            <ul>
+                                                                                                    <li>Find out who viewed your tags</li>
+                                                                                                    <li>See who queries your number</li>
+                                                                                                    <li>Query numbers anonymously with private mode.</li>
+                                                                                                    <li>Add a Premium badge to your profile</li>
+                                                                                            </ul>
+                                        </article>
+                                        <button class="btn-selected-plan"
+                                                data-index="0"
+                                                data-name="Getcontact Premium Week"
+                                                data-currency="USD"
+                                                data-price="0"
+                                                data-plan="web_premium_7_trial">
+                                            Start Subscription                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Getcontact Premium</h6>
+                                        <p>Find out who has viewed your tags.</p>
+                                        <div class="plan-price-box" style="position: relative;display: block;">
+                                            <span class="plan-price">$7.99<small>/month</small></span>
+                                                                                                                                </div>
+                                        <article>
+                                            <span class="get-the-basics">STARTER</span>
+                                            <ul>
+                                                                                                    <li>Remove ads</li>
+                                                                                                    <li>Find out who viewed your tags</li>
+                                                                                                    <li>See who queries your number</li>
+                                                                                                    <li>Query numbers anonymously with private mode.</li>
+                                                                                                    <li>Add a Premium badge to your profile</li>
+                                                                                            </ul>
+                                        </article>
+                                        <button class="btn-selected-plan"
+                                                data-index="1"
+                                                data-name="Web Premium"
+                                                data-currency="USD"
+                                                data-price="7.99"
+                                                data-plan="web_premium">
+                                            Start Subscription                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Premium Yearly</h6>
+                                        <p>Get a big discount by paying annually.</p>
+                                        <div class="plan-price-box" style="position: relative;display: block;">
+                                            <span class="plan-price">$5.59<small>/month</small></span>
+                                            <p style="position: absolute;top: 30px;left: 0;margin-left: 5px;">total: $67.12</p>                                                                                    </div>
+                                        <article>
+                                            <span class="get-the-basics">STARTER</span>
+                                            <ul>
+                                                                                                    <li>Remove ads</li>
+                                                                                                    <li>Find out who viewed your tags</li>
+                                                                                                    <li>See who queries your number</li>
+                                                                                                    <li>Query numbers anonymously with private mode.</li>
+                                                                                                    <li>Add a Premium badge to your profile</li>
+                                                                                            </ul>
+                                        </article>
+                                        <button class="btn-selected-plan"
+                                                data-index="2"
+                                                data-name="Web Premium Yearly"
+                                                data-currency="USD"
+                                                data-price="67.12"
+                                                data-plan="web_premium12">
+                                            Start Subscription                                        </button>
+                                    </div>
+                                
+                            </div>
+                        </div>
+
+                    
+                    
+                                            <!--Tariff-->
+                        <div class="tariffs-plans-wrapper">
+                            <h3>Tariffs</h3>
+                            <p class="tariffs-plans-text">Pick a tariff according to your monthly search needs.</p>
+                            <div class="plans-widget-wrapper">
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 1</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 100</li>
+                                                                                                    <li>Tag viewing: 10</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$15.80<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="3"
+                                                data-name="Tariff 1"
+                                                data-currency="USD"
+                                                data-price="15.80"
+                                                data-plan="tariff_1">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 2</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 200</li>
+                                                                                                    <li>Tag viewing: 20</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$28.70<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="4"
+                                                data-name="Tariff 2"
+                                                data-currency="USD"
+                                                data-price="28.70"
+                                                data-plan="tariff_2">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 3</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 300</li>
+                                                                                                    <li>Tag viewing: 30</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$39.99<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="5"
+                                                data-name="Tariff 3"
+                                                data-currency="USD"
+                                                data-price="39.98"
+                                                data-plan="tariff_3">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 4</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 500</li>
+                                                                                                    <li>Tag viewing: 50</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$60.99<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="6"
+                                                data-name="Tariff 4"
+                                                data-currency="USD"
+                                                data-price="60.99"
+                                                data-plan="tariff_4">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 5</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 700</li>
+                                                                                                    <li>Tag viewing: 70</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$73.99<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="7"
+                                                data-name="Tariff 5"
+                                                data-currency="USD"
+                                                data-price="73.99"
+                                                data-plan="tariff_5">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 6</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 1000</li>
+                                                                                                    <li>Tag viewing: 100</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$96.49<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="8"
+                                                data-name="Tariff 6"
+                                                data-currency="USD"
+                                                data-price="96.49"
+                                                data-plan="tariff_6">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 7</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 1500</li>
+                                                                                                    <li>Tag viewing: 150</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$135.09<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="9"
+                                                data-name="Tariff 7"
+                                                data-currency="USD"
+                                                data-price="135.09"
+                                                data-plan="tariff_7">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 8</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 2000</li>
+                                                                                                    <li>Tag viewing: 200</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$170.49<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="10"
+                                                data-name="Tariff 8"
+                                                data-currency="USD"
+                                                data-price="170.49"
+                                                data-plan="tariff_8">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 9</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 2500</li>
+                                                                                                    <li>Tag viewing: 250</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$202.49<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="11"
+                                                data-name="Tariff 9"
+                                                data-currency="USD"
+                                                data-price="202.49"
+                                                data-plan="tariff_9">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                                    <div class="plans-widget">
+                                        <h6>Tariff 10</h6>
+                                        <article>
+                                            <span class="month-limits">MONTHLY LIMITS</span>
+                                            <ul>
+                                                                                                    <li>Searching: 3000</li>
+                                                                                                    <li>Tag viewing: 300</li>
+                                                                                            </ul>
+                                        </article>
+                                        <span class="plan-price">$230.69<small>/month</small></span>
+                                        <button class="btn-selected-plan"
+                                                data-index="12"
+                                                data-name="Tariff 10"
+                                                data-currency="USD"
+                                                data-price="230.69"
+                                                data-plan="tariff_10">
+                                            Select the plan                                        </button>
+                                    </div>
+                                                            </div>
+                        </div>
+                    
+                    
+                    <div class="gtc-version-text">
+                        <p>Do you want a more personal version of Getcontact?</p>
+                        <span>You can continue using basic version of Getcontact.</span>
+                    </div>
+                </section>
+
+                <div class="questions-wrapper">
+                    <h3>Do you have a question?</h3>
+                    <!-- accordion list-->
+                    <div class="accordion-list mb-0" id="faq">
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-1"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="What is a Premium Plan?">
+                                        What is a Premium Plan?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-1" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>Premium Plan offers ad free use of Getcontact, ability to see who viewed your tags, option to add a premium badge to your profile, and 3-month search statistics of your phone number.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-2"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="What is a Tariff?">
+                                        What is a Tariff?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-2" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>Tariffs have been designed to enable you to increase your limits for tag and Trust Score viewing and phone number searching. You can choose any of the Tariffs designed for individual or corporate use.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-3"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="Can I change my plan?">
+                                        Can I change my plan?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-3" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>You can upgrade or downgrade your Premium Plan and Tariff whenever you want.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-4"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="Can I purchase Premium Plan and Tariffs from other channels?">
+                                        Can I purchase Premium Plan and Tariffs from other channels?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-4" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>No. Getcontact plans can only be purchased at getcontact.com and on our official iOS and Android applications.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-5"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="Can I cancel my subscription anytime?">
+                                        Can I cancel my subscription anytime?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-5" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>You can contact us at any time. You can ask your questions from the section "Contact Us" that you can find in the "Other" page or you can send us an e-mail via support@getcontact.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-6"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="What forms of payment do you accept?">
+                                        What forms of payment do you accept?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-6" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>You can pay securely with a credit card. We are working hard to add alternative payment methods.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-7"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="Is my card information safe?">
+                                        Is my card information safe?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-7" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>We adopt the highest security measures for card information. We do not store or process any information regarding your payment. All your transactions and payment information are encrypted by third party payment service providers.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-8"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="What should I do if I have more questions?">
+                                        What should I do if I have more questions?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-8" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>You can contact us at any time. You can ask your questions from the section “Contact Us” that you can find in the “Other” page or you can send us an e-mail via support@getcontact.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                                    <!-- al box-->
+                            <div class="al-box panel">
+                                <div class="alb-title">
+                                    <a class="collapsed"
+                                       data-target="#faq-9"
+                                       data-parent="#faq"
+                                       data-toggle="collapse"
+                                       aria-expanded="false"
+                                       href="javascript:;"
+                                       title="What is a Verified Business Profile?">
+                                        What is a Verified Business Profile?                                    </a>
+                                </div>
+                                <div class="collapse" id="faq-9" data-parent="#faq">
+                                    <div class="content-text alb-detail">
+                                        <p>Verified Business Profile is a service developed for users that want their phone number to be displayed as a business in Getcontact. With Verified Business Profile, you get a verified business badge in your account. With this service, when your number is queried, information and links about your company are shown, and areas where you can display banners will be added.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- al box end -->
+                                            </div>
+                    <!-- accordion list end -->
+                </div>
+            </div>
+        </div>
+
+        <!-- plans and schedules code end -->
+    </div>
+</div>
+
+<!-- scripts-->
+<!--[if lt IE 9]>
+    <script src="https://premium.cdngtc.com/assets/lib/html5shiv/dist/html5shiv.min.js?v=97" defer type="text/javascript"></script>
+<![endif]-->
+<!--[if lt IE 9]>
+    <script src="https://premium.cdngtc.com/assets/lib/respond/dest/respond.min.js?v=97" defer type="text/javascript"></script>
+<![endif]-->
+<script src="https://premium.cdngtc.com/assets/js/getcontactpremium.min.js?v=97" defer type="text/javascript"></script>
+<script src="https://premium.cdngtc.com/assets/lib/cookie-notice-bar/jquery.cookieBar.min.js?v=97" defer type="text/javascript"></script>
+<script src="https://premium.cdngtc.com/assets/js/jquery_cookie.min.js?v=97" defer type="text/javascript"></script>
+<!-- scripts end -->
+<script type="text/javascript" defer>
+    window.addEventListener('load', () => {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            event: "GAVirtual",
+            virtualPageUrl: "/virtual-page/home"
+        });
+
+        
+        $('.btn-selected-plan').on('click', function () {
+            var planId = $(this).data('plan');
+            var planName = $(this).data('name');
+            var planPrice = $(this).data('price');
+            var planCurrency = $(this).data('currency');
+            var planIndex = $(this).data('index');
+
+            window.dataLayer = window.dataLayer ||  [];
+            window.dataLayer.push({
+                event: "package_selection",
+                country: "US",
+                package_name: planId
+            });
+
+            window.dataLayer = window.dataLayer || [];
+            // GA4 sozlesmesi: ayni sayfada birden fazla e-ticaret event'i varsa
+            // onceki `ecommerce` objesi temizlenmeden yenisi basilirsa alanlar birlesir.
+            window.dataLayer.push({ecommerce: null});
+            window.dataLayer.push({
+                event: "add_to_cart",
+                ecommerce: {
+                    currency: planCurrency,
+                    value: planPrice,
+                    items: [
+                        {
+                            item_id: planId,
+                            item_name: planName,
+                            affiliation: "",
+                            coupon: "",
+                            index: planIndex,
+                            item_brand: "GTC Premium",
+                            price: planPrice,
+                            quantity: 1
+                        }
+                    ]
+                }
+            });
+
+            var data = {'plan': planId, 'hash': hash};
+            GetcontactPremium.Main.ShowOverlayFN('Please wait');
+
+            $.post(BASEURL + 'add', data, function (response) {
+                if (response.status === "success") {
+                    if (response.message === '') {
+                        window.location.href = response.redirectUrl;
+                    } else {
+                        GetcontactPremium.Main.CloseOverlayFN();
+                        showDialog('Subscription Package', response.message, function () {
+                            window.location.href = response.redirectUrl;
+                        });
+                    }
+                } else {
+                    GetcontactPremium.Main.CloseOverlayFN();
+                    alertMessage(response.message, 'danger');
+                }
+            });
+        });
+    })
+</script>
+    </div>
+    <!-- content end -->
+
+    <!-- footer -->
+<footer class="footer">
+    <div class="container">
+        <!-- footer top-->
+        <div class="f-top">
+            <nav class="f-nav">
+                <ul>
+                    <li><strong>GETCONTACT</strong>
+                        <ul>
+                            <li>
+                                <a href="https://getcontact.com/en/features"
+                                   target="_blank" title="Features">
+                                    Features                                </a>
+                            </li>
+                                                                                                                                                                                                    <li>
+                                <a href="https://getcontact.com/number-lookup/en"
+                                   target="_blank" title="Number Lookup">
+                                    Number Lookup                                </a>
+                            </li>
+                                                        <li>
+                                <a href="https://esim.io/"
+                                    Getcontact eSIM                                   target="_blank">Getcontact eSIM</a>
+                            </li>
+                            <li>
+                                <a href="https://web.getcontact.com/en/"
+                                   title="Getcontact Web"
+                                   target="_blank">Getcontact Web</a>
+                            </li>
+                            <li>
+                                <a href="https://getcontact.com/en/stories"
+                                   target="_blank" title="Success Stories">
+                                    Success Stories                                </a>
+                            </li>
+                            <li>
+                                <a href="https://getcontact.com/en/about"
+                                   target="_blank" title="About Us">About Us</a>
+                            </li>
+                        </ul>
+
+                    </li>
+                    <li><strong>HELP</strong>
+                        <ul>
+                            <li>
+                                <a href="https://getcontact.faq.desk360.com/"
+                                   target="_blank"
+                                   title="FAQ">FAQ</a>
+                            </li>
+
+                            <li>
+                                <a href="https://getcontact.com/en/manage"
+                                   target="_blank" title="Manage Your Number">Manage Your Number</a>
+                            </li>
+
+                            <li>
+                                <a href="https://getcontact.com/en/send-report"
+                                   target="_blank" title="Support">Report a Problem</a>
+                            </li>
+
+                            <li>
+                                <a href="https://getcontact.com/en/contact"
+                                   target="_blank" title="Contact Us">Contact Us</a>
+                            </li>
+
+                        </ul>
+                    </li>
+                    <li><strong>LEGAL</strong>
+                        <ul>
+                            <li>
+                                <a href="https://getcontact.com/en/privacy-overview" target="_blank" title="Privacy Overview">Privacy Policy / GDPR</a>
+                            </li>
+                            <li>
+                                <a href="https://getcontact.com/en/terms" target="_blank" title="Terms of Service">Terms of Service</a>
+                            </li>
+                            <li>
+                                <a href="https://getcontact.com/en/purchases-policy" target="_blank" title="Purchases Policy">Purchase Policy</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="f-social">
+                <ul class="social-link">
+                    <li>
+                        <a class="ico-social_logo-fb-simple" href="https://www.facebook.com/getcontactapp/" title="Facebook" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-instagram" href="https://www.instagram.com/getcontact/" title="Instagram" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-twitter" href="https://twitter.com/getcontact/" title="Twitter" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-linkedin" href="https://www.linkedin.com/company/getcontact/" title="Linkedin" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                    <li>
+                        <a class="ico-social_logo-youtube" href="https://www.youtube.com/channel/UC1VAFczaHY9WzAa6VgHhdtg" title="Youtube" target="_blank"
+                           rel="nofollow"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer top end -->
+        <!-- footer bottom -->
+        <div class="f-bottom">
+            <div class="f-copyright">Copyright © 2016-2024 Getverify LDA. All rights reserved. Getcontact™ is a registered trademark.</div>
+        </div>
+        <!-- footer bottom end -->
+    </div>
+</footer>
+<!-- footer end-->
+
+<script type="text/javascript" defer>
+    window.addEventListener('load', () => {
+        $('footer a').on('click', function (e) {
+            
+            var click = $(this)[0];
+            var name = click.title ?? (click.innerText ?? click.href);
+            if (name) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: "footer_click",
+                    country: "US",
+                    button: name
+                });
+            }
+        })
+    });
+</script>
+
+        <div class="cookies">
+        <p> Your personal data is processed through cookies on our website. While necessary cookies are used for site functionality and security, other cookies are utilized for personalization and analysis purposes. You can manage your cookie preferences and find more information in our <a target="_blank" href="https://getcontact.com/privacy">Privacy Policy</a>.</p>
+        <div class="buttons">
+            <button data-value="false">Reject</button>
+            <button data-value="true">Accept</button>
+        </div><span class="hide">✕</span>
+    </div>
+    </main>
+
+<script type="text/template" id="messageTemplate">
+    <div class="alert alert-{TYPE} alert-dismissible fade show" role="alert">
+        <p class="mb-0">{MESSAGE}</p>
+        <button class="close" type="button" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">×</span>
+        </button>
+    </div><!-- alert end -->
+</script>
+
+<script type="text/javascript" defer>
+    String.prototype.replaceAll = function (search, replacement) {
+        var target = this;
+        return target.replace(new RegExp(search, 'g'), replacement);
+    };
+
+    var BASEURL = "https://premium.getcontact.com/en/";
+    var hash = "d2632482ec995c54494f401a10af7b98cdef33adf5276badb0da5fc24d86efde";
+    var isUserLoggedIn = false;
+    document.dispatchEvent(new CustomEvent("hashReady", { detail: hash }));
+
+    function showDialog(title, message, fn) {
+        fn = (typeof (fn) === 'undefined') ? function () {
+            window.location.reload();
+        } : fn;
+        GetcontactPremium.Main.ShowDialogFN({
+            center: true,
+            confirm: false,
+            title: title,
+            message: message,
+            buttonOkText: 'Ok',
+            okey: function () {
+                fn();
+            }
+        });
+    }
+
+    function alertMessage(message, type, element) {
+        if (typeof (message) == 'object') {
+            var messages = message;
+            message = '<ul>';
+            for (key in messages) {
+                message += '<li>' + messages[key] + '</key>';
+            }
+            message += '<ul>';
+        }
+        if (typeof (type) === 'undefined') {
+            type = 'success';
+        }
+
+        if (typeof (element) === 'undefined') {
+            element = '#alertArea';
+        }
+
+        var html = $('#messageTemplate').html().replace('{MESSAGE}', message).replace('{TYPE}', type);
+
+        $(element).html(html);
+    }
+
+    if (1) {
+        window.addEventListener('load', () => {
+            var cookieName = 'cookie-state';
+            var cookieValue = 'hidden';
+            var el = $('.cookie-policy-notification');
+
+            $('#closeCookiePolicy').click(closeCookiePolicy);
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY >= 150) hideCookiePopup();
+            });
+
+            if ($('body').attr('dir') === "rtl" && $('.dropdown-menu-right').length) {
+                $('.dropdown-menu-right').addClass('dropdown-menu-left').removeClass('dropdown-menu-right')
+            }
+
+            if (!isCookiePolicyAccepted()) {
+                el.show();
+            }
+
+            function closeCookiePolicy() {
+                hideCookiePopup();
+
+                var expirationDate = new Date();
+                expirationDate.setFullYear((new Date()).getFullYear() + 100);
+
+                const options = [
+                    cookieName + "=" + cookieValue,
+                    "expires=" + expirationDate.toUTCString(),
+                    "path=/",
+                    "domain=getcontact.com",
+                    "secure"
+                ].filter(function (part) { return part !== "domain="; });
+
+                document.cookie = options.join(';');
+            }
+
+            function isCookiePolicyAccepted() {
+                var name = cookieName + "=";
+
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${cookieName}=`);
+                if (parts.length === 2) {
+                    return parts.pop().split(';').shift() === cookieValue
+                }
+
+                return false;
+            }
+
+            function hideCookiePopup() {
+                el.fadeOut(300);
+            }
+        });
+    }
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+
+    // consent default push'u head'de tek sefer yapılır (googletagmanager.phtml);
+    // burada tekrar "default" gönderme — dataLayer'da duplicate consent_default oluşur (GD-732)
+    function cookieConsentSet(property, value) {
+        window.dataLayer = window.dataLayer || [];
+        gtag("consent", property, {
+            ad_storage: value,
+            ad_user_data: value,
+            ad_personalization: value,
+            analytics_storage: value,
+            functionality_storage: value,
+            personalization_storage: value,
+            // GD-732: security_storage reddedilebilir bir kategori degil (Google Consent
+            // Mode); head partial'i de her zaman 'granted' basiyor — bkz. web tarafi.
+            security_storage: "granted",
+        });
+        if (property === "update") {
+            window.dataLayer.push({
+                event: "consent_update",
+                ad_storage: value,
+                ad_user_data: value,
+                ad_personalization: value,
+                analytics_storage: value,
+                functionality_storage: value,
+                personalization_storage: value,
+                // GD-732: security_storage reddedilebilir bir kategori degil (Google Consent
+            // Mode); head partial'i de her zaman 'granted' basiyor — bkz. web tarafi.
+            security_storage: "granted",
+            });
+        }
+    }
+
+    // validate defualt messages
+    window.addEventListener('load', () => {
+        if (window.jQuery) {
+            var isEEA = true;
+
+            // GD-732: head partial'i (gtmEnabled) kapali olan sayfalarda default hic
+            // gitmiyordu — bayrak yoksa yedegi buradan at. Bkz. web tarafindaki ayni blok.
+            if (!window.__gtcConsentDefaultSent) {
+                var informCookie = $.cookie ? $.cookie('cookieInform') : null;
+                cookieConsentSet("default", (!isEEA || informCookie === 'accept') ? "granted" : "denied");
+                window.__gtcConsentDefaultSent = true;
+            }
+
+            if (isEEA) {
+                if ($.cookie) {
+                    if (!$.cookie('cookieInform')) {
+                        $(".cookies").css("display", "flex");
+                    }
+                    $(".cookies .buttons button").on("click", function (e) {
+                        var expireDate = new Date();
+                        var value = $(this).data("value");
+                        if (value) {
+                            cookieConsentSet("update", "granted");
+                            expireDate.setTime(expireDate.getTime() + 6 * 30 * 24 * 60 * 60 * 1000); // 6 months
+                        } else {
+                            cookieConsentSet("update", "denied");
+                            expireDate.setTime(expireDate.getTime() + 259200000); // 3 days
+                        }
+                        // Rıza kararı tüm *.getcontact.com subdomain'lerinde geçerli olsun diye
+                        // cookie root domain'e yazılıyor (host-only kalırsa subdomain okuyamaz).
+                        $.cookie("cookieInform", value ? "accept" : "reject",
+                            {
+                                path: "/",
+                                domain: "getcontact.com",
+                                expires: expireDate,
+                                // Diğer subdomain ekiplerine verilen referans kontrat da `secure` içeriyor;
+                                // uygulama onunla aynı olsun. Tüm yüzeyler HTTPS, davranış değişmiyor.
+                                secure: true,
+                            });
+                        $(".cookies").hide();
+                    })
+                    $(".cookies .hide").on("click", function () {
+                        $(".cookies").hide();
+                    })
+                }
+            } else {
+                // Eski cookie pop-up'ını göster
+                var isHidden = !!window.localStorage.getItem('hiddenCookie');
+                var el = $('.cookie-policy-notification');
+                if (!isHidden) {
+                    el.show();
+                    window.localStorage.setItem('hiddenCookie', "hidden");
+                }
+                $(".btn-close-cookie-policy").on("click", function () {
+                    el.fadeOut(300);
+                })
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY >= 150) el.fadeOut(300);
+                });
+            }
+
+            if ($.validator && $.validator.messages) {
+                $.extend($.validator.messages, {
+                    required: "This field is required.",
+                    number: "Please enter a valid number.",
+                    digits: "Please enter a valid number.",
+                    maxlength: $.validator.format("Please enter no more than {0} characters."),
+                    minlength: $.validator.format("Please enter at least {0} characters."),
+                    remote: "Please correct this field.",
+                    email: "Please enter a valid email address.",
+                    url: "Please enter a valid URL.",
+                    date: "Please enter a valid date",
+                    dateISO: "Please enter a valid date (ISO).",
+                    equalTo: "Please enter the same value again.",
+                    rangelength: $.validator.format("Please enter a value between {0} and {1} characters long."),
+                    range: $.validator.format("Please enter a value between {0} and {1}."),
+                    max: $.validator.format("Please enter a value less than or equal to {0}."),
+                    min: $.validator.format("Please enter a value greater than or equal to {0}."),
+                    step: $.validator.format("Please enter a multiple of {0}.")
+                });
+            }
+        }
+    });
+
+</script>
+
+
+<script>
+  window.addEventListener('beforeunload', function() {
+    if (window.destroyResourceMonitor) {
+      window.destroyResourceMonitor();
+    }
+  });
+</script>
+
+</body>
+</html>

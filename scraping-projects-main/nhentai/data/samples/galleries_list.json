@@ -1,0 +1,140 @@
+{
+ "_request": "GET /api/v2/galleries?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 703145,
+    "media_id": "4378809",
+    "english_title": "[Oninarasu] 隨 (Sword Art Online)",
+    "japanese_title": null,
+    "thumbnail": "galleries/4378809/thumb.webp",
+    "thumbnail_width": 250,
+    "thumbnail_height": 353,
+    "num_pages": 34,
+    "num_favorites": 1,
+    "tag_ids": [
+     125418,
+     35762,
+     33172,
+     29963,
+     19018,
+     9260,
+     9084,
+     8653,
+     3984,
+     2937,
+     1843
+    ],
+    "blacklisted": false,
+    "suggestion": null
+   },
+   {
+    "id": 703144,
+    "media_id": "4378794",
+    "english_title": "[Aoyama Akira] Mizugi Galleon Manga [Chinese + Notext]",
+    "japanese_title": "[蒼山哲] 水着ガレヲン漫画 [Chinese + Notext]",
+    "thumbnail": "galleries/4378794/thumb.webp",
+    "thumbnail_width": 250,
+    "thumbnail_height": 353,
+    "num_pages": 18,
+    "num_favorites": 2,
+    "tag_ids": [
+     142499,
+     138277,
+     100024,
+     88846,
+     81923,
+     81774,
+     38068,
+     35763,
+     35762,
+     33172,
+     29963,
+     17249,
+     13720,
+     3735,
+     2937,
+     972
+    ],
+    "blacklisted": false,
+    "suggestion": null
+   },
+   {
+    "id": 703143,
+    "media_id": "4378793",
+    "english_title": "（三角洲行动）蝶妹跑刀记",
+    "japanese_title": null,
+    "thumbnail": "galleries/4378793/thumb.webp",
+    "thumbnail_width": 250,
+    "thumbnail_height": 171,
+    "num_pages": 41,
+    "num_favorites": 0,
+    "tag_ids": [
+     90671,
+     35762,
+     33172,
+     31044,
+     29963,
+     16759,
+     2937
+    ],
+    "blacklisted": false,
+    "suggestion": null
+   },
+   {
+    "id": 703142,
+    "media_id": "4378787",
+    "english_title": "[なの] [2/6]彼氏に新衣装せがまれた挙句押し倒されちゃうsin👻",
+    "japanese_title": "[なの] [2/6]彼氏に新衣装せがまれた挙句押し倒されちゃうsin👻",
+    "thumbnail": "galleries/4378787/thumb.webp",
+    "thumbnail_width": 250,
+    "thumbnail_height": 354,
+    "num_pages": 6,
+    "num_favorites": 4,
+    "tag_ids": [
+     127052,
+     106066,
+     104893,
+     35763,
+     35762,
+     33172,
+     25614,
+     16372,
+     6346
+    ],
+    "blacklisted": false,
+    "suggestion": null
+   },
+   {
+    "id": 703141,
+    "media_id": "4378784",
+    "english_title": "[taku taku] mutimuti youko wo zimann no katana de seibai！[Chinese]",
+    "japanese_title": "[たくたく] むちむち妖狐を自慢の刀で成敗！[Chinese]",
+    "thumbnail": "galleries/4378784/thumb.webp",
+    "thumbnail_width": 250,
+    "thumbnail_height": 354,
+    "num_pages": 3,
+    "num_favorites": 2,
+    "tag_ids": [
+     157393,
+     90671,
+     81774,
+     33172,
+     31285,
+     29963,
+     17773,
+     17249,
+     13720,
+     2937
+    ],
+    "blacklisted": false,
+    "suggestion": null
+   }
+  ],
+  "num_pages": 133267,
+  "per_page": 5,
+  "total": 666323
+ }
+}

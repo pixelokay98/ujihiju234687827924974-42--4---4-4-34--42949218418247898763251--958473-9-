@@ -1,0 +1,972 @@
+{
+ "_request": "GET /api/v2/tags/group?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 21180,
+    "type": "group",
+    "name": "digital lover",
+    "slug": "digital-lover",
+    "url": "/group/digital-lover/",
+    "count": 598
+   },
+   {
+    "id": 18216,
+    "type": "group",
+    "name": "crimson comics",
+    "slug": "crimson-comics",
+    "url": "/group/crimson-comics/",
+    "count": 586
+   },
+   {
+    "id": 20717,
+    "type": "group",
+    "name": "black dog",
+    "slug": "black-dog",
+    "url": "/group/black-dog/",
+    "count": 534
+   },
+   {
+    "id": 2912,
+    "type": "group",
+    "name": "noraneko-no-tama",
+    "slug": "noraneko-no-tama",
+    "url": "/group/noraneko-no-tama/",
+    "count": 533
+   },
+   {
+    "id": 71808,
+    "type": "group",
+    "name": "amuai okashi seisakusho",
+    "slug": "amuai-okashi-seisakusho",
+    "url": "/group/amuai-okashi-seisakusho/",
+    "count": 527
+   },
+   {
+    "id": 15438,
+    "type": "group",
+    "name": "studio wallaby",
+    "slug": "studio-wallaby",
+    "url": "/group/studio-wallaby/",
+    "count": 518
+   },
+   {
+    "id": 9122,
+    "type": "group",
+    "name": "nagiyamasugi",
+    "slug": "nagiyamasugi",
+    "url": "/group/nagiyamasugi/",
+    "count": 478
+   },
+   {
+    "id": 20730,
+    "type": "group",
+    "name": "kinokonomi",
+    "slug": "kinokonomi",
+    "url": "/group/kinokonomi/",
+    "count": 463
+   },
+   {
+    "id": 202,
+    "type": "group",
+    "name": "valssu",
+    "slug": "valssu",
+    "url": "/group/valssu/",
+    "count": 455
+   },
+   {
+    "id": 15564,
+    "type": "group",
+    "name": "clesta",
+    "slug": "clesta",
+    "url": "/group/clesta/",
+    "count": 451
+   },
+   {
+    "id": 23581,
+    "type": "group",
+    "name": "axz",
+    "slug": "axz",
+    "url": "/group/axz/",
+    "count": 448
+   },
+   {
+    "id": 21857,
+    "type": "group",
+    "name": "warabimochi",
+    "slug": "warabimochi",
+    "url": "/group/warabimochi/",
+    "count": 427
+   },
+   {
+    "id": 36863,
+    "type": "group",
+    "name": "ncp",
+    "slug": "ncp",
+    "url": "/group/ncp/",
+    "count": 422
+   },
+   {
+    "id": 30772,
+    "type": "group",
+    "name": "tsurikichi doumei",
+    "slug": "tsurikichi-doumei",
+    "url": "/group/tsurikichi-doumei/",
+    "count": 418
+   },
+   {
+    "id": 19124,
+    "type": "group",
+    "name": "u.r.c",
+    "slug": "u-r-c",
+    "url": "/group/u-r-c/",
+    "count": 415
+   },
+   {
+    "id": 11444,
+    "type": "group",
+    "name": "nyuu koubou",
+    "slug": "nyuu-koubou",
+    "url": "/group/nyuu-koubou/",
+    "count": 401
+   },
+   {
+    "id": 5861,
+    "type": "group",
+    "name": "rpg company 2",
+    "slug": "rpg-company-2",
+    "url": "/group/rpg-company-2/",
+    "count": 388
+   },
+   {
+    "id": 27332,
+    "type": "group",
+    "name": "gambler club",
+    "slug": "gambler-club",
+    "url": "/group/gambler-club/",
+    "count": 387
+   },
+   {
+    "id": 11054,
+    "type": "group",
+    "name": "cyclone",
+    "slug": "cyclone",
+    "url": "/group/cyclone/",
+    "count": 380
+   },
+   {
+    "id": 50816,
+    "type": "group",
+    "name": "orangemaru",
+    "slug": "orangemaru",
+    "url": "/group/orangemaru/",
+    "count": 379
+   },
+   {
+    "id": 97055,
+    "type": "group",
+    "name": "crimson",
+    "slug": "crimson",
+    "url": "/group/crimson/",
+    "count": 371
+   },
+   {
+    "id": 17472,
+    "type": "group",
+    "name": "fatalpulse",
+    "slug": "fatalpulse",
+    "url": "/group/fatalpulse/",
+    "count": 360
+   },
+   {
+    "id": 21081,
+    "type": "group",
+    "name": "st. rio",
+    "slug": "st-rio",
+    "url": "/group/st-rio/",
+    "count": 346
+   },
+   {
+    "id": 12732,
+    "type": "group",
+    "name": "akumu no takuhaibin",
+    "slug": "akumu-no-takuhaibin",
+    "url": "/group/akumu-no-takuhaibin/",
+    "count": 346
+   },
+   {
+    "id": 80459,
+    "type": "group",
+    "name": "misaki",
+    "slug": "misaki",
+    "url": "/group/misaki/",
+    "count": 344
+   },
+   {
+    "id": 16486,
+    "type": "group",
+    "name": "raijinkai",
+    "slug": "raijinkai",
+    "url": "/group/raijinkai/",
+    "count": 343
+   },
+   {
+    "id": 6445,
+    "type": "group",
+    "name": "shimoyakedou",
+    "slug": "shimoyakedou",
+    "url": "/group/shimoyakedou/",
+    "count": 340
+   },
+   {
+    "id": 20822,
+    "type": "group",
+    "name": "c.rs nest",
+    "slug": "c-rs-nest",
+    "url": "/group/c-rs-nest/",
+    "count": 337
+   },
+   {
+    "id": 23718,
+    "type": "group",
+    "name": "saigado",
+    "slug": "saigado",
+    "url": "/group/saigado/",
+    "count": 336
+   },
+   {
+    "id": 32539,
+    "type": "group",
+    "name": "studio huan",
+    "slug": "studio-huan",
+    "url": "/group/studio-huan/",
+    "count": 330
+   },
+   {
+    "id": 20335,
+    "type": "group",
+    "name": "23.4do",
+    "slug": "23-4do",
+    "url": "/group/23-4do/",
+    "count": 326
+   },
+   {
+    "id": 23815,
+    "type": "group",
+    "name": "honey qp",
+    "slug": "honey-qp",
+    "url": "/group/honey-qp/",
+    "count": 320
+   },
+   {
+    "id": 17798,
+    "type": "group",
+    "name": "angyadow",
+    "slug": "angyadow",
+    "url": "/group/angyadow/",
+    "count": 320
+   },
+   {
+    "id": 28524,
+    "type": "group",
+    "name": "bluemage",
+    "slug": "bluemage",
+    "url": "/group/bluemage/",
+    "count": 316
+   },
+   {
+    "id": 28658,
+    "type": "group",
+    "name": "circle taihei-tengoku",
+    "slug": "circle-taihei-tengoku",
+    "url": "/group/circle-taihei-tengoku/",
+    "count": 312
+   },
+   {
+    "id": 11250,
+    "type": "group",
+    "name": "naruho-dou",
+    "slug": "naruho-dou",
+    "url": "/group/naruho-dou/",
+    "count": 310
+   },
+   {
+    "id": 24202,
+    "type": "group",
+    "name": "marked-two",
+    "slug": "marked-two",
+    "url": "/group/marked-two/",
+    "count": 306
+   },
+   {
+    "id": 2228,
+    "type": "group",
+    "name": "behind moon",
+    "slug": "behind-moon",
+    "url": "/group/behind-moon/",
+    "count": 301
+   },
+   {
+    "id": 5114,
+    "type": "group",
+    "name": "popochichi",
+    "slug": "popochichi",
+    "url": "/group/popochichi/",
+    "count": 299
+   },
+   {
+    "id": 72,
+    "type": "group",
+    "name": "tsf no f",
+    "slug": "tsf-no-f",
+    "url": "/group/tsf-no-f/",
+    "count": 294
+   },
+   {
+    "id": 141178,
+    "type": "group",
+    "name": "seika kairaku shoten",
+    "slug": "seika-kairaku-shoten",
+    "url": "/group/seika-kairaku-shoten/",
+    "count": 291
+   },
+   {
+    "id": 8328,
+    "type": "group",
+    "name": "sanbaizu",
+    "slug": "sanbaizu",
+    "url": "/group/sanbaizu/",
+    "count": 290
+   },
+   {
+    "id": 5243,
+    "type": "group",
+    "name": "kouchaya",
+    "slug": "kouchaya",
+    "url": "/group/kouchaya/",
+    "count": 290
+   },
+   {
+    "id": 29196,
+    "type": "group",
+    "name": "crazy9",
+    "slug": "crazy9",
+    "url": "/group/crazy9/",
+    "count": 289
+   },
+   {
+    "id": 32811,
+    "type": "group",
+    "name": "bolze.",
+    "slug": "bolze",
+    "url": "/group/bolze/",
+    "count": 286
+   },
+   {
+    "id": 15698,
+    "type": "group",
+    "name": "hellabunna",
+    "slug": "hellabunna",
+    "url": "/group/hellabunna/",
+    "count": 285
+   },
+   {
+    "id": 1767,
+    "type": "group",
+    "name": "bronco hitoritabi",
+    "slug": "bronco-hitoritabi",
+    "url": "/group/bronco-hitoritabi/",
+    "count": 283
+   },
+   {
+    "id": 127118,
+    "type": "group",
+    "name": "hyoui lover",
+    "slug": "hyoui-lover",
+    "url": "/group/hyoui-lover/",
+    "count": 282
+   },
+   {
+    "id": 16317,
+    "type": "group",
+    "name": "shoot the moon",
+    "slug": "shoot-the-moon",
+    "url": "/group/shoot-the-moon/",
+    "count": 282
+   },
+   {
+    "id": 89631,
+    "type": "group",
+    "name": "18master",
+    "slug": "18master",
+    "url": "/group/18master/",
+    "count": 281
+   },
+   {
+    "id": 36738,
+    "type": "group",
+    "name": "kedama gyuunyuu",
+    "slug": "kedama-gyuunyuu",
+    "url": "/group/kedama-gyuunyuu/",
+    "count": 280
+   },
+   {
+    "id": 30082,
+    "type": "group",
+    "name": "shounen zoom",
+    "slug": "shounen-zoom",
+    "url": "/group/shounen-zoom/",
+    "count": 277
+   },
+   {
+    "id": 17450,
+    "type": "group",
+    "name": "pintsize",
+    "slug": "pintsize",
+    "url": "/group/pintsize/",
+    "count": 277
+   },
+   {
+    "id": 15885,
+    "type": "group",
+    "name": "furaipan daimaou",
+    "slug": "furaipan-daimaou",
+    "url": "/group/furaipan-daimaou/",
+    "count": 275
+   },
+   {
+    "id": 24155,
+    "type": "group",
+    "name": "haitokukan",
+    "slug": "haitokukan",
+    "url": "/group/haitokukan/",
+    "count": 269
+   },
+   {
+    "id": 8313,
+    "type": "group",
+    "name": "eromazun",
+    "slug": "eromazun",
+    "url": "/group/eromazun/",
+    "count": 268
+   },
+   {
+    "id": 126850,
+    "type": "group",
+    "name": "shinsei lolishota",
+    "slug": "shinsei-lolishota",
+    "url": "/group/shinsei-lolishota/",
+    "count": 267
+   },
+   {
+    "id": 10274,
+    "type": "group",
+    "name": "karakishi youhei-dan",
+    "slug": "karakishi-youhei-dan",
+    "url": "/group/karakishi-youhei-dan/",
+    "count": 264
+   },
+   {
+    "id": 13938,
+    "type": "group",
+    "name": "algolagnia",
+    "slug": "algolagnia",
+    "url": "/group/algolagnia/",
+    "count": 257
+   },
+   {
+    "id": 26880,
+    "type": "group",
+    "name": "plant",
+    "slug": "plant",
+    "url": "/group/plant/",
+    "count": 255
+   },
+   {
+    "id": 12335,
+    "type": "group",
+    "name": "number2",
+    "slug": "number2",
+    "url": "/group/number2/",
+    "count": 255
+   },
+   {
+    "id": 11229,
+    "type": "group",
+    "name": "kohakutei",
+    "slug": "kohakutei",
+    "url": "/group/kohakutei/",
+    "count": 255
+   },
+   {
+    "id": 20510,
+    "type": "group",
+    "name": "mc",
+    "slug": "mc",
+    "url": "/group/mc/",
+    "count": 253
+   },
+   {
+    "id": 5875,
+    "type": "group",
+    "name": "ringoya",
+    "slug": "ringoya",
+    "url": "/group/ringoya/",
+    "count": 253
+   },
+   {
+    "id": 1618,
+    "type": "group",
+    "name": "diogenes club",
+    "slug": "diogenes-club",
+    "url": "/group/diogenes-club/",
+    "count": 253
+   },
+   {
+    "id": 2688,
+    "type": "group",
+    "name": "french letter",
+    "slug": "french-letter",
+    "url": "/group/french-letter/",
+    "count": 251
+   },
+   {
+    "id": 8230,
+    "type": "group",
+    "name": "dl mate",
+    "slug": "dl-mate",
+    "url": "/group/dl-mate/",
+    "count": 249
+   },
+   {
+    "id": 2684,
+    "type": "group",
+    "name": "erect touch",
+    "slug": "erect-touch",
+    "url": "/group/erect-touch/",
+    "count": 248
+   },
+   {
+    "id": 31505,
+    "type": "group",
+    "name": "i-raf-you",
+    "slug": "i-raf-you",
+    "url": "/group/i-raf-you/",
+    "count": 245
+   },
+   {
+    "id": 20472,
+    "type": "group",
+    "name": "studio pal",
+    "slug": "studio-pal",
+    "url": "/group/studio-pal/",
+    "count": 245
+   },
+   {
+    "id": 12941,
+    "type": "group",
+    "name": "ninokoya",
+    "slug": "ninokoya",
+    "url": "/group/ninokoya/",
+    "count": 245
+   },
+   {
+    "id": 9828,
+    "type": "group",
+    "name": "yuzuponz",
+    "slug": "yuzuponz",
+    "url": "/group/yuzuponz/",
+    "count": 244
+   },
+   {
+    "id": 23242,
+    "type": "group",
+    "name": "mitarashi club",
+    "slug": "mitarashi-club",
+    "url": "/group/mitarashi-club/",
+    "count": 242
+   },
+   {
+    "id": 9299,
+    "type": "group",
+    "name": "ties",
+    "slug": "ties",
+    "url": "/group/ties/",
+    "count": 242
+   },
+   {
+    "id": 8288,
+    "type": "group",
+    "name": "sago-jou",
+    "slug": "sago-jou",
+    "url": "/group/sago-jou/",
+    "count": 242
+   },
+   {
+    "id": 24727,
+    "type": "group",
+    "name": "kamikadou",
+    "slug": "kamikadou",
+    "url": "/group/kamikadou/",
+    "count": 241
+   },
+   {
+    "id": 20041,
+    "type": "group",
+    "name": "stapspats",
+    "slug": "stapspats",
+    "url": "/group/stapspats/",
+    "count": 238
+   },
+   {
+    "id": 28736,
+    "type": "group",
+    "name": "studio kimigabuchi",
+    "slug": "studio-kimigabuchi",
+    "url": "/group/studio-kimigabuchi/",
+    "count": 237
+   },
+   {
+    "id": 5504,
+    "type": "group",
+    "name": "saz",
+    "slug": "saz",
+    "url": "/group/saz/",
+    "count": 237
+   },
+   {
+    "id": 4497,
+    "type": "group",
+    "name": "d.n.a.lab.",
+    "slug": "d-n-a-lab",
+    "url": "/group/d-n-a-lab/",
+    "count": 237
+   },
+   {
+    "id": 27197,
+    "type": "group",
+    "name": "aerodog",
+    "slug": "aerodog",
+    "url": "/group/aerodog/",
+    "count": 236
+   },
+   {
+    "id": 16576,
+    "type": "group",
+    "name": "toko-ya",
+    "slug": "toko-ya",
+    "url": "/group/toko-ya/",
+    "count": 236
+   },
+   {
+    "id": 52255,
+    "type": "group",
+    "name": "ryuukakusan nodoame",
+    "slug": "ryuukakusan-nodoame",
+    "url": "/group/ryuukakusan-nodoame/",
+    "count": 234
+   },
+   {
+    "id": 7761,
+    "type": "group",
+    "name": "yashiya",
+    "slug": "yashiya",
+    "url": "/group/yashiya/",
+    "count": 234
+   },
+   {
+    "id": 29437,
+    "type": "group",
+    "name": "studio big-x",
+    "slug": "studio-big-x",
+    "url": "/group/studio-big-x/",
+    "count": 232
+   },
+   {
+    "id": 3051,
+    "type": "group",
+    "name": "leaz koubou",
+    "slug": "leaz-koubou",
+    "url": "/group/leaz-koubou/",
+    "count": 231
+   },
+   {
+    "id": 32628,
+    "type": "group",
+    "name": "imomuya honpo",
+    "slug": "imomuya-honpo",
+    "url": "/group/imomuya-honpo/",
+    "count": 229
+   },
+   {
+    "id": 29422,
+    "type": "group",
+    "name": "otomekibun",
+    "slug": "otomekibun",
+    "url": "/group/otomekibun/",
+    "count": 226
+   },
+   {
+    "id": 26838,
+    "type": "group",
+    "name": "jack to nicholson",
+    "slug": "jack-to-nicholson",
+    "url": "/group/jack-to-nicholson/",
+    "count": 226
+   },
+   {
+    "id": 26631,
+    "type": "group",
+    "name": "shigunyan",
+    "slug": "shigunyan",
+    "url": "/group/shigunyan/",
+    "count": 226
+   },
+   {
+    "id": 25436,
+    "type": "group",
+    "name": "yosutebito na mangakaki",
+    "slug": "yosutebito-na-mangakaki",
+    "url": "/group/yosutebito-na-mangakaki/",
+    "count": 226
+   },
+   {
+    "id": 24542,
+    "type": "group",
+    "name": "thirty saver street 2d shooting",
+    "slug": "thirty-saver-street-2d-shooting",
+    "url": "/group/thirty-saver-street-2d-shooting/",
+    "count": 226
+   },
+   {
+    "id": 15439,
+    "type": "group",
+    "name": "hitsuji kikaku",
+    "slug": "hitsuji-kikaku",
+    "url": "/group/hitsuji-kikaku/",
+    "count": 226
+   },
+   {
+    "id": 12189,
+    "type": "group",
+    "name": "funi funi lab",
+    "slug": "funi-funi-lab",
+    "url": "/group/funi-funi-lab/",
+    "count": 225
+   },
+   {
+    "id": 109,
+    "type": "group",
+    "name": "studio katsudon",
+    "slug": "studio-katsudon",
+    "url": "/group/studio-katsudon/",
+    "count": 225
+   },
+   {
+    "id": 29772,
+    "type": "group",
+    "name": "circle-fiore",
+    "slug": "circle-fiore",
+    "url": "/group/circle-fiore/",
+    "count": 224
+   },
+   {
+    "id": 1630,
+    "type": "group",
+    "name": "antyuumosaku",
+    "slug": "antyuumosaku",
+    "url": "/group/antyuumosaku/",
+    "count": 224
+   },
+   {
+    "id": 28540,
+    "type": "group",
+    "name": "kensoh ogawa",
+    "slug": "kensoh-ogawa",
+    "url": "/group/kensoh-ogawa/",
+    "count": 223
+   },
+   {
+    "id": 26827,
+    "type": "group",
+    "name": "sumomo dou",
+    "slug": "sumomo-dou",
+    "url": "/group/sumomo-dou/",
+    "count": 223
+   },
+   {
+    "id": 18909,
+    "type": "group",
+    "name": "part k",
+    "slug": "part-k",
+    "url": "/group/part-k/",
+    "count": 223
+   },
+   {
+    "id": 19547,
+    "type": "group",
+    "name": "shin hijiridou honpo",
+    "slug": "shin-hijiridou-honpo",
+    "url": "/group/shin-hijiridou-honpo/",
+    "count": 220
+   },
+   {
+    "id": 16633,
+    "type": "group",
+    "name": "maruarai",
+    "slug": "maruarai",
+    "url": "/group/maruarai/",
+    "count": 220
+   },
+   {
+    "id": 38228,
+    "type": "group",
+    "name": "zenmai kourogi",
+    "slug": "zenmai-kourogi",
+    "url": "/group/zenmai-kourogi/",
+    "count": 219
+   },
+   {
+    "id": 7828,
+    "type": "group",
+    "name": "kuma-puro",
+    "slug": "kuma-puro",
+    "url": "/group/kuma-puro/",
+    "count": 219
+   },
+   {
+    "id": 1226,
+    "type": "group",
+    "name": "studio tar",
+    "slug": "studio-tar",
+    "url": "/group/studio-tar/",
+    "count": 219
+   },
+   {
+    "id": 32000,
+    "type": "group",
+    "name": "niku ringo",
+    "slug": "niku-ringo",
+    "url": "/group/niku-ringo/",
+    "count": 218
+   },
+   {
+    "id": 31256,
+    "type": "group",
+    "name": "modae tei",
+    "slug": "modae-tei",
+    "url": "/group/modae-tei/",
+    "count": 218
+   },
+   {
+    "id": 17214,
+    "type": "group",
+    "name": "kaiki nisshoku",
+    "slug": "kaiki-nisshoku",
+    "url": "/group/kaiki-nisshoku/",
+    "count": 218
+   },
+   {
+    "id": 30735,
+    "type": "group",
+    "name": "high risk revolution",
+    "slug": "high-risk-revolution",
+    "url": "/group/high-risk-revolution/",
+    "count": 217
+   },
+   {
+    "id": 24638,
+    "type": "group",
+    "name": "tiramisu tart",
+    "slug": "tiramisu-tart",
+    "url": "/group/tiramisu-tart/",
+    "count": 217
+   },
+   {
+    "id": 5783,
+    "type": "group",
+    "name": "saihate-kukan",
+    "slug": "saihate-kukan",
+    "url": "/group/saihate-kukan/",
+    "count": 217
+   },
+   {
+    "id": 72264,
+    "type": "group",
+    "name": "the nation of head scissors",
+    "slug": "the-nation-of-head-scissors",
+    "url": "/group/the-nation-of-head-scissors/",
+    "count": 216
+   },
+   {
+    "id": 52020,
+    "type": "group",
+    "name": "pecan",
+    "slug": "pecan",
+    "url": "/group/pecan/",
+    "count": 216
+   },
+   {
+    "id": 2920,
+    "type": "group",
+    "name": "hi-per pinch",
+    "slug": "hi-per-pinch",
+    "url": "/group/hi-per-pinch/",
+    "count": 216
+   },
+   {
+    "id": 1310,
+    "type": "group",
+    "name": "dot eito",
+    "slug": "dot-eito",
+    "url": "/group/dot-eito/",
+    "count": 216
+   },
+   {
+    "id": 31813,
+    "type": "group",
+    "name": "yami ni ugomeku",
+    "slug": "yami-ni-ugomeku",
+    "url": "/group/yami-ni-ugomeku/",
+    "count": 215
+   },
+   {
+    "id": 13432,
+    "type": "group",
+    "name": "nakayohi mogudan",
+    "slug": "nakayohi-mogudan",
+    "url": "/group/nakayohi-mogudan/",
+    "count": 215
+   },
+   {
+    "id": 113688,
+    "type": "group",
+    "name": "doushoku",
+    "slug": "doushoku",
+    "url": "/group/doushoku/",
+    "count": 214
+   },
+   {
+    "id": 6365,
+    "type": "group",
+    "name": "ameshoo",
+    "slug": "ameshoo",
+    "url": "/group/ameshoo/",
+    "count": 214
+   },
+   {
+    "id": 3033,
+    "type": "group",
+    "name": "aodouhu",
+    "slug": "aodouhu",
+    "url": "/group/aodouhu/",
+    "count": 213
+   }
+  ],
+  "num_pages": 212,
+  "per_page": 120,
+  "total": 25433
+ }
+}

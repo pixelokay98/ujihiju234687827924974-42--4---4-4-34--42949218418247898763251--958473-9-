@@ -1,0 +1,75 @@
+* Uses proxy env variable no_proxy == 'localhost,127.0.0.1,::1,[::1],198.19.0.1,198.19.0.2,fd8b:4f84:7d32:99::1,[fd8b:4f84:7d32:99::1],fd8b:4f84:7d32:99::2,[fd8b:4f84:7d32:99::2]'
+* Uses proxy env variable https_proxy == 'http://hatch-runtime:0f8a327015aa4315a85768a9160ae066@hatch-egress-proxy:3128'
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host hatch-egress-proxy:3128 was resolved.
+* IPv6: fd8b:4f84:7d32:99::1
+* IPv4: 198.19.0.1
+*   Trying [fd8b:4f84:7d32:99::1]:3128...
+* Connected to hatch-egress-proxy (fd8b:4f84:7d32:99::1) port 3128
+* CONNECT tunnel: HTTP/1.1 negotiated
+* allocate connect buffer
+* Proxy auth using Basic with user 'hatch-runtime'
+* Establish HTTP proxy tunnel to ltn.hitomi.la:443
+> CONNECT ltn.hitomi.la:443 HTTP/1.1
+> Host: ltn.hitomi.la:443
+> Proxy-Authorization: Basic aGF0Y2gtcnVudGltZTowZjhhMzI3MDE1YWE0MzE1YTg1NzY4YTkxNjBhZTA2Ng==
+> User-Agent: curl/8.5.0
+> Proxy-Connection: Keep-Alive
+> 
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0< HTTP/1.1 200 Connection Established
+< 
+* CONNECT phase completed
+* CONNECT tunnel established, response 200
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+*  CAfile: /run/hatch/egress-tls/ca-bundle.pem
+*  CApath: /etc/ssl/certs
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [926 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [80 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [52 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [52 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / id-ecPublicKey
+* ALPN: server accepted http/1.1
+* Server certificate:
+*  subject: CN=ltn.hitomi.la
+*  start date: Jan  1 00:00:00 1975 GMT
+*  expire date: Jan  1 00:00:00 4096 GMT
+*  subjectAltName: host "ltn.hitomi.la" matched cert's "ltn.hitomi.la"
+*  issuer: CN=Hatch Sandbox Egress CA; O=Hatch
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+*   Certificate level 1: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+* using HTTP/1.x
+} [5 bytes data]
+> GET /gg.js HTTP/1.1
+> Host: ltn.hitomi.la
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [81 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [81 bytes data]
+* old SSL session ID is stale, removing
+* Empty reply from server
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+* Closing connection
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS alert, close notify (256):
+} [2 bytes data]
+curl: (52) Empty reply from server

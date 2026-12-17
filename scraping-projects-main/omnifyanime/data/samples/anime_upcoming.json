@@ -1,0 +1,135 @@
+{
+ "request": "GET /anime/upcoming?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823870"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 5000,
+   "total_pages": 1000,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "dandadan-3rd-season",
+    "title": "Dandadan 3rd Season",
+    "alt_titles": [
+     "ダンダダン 第3期",
+     "DAN DA DAN Season 3"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/Foo1-mLAg159Qa0NztlIOX5Uby8RXPovvQnVKn_RQ0W61CpsLbaqk2Vk7CXyklg-TDEfI1Sp229X7JzxmGr9V_7vR__lGKUxJLInf-Vgn5un4SWXGH6X6PQhxBopRZGe6_d575_6ZY85ojCjylUPAOzG8MW362lKeUEEpTUDd6nRIBa1KjE9tdd1UUqTIUlipnQr41snEN8H-W6hePPDY4_DVvw5IbHA3iqnkdq4RgBNruAhsuc.png",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Sci-Fi",
+     "Supernatural"
+    ],
+    "views": 57932,
+    "favorites": 726
+   },
+   {
+    "id": "kage-no-jitsuryokusha-ni-naritakute-zankyou-hen",
+    "title": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+    "alt_titles": [
+     "The Eminence in Shadow: Lost Echoes",
+     "劇場版 陰の実力者になりたくて！ 残響編"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/PnRqMRGjey0j_0OtKP1aXRaJjmT7i_0HUMVwuXoXSpXv6NYVVTx-cNUBlM5wEwsM2HPddHNc2ZLU-MAsn3kOJpUnHM4VEYl1xu5aGusDNILQNQdyfL81EeQ8IiMTGZWXery1WTwsZHwa1Gkvg7GzecLhThMTeUpzbMURVhjr8e3axN8gaKuaSOen11K__DRjPCW9eI4yinodIjPNdlB5mnG7Zred_sIwWXEzZ2g0XMXVeoAAgd4.png",
+    "type": "Movie",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 53795,
+    "favorites": 867,
+    "current_episode": 1
+   },
+   {
+    "id": "tokidoki-bosotto-rossiya-go-de-dereru-tonari-no-alya-san-season-2",
+    "title": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+    "alt_titles": [
+     "時々ボソッとロシア語でデレる隣のアーリャさん Season 2",
+     "Alya Sometimes Hides Her Feelings in Russian Season 2",
+     "時々ボソッとロシア語でデレる隣のアーリャさん 第2期",
+     "ロシデレ 2",
+     "Roshidere 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/DQ3HrIBOmWjrnNhhRvpb57BKWwZ5y6B3P7-89rEG3kqDS6YUAEb2xX-PueL5LQqZIr--Xb8Hp4IYizGONSw8wfzqXuCfqCBlsnOrTVoPBxVZ3LUlKfTm9PoOuZHpf1HIO8_teVXh33aX_q2U5VrfsKE0d1Y_dqbohx9Zv87FeL6FlDAcy39JF_0uRFLVmPK4XeerIuyxEv_1nTO6u3zxLuTYMJldgPXy1FqPxr3Y_leM-7M2hL4.png",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "views": 53766,
+    "favorites": 838
+   },
+   {
+    "id": "sousou-no-frieren-3rd-season",
+    "title": "Sousou no Frieren 3rd Season",
+    "alt_titles": [
+     "葬送のフリーレン 第3期",
+     "Frieren: Beyond Journey’s End Season 3 Golden Land Arc",
+     "葬送のフリーレン 第3期【黄金郷編】",
+     "Sousou no Frieren 3rd Season [Ougonkyou-hen]"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/6loq58VaAlyp3ZnVt2BrUXJBejDWHjs56zBXSiQztsknZd4PQGboKgR5cn4mN_MjvYVxiKFXEFYp2u4BGh0he8evLQ1__orGXrhBMrRYJORitbPfJ24kF8suM21GFEC3VxZJaEIAos7ZkM6hHDQcIEh19M8ELlG6_S5d5zDu-QdiBatiIg-aZ_VwFYwI64jntxkR5okjJYjMlCmKPFTNcfCmJDtEZCK1XWq1u5naJy3RLTuc4dY.png",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "views": 51266,
+    "favorites": 577
+   },
+   {
+    "id": "dungeon-meshi-2nd-season",
+    "title": "Dungeon Meshi 2nd Season",
+    "alt_titles": [
+     "Delicious in Dungeon Season 2",
+     "ダンジョン飯 第２期",
+     "Dungeon Meshi Season 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/QAnpBhZws_k7lFPJ0fxD6iQtTKhwYQpTcddt9h-CUDzcvfrgLmBBBywuU3p8LLjr47Pr6_0EijTQUd0RmneosaiVeql4EWyDIgr2mwVxzdZ6Px0cLpy5WG318Qe_nbhOy8Ai9EujmOAGb33fjAEu4S3vKpX7_-svVmcEq8ymN-LKyOYZjmmI0vkqeVdlEcKw_PpZKnJw2n2Ox5bNvWNgq1VPtRh-uwEU3leiyPtEbgxGDrG5hAs.png",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 48947,
+    "favorites": 426
+   }
+  ]
+ }
+}

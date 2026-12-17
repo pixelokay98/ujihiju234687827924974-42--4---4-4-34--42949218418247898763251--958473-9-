@@ -1,0 +1,354 @@
+{
+ "responseContext": {
+  "visitorData": "Cgt1NElMU3lLeG1Ibyifl8bYBjIKCgJVUxIEGgAgHg%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "ipcc",
+      "value": "0"
+     },
+     {
+      "key": "is_alc_surface",
+      "value": "false"
+     },
+     {
+      "key": "is_viewed_live",
+      "value": "False"
+     },
+     {
+      "key": "wh_paused",
+      "value": "0"
+     },
+     {
+      "key": "logged_in",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "1"
+     },
+     {
+      "key": "GetPlayer_rid",
+      "value": "0x146833c16dfde359"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "maxAgeSeconds": 0,
+  "responseId": "IhMI9ZDTxce3mAMV8uGUCR3elS2k"
+ },
+ "playabilityStatus": {
+  "status": "UNPLAYABLE",
+  "reason": "The page needs to be reloaded.",
+  "errorScreen": {
+   "playerErrorMessageRenderer": {
+    "reason": {
+     "runs": [
+      {
+       "text": "The page needs to be reloaded."
+      }
+     ]
+    },
+    "proceedButton": {
+     "buttonRenderer": {
+      "style": "STYLE_PRIMARY",
+      "isDisabled": false,
+      "text": {
+       "runs": [
+        {
+         "text": "Reload"
+        }
+       ]
+      },
+      "trackingParams": "CAEQ8FsiEwj1kNPFx7eYAxXy4ZQJHd6VLaQ=",
+      "command": {
+       "clickTrackingParams": "CAEQ8FsiEwj1kNPFx7eYAxXy4ZQJHd6VLaTKAQRG2PUp",
+       "signalAction": {
+        "signal": "RELOAD_PAGE"
+       }
+      }
+     }
+    },
+    "thumbnail": {
+     "thumbnails": [
+      {
+       "url": "//s.ytimg.com/yts/img/meh7-vflGevej7.png",
+       "width": 140,
+       "height": 100
+      }
+     ]
+    },
+    "icon": {
+     "iconType": "ERROR_OUTLINE"
+    }
+   }
+  },
+  "contextParams": "Q0FFU0FnZ0I="
+ },
+ "videoDetails": {
+  "videoId": "7nVctvQVz0U",
+  "title": "The Fate of Ophelia",
+  "lengthSeconds": "226",
+  "channelId": "UCPC0L1d253x-KuMNwa05TpA",
+  "isOwnerViewing": false,
+  "isCrawlable": true,
+  "thumbnail": {
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w60-h60-l90-rj",
+     "width": 60,
+     "height": 60
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w120-h120-l90-rj",
+     "width": 120,
+     "height": 120
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ]
+  },
+  "allowRatings": true,
+  "viewCount": "211754385",
+  "author": "Taylor Swift",
+  "isPrivate": false,
+  "isUnpluggedCorpus": false,
+  "musicVideoType": "MUSIC_VIDEO_TYPE_ATV",
+  "isLiveContent": false,
+  "isTvfilmVideo": false
+ },
+ "microformat": {
+  "microformatDataRenderer": {
+   "urlCanonical": "https://music.youtube.com/watch?v=7nVctvQVz0U",
+   "title": "The Fate of Ophelia",
+   "description": "Taylor Swift",
+   "thumbnail": {
+    "thumbnails": [
+     {
+      "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A",
+      "width": 1400,
+      "height": 1400
+     }
+    ]
+   },
+   "siteName": "YouTube Music",
+   "appName": "YouTube Music",
+   "androidPackage": "com.google.android.apps.youtube.music",
+   "iosAppStoreId": "1017492454",
+   "iosAppArguments": "https://music.youtube.com/watch?v=7nVctvQVz0U",
+   "ogType": "video.other",
+   "urlApplinksIos": "vnd.youtube.music://music.youtube.com/watch?v=7nVctvQVz0U&feature=applinks",
+   "urlApplinksAndroid": "vnd.youtube.music://music.youtube.com/watch?v=7nVctvQVz0U&feature=applinks",
+   "urlTwitterIos": "vnd.youtube.music://music.youtube.com/watch?v=7nVctvQVz0U&feature=twitter-deep-link",
+   "urlTwitterAndroid": "vnd.youtube.music://music.youtube.com/watch?v=7nVctvQVz0U&feature=twitter-deep-link",
+   "twitterCardType": "summary",
+   "twitterSiteHandle": "@YouTubeMusic",
+   "schemaDotOrgType": "http://schema.org/VideoObject",
+   "noindex": false,
+   "unlisted": false,
+   "paid": false,
+   "familySafe": true,
+   "tags": [
+    "Taylor Swift",
+    "\u30c6\u30a4\u30e9\u30fc\u30b9\u30a6\u30a3\u30d5\u30c8",
+    "\u30c6\u30a4\u30e9\u30fc\u30fb\u30b9\u30a6\u30a3\u30d5\u30c8",
+    "The Life of a Showgirl",
+    "The Fate of Ophelia",
+    "\u30b6\u30d5\u30a7\u30a4\u30c8\u30aa\u30d6\u30aa\u30d5\u30a3\u30fc\u30ea\u30a2"
+   ],
+   "availableCountries": [
+    "AE",
+    "AR",
+    "AS",
+    "AT",
+    "AU",
+    "AW",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BG",
+    "BH",
+    "BM",
+    "BO",
+    "BR",
+    "CA",
+    "CH",
+    "CL",
+    "CO",
+    "CR",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GE",
+    "GF",
+    "GH",
+    "GP",
+    "GR",
+    "GT",
+    "GU",
+    "HK",
+    "HN",
+    "HR",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IN",
+    "IQ",
+    "IS",
+    "IT",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KH",
+    "KR",
+    "KW",
+    "KY",
+    "KZ",
+    "LA",
+    "LB",
+    "LI",
+    "LK",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MK",
+    "MP",
+    "MQ",
+    "MT",
+    "MX",
+    "MY",
+    "NC",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PF",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PR",
+    "PT",
+    "PY",
+    "QA",
+    "RE",
+    "RO",
+    "RS",
+    "SA",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SN",
+    "SV",
+    "TC",
+    "TH",
+    "TN",
+    "TR",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "UY",
+    "VE",
+    "VI",
+    "VN",
+    "YE",
+    "YT",
+    "ZA",
+    "ZW"
+   ],
+   "pageOwnerDetails": {
+    "name": "Taylor Swift - Topic",
+    "externalChannelId": "UCPC0L1d253x-KuMNwa05TpA",
+    "youtubeProfileUrl": "http://www.youtube.com/channel/UCPC0L1d253x-KuMNwa05TpA"
+   },
+   "videoDetails": {
+    "externalVideoId": "7nVctvQVz0U",
+    "durationSeconds": "227",
+    "durationIso8601": "PT3M47S"
+   },
+   "linkAlternates": [
+    {
+     "hrefUrl": "android-app://com.google.android.youtube/http/youtube.com/watch?v=7nVctvQVz0U"
+    },
+    {
+     "hrefUrl": "ios-app://544007664/http/youtube.com/watch?v=7nVctvQVz0U"
+    },
+    {
+     "hrefUrl": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fmusic.youtube.com%2Fwatch%3Fv%3D7nVctvQVz0U",
+     "title": "The Fate of Ophelia",
+     "alternateType": "application/json+oembed"
+    },
+    {
+     "hrefUrl": "https://www.youtube.com/oembed?format=xml&url=https%3A%2F%2Fmusic.youtube.com%2Fwatch%3Fv%3D7nVctvQVz0U",
+     "title": "The Fate of Ophelia",
+     "alternateType": "text/xml+oembed"
+    }
+   ],
+   "viewCount": "211754385",
+   "publishDate": "2025-10-02T21:04:19-07:00",
+   "category": "Music",
+   "uploadDate": "2025-10-02T21:04:19-07:00"
+  }
+ },
+ "trackingParams": "CAAQu2kiEwj1kNPFx7eYAxXy4ZQJHd6VLaTKAQRG2PUp",
+ "adBreakHeartbeatParams": "Q0FBJTNE"
+}

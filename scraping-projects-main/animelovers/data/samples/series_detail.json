@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "id": 150139,
+   "series_id": "naruto-movie-1-dai-katsugeki-yuki-hime-shinobu-houjou-dattebayo",
+   "bookmark": null,
+   "cover": "https://cdn.myanimelist.net/images/anime/1231/134484.jpg",
+   "judul": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo!",
+   "type": "Movie",
+   "countdown": null,
+   "status": "Completed",
+   "rating": "7.12",
+   "published": "Aug 21, 2004",
+   "author": "Pierrot",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "genreurl": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "sinopsis": "Naruto Uzumaki dan rekan satu timnya, Sasuke Uchiha dan Sakura Haruno, dikirim dalam misi untuk mengawal kru film dalam perjalanan menuju lokasi syuting di Negeri Salju. Mereka segera mengetahui bahwa mereka sedang menemani seorang aktris terkenal, Yukie Fujikaze, yang terus-menerus menolak untuk pergi ke sana, membuat perjalanan tersebut jauh lebih sulit dari yang direncanakan semula. Setelah pertemuan yang mengejutkan dengan para ninja dari Negeri Salju, Naruto menemukan bahwa ada sesuatu yang lebih dari sekadar yang terlihat pada diri Yukie.\r\n\r\nDai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo! mengikuti kelompok tersebut saat mereka mencoba mengatasi rintangan di Negeri Salju dan mengungkap tujuan sebenarnya Yukie di sana.",
+   "history": [
+    "1"
+   ],
+   "historyDurasi": [
+    1
+   ],
+   "historyDurasiFull": [
+    1
+   ],
+   "chapter": [
+    {
+     "id": 95346,
+     "ch": "Movie",
+     "url": "al-150139-1",
+     "date": "1778602362",
+     "history": "",
+     "lastDurasi": null,
+     "fullDurasi": null
+    }
+   ]
+  }
+ ]
+}

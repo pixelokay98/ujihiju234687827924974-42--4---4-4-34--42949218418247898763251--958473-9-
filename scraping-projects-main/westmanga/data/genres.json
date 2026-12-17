@@ -1,0 +1,436 @@
+{
+ "data": [
+  {
+   "id": 344,
+   "name": "4-Koma",
+   "slug": "4-koma"
+  },
+  {
+   "id": 13,
+   "name": "Action",
+   "slug": "action"
+  },
+  {
+   "id": 2279,
+   "name": "Adult",
+   "slug": "adult"
+  },
+  {
+   "id": 4,
+   "name": "Adventure",
+   "slug": "adventure"
+  },
+  {
+   "id": 1494,
+   "name": "Anthology",
+   "slug": "anthology"
+  },
+  {
+   "id": 5,
+   "name": "Comedy",
+   "slug": "comedy"
+  },
+  {
+   "id": 2028,
+   "name": "Comedy. Ecchi",
+   "slug": "comedy-ecchi"
+  },
+  {
+   "id": 54,
+   "name": "Cooking",
+   "slug": "cooking"
+  },
+  {
+   "id": 856,
+   "name": "Crime",
+   "slug": "crime"
+  },
+  {
+   "id": 1306,
+   "name": "Crossdressing",
+   "slug": "crossdressing"
+  },
+  {
+   "id": 1318,
+   "name": "Demon",
+   "slug": "demon"
+  },
+  {
+   "id": 64,
+   "name": "Demons",
+   "slug": "demons"
+  },
+  {
+   "id": 6,
+   "name": "Drama",
+   "slug": "drama"
+  },
+  {
+   "id": 14,
+   "name": "Ecchi",
+   "slug": "ecchi"
+  },
+  {
+   "id": 1837,
+   "name": "Ecchi. Comedy",
+   "slug": "ecchi-comedy"
+  },
+  {
+   "id": 7,
+   "name": "Fantasy",
+   "slug": "fantasy"
+  },
+  {
+   "id": 36,
+   "name": "Game",
+   "slug": "game"
+  },
+  {
+   "id": 149,
+   "name": "Gender Bender",
+   "slug": "gender-bender"
+  },
+  {
+   "id": 157,
+   "name": "Genderswap",
+   "slug": "genderswap"
+  },
+  {
+   "id": 1843,
+   "name": "genre drama",
+   "slug": "genre-drama"
+  },
+  {
+   "id": 1579,
+   "name": "Ghosts",
+   "slug": "ghosts"
+  },
+  {
+   "id": 56,
+   "name": "Gore",
+   "slug": "gore"
+  },
+  {
+   "id": 812,
+   "name": "Gyaru",
+   "slug": "gyaru"
+  },
+  {
+   "id": 17,
+   "name": "Harem",
+   "slug": "harem"
+  },
+  {
+   "id": 44,
+   "name": "Historical",
+   "slug": "historical"
+  },
+  {
+   "id": 211,
+   "name": "Horror",
+   "slug": "horror"
+  },
+  {
+   "id": 20,
+   "name": "Isekai",
+   "slug": "isekai"
+  },
+  {
+   "id": 742,
+   "name": "Isekai Action",
+   "slug": "isekai-action"
+  },
+  {
+   "id": 164,
+   "name": "Josei",
+   "slug": "josei"
+  },
+  {
+   "id": 5917,
+   "name": "Long Strip",
+   "slug": "long-strip"
+  },
+  {
+   "id": 65,
+   "name": "Magic",
+   "slug": "magic"
+  },
+  {
+   "id": 1527,
+   "name": "Magical Girls",
+   "slug": "magical-girls"
+  },
+  {
+   "id": 268,
+   "name": "Manga",
+   "slug": "manga"
+  },
+  {
+   "id": 32,
+   "name": "Manhua",
+   "slug": "manhua"
+  },
+  {
+   "id": 754,
+   "name": "Martial Art",
+   "slug": "martial-art"
+  },
+  {
+   "id": 8,
+   "name": "Martial arts",
+   "slug": "martial-arts"
+  },
+  {
+   "id": 22,
+   "name": "Mecha",
+   "slug": "mecha"
+  },
+  {
+   "id": 704,
+   "name": "Medical",
+   "slug": "medical"
+  },
+  {
+   "id": 1576,
+   "name": "Military",
+   "slug": "military"
+  },
+  {
+   "id": 2994,
+   "name": "mons",
+   "slug": "mons"
+  },
+  {
+   "id": 1744,
+   "name": "Monster",
+   "slug": "monster"
+  },
+  {
+   "id": 1714,
+   "name": "Monster girls",
+   "slug": "monster-girls"
+  },
+  {
+   "id": 91,
+   "name": "Monsters",
+   "slug": "monsters"
+  },
+  {
+   "id": 457,
+   "name": "Music",
+   "slug": "music"
+  },
+  {
+   "id": 30,
+   "name": "Mystery",
+   "slug": "mystery"
+  },
+  {
+   "id": 2956,
+   "name": "Ninja",
+   "slug": "ninja"
+  },
+  {
+   "id": 5002,
+   "name": "Novel",
+   "slug": "novel"
+  },
+  {
+   "id": 1501,
+   "name": "Office Workers",
+   "slug": "office-workers"
+  },
+  {
+   "id": 405,
+   "name": "Oneshot",
+   "slug": "oneshot"
+  },
+  {
+   "id": 2894,
+   "name": "Philosophical",
+   "slug": "philosophical"
+  },
+  {
+   "id": 2148,
+   "name": "Police",
+   "slug": "police"
+  },
+  {
+   "id": 313,
+   "name": "Project",
+   "slug": "project"
+  },
+  {
+   "id": 23,
+   "name": "Psychological",
+   "slug": "psychological"
+  },
+  {
+   "id": 5476,
+   "name": "Regression",
+   "slug": "regression"
+  },
+  {
+   "id": 57,
+   "name": "Reincarnation",
+   "slug": "reincarnation"
+  },
+  {
+   "id": 1532,
+   "name": "Reverse Harem",
+   "slug": "reverse-harem"
+  },
+  {
+   "id": 15,
+   "name": "Romance",
+   "slug": "romance"
+  },
+  {
+   "id": 102,
+   "name": "School",
+   "slug": "school"
+  },
+  {
+   "id": 9,
+   "name": "School life",
+   "slug": "school-life"
+  },
+  {
+   "id": 33,
+   "name": "Sci fi",
+   "slug": "sci-fi"
+  },
+  {
+   "id": 18,
+   "name": "Seinen",
+   "slug": "seinen"
+  },
+  {
+   "id": 1525,
+   "name": "SeinenAction",
+   "slug": "seinenaction"
+  },
+  {
+   "id": 1070,
+   "name": "Shotacon",
+   "slug": "shotacon"
+  },
+  {
+   "id": 110,
+   "name": "Shoujo",
+   "slug": "shoujo"
+  },
+  {
+   "id": 113,
+   "name": "Shoujo Ai",
+   "slug": "shoujo-ai"
+  },
+  {
+   "id": 10,
+   "name": "Shounen",
+   "slug": "shounen"
+  },
+  {
+   "id": 776,
+   "name": "Si-fi",
+   "slug": "si-fi"
+  },
+  {
+   "id": 11,
+   "name": "Slice of Life",
+   "slug": "slice-of-life"
+  },
+  {
+   "id": 586,
+   "name": "Smut",
+   "slug": "smut"
+  },
+  {
+   "id": 103,
+   "name": "Sports",
+   "slug": "sports"
+  },
+  {
+   "id": 274,
+   "name": "Super Power",
+   "slug": "super-power"
+  },
+  {
+   "id": 34,
+   "name": "Supernatural",
+   "slug": "supernatural"
+  },
+  {
+   "id": 2794,
+   "name": "Survival",
+   "slug": "survival"
+  },
+  {
+   "id": 181,
+   "name": "Suspense",
+   "slug": "suspense"
+  },
+  {
+   "id": 3088,
+   "name": "System",
+   "slug": "system"
+  },
+  {
+   "id": 170,
+   "name": "Thriller",
+   "slug": "thriller"
+  },
+  {
+   "id": 1592,
+   "name": "Time Travel",
+   "slug": "time-travel"
+  },
+  {
+   "id": 92,
+   "name": "Tragedy",
+   "slug": "tragedy"
+  },
+  {
+   "id": 1050,
+   "name": "Urban",
+   "slug": "urban"
+  },
+  {
+   "id": 160,
+   "name": "Vampire",
+   "slug": "vampire"
+  },
+  {
+   "id": 1093,
+   "name": "Video Games",
+   "slug": "video-games"
+  },
+  {
+   "id": 2831,
+   "name": "Villainess",
+   "slug": "villainess"
+  },
+  {
+   "id": 2490,
+   "name": "Virtual Reality",
+   "slug": "virtual-reality"
+  },
+  {
+   "id": 486,
+   "name": "Webtoons",
+   "slug": "webtoons"
+  },
+  {
+   "id": 357,
+   "name": "Yuri",
+   "slug": "yuri"
+  },
+  {
+   "id": 377,
+   "name": "Zombies",
+   "slug": "zombies"
+  }
+ ],
+ "message": "Request Accepted",
+ "status": true
+}

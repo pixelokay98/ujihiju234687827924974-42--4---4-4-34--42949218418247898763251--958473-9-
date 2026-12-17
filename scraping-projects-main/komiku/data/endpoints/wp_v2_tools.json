@@ -1,0 +1,522 @@
+[
+ {
+  "id": 411516,
+  "date": "2025-09-23T03:25:36",
+  "date_gmt": "2025-09-22T20:25:36",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=411516"
+  },
+  "modified": "2025-09-23T03:56:13",
+  "modified_gmt": "2025-09-22T20:56:13",
+  "slug": "hapus-sub-field-crawl_source-manga",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/hapus-sub-field-crawl_source-manga/",
+  "title": {
+   "rendered": "Hapus Sub Field crawl_source Manga"
+  },
+  "content": {
+   "rendered": "<p>edit dulu id crawl_website di single-tools.php</p>\n",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-411516",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/411516",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=411516"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 411342,
+  "date": "2025-09-22T03:31:48",
+  "date_gmt": "2025-09-21T20:31:48",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=411342"
+  },
+  "modified": "2025-09-22T03:31:48",
+  "modified_gmt": "2025-09-21T20:31:48",
+  "slug": "hapus-update-failed",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/hapus-update-failed/",
+  "title": {
+   "rendered": "Hapus Update = Failed"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-411342",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/411342",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=411342"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313754,
+  "date": "2025-05-06T22:12:09",
+  "date_gmt": "2025-05-06T15:12:09",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313754"
+  },
+  "modified": "2025-05-06T22:16:14",
+  "modified_gmt": "2025-05-06T15:16:14",
+  "slug": "input-link-crawl",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/input-link-crawl/",
+  "title": {
+   "rendered": "Input Link Crawl"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313754",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313754",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313754"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313085,
+  "date": "2025-05-05T15:14:14",
+  "date_gmt": "2025-05-05T08:14:14",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313085"
+  },
+  "modified": "2026-03-06T17:22:44",
+  "modified_gmt": "2026-03-06T10:22:44",
+  "slug": "upload-gambar-series",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/upload-gambar-series/",
+  "title": {
+   "rendered": "Upload Gambar Series"
+  },
+  "content": {
+   "rendered": "<p>password: 123komik123</p>\n",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313085",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313085",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313085"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313079,
+  "date": "2025-05-04T23:33:05",
+  "date_gmt": "2025-05-04T16:33:05",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313079"
+  },
+  "modified": "2025-05-04T23:33:05",
+  "modified_gmt": "2025-05-04T16:33:05",
+  "slug": "validate-crawlable-image",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/validate-crawlable-image/",
+  "title": {
+   "rendered": "Validate Crawlable Image"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313079",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313079",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313079"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313034,
+  "date": "2025-05-03T18:40:00",
+  "date_gmt": "2025-05-03T11:40:00",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313034"
+  },
+  "modified": "2025-05-03T18:40:00",
+  "modified_gmt": "2025-05-03T11:40:00",
+  "slug": "manual-create-chapter",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/manual-create-chapter/",
+  "title": {
+   "rendered": "Manual Create Chapter"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313034",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313034",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313034"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313033,
+  "date": "2025-05-03T18:14:53",
+  "date_gmt": "2025-05-03T11:14:53",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313033"
+  },
+  "modified": "2025-05-03T18:14:53",
+  "modified_gmt": "2025-05-03T11:14:53",
+  "slug": "convert-json-image-to-html",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/convert-json-image-to-html/",
+  "title": {
+   "rendered": "Convert JSON Image to HTML"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313033",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313033",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313033"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313032,
+  "date": "2025-05-03T18:06:03",
+  "date_gmt": "2025-05-03T11:06:03",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=tools&#038;p=313032"
+  },
+  "modified": "2025-05-03T18:06:03",
+  "modified_gmt": "2025-05-03T11:06:03",
+  "slug": "extract-image-url-from-html-to-json-array",
+  "status": "publish",
+  "type": "tools",
+  "link": "https://secure.komikid.org/tools/extract-image-url-from-html-to-json-array/",
+  "title": {
+   "rendered": "Extract Image URL from HTML to JSON Array"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "class_list": [
+   "post-313032",
+   "tools",
+   "type-tools",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools/313032",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tools"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/tools"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313032"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

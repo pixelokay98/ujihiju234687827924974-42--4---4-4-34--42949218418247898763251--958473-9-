@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_read",
+ "message": "Maaf, Anda tidak diizinkan mengakses koleksi font.",
+ "data": {
+  "status": 401
+ }
+}

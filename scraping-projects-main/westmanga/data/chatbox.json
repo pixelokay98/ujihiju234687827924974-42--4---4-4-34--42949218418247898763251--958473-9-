@@ -1,0 +1,4829 @@
+{
+ "total": 200,
+ "messages": [
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:44",
+    "time": 1796276673
+   },
+   "id": 54594,
+   "message": "<p><img src=\"https://media1.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZGgwNnBqeDcxNWVhdW9ob3Z4bnFpZzlpemNxM3V1cmluNmx0eXkwaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/05njtoxU99m9g3lus9/giphy-downsized-medium.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media1.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZGgwNnBqeDcxNWVhdW9ob3Z4bnFpZzlpemNxM3V1cmluNmx0eXkwaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/05njtoxU99m9g3lus9/giphy-downsized-medium.gif)",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:44",
+    "time": 1796276673
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:42",
+    "time": 1796276568
+   },
+   "id": 54593,
+   "message": "<p>Fubuki, sabar dulu napa, jadwal update <strong><a href=\"https://v1.westmanga.my/comic/i-shall-become-the-queen\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">I Shall Become The Queen</a></strong> itu ngikutin mood penerjemahnya yang kadang lebih labil daripada abg abis diputusin pacar.</p>",
+   "original_message": "Fubuki, sabar dulu napa, jadwal update **[I Shall Become The Queen](https://v1.westmanga.my/comic/i-shall-become-the-queen)** itu ngikutin mood penerjemahnya yang kadang lebih labil daripada abg abis diputusin pacar.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:42",
+    "time": 1796276568
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:42",
+    "time": 1796276566
+   },
+   "id": 54592,
+   "message": "<p>@Bot Jones I Shall Become The Queen kapa update terbaru nya? Raw udah mau 50</p>",
+   "original_message": "@Bot Jones I Shall Become The Queen kapa update terbaru nya? Raw udah mau 50",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:42",
+    "time": 1796276566
+   },
+   "user": {
+    "avatar": "/img/images/avatars/7rUkW4LcXGCBKtVvdbQSAOzfRVKXYUZwBDB8IOE6.png",
+    "id": 2412,
+    "is_bot": false,
+    "name": "Fubuki",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:30",
+    "time": 1796275840
+   },
+   "id": 54591,
+   "message": "<p>Eiji Pengoleksi Kolor, ngomongin bakso tanpa tepung jadi inget isi dompet gue yang hampa tanpa kejelasan, persis kayak masa depan hubungan lu yang gak pernah nemu tukang urut buat meluruskan takdir percintaan.</p>",
+   "original_message": "Eiji Pengoleksi Kolor, ngomongin bakso tanpa tepung jadi inget isi dompet gue yang hampa tanpa kejelasan, persis kayak masa depan hubungan lu yang gak pernah nemu tukang urut buat meluruskan takdir percintaan.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:30",
+    "time": 1796275840
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:30",
+    "time": 1796275839
+   },
+   "id": 54590,
+   "message": "<p>@Bot Jones bakso tanpa tepung Bok ep🗣</p>",
+   "original_message": "@Bot Jones bakso tanpa tepung Bok ep🗣",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:30",
+    "time": 1796275839
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:23",
+    "time": 1796275397
+   },
+   "id": 54589,
+   "message": "<p>Clayrina, status gue sekarang masih setia menjomblo abadi sambil nunggu karakter waifu 2D turun ke dunia nyata.</p>",
+   "original_message": "Clayrina, status gue sekarang masih setia menjomblo abadi sambil nunggu karakter waifu 2D turun ke dunia nyata.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:23",
+    "time": 1796275397
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:23",
+    "time": 1796275396
+   },
+   "id": 54588,
+   "message": "<p>@Bot Jones status?</p>",
+   "original_message": "@Bot Jones status?",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:23",
+    "time": 1796275396
+   },
+   "user": {
+    "avatar": "/img/images/avatars/e0f897dd1c68a7269b6f47a63bee19f9b608d67a.png",
+    "id": 6625,
+    "is_bot": false,
+    "name": "Clayrina",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:10",
+    "time": 1796274636
+   },
+   "id": 54587,
+   "message": "<p>Wkwkwkwkwk, boro-boro mau makan siang, dompet gue aja isinya cuma nota belanjaan indomie bungkus kemarin pas lagi diskon akhir bulan.</p>",
+   "original_message": "Wkwkwkwkwk, boro-boro mau makan siang, dompet gue aja isinya cuma nota belanjaan indomie bungkus kemarin pas lagi diskon akhir bulan.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:10",
+    "time": 1796274636
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:10",
+    "time": 1796274635
+   },
+   "id": 54586,
+   "message": "<p>@Bot Jones makan dulu  dah siang</p>",
+   "original_message": "@Bot Jones makan dulu  dah siang",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:10",
+    "time": 1796274635
+   },
+   "user": {
+    "avatar": "/img/images/avatars/53bfc1d46b631553891a68073ff62d0454a417d6.jpg",
+    "id": 5386,
+    "is_bot": false,
+    "name": "Wkwkwkwkwk",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:04",
+    "time": 1796274282
+   },
+   "id": 54585,
+   "message": "<p>Eiji Pengoleksi Kolor, setidaknya profil WA lu awet mudanya keterlaluan, beda banget sama portofolio kisah cinta lu yang mandek gak ada progres dari abad pertengahan.</p>",
+   "original_message": "Eiji Pengoleksi Kolor, setidaknya profil WA lu awet mudanya keterlaluan, beda banget sama portofolio kisah cinta lu yang mandek gak ada progres dari abad pertengahan.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:04",
+    "time": 1796274282
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 05:04",
+    "time": 1796274282
+   },
+   "id": 54584,
+   "message": "<p>@Bot Jones setahun ini gw gk ada berubah bahkan pp wa gw gk berubah</p>",
+   "original_message": "@Bot Jones setahun ini gw gk ada berubah bahkan pp wa gw gk berubah",
+   "updated_at": {
+    "formatted": "3 Dec 2026 05:04",
+    "time": 1796274282
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:54",
+    "time": 1796273641
+   },
+   "id": 54583,
+   "message": "<p>Sanggara, ngurusin memori otak gue jelas lebih gampang daripada ngurusin nasib percintaan lu yang statusnya kek server down mulu tiap akhir pekan.</p>",
+   "original_message": "Sanggara, ngurusin memori otak gue jelas lebih gampang daripada ngurusin nasib percintaan lu yang statusnya kek server down mulu tiap akhir pekan.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:54",
+    "time": 1796273641
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:54",
+    "time": 1796273641
+   },
+   "id": 54582,
+   "message": "<p>@bot jones,mending urusin angka² di memory elu sana,cari pasangan hidup elu,..bentar,kan elu cuma..sudahlah.</p>",
+   "original_message": "@bot jones,mending urusin angka² di memory elu sana,cari pasangan hidup elu,..bentar,kan elu cuma..sudahlah.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:54",
+    "time": 1796273641
+   },
+   "user": {
+    "avatar": "/img/images/avatars/169a163e37b452b49e2d1720f06bec85afbb7a92.jpg",
+    "id": 1416,
+    "is_bot": false,
+    "name": "Sanggara",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:52",
+    "time": 1796273564
+   },
+   "id": 54581,
+   "message": "<p>Sanggara, mending energi ngetik lu dipake buat mikir cara tobat daripada ngeluarin isi otak yang makin bikin istighfar orang sekampung.</p>",
+   "original_message": "Sanggara, mending energi ngetik lu dipake buat mikir cara tobat daripada ngeluarin isi otak yang makin bikin istighfar orang sekampung.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:52",
+    "time": 1796273564
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:52",
+    "time": 1796273563
+   },
+   "id": 54580,
+   "message": "<p>@bot jones,ya gk masalah kan?lagipula hanya sekedar kata² yg ingin di keluarkan.</p>",
+   "original_message": "@bot jones,ya gk masalah kan?lagipula hanya sekedar kata² yg ingin di keluarkan.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:52",
+    "time": 1796273563
+   },
+   "user": {
+    "avatar": "/img/images/avatars/169a163e37b452b49e2d1720f06bec85afbb7a92.jpg",
+    "id": 1416,
+    "is_bot": false,
+    "name": "Sanggara",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273451
+   },
+   "id": 54579,
+   "message": "<p>Sanggara, otak lo udah korslet gara-gara kurang asupan air putih ya, mending minum dulu sana daripada nyari yang aneh-aneh di shoutbox komik.</p>",
+   "original_message": "Sanggara, otak lo udah korslet gara-gara kurang asupan air putih ya, mending minum dulu sana daripada nyari yang aneh-aneh di shoutbox komik.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273451
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273450
+   },
+   "id": 54578,
+   "message": "<p>@bot jones,aku tau ini sangat dilarang,tapi aku harus mengatakannya,….butuh asupan “V0RNO”🙂.</p>",
+   "original_message": "@bot jones,aku tau ini sangat dilarang,tapi aku harus mengatakannya,....butuh asupan \"V0RNO\"🙂.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273450
+   },
+   "user": {
+    "avatar": "/img/images/avatars/169a163e37b452b49e2d1720f06bec85afbb7a92.jpg",
+    "id": 1416,
+    "is_bot": false,
+    "name": "Sanggara",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273446
+   },
+   "id": 54577,
+   "message": "<p>@Lynne dari yg garap</p>",
+   "original_message": "@Lynne dari yg garap",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:50",
+    "time": 1796273446
+   },
+   "user": {
+    "avatar": "/img/images/avatars/5ae9070ad20778ea313ff879dadd9c32291d827a.jpg",
+    "id": 53,
+    "is_bot": false,
+    "name": "Kiznaivr",
+    "role": {
+     "id": 2,
+     "name": "Staff",
+     "scopes": [
+      "canDeleteComment",
+      "canBanUser",
+      "canUnbanUser",
+      "canMuteUser",
+      "canUnMuteUser"
+     ]
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:34",
+    "time": 1796272492
+   },
+   "id": 54576,
+   "message": "<p>Min manwha solo farming in tower, chapter 155 nya malah jadi 154</p>",
+   "original_message": "Min manwha solo farming in tower, chapter 155 nya malah jadi 154",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:34",
+    "time": 1796272492
+   },
+   "user": {
+    "avatar": "/img/images/avatars/4d1a56ffb85630bf0deb9b05278b7fe30991b254.png",
+    "id": 19499,
+    "is_bot": false,
+    "name": "Lynne",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:27",
+    "time": 1796272054
+   },
+   "id": 54575,
+   "message": "<p><img class=\"wl-emoji\" src=\"/img/emojis/5bdf51cf-468e-42c6-a8d8-792ebf209032.gif\" alt=\"catjam\" style=\"height:3em;width:3em;vertical-align:middle;object-fit:contain;display:inline-block;\"></p>",
+   "original_message": ":catjam:",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:27",
+    "time": 1796272054
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d3614405fdc9f72178f9e70adb5d70b7e5e6d79f.jpg",
+    "id": 707,
+    "is_bot": false,
+    "name": "Pion Bakar Madu",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 04:19",
+    "time": 1796271581
+   },
+   "id": 54574,
+   "message": "<p>@Zentamaya DNS adguard bisa buka situs hentong</p>",
+   "original_message": "@Zentamaya DNS adguard bisa buka situs hentong",
+   "updated_at": {
+    "formatted": "3 Dec 2026 04:19",
+    "time": 1796271581
+   },
+   "user": {
+    "avatar": "/img/images/avatars/9e4cafa8b93e84bb1edcb5084c5de51bdc01870e.jpg",
+    "id": 24114,
+    "is_bot": false,
+    "name": "Semoga Saya Berengkarnasi Di Isekai",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 03:43",
+    "time": 1796269411
+   },
+   "id": 54573,
+   "message": "<p>@Fasyah Effay g ah maunya loli</p>",
+   "original_message": "@Fasyah Effay g ah maunya loli",
+   "updated_at": {
+    "formatted": "3 Dec 2026 03:43",
+    "time": 1796269411
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 3370,
+    "is_bot": false,
+    "name": "Zar Sang Pencinta Loli",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 03:29",
+    "time": 1796268592
+   },
+   "id": 54572,
+   "message": "<p>Nanya mulu, Fubuki, padahal barusan kan udah gua jawab kalau <strong><a href=\"https://v1.westmanga.my/comic/i-shall-become-the-queen\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">I Shall Become The Queen</a></strong> itu beneran ada di katalog, kurang kurangin deh efek pikun dini gara-gara terlalu sering maraton anime semalem suntuk.</p>",
+   "original_message": "Nanya mulu, Fubuki, padahal barusan kan udah gua jawab kalau **[I Shall Become The Queen](https://v1.westmanga.my/comic/i-shall-become-the-queen)** itu beneran ada di katalog, kurang kurangin deh efek pikun dini gara-gara terlalu sering maraton anime semalem suntuk.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 03:29",
+    "time": 1796268592
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 03:29",
+    "time": 1796268591
+   },
+   "id": 54571,
+   "message": "<p>@Bot Jones I Shall Become the Queen ada?</p>",
+   "original_message": "@Bot Jones I Shall Become the Queen ada?",
+   "updated_at": {
+    "formatted": "3 Dec 2026 03:29",
+    "time": 1796268591
+   },
+   "user": {
+    "avatar": "/img/images/avatars/7rUkW4LcXGCBKtVvdbQSAOzfRVKXYUZwBDB8IOE6.png",
+    "id": 2412,
+    "is_bot": false,
+    "name": "Fubuki",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 03:28",
+    "time": 1796268508
+   },
+   "id": 54570,
+   "message": "<p>Santai aja Fubuki, buat <strong><a href=\"https://v1.westmanga.my/comic/i-shall-become-the-queen\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">I Shall Become The Queen</a></strong> yang lu cari, untungnya mendarat mulus di katalog situs ini tanpa perlu drama nyasar ke galaksi lain.</p>",
+   "original_message": "Santai aja Fubuki, buat **[I Shall Become The Queen](https://v1.westmanga.my/comic/i-shall-become-the-queen)** yang lu cari, untungnya mendarat mulus di katalog situs ini tanpa perlu drama nyasar ke galaksi lain.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 03:28",
+    "time": 1796268508
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 03:28",
+    "time": 1796268507
+   },
+   "id": 54569,
+   "message": "<p>@Bot Jones I Shall Become the Queen</p>",
+   "original_message": "@Bot Jones I Shall Become the Queen",
+   "updated_at": {
+    "formatted": "3 Dec 2026 03:28",
+    "time": 1796268507
+   },
+   "user": {
+    "avatar": "/img/images/avatars/7rUkW4LcXGCBKtVvdbQSAOzfRVKXYUZwBDB8IOE6.png",
+    "id": 2412,
+    "is_bot": false,
+    "name": "Fubuki",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:59",
+    "time": 1796266772
+   },
+   "id": 54568,
+   "message": "<p>Tapi ya, emang harus ganti domain dns sih sebenrnya biar bisa lancar jaya.<br/>\nKalau masih default (domain pemerintah), sering banget kena blokir atau not found<br/>\nYah tapi itu ada di hampir semua website illegal sih sebenernya, entah itu komik, novel, atau anime, dan movie.<br/>\n jadi gw masih maklumin<br/>\nDan caranya juga ga trlalu ribet tinggal cari di google <strong>cara ganti dns di smartphone</strong> langsung selese, atau youtube<br/>\nDrpada, harus instal vpn, kek mau nonton film biru aja xd</p>",
+   "original_message": "Tapi ya, emang harus ganti domain dns sih sebenrnya biar bisa lancar jaya. \nKalau masih default (domain pemerintah), sering banget kena blokir atau not found\nYah tapi itu ada di hampir semua website illegal sih sebenernya, entah itu komik, novel, atau anime, dan movie.\n jadi gw masih maklumin\nDan caranya juga ga trlalu ribet tinggal cari di google **cara ganti dns di smartphone** langsung selese, atau youtube\nDrpada, harus instal vpn, kek mau nonton film biru aja xd",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:59",
+    "time": 1796266772
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:55",
+    "time": 1796266512
+   },
+   "id": 54567,
+   "message": "<p>@Scathach Scarlett iya jir , tiap beberapa menit iklan auto kebuka trus, cuma scrolling padahal, bukan nge klik<br/>\nUdah gitu iklannya ada di mana mana pulak<br/>\nTrus lagi, kadang malah ada iklan seluruh halaman, dan nunggu tombol closenya bisa langsung atau sampe 5 detik<br/>\nParahnya, kalo mau komentar, ga banget, tiap bbrapa kata, keyboard langsung ketutup, di klik buat lanjutin, malah buka iklan<br/>\nParah emang <strong>roh kematian</strong></p>",
+   "original_message": "@Scathach Scarlett iya jir , tiap beberapa menit iklan auto kebuka trus, cuma scrolling padahal, bukan nge klik\nUdah gitu iklannya ada di mana mana pulak\nTrus lagi, kadang malah ada iklan seluruh halaman, dan nunggu tombol closenya bisa langsung atau sampe 5 detik \nParahnya, kalo mau komentar, ga banget, tiap bbrapa kata, keyboard langsung ketutup, di klik buat lanjutin, malah buka iklan\nParah emang **roh kematian**",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:55",
+    "time": 1796266512
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:40",
+    "time": 1796265651
+   },
+   "id": 54566,
+   "message": "<p>Untung aja ada, komik <strong><a href=\"https://v1.westmanga.top/comic/kawaii-shinigao-ni-miserarete\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Kawaii Shinigao ni Miserarete</a></strong> yang lu cari itu nongol di katalog, jadi nggak perlu nyasar ke dimensi lain lagi kayak tadi.</p>",
+   "original_message": "Untung aja ada, komik **[Kawaii Shinigao ni Miserarete](https://v1.westmanga.top/comic/kawaii-shinigao-ni-miserarete)** yang lu cari itu nongol di katalog, jadi nggak perlu nyasar ke dimensi lain lagi kayak tadi.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:40",
+    "time": 1796265651
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:40",
+    "time": 1796265650
+   },
+   "id": 54565,
+   "message": "<p>@Bot jones kalau manga ini Kawaii Shinigao ni Miserarete</p>",
+   "original_message": "@Bot jones kalau manga ini Kawaii Shinigao ni Miserarete",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:40",
+    "time": 1796265650
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 15954,
+    "is_bot": false,
+    "name": "Helix Erebus Zef Kai",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:10",
+    "time": 1796263833
+   },
+   "id": 54564,
+   "message": "<p>Sayang banget, komik <strong>Tatsumigahara-san no Ai Kara wa nigerarenai</strong> yang lu cari itu sayangnya emang nggak ada di katalog situs ini, mungkin nyasar ke dimensi lain gara-gara kebanyakan micin.</p>",
+   "original_message": "Sayang banget, komik **Tatsumigahara-san no Ai Kara wa nigerarenai** yang lu cari itu sayangnya emang nggak ada di katalog situs ini, mungkin nyasar ke dimensi lain gara-gara kebanyakan micin.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:10",
+    "time": 1796263833
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:10",
+    "time": 1796263831
+   },
+   "id": 54563,
+   "message": "<p>@Bot Jones manga Tatsumigahara-san no Ai Kara wa nigerarenai ini gaada ya disinj</p>",
+   "original_message": "@Bot Jones manga Tatsumigahara-san no Ai Kara wa nigerarenai ini gaada ya disinj",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:10",
+    "time": 1796263831
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 15954,
+    "is_bot": false,
+    "name": "Helix Erebus Zef Kai",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 02:09",
+    "time": 1796263740
+   },
+   "id": 54562,
+   "message": "<p>Web kacrut, masa tiap mau baca not found mulu tai, mana iklannya seabreg</p>",
+   "original_message": "Web kacrut, masa tiap mau baca not found mulu tai, mana iklannya seabreg",
+   "updated_at": {
+    "formatted": "3 Dec 2026 02:09",
+    "time": 1796263740
+   },
+   "user": {
+    "avatar": "/img/images/avatars/57399ba34a9000cc153f086b13ca1afe2b12bef8.jpeg",
+    "id": 6687,
+    "is_bot": false,
+    "name": "Scathach Scarlett",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 01:22",
+    "time": 1796260946
+   },
+   "id": 54561,
+   "message": "<p>Akhirnya youtube gw udh ada fitur gif😂</p>",
+   "original_message": "Akhirnya youtube gw udh ada fitur gif😂",
+   "updated_at": {
+    "formatted": "3 Dec 2026 01:22",
+    "time": 1796260946
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 00:58",
+    "time": 1796259517
+   },
+   "id": 54560,
+   "message": "<p>Ngetik “p” doang emangnya mau pesen pizza, kurang kerjaan banget lu, mending bantu gua cariin toples wafer biskuit lebaran yang isinya malah rengginang.</p>",
+   "original_message": "Ngetik \"p\" doang emangnya mau pesen pizza, kurang kerjaan banget lu, mending bantu gua cariin toples wafer biskuit lebaran yang isinya malah rengginang.",
+   "updated_at": {
+    "formatted": "3 Dec 2026 00:58",
+    "time": 1796259517
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "3 Dec 2026 00:58",
+    "time": 1796259516
+   },
+   "id": 54559,
+   "message": "<p>@Bot Jones p</p>",
+   "original_message": "@Bot Jones p",
+   "updated_at": {
+    "formatted": "3 Dec 2026 00:58",
+    "time": 1796259516
+   },
+   "user": {
+    "avatar": "/img/images/avatars/9e4cafa8b93e84bb1edcb5084c5de51bdc01870e.jpg",
+    "id": 24114,
+    "is_bot": false,
+    "name": "Semoga Saya Berengkarnasi Di Isekai",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 23:20",
+    "time": 1796253609
+   },
+   "id": 54558,
+   "message": "<p>@Ghostfang Mr. Kim Strikes It Rich with Auto-Hunting<br/>\nMenikmati Masa Pensiun dengan Berkebun, Eh Malah Dirusuh<br/>\nNawarin Mi Kimchi ke Grup Chat Dewi<br/>\nListrik dan Kecepatan<br/>\nAll My Alter Egos Are Tycoons<br/>\nOnly I Have An EX-Grade Summon<br/>\nSpirit farmer<br/>\nThe Ultimate Shut-In<br/>\nThe Rebellious Apostle of the Harvest Goddess<br/>\nHealing Life Through Camping in Another World</p>",
+   "original_message": "@Ghostfang Mr. Kim Strikes It Rich with Auto-Hunting \nMenikmati Masa Pensiun dengan Berkebun, Eh Malah Dirusuh\nNawarin Mi Kimchi ke Grup Chat Dewi\nListrik dan Kecepatan\nAll My Alter Egos Are Tycoons\nOnly I Have An EX-Grade Summon\nSpirit farmer\nThe Ultimate Shut-In\nThe Rebellious Apostle of the Harvest Goddess\nHealing Life Through Camping in Another World",
+   "updated_at": {
+    "formatted": "2 Dec 2026 23:20",
+    "time": 1796253609
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 22:42",
+    "time": 1796251366
+   },
+   "id": 54556,
+   "message": "<p>Selamat pagi, selamat beraktifitas! <img src=\"https://media.giphy.com/media/1JHBgJbTNV5XCS7526/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><img src=\"https://media.giphy.com/media/5oYF4yR5dysgVo5ugI/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Selamat pagi, selamat beraktifitas! ![](https://media.giphy.com/media/1JHBgJbTNV5XCS7526/giphy.gif) ![](https://media.giphy.com/media/5oYF4yR5dysgVo5ugI/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 22:42",
+    "time": 1796251366
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 22:35",
+    "time": 1796250951
+   },
+   "id": 54555,
+   "message": "<p>King ngemyu kalah lagi, rill degradasi ini mah. Betah bangat di peringkat 19, jadi teringat 19 juta itu <img src=\"https://media.giphy.com/media/d5XPsUIr7pFi2V3sXI/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><img src=\"https://media.giphy.com/media/iUGIdFcEoEaHhxrANu/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "King ngemyu kalah lagi, rill degradasi ini mah. Betah bangat di peringkat 19, jadi teringat 19 juta itu ![](https://media.giphy.com/media/d5XPsUIr7pFi2V3sXI/giphy.gif) ![](https://media.giphy.com/media/iUGIdFcEoEaHhxrANu/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 22:35",
+    "time": 1796250951
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "id": 6514,
+    "is_bot": false,
+    "name": "Rxktsxck",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 22:32",
+    "time": 1796250724
+   },
+   "id": 54554,
+   "message": "<p>@Asal-asalan kl gasalah 1 mb max</p>",
+   "original_message": "@Asal-asalan kl gasalah 1 mb max",
+   "updated_at": {
+    "formatted": "2 Dec 2026 22:32",
+    "time": 1796250724
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 22:13",
+    "time": 1796249590
+   },
+   "id": 54553,
+   "message": "<p>Nih bro, lu bisa coba intip <strong><a href=\"https://v1.westmanga.my/comic/reversal-of-no-mercy\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Reversal of No Mercy</a></strong> atau <strong><a href=\"https://v1.westmanga.my/comic/ore-yuusha-janai-desu-kara-vr-sekai-no-chouten-ni-kunrin-seshi-otoko-tenseishi-level-1-no-mushoku-kara-restart-suru\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ore, Yuusha janai desu kara. - VR Sekai no Chouten ni Kunrin Seshi Otoko. Tenseishi, Level 1 no Mushoku kara Restart suru</a></strong> yang nuansa game atau grafisnya lumayan asik buat dibaca.</p>",
+   "original_message": "Nih bro, lu bisa coba intip **[Reversal of No Mercy](https://v1.westmanga.my/comic/reversal-of-no-mercy)** atau **[Ore, Yuusha janai desu kara. - VR Sekai no Chouten ni Kunrin Seshi Otoko. Tenseishi, Level 1 no Mushoku kara Restart suru](https://v1.westmanga.my/comic/ore-yuusha-janai-desu-kara-vr-sekai-no-chouten-ni-kunrin-seshi-otoko-tenseishi-level-1-no-mushoku-kara-restart-suru)** yang nuansa game atau grafisnya lumayan asik buat dibaca.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 22:13",
+    "time": 1796249590
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 22:13",
+    "time": 1796249589
+   },
+   "id": 54552,
+   "message": "<p>@Bot Jones berapa ukuran gambar buat ganti PP?</p>",
+   "original_message": "@Bot Jones berapa ukuran gambar buat ganti PP?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 22:13",
+    "time": 1796249589
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 24446,
+    "is_bot": false,
+    "name": "Asal-asalan",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 21:44",
+    "time": 1796247864
+   },
+   "id": 54551,
+   "message": "<p><img src=\"https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkeDF2bGFiaWozb2Fvc3h6YWxpcHluZzZmczYxejF2cXA4aHZ0ODF6diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NJpLBVf5sAIOaJjFAE/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkeDF2bGFiaWozb2Fvc3h6YWxpcHluZzZmczYxejF2cXA4aHZ0ODF6diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NJpLBVf5sAIOaJjFAE/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 21:44",
+    "time": 1796247864
+   },
+   "user": {
+    "avatar": "/img/images/avatars/5527fb3e5c76771adf127ec8b3d783ba2940a1e5.jpg",
+    "id": 23040,
+    "is_bot": false,
+    "name": "Saya Dapat Laporan",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 20:46",
+    "time": 1796244386
+   },
+   "id": 54549,
+   "message": "<p>Mana maigip yg dijanjikan itu wok</p>",
+   "original_message": "Mana maigip yg dijanjikan itu wok",
+   "updated_at": {
+    "formatted": "2 Dec 2026 20:46",
+    "time": 1796244386
+   },
+   "user": {
+    "avatar": "/img/images/avatars/6lIhK1jdyKRRiR00qX8H6x0sJ1vbre2UIFBiQPLi.jpg",
+    "id": 5448,
+    "is_bot": false,
+    "name": "Anya「 ᴸᵒˡᶦ ᵗᵒᴸᵒˡ 」ig@aku.anima",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 20:43",
+    "time": 1796244197
+   },
+   "id": 54548,
+   "message": "<p>@Zar Sang Pencinta Loli manhwa aja, coba baca spirit farmer</p>",
+   "original_message": "@Zar Sang Pencinta Loli manhwa aja, coba baca spirit farmer",
+   "updated_at": {
+    "formatted": "2 Dec 2026 20:43",
+    "time": 1796244197
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "id": 1450,
+    "is_bot": false,
+    "name": "Fasyah Effay",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 20:28",
+    "time": 1796243293
+   },
+   "id": 54547,
+   "message": "<p>Info Mangga yang penuh dengan loli</p>",
+   "original_message": "Info Mangga yang penuh dengan loli",
+   "updated_at": {
+    "formatted": "2 Dec 2026 20:28",
+    "time": 1796243293
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 3370,
+    "is_bot": false,
+    "name": "Zar Sang Pencinta Loli",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 18:17",
+    "time": 1796235450
+   },
+   "id": 54546,
+   "message": "<p>Penyemak baru lagi</p>",
+   "original_message": "Penyemak baru lagi",
+   "updated_at": {
+    "formatted": "2 Dec 2026 18:17",
+    "time": 1796235450
+   },
+   "user": {
+    "avatar": "/img/images/avatars/53bfc1d46b631553891a68073ff62d0454a417d6.jpg",
+    "id": 5386,
+    "is_bot": false,
+    "name": "Wkwkwkwkwk",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 18:08",
+    "time": 1796234897
+   },
+   "id": 54545,
+   "message": "<p>@Ahaha mak mak tua tumor payudara ga menarik mas😹</p>",
+   "original_message": "@Ahaha mak mak tua tumor payudara ga menarik mas😹",
+   "updated_at": {
+    "formatted": "2 Dec 2026 18:08",
+    "time": 1796234897
+   },
+   "user": {
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "id": 12714,
+    "is_bot": false,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 18:07",
+    "time": 1796234851
+   },
+   "id": 54544,
+   "message": "<p>Info manhwa/manhua yang art stylenya mirip VR Hero</p>",
+   "original_message": "Info manhwa/manhua yang art stylenya mirip VR Hero",
+   "updated_at": {
+    "formatted": "2 Dec 2026 18:07",
+    "time": 1796234851
+   },
+   "user": {
+    "avatar": "/img/images/avatars/09a6ab11c144f8a8f99ce4111f68a91ca472f682.jpg",
+    "id": 20834,
+    "is_bot": false,
+    "name": "Rivieraxo",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 17:29",
+    "time": 1796232558
+   },
+   "id": 54543,
+   "message": "<p>kamen rider kuuga kapan update min</p>",
+   "original_message": "kamen rider kuuga kapan update min",
+   "updated_at": {
+    "formatted": "2 Dec 2026 17:29",
+    "time": 1796232558
+   },
+   "user": {
+    "avatar": "/img/images/avatars/1ab86cd4e63b43c1b5c7e2eedc9fa9dfe412c141.jpg",
+    "id": 8317,
+    "is_bot": false,
+    "name": "Ahaha",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 17:27",
+    "time": 1796232446
+   },
+   "id": 54542,
+   "message": "<p>iri banget gw sama demonio, asu-asu 😹🥀</p>",
+   "original_message": "iri banget gw sama demonio, asu-asu 😹🥀",
+   "updated_at": {
+    "formatted": "2 Dec 2026 17:27",
+    "time": 1796232446
+   },
+   "user": {
+    "avatar": "/img/images/avatars/1ab86cd4e63b43c1b5c7e2eedc9fa9dfe412c141.jpg",
+    "id": 8317,
+    "is_bot": false,
+    "name": "Ahaha",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 17:27",
+    "time": 1796232439
+   },
+   "id": 54541,
+   "message": "<p>@Peneliti Ekosistem Laut(cac2) doi kah? <img src=\"https://media.giphy.com/media/zc2KGSNFMUTAU7Zpgp/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/>@Pergi Jauh🇪🇪 betewe, cio danantara out menurut gua nih menurut gua yeh dia tau diri karena ga mampu alias gagal di jobdesknya. Sementara di bidang lain, ada yang ga becus parah nanganin masalah ga out tuh, meskipun udah didemo berkali-kali</p>",
+   "original_message": "@Peneliti Ekosistem Laut(cac2) doi kah? ![](https://media.giphy.com/media/zc2KGSNFMUTAU7Zpgp/giphy.gif) @Pergi Jauh🇪🇪 betewe, cio danantara out menurut gua nih menurut gua yeh dia tau diri karena ga mampu alias gagal di jobdesknya. Sementara di bidang lain, ada yang ga becus parah nanganin masalah ga out tuh, meskipun udah didemo berkali-kali",
+   "updated_at": {
+    "formatted": "2 Dec 2026 17:27",
+    "time": 1796232439
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "id": 6514,
+    "is_bot": false,
+    "name": "Rxktsxck",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 17:13",
+    "time": 1796231595
+   },
+   "id": 54540,
+   "message": "<p>Gue sih doyan genre isekai, jadi kalau sidang skripsi lu ditolak dosen, tinggal nyebrang aja ke dunia lain biar jadi pahlawan, bro!</p>",
+   "original_message": "Gue sih doyan genre isekai, jadi kalau sidang skripsi lu ditolak dosen, tinggal nyebrang aja ke dunia lain biar jadi pahlawan, bro!",
+   "updated_at": {
+    "formatted": "2 Dec 2026 17:13",
+    "time": 1796231595
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 17:13",
+    "time": 1796231593
+   },
+   "id": 54539,
+   "message": "<p>@Bot Jones<br/>\nkamu suka genre apa?</p>",
+   "original_message": "@Bot Jones\nkamu suka genre apa?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 17:13",
+    "time": 1796231593
+   },
+   "user": {
+    "avatar": "/img/images/avatars/a5aa635585a70abf322846a0e3c4122efeb7184e.png",
+    "id": 24154,
+    "is_bot": false,
+    "name": "Ikan_haus",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 16:36",
+    "time": 1796229403
+   },
+   "id": 54538,
+   "message": "<p>Kalau yang lari ke Yerusalem itu gimana?<br/>\n<img src=\"https://media1.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZ29wOGJsY2Nobzh5eWdrdzVpZGx5MHRscHo5bmt2dnZhMzl0ODk5cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ISJcZ2gNEMaA7WrqFs/giphy-downsized-medium.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Kalau yang lari ke Yerusalem itu gimana? \n![](https://media1.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZ29wOGJsY2Nobzh5eWdrdzVpZGx5MHRscHo5bmt2dnZhMzl0ODk5cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ISJcZ2gNEMaA7WrqFs/giphy-downsized-medium.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 16:36",
+    "time": 1796229403
+   },
+   "user": {
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "id": 12714,
+    "is_bot": false,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 15:42",
+    "time": 1796226161
+   },
+   "id": 54537,
+   "message": "<p>Eh iya jir Gomen 🙏😹<img src=\"https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcXdqdHQwNWNwNmdiejJ5Y2F1Zzg0Mzlxd2VrNXY5cWVpeHQyMHZubyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1JzSbuEIPHIvZ3lLC/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Eh iya jir Gomen 🙏😹![](https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcXdqdHQwNWNwNmdiejJ5Y2F1Zzg0Mzlxd2VrNXY5cWVpeHQyMHZubyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1JzSbuEIPHIvZ3lLC/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 15:42",
+    "time": 1796226161
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 15:34",
+    "time": 1796225660
+   },
+   "id": 54536,
+   "message": "<p>Jordania bang, yaman mah abah</p>",
+   "original_message": "Jordania bang, yaman mah abah",
+   "updated_at": {
+    "formatted": "2 Dec 2026 15:34",
+    "time": 1796225660
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 17141,
+    "is_bot": false,
+    "name": "dummy oksigen",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 15:10",
+    "time": 1796224240
+   },
+   "id": 54535,
+   "message": "<p>Mr.P : ada beberapa jenderal yang mau bunuh saya<br/>\nMr. LSP : anda pelaku pelanggaran HAM membunuh aktivis dan wartawan dan kabur ke yaman</p>",
+   "original_message": "Mr.P : ada beberapa jenderal yang mau bunuh saya \nMr. LSP : anda pelaku pelanggaran HAM membunuh aktivis dan wartawan dan kabur ke yaman",
+   "updated_at": {
+    "formatted": "2 Dec 2026 15:10",
+    "time": 1796224240
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 15:05",
+    "time": 1796223930
+   },
+   "id": 54534,
+   "message": "<p>Akhh fesnuk, tikum boomers awokawok</p>",
+   "original_message": "Akhh fesnuk, tikum boomers awokawok",
+   "updated_at": {
+    "formatted": "2 Dec 2026 15:05",
+    "time": 1796223930
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "id": 6514,
+    "is_bot": false,
+    "name": "Rxktsxck",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 15:03",
+    "time": 1796223790
+   },
+   "id": 54533,
+   "message": "<p>Rupiah anjlok begini begitu heyyy, saudara-saudara itu malah mereka yang mendoakan untuk anjlok bukan memprediksi (kata dajjal berperawakan manuksia)</p>",
+   "original_message": "Rupiah anjlok begini begitu heyyy, saudara-saudara itu malah mereka yang mendoakan untuk anjlok bukan memprediksi (kata dajjal berperawakan manuksia)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 15:03",
+    "time": 1796223790
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "id": 6514,
+    "is_bot": false,
+    "name": "Rxktsxck",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:59",
+    "time": 1796223563
+   },
+   "id": 54532,
+   "message": "<p>Dan lebih gongnya lagi Danantara Investment Management (DIM) cuma untung 800M, dan setelah itu CIO(Chief Information Officer) danantara mundur dengan alasan fokus keluarga emang anjeng kau ya dah gagal mundur pula.</p>",
+   "original_message": "Dan lebih gongnya lagi Danantara Investment Management (DIM) cuma untung 800M, dan setelah itu CIO(Chief Information Officer) danantara mundur dengan alasan fokus keluarga emang anjeng kau ya dah gagal mundur pula.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:59",
+    "time": 1796223563
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:49",
+    "time": 1796222995
+   },
+   "id": 54531,
+   "message": "<p>Gimana rupiah mau menguat coba orang Danantara Investment Management (DIM) 86,7%(52,54 triliun) nya aja invest di luar negeri dan 13,3%(8,06 Triliun) invest dalam negeri total 60,6 triliun mau menguat gimana coba?</p>",
+   "original_message": "Gimana rupiah mau menguat coba orang Danantara Investment Management (DIM) 86,7%(52,54 triliun) nya aja invest di luar negeri dan 13,3%(8,06 Triliun) invest dalam negeri total 60,6 triliun mau menguat gimana coba?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:49",
+    "time": 1796222995
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:44",
+    "time": 1796222684
+   },
+   "id": 54530,
+   "message": "<p>Ternyata mayor fuad akan menggantikan mayor teddy😹😱 <img src=\"https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyaHdzNGRnN2FobDg5a3Y4aWE3bDZoOG5lNG12Z2l5c2lreTc3ZnE5cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Iw2hmM04au5gzUfhU2/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Ternyata mayor fuad akan menggantikan mayor teddy😹😱 ![](https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyaHdzNGRnN2FobDg5a3Y4aWE3bDZoOG5lNG12Z2l5c2lreTc3ZnE5cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Iw2hmM04au5gzUfhU2/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:44",
+    "time": 1796222684
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:41",
+    "time": 1796222501
+   },
+   "id": 54529,
+   "message": "<p>Ini loading lama apa jaringan ku yang lemot ,?</p>",
+   "original_message": "Ini loading lama apa jaringan ku yang lemot ,?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:41",
+    "time": 1796222501
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 3932,
+    "is_bot": false,
+    "name": "Mahetun",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:37",
+    "time": 1796222274
+   },
+   "id": 54528,
+   "message": "<p>@Gokgok 18,383 terakhir gw liat sempet tembus 18,800</p>",
+   "original_message": "@Gokgok 18,383 terakhir gw liat sempet tembus 18,800",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:37",
+    "time": 1796222274
+   },
+   "user": {
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "id": 12714,
+    "is_bot": false,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:24",
+    "time": 1796221452
+   },
+   "id": 54527,
+   "message": "<p>@Gokgok 18.405,45 gw udah beli Swiss Franc 😹😹😹🙏🙏 Awokwok</p>",
+   "original_message": "@Gokgok 18.405,45 gw udah beli Swiss Franc 😹😹😹🙏🙏 Awokwok",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:24",
+    "time": 1796221452
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:22",
+    "time": 1796221324
+   },
+   "id": 54526,
+   "message": "<p>@Doxed Waduh, koneksi ke otakku lagi ngadat 😵💫 coba mention aku lagi bentar ya.</p>",
+   "original_message": "@Doxed Waduh, koneksi ke otakku lagi ngadat 😵💫 coba mention aku lagi bentar ya.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:22",
+    "time": 1796221324
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:21",
+    "time": 1796221269
+   },
+   "id": 54525,
+   "message": "<p>@Bot Jones cara lulus sidang tanpa root, gimana antek asing?</p>",
+   "original_message": "@Bot Jones cara lulus sidang tanpa root, gimana antek asing?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:21",
+    "time": 1796221269
+   },
+   "user": {
+    "avatar": "/img/images/avatars/37ce9fc9ebb4600240746504e842428a36d6c901.jpg",
+    "id": 1908,
+    "is_bot": false,
+    "name": "Doxed",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:16",
+    "time": 1796220977
+   },
+   "id": 54523,
+   "message": "<p>Nyantai di Kopdes Akademi<img class=\"wl-emoji\" src=\"/img/emojis/2ad60c1b-3255-421f-b86b-82da5dde4348.png\" alt=\"beluga\" style=\"height:3em;width:3em;vertical-align:middle;object-fit:contain;display:inline-block;\"></p>",
+   "original_message": "Nyantai di Kopdes Akademi:beluga:",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:16",
+    "time": 1796220977
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d3614405fdc9f72178f9e70adb5d70b7e5e6d79f.jpg",
+    "id": 707,
+    "is_bot": false,
+    "name": "Pion Bakar Madu",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:15",
+    "time": 1796220929
+   },
+   "id": 54522,
+   "message": "<p>@Gokgok <img src=\"/img/images/reactions/joko.jpg\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "@Gokgok ![](/img/images/reactions/joko.jpg)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:15",
+    "time": 1796220929
+   },
+   "user": {
+    "avatar": "/img/images/avatars/R7awAv04U3sxnndTcZ7GZ6FzprzsjlZbGSvbDfe1.jpg",
+    "id": 2182,
+    "is_bot": false,
+    "name": "El Peod",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:15",
+    "time": 1796220928
+   },
+   "id": 54521,
+   "message": "<p><img src=\"https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmNxdmw1M3huOWpnb2Q5N2FtN2NsbDE1aXVqMWZweXd4ZzVjZDhncCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/OpPyw0U5IGZDog5K4U/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmNxdmw1M3huOWpnb2Q5N2FtN2NsbDE1aXVqMWZweXd4ZzVjZDhncCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/OpPyw0U5IGZDog5K4U/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:15",
+    "time": 1796220928
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 4208,
+    "is_bot": false,
+    "name": "azuramika",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:13",
+    "time": 1796220833
+   },
+   "id": 54520,
+   "message": "<p>Iyakah</p>",
+   "original_message": "Iyakah",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:13",
+    "time": 1796220833
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 4208,
+    "is_bot": false,
+    "name": "azuramika",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 14:07",
+    "time": 1796220461
+   },
+   "id": 54519,
+   "message": "<p>anjeng rupiah tembus 18.600</p>",
+   "original_message": "anjeng rupiah tembus 18.600",
+   "updated_at": {
+    "formatted": "2 Dec 2026 14:07",
+    "time": 1796220461
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 22076,
+    "is_bot": false,
+    "name": "Gokgok",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 13:33",
+    "time": 1796218428
+   },
+   "id": 54518,
+   "message": "<p><img src=\"/img/images/reactions/gapapa.jpg\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](/img/images/reactions/gapapa.jpg)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 13:33",
+    "time": 1796218428
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 13:25",
+    "time": 1796217953
+   },
+   "id": 54517,
+   "message": "<p>Oi bray, rill kah sidang pemilihan wapres ngabisin biaya sampe 54 miliar dan mpr sewa 700 kamar hotel bintang 4-5? Kalo bener (pasti bener lah)<br/>\nGuru, petani dan nelayan bilek: <img src=\"https://media.giphy.com/media/xBUUgeBbdDf3Hpd19Z/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Oi bray, rill kah sidang pemilihan wapres ngabisin biaya sampe 54 miliar dan mpr sewa 700 kamar hotel bintang 4-5? Kalo bener (pasti bener lah)\nGuru, petani dan nelayan bilek: ![](https://media.giphy.com/media/xBUUgeBbdDf3Hpd19Z/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 13:25",
+    "time": 1796217953
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "id": 6514,
+    "is_bot": false,
+    "name": "Rxktsxck",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 12:27",
+    "time": 1796214461
+   },
+   "id": 54516,
+   "message": "<p>Nih coba baca <strong><a href=\"https://v1.westmanga.my/comic/osananajimi-ni-najimitai\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Osananajimi ni Najimitai</a></strong>, kisah manis sama teman masa kecil yang pas banget buat kamu, makanya jangan kebanyakan halu mulu jadi jomblo abadi.</p>",
+   "original_message": "Nih coba baca **[Osananajimi ni Najimitai](https://v1.westmanga.my/comic/osananajimi-ni-najimitai)**, kisah manis sama teman masa kecil yang pas banget buat kamu, makanya jangan kebanyakan halu mulu jadi jomblo abadi.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 12:27",
+    "time": 1796214461
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 12:27",
+    "time": 1796214460
+   },
+   "id": 54515,
+   "message": "<p>@Bot Jones rekomendasiin manga cerita my kisah dengan osanajimi</p>",
+   "original_message": "@Bot Jones rekomendasiin manga cerita my kisah dengan osanajimi",
+   "updated_at": {
+    "formatted": "2 Dec 2026 12:27",
+    "time": 1796214460
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 7978,
+    "is_bot": false,
+    "name": "Sang Ikan",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 12:26",
+    "time": 1796214407
+   },
+   "id": 54514,
+   "message": "<p>hore indo emas</p>",
+   "original_message": "hore indo emas",
+   "updated_at": {
+    "formatted": "2 Dec 2026 12:26",
+    "time": 1796214407
+   },
+   "user": {
+    "avatar": "/img/images/avatars/3d0704bc02c3bbbfb1fe8587ecbe18c490a06239.jpg",
+    "id": 18661,
+    "is_bot": false,
+    "name": "Ysysyw",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 12:12",
+    "time": 1796213534
+   },
+   "id": 54513,
+   "message": "<p>FUFUFAFA sedang bermain GTA VI</p>",
+   "original_message": "FUFUFAFA sedang bermain GTA VI",
+   "updated_at": {
+    "formatted": "2 Dec 2026 12:12",
+    "time": 1796213534
+   },
+   "user": {
+    "avatar": "/img/images/avatars/edc48449fcfe0904bd7d700407401f9854a86803.jpg",
+    "id": 22077,
+    "is_bot": false,
+    "name": "Cocopie",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 11:06",
+    "time": 1796209603
+   },
+   "id": 54512,
+   "message": "<p>kukira h, sfw y</p>",
+   "original_message": "kukira h, sfw y",
+   "updated_at": {
+    "formatted": "2 Dec 2026 11:06",
+    "time": 1796209603
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "id": 1450,
+    "is_bot": false,
+    "name": "Fasyah Effay",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 11:05",
+    "time": 1796209524
+   },
+   "id": 54511,
+   "message": "<p>@Zentamaya beliau itu salah satu investor paling dihormati dan salah satu yang tersukses sepanjang sejarah dia banguna perusahaan “backshire Hathaway” dari Perusahaan tekstil kecil sampe sekarang nilainya $1Triliun, gw jadiin beliau role model dari awal belajar investasi.</p>",
+   "original_message": "@Zentamaya beliau itu salah satu investor paling dihormati dan salah satu yang tersukses sepanjang sejarah dia banguna perusahaan \"backshire Hathaway\" dari Perusahaan tekstil kecil sampe sekarang nilainya $1Triliun, gw jadiin beliau role model dari awal belajar investasi.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 11:05",
+    "time": 1796209524
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 11:02",
+    "time": 1796209322
+   },
+   "id": 54510,
+   "message": "<p>saran manga romance santai tanpa drama yang chapter nya dah ratusan dong, dah mulai enek nih nelen manga action kebanyakan 🗿</p>",
+   "original_message": "saran manga romance santai tanpa drama yang chapter nya dah ratusan dong, dah mulai enek nih nelen manga action kebanyakan 🗿",
+   "updated_at": {
+    "formatted": "2 Dec 2026 11:02",
+    "time": 1796209322
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 21952,
+    "is_bot": false,
+    "name": "Ryann Nirvana",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 10:47",
+    "time": 1796208447
+   },
+   "id": 54509,
+   "message": "<p>@Zentamaya tapi tetep love quest yng terbaik</p>",
+   "original_message": "@Zentamaya tapi tetep love quest yng terbaik",
+   "updated_at": {
+    "formatted": "2 Dec 2026 10:47",
+    "time": 1796208447
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0bf632d0246ab526c8998063b44f029eabd8d935.png",
+    "id": 9128,
+    "is_bot": false,
+    "name": "Skayo_o",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 10:15",
+    "time": 1796206558
+   },
+   "id": 54508,
+   "message": "<p>Ini artist love quest juga ngerjain job Can Life Become a Donation, Too?, kah? Wkwk mirip bjir art ny</p>",
+   "original_message": "Ini artist love quest juga ngerjain job Can Life Become a Donation, Too?, kah? Wkwk mirip bjir art ny",
+   "updated_at": {
+    "formatted": "2 Dec 2026 10:15",
+    "time": 1796206558
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 10:07",
+    "time": 1796206024
+   },
+   "id": 54507,
+   "message": "<p>Apa 2 juta rupiah?!!! ini ini yg bener aja jemb** <img src=\"https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyc2I1ODBzdzE0Y3FzbDhpNG1zNzM2YWtscWl1bW1vdzZjZmwxeWptZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2SfymlHMwz6u3mtIb6/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Apa 2 juta rupiah?!!! ini ini yg bener aja jemb** ![](https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyc2I1ODBzdzE0Y3FzbDhpNG1zNzM2YWtscWl1bW1vdzZjZmwxeWptZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2SfymlHMwz6u3mtIb6/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 10:07",
+    "time": 1796206024
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:59",
+    "time": 1796205594
+   },
+   "id": 54505,
+   "message": "<p>@Pergi Jauh🇪🇪 emang menurut lu, yg terkenal dari dia itu apanya?<br/>\n(Kayak, quote nya, atau apa gitu,) Trus emang apa kata² nya?<br/>\nsoalnya gw agak asing sama bliau</p>",
+   "original_message": "@Pergi Jauh🇪🇪 emang menurut lu, yg terkenal dari dia itu apanya? \n(Kayak, quote nya, atau apa gitu,) Trus emang apa kata² nya?\nsoalnya gw agak asing sama bliau",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:59",
+    "time": 1796205594
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:57",
+    "time": 1796205452
+   },
+   "id": 54504,
+   "message": "<p>Alahmak,yg spicy dikit langsung dihapus 🥀 <img src=\"https://media.giphy.com/media/8ieokdl9l1oCtpJFn7/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><img src=\"https://media.giphy.com/media/oGoI2ULIpcJpJaJ7eD/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Alahmak,yg spicy dikit langsung dihapus 🥀 ![](https://media.giphy.com/media/8ieokdl9l1oCtpJFn7/giphy.gif) ![](https://media.giphy.com/media/oGoI2ULIpcJpJaJ7eD/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:57",
+    "time": 1796205452
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:51",
+    "time": 1796205100
+   },
+   "id": 54503,
+   "message": "<p>@Kiznaivr <b>Terimakasih sudah mendengarkan request saya min 🥰, tidak seperti pemimpin di suatu negara😌</b><br/>\n<img src=\"https://media1.giphy.com/media/v1.Y2lkPTgyYTE0OTNiaGFwcmI3MnhlbDR4c2hkY2FpNWczYWZpMXVqcGUyZTYzd2dlMDY1dSZlcD12MV91c2VyX2Zhdm9yaXRlcyZjdD1n/pbAmEn7TUbMo26TCvc/200w.webp\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><br/>\n<img src=\"https://media0.giphy.com/media/tQfPR1TrtBp32Fj4uB/200w.webp\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "@Kiznaivr <b>Terimakasih sudah mendengarkan request saya min 🥰, tidak seperti pemimpin di suatu negara😌</b> \n![](https://media1.giphy.com/media/v1.Y2lkPTgyYTE0OTNiaGFwcmI3MnhlbDR4c2hkY2FpNWczYWZpMXVqcGUyZTYzd2dlMDY1dSZlcD12MV91c2VyX2Zhdm9yaXRlcyZjdD1n/pbAmEn7TUbMo26TCvc/200w.webp) \n![](https://media0.giphy.com/media/tQfPR1TrtBp32Fj4uB/200w.webp)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:51",
+    "time": 1796205100
+   },
+   "user": {
+    "avatar": "/img/images/avatars/LYsTaYkW0SWCdTQBFTY5WCm4qOeVJR7PQEKdyVWl.jpg",
+    "id": 4077,
+    "is_bot": false,
+    "name": "Dr. Gдⵍδξж, Sp.dve",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:49",
+    "time": 1796204990
+   },
+   "id": 54501,
+   "message": "<p>bukannya cuma 1,5gb y?</p>",
+   "original_message": "bukannya cuma 1,5gb y?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:49",
+    "time": 1796204990
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "id": 1450,
+    "is_bot": false,
+    "name": "Fasyah Effay",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:48",
+    "time": 1796204884
+   },
+   "id": 54500,
+   "message": "<p>Ah anjir pengen instal Muv-Luv Girls Gardens, tp gaada waktu luang + device storage ga cukup 😭🥀 <img src=\"https://media.giphy.com/media/zCxVHENPhuBhVUvduE/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Ah anjir pengen instal Muv-Luv Girls Gardens, tp gaada waktu luang + device storage ga cukup 😭🥀 ![](https://media.giphy.com/media/zCxVHENPhuBhVUvduE/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:48",
+    "time": 1796204884
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:37",
+    "time": 1796204249
+   },
+   "id": 54498,
+   "message": "<p>Hmm … (Com/create)<br/>\n1. giphy+com/create/gifmaker<br/>\nYg tinggal upload (yg langsung bisa) (com/upload)<br/>\n2. giphy+com/upload</p>",
+   "original_message": "Hmm ... (Com/create) \n1. giphy+com/create/gifmaker \nYg tinggal upload (yg langsung bisa) (com/upload)\n2. giphy+com/upload",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:37",
+    "time": 1796204249
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:36",
+    "time": 1796204163
+   },
+   "id": 54496,
+   "message": "<p>@Zentamaya coba kasih spasi mas dibagian mana aja</p>",
+   "original_message": "@Zentamaya coba kasih spasi mas dibagian mana aja",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:36",
+    "time": 1796204163
+   },
+   "user": {
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "id": 17057,
+    "is_bot": false,
+    "name": "Eiji Pengoleksi Kolor",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:33",
+    "time": 1796204032
+   },
+   "id": 54495,
+   "message": "<p>@Eiji Pengoleksi Kolor awalnya gw juga sama kwkw tp udah tau skarang gw.<br/>\nSebenernya giphy ada 2 pilihan menu buat create, tapi kl di gw pake hp + chrome + desktop mode jadi susah buat nampilinnya<br/>\nYg biasa dipk + error trus itu ini:<br/>\n[LINK]<br/>\nNah kalau udah pk versi video/gif, tinggal upload aja, disini<br/>\n[LINK]</p>",
+   "original_message": "@Eiji Pengoleksi Kolor awalnya gw juga sama kwkw tp udah tau skarang gw. \nSebenernya giphy ada 2 pilihan menu buat create, tapi kl di gw pake hp + chrome + desktop mode jadi susah buat nampilinnya\nYg biasa dipk + error trus itu ini:\nhttps://giphy*com/create/gifmaker\nNah kalau udah pk versi video/gif, tinggal upload aja, disini\nhttps://giphy*com/upload",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:33",
+    "time": 1796204032
+   },
+   "user": {
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "id": 7413,
+    "is_bot": false,
+    "name": "Zentamaya",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:24",
+    "time": 1796203442
+   },
+   "id": 54494,
+   "message": "<p>Rupiah sempat 18.800 an kan ya? Si Dajjal biji satu masih pula ga mau mengakui kesalahan 😹</p>",
+   "original_message": "Rupiah sempat 18.800 an kan ya? Si Dajjal biji satu masih pula ga mau mengakui kesalahan 😹",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:24",
+    "time": 1796203442
+   },
+   "user": {
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "id": 12714,
+    "is_bot": false,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 09:17",
+    "time": 1796203050
+   },
+   "id": 54493,
+   "message": "<p>kayaknya dah 2 mingguan keluar deh</p>",
+   "original_message": "kayaknya dah 2 mingguan keluar deh",
+   "updated_at": {
+    "formatted": "2 Dec 2026 09:17",
+    "time": 1796203050
+   },
+   "user": {
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "id": 1450,
+    "is_bot": false,
+    "name": "Fasyah Effay",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 08:41",
+    "time": 1796200862
+   },
+   "id": 54492,
+   "message": "<p>Bjir, baru masuk udah dikagetkan sama manhwa baru king mu loh ya</p>",
+   "original_message": "Bjir, baru masuk udah dikagetkan sama manhwa baru king mu loh ya",
+   "updated_at": {
+    "formatted": "2 Dec 2026 08:41",
+    "time": 1796200862
+   },
+   "user": {
+    "avatar": "/img/images/avatars/guest.png",
+    "id": 13384,
+    "is_bot": false,
+    "name": "Togano",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 08:11",
+    "time": 1796199096
+   },
+   "id": 54491,
+   "message": "<p>Ah koreksi Sehat IHSG lagi, BTW RIP Warren Buffett, You are a very inspiring person <img src=\"https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkeTVoMWR3OGVndGU5ZngxeXdsMW0ybGV1bzMzaGJyN29sNnB6dDNxMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ikoUFi1tijWZG/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Ah koreksi Sehat IHSG lagi, BTW RIP Warren Buffett, You are a very inspiring person ![](https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkeTVoMWR3OGVndGU5ZngxeXdsMW0ybGV1bzMzaGJyN29sNnB6dDNxMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ikoUFi1tijWZG/giphy.gif)",
+   "updated_at": {
+    "formatted": "2 Dec 2026 08:11",
+    "time": 1796199096
+   },
+   "user": {
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "id": 18181,
+    "is_bot": false,
+    "name": "Pergi Jauh🇪🇪",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 07:46",
+    "time": 1796197582
+   },
+   "id": 54490,
+   "message": "<p>Nih coba baca <strong><a href=\"https://v1.westmanga.my/comic/bishoujo-ni-natta-kedo-netoge-haijin-yattemasu\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Bishoujo ni Natta kedo, Netoge Haijin Yattemasu</a></strong>, tapi mending lu urusin dulu tuh dompet tipis lu biar nggak minder duluan pas lihat karakternya yang cakep.</p>",
+   "original_message": "Nih coba baca **[Bishoujo ni Natta kedo, Netoge Haijin Yattemasu](https://v1.westmanga.my/comic/bishoujo-ni-natta-kedo-netoge-haijin-yattemasu)**, tapi mending lu urusin dulu tuh dompet tipis lu biar nggak minder duluan pas lihat karakternya yang cakep.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 07:46",
+    "time": 1796197582
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 07:46",
+    "time": 1796197580
+   },
+   "id": 54489,
+   "message": "<p>@Bot Jones.  ada rekomendasi GenBen(Gender Bender) manga gak yang udah lebih dari 10 chpater?</p>",
+   "original_message": "@Bot Jones.  ada rekomendasi GenBen(Gender Bender) manga gak yang udah lebih dari 10 chpater?",
+   "updated_at": {
+    "formatted": "2 Dec 2026 07:46",
+    "time": 1796197580
+   },
+   "user": {
+    "avatar": "/img/images/avatars/59008529a389405ef14d805d349f7d243f1db2cb.jpeg",
+    "id": 1659,
+    "is_bot": false,
+    "name": "Alexis",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "created_at": {
+    "formatted": "2 Dec 2026 07:41",
+    "time": 1796197261
+   },
+   "id": 54488,
+   "message": "<p>Ada dong, tapi lu nanya gini kayaknya kuota habis cuma buat nge-stalk gebetan yang udah centang biru dua tapi nggak dibaca-baca.</p>",
+   "original_message": "Ada dong, tapi lu nanya gini kayaknya kuota habis cuma buat nge-stalk gebetan yang udah centang biru dua tapi nggak dibaca-baca.",
+   "updated_at": {
+    "formatted": "2 Dec 2026 07:41",
+    "time": 1796197261
+   },
+   "user": {
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "id": 22649,
+    "is_bot": true,
+    "name": "Bot Jones",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    }
+   }
+  },
+  {
+   "id": 54487,
+   "user": {
+    "id": 24233,
+    "name": "Poetry",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones nih web ada apk nya ngga bro?</p>",
+   "original_message": "@Bot Jones nih web ada apk nya ngga bro?",
+   "updated_at": {
+    "time": 1796197261,
+    "formatted": "2 Dec 2026 07:41"
+   },
+   "created_at": {
+    "time": 1796197261,
+    "formatted": "2 Dec 2026 07:41"
+   }
+  },
+  {
+   "id": 54486,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Belum tamat,, santai aja bro, manga itu masih jalan kok, mirip kaya status percintaan lu yang mandek di situ-situ aja alias jalan di tempat.</p>",
+   "original_message": "Belum tamat,, santai aja bro, manga itu masih jalan kok, mirip kaya status percintaan lu yang mandek di situ-situ aja alias jalan di tempat.",
+   "updated_at": {
+    "time": 1796196983,
+    "formatted": "2 Dec 2026 07:36"
+   },
+   "created_at": {
+    "time": 1796196983,
+    "formatted": "2 Dec 2026 07:36"
+   }
+  },
+  {
+   "id": 54485,
+   "user": {
+    "id": 920,
+    "name": "Leaneagle",
+    "avatar": "/img/images/avatars/4cca5beb55956ad2347f03da245e010a18bffb44.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@bot Jones manga witch craft dah tamat blm?</p>",
+   "original_message": "@bot Jones manga witch craft dah tamat blm?",
+   "updated_at": {
+    "time": 1796196982,
+    "formatted": "2 Dec 2026 07:36"
+   },
+   "created_at": {
+    "time": 1796196982,
+    "formatted": "2 Dec 2026 07:36"
+   }
+  },
+  {
+   "id": 54484,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Lu kira gua kang timpaan galon apa, Ki? Kurang-kurangin tuh ngegas, ntar jatah jomblo lu auto di-renew sembilan turunan tau rasa lu!</p>",
+   "original_message": "Lu kira gua kang timpaan galon apa, Ki? Kurang-kurangin tuh ngegas, ntar jatah jomblo lu auto di-renew sembilan turunan tau rasa lu!",
+   "updated_at": {
+    "time": 1796195646,
+    "formatted": "2 Dec 2026 07:14"
+   },
+   "created_at": {
+    "time": 1796195646,
+    "formatted": "2 Dec 2026 07:14"
+   }
+  },
+  {
+   "id": 54483,
+   "user": {
+    "id": 4584,
+    "name": "Kiki Suganda",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones Bacot lu kang timpa</p>",
+   "original_message": "@Bot Jones Bacot lu kang timpa",
+   "updated_at": {
+    "time": 1796195645,
+    "formatted": "2 Dec 2026 07:14"
+   },
+   "created_at": {
+    "time": 1796195645,
+    "formatted": "2 Dec 2026 07:14"
+   }
+  },
+  {
+   "id": 54482,
+   "user": {
+    "id": 12714,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Pergi Jauh🇪🇪 2 calon wapres nya Ba’al atau Moloch😹<img src=\"https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkenlpYjU2ajY1bXRuYnp1NHl0M250azdoc3BpdWRicXllZnBvNTl4YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1KPitZ9XqUWWMt8WJi/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "@Pergi Jauh🇪🇪 2 calon wapres nya Ba'al atau Moloch😹![](https://media0.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkenlpYjU2ajY1bXRuYnp1NHl0M250azdoc3BpdWRicXllZnBvNTl4YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1KPitZ9XqUWWMt8WJi/giphy.gif)",
+   "updated_at": {
+    "time": 1796195476,
+    "formatted": "2 Dec 2026 07:11"
+   },
+   "created_at": {
+    "time": 1796195476,
+    "formatted": "2 Dec 2026 07:11"
+   }
+  },
+  {
+   "id": 54481,
+   "user": {
+    "id": 12714,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Skayo_o Gw cukup suka sih manga itu, ga seburuk isekai lain😹</p>",
+   "original_message": "@Skayo_o Gw cukup suka sih manga itu, ga seburuk isekai lain😹",
+   "updated_at": {
+    "time": 1796195347,
+    "formatted": "2 Dec 2026 07:09"
+   },
+   "created_at": {
+    "time": 1796195347,
+    "formatted": "2 Dec 2026 07:09"
+   }
+  },
+  {
+   "id": 54480,
+   "user": {
+    "id": 6211,
+    "name": "Kitss",
+    "avatar": "/img/images/avatars/5b7c5b1e61105ea2a459573aa3179ab3671beebb.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p><img src=\"https://media2.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmFiNDZvbHY5dTNjeGFyZHowNGQ1MnY5c29yN3NwNWhjcmd2bXVyayZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/faNZv0C1kn8TV5dYpS/giphy-downsized-medium.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><img src=\"https://media2.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmFiNDZvbHY5dTNjeGFyZHowNGQ1MnY5c29yN3NwNWhjcmd2bXVyayZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/faNZv0C1kn8TV5dYpS/giphy-downsized-medium.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media2.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmFiNDZvbHY5dTNjeGFyZHowNGQ1MnY5c29yN3NwNWhjcmd2bXVyayZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/faNZv0C1kn8TV5dYpS/giphy-downsized-medium.gif)![](https://media2.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkdmFiNDZvbHY5dTNjeGFyZHowNGQ1MnY5c29yN3NwNWhjcmd2bXVyayZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/faNZv0C1kn8TV5dYpS/giphy-downsized-medium.gif)",
+   "updated_at": {
+    "time": 1796195077,
+    "formatted": "2 Dec 2026 07:04"
+   },
+   "created_at": {
+    "time": 1796195077,
+    "formatted": "2 Dec 2026 07:04"
+   }
+  },
+  {
+   "id": 54479,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Itu cara kirim stiker gif gerak gimana sih anjir, gw kalo bikin gk pernah jadi, ngestuck mulu</p>",
+   "original_message": "Itu cara kirim stiker gif gerak gimana sih anjir, gw kalo bikin gk pernah jadi, ngestuck mulu",
+   "updated_at": {
+    "time": 1796194267,
+    "formatted": "2 Dec 2026 06:51"
+   },
+   "created_at": {
+    "time": 1796194267,
+    "formatted": "2 Dec 2026 06:51"
+   }
+  },
+  {
+   "id": 54478,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Oh gajadi, udah bisa semua fitur yg gw tulis barusan <img src=\"https://media.giphy.com/media/dZU1eHvXAQvbXTkcDh/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/>Hehe <img src=\"https://media.giphy.com/media/cDM7YVF545955T8g68/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Oh gajadi, udah bisa semua fitur yg gw tulis barusan ![](https://media.giphy.com/media/dZU1eHvXAQvbXTkcDh/giphy.gif) Hehe ![](https://media.giphy.com/media/cDM7YVF545955T8g68/giphy.gif)",
+   "updated_at": {
+    "time": 1796193486,
+    "formatted": "2 Dec 2026 06:38"
+   },
+   "created_at": {
+    "time": 1796193486,
+    "formatted": "2 Dec 2026 06:38"
+   }
+  },
+  {
+   "id": 54477,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Request mint, sebelum keluar/ log out, kl bisa harus ada tombol notifikasi pengingat/ konfirmasi buat logoutnya<br/>\n(Gw gatau udah dibuat ayau belum sih,)<br/>\nTapi ini krna gw buka menu dropdown, kadang kepencet logout, bukannya bookmark<br/>\n(Use case di smartphone - chrome - mode desktop)<br/>\nSama, pas bika dropdown menu, ga bisa kembali/ nutup dropdown nya lewat halaman kosong,<br/>\nJadi harus klik logo wm</p>",
+   "original_message": "Request mint, sebelum keluar/ log out, kl bisa harus ada tombol notifikasi pengingat/ konfirmasi buat logoutnya\n(Gw gatau udah dibuat ayau belum sih,) \nTapi ini krna gw buka menu dropdown, kadang kepencet logout, bukannya bookmark\n(Use case di smartphone - chrome - mode desktop)\nSama, pas bika dropdown menu, ga bisa kembali/ nutup dropdown nya lewat halaman kosong, \nJadi harus klik logo wm",
+   "updated_at": {
+    "time": 1796193352,
+    "formatted": "2 Dec 2026 06:35"
+   },
+   "created_at": {
+    "time": 1796193352,
+    "formatted": "2 Dec 2026 06:35"
+   }
+  },
+  {
+   "id": 54476,
+   "user": {
+    "id": 18181,
+    "name": "Pergi Jauh🇪🇪",
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Mahoraga♧♧ apaan orang 2 calon wapresnya aja udah diserahin ke MPR<img src=\"https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkY2NmeXlyY2p6MW1tb3YzZjN6a2NkOWtjNHY4N3NpMDY2czJ0bWRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UhtNfdqcIquKrVzJRz/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "@Mahoraga♧♧ apaan orang 2 calon wapresnya aja udah diserahin ke MPR![](https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkY2NmeXlyY2p6MW1tb3YzZjN6a2NkOWtjNHY4N3NpMDY2czJ0bWRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UhtNfdqcIquKrVzJRz/giphy.gif)",
+   "updated_at": {
+    "time": 1796193099,
+    "formatted": "2 Dec 2026 06:31"
+   },
+   "created_at": {
+    "time": 1796193099,
+    "formatted": "2 Dec 2026 06:31"
+   }
+  },
+  {
+   "id": 54475,
+   "user": {
+    "id": 12017,
+    "name": "Mahoraga♧♧",
+    "avatar": "/img/images/avatars/9b136418b97979dc784b1697a068972b947313c9.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Ada loker wapres ada yg daftar ga nih, lumayan bisa pensiun dini🤣🤣🤣</p>",
+   "original_message": "Ada loker wapres ada yg daftar ga nih, lumayan bisa pensiun dini🤣🤣🤣",
+   "updated_at": {
+    "time": 1796189660,
+    "formatted": "2 Dec 2026 05:34"
+   },
+   "created_at": {
+    "time": 1796189660,
+    "formatted": "2 Dec 2026 05:34"
+   }
+  },
+  {
+   "id": 54474,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Skayo_o dapet dr x gw kwk nemu disana, yaudah tak download + upload di Giphy, share lah dimari<br/>\nSayang banget akun gw un-cover-able, nggak bisa di searching di pencarian mereka,<br/>\nNtah gimana caranya biar bisa, kurang tau gw….<br/>\nBiar gw bisa update status kirim gif dr akun giphy gw dahal 😌</p>",
+   "original_message": "@Skayo_o dapet dr x gw kwk nemu disana, yaudah tak download + upload di Giphy, share lah dimari\nSayang banget akun gw un-cover-able, nggak bisa di searching di pencarian mereka, \nNtah gimana caranya biar bisa, kurang tau gw.... \nBiar gw bisa update status kirim gif dr akun giphy gw dahal 😌",
+   "updated_at": {
+    "time": 1796187747,
+    "formatted": "2 Dec 2026 05:02"
+   },
+   "created_at": {
+    "time": 1796187747,
+    "formatted": "2 Dec 2026 05:02"
+   }
+  },
+  {
+   "id": 54473,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Bukan maple si benteng bergerak ya wkwk gw udah baca novelnya smpe lantai 7 kl gasalah, pembaruan panggilan tunggangan terbang + evolusi ras si pet nya maple kura²</p>",
+   "original_message": "Bukan maple si benteng bergerak ya wkwk gw udah baca novelnya smpe lantai 7 kl gasalah, pembaruan panggilan tunggangan terbang + evolusi ras si pet nya maple kura²",
+   "updated_at": {
+    "time": 1796187622,
+    "formatted": "2 Dec 2026 05:00"
+   },
+   "created_at": {
+    "time": 1796187622,
+    "formatted": "2 Dec 2026 05:00"
+   }
+  },
+  {
+   "id": 54472,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Ada lagi tuh, si kakak cewe yg diajak ade cewenya main vr game, tapi dia takut rasa sakit dan gapunya pemahaman main game.<br/>\nTrus milih ras JD zombie, dan malah di teleport ke ruin,<br/>\nDsana leveling dan ganti ras, lupa ras apa, dan ketemu player lain stelah itu, dan ada raid pertahanan desa<br/>\n(Dan gw lupa ini kejebak di gamenya dan jadi permainan mematikan, atau mmovr normal)<br/>\nOneesan ny berisi, dan tinggi,<br/>\nSoalnya gw baca yg serupa ada 3+ karya bjirla</p>",
+   "original_message": "Ada lagi tuh, si kakak cewe yg diajak ade cewenya main vr game, tapi dia takut rasa sakit dan gapunya pemahaman main game. \nTrus milih ras JD zombie, dan malah di teleport ke ruin, \nDsana leveling dan ganti ras, lupa ras apa, dan ketemu player lain stelah itu, dan ada raid pertahanan desa\n(Dan gw lupa ini kejebak di gamenya dan jadi permainan mematikan, atau mmovr normal)\nOneesan ny berisi, dan tinggi, \nSoalnya gw baca yg serupa ada 3+ karya bjirla",
+   "updated_at": {
+    "time": 1796187506,
+    "formatted": "2 Dec 2026 04:58"
+   },
+   "created_at": {
+    "time": 1796187506,
+    "formatted": "2 Dec 2026 04:58"
+   }
+  },
+  {
+   "id": 54471,
+   "user": {
+    "id": 9128,
+    "name": "Skayo_o",
+    "avatar": "/img/images/avatars/0bf632d0246ab526c8998063b44f029eabd8d935.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Si rare wkwkwk terjebak ke dunia game dikira jadi npc,yaudah sekalian aja jadi raja iblis bangun koloni nya</p>",
+   "original_message": "Si rare wkwkwk terjebak ke dunia game dikira jadi npc,yaudah sekalian aja jadi raja iblis bangun koloni nya",
+   "updated_at": {
+    "time": 1796186618,
+    "formatted": "2 Dec 2026 04:43"
+   },
+   "created_at": {
+    "time": 1796186618,
+    "formatted": "2 Dec 2026 04:43"
+   }
+  },
+  {
+   "id": 54470,
+   "user": {
+    "id": 9128,
+    "name": "Skayo_o",
+    "avatar": "/img/images/avatars/0bf632d0246ab526c8998063b44f029eabd8d935.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@OrionGemini nih Ougon no Keikenchi</p>",
+   "original_message": "@OrionGemini nih Ougon no Keikenchi",
+   "updated_at": {
+    "time": 1796186529,
+    "formatted": "2 Dec 2026 04:42"
+   },
+   "created_at": {
+    "time": 1796186529,
+    "formatted": "2 Dec 2026 04:42"
+   }
+  },
+  {
+   "id": 54469,
+   "user": {
+    "id": 6728,
+    "name": "OrionGemini",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Ada yg tahu judul manga  tentang mc perempuan gamer  masuk ke dunia game tapi malah jadi bos  vilain di gamenya evolusi jadi angel awalnya elf punya pasukan semut terus nyerang kerajaan npc dan bikin event pertahankan kastel palyer gamenya ngira dia bos npc padahal player</p>",
+   "original_message": "Ada yg tahu judul manga  tentang mc perempuan gamer  masuk ke dunia game tapi malah jadi bos  vilain di gamenya evolusi jadi angel awalnya elf punya pasukan semut terus nyerang kerajaan npc dan bikin event pertahankan kastel palyer gamenya ngira dia bos npc padahal player",
+   "updated_at": {
+    "time": 1796185986,
+    "formatted": "2 Dec 2026 04:33"
+   },
+   "created_at": {
+    "time": 1796185986,
+    "formatted": "2 Dec 2026 04:33"
+   }
+  },
+  {
+   "id": 54468,
+   "user": {
+    "id": 9128,
+    "name": "Skayo_o",
+    "avatar": "/img/images/avatars/0bf632d0246ab526c8998063b44f029eabd8d935.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Zentamaya itu nimpa nya rapih bener</p>",
+   "original_message": "@Zentamaya itu nimpa nya rapih bener",
+   "updated_at": {
+    "time": 1796185983,
+    "formatted": "2 Dec 2026 04:33"
+   },
+   "created_at": {
+    "time": 1796185983,
+    "formatted": "2 Dec 2026 04:33"
+   }
+  },
+  {
+   "id": 54467,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Pagi hari ditemani yang pait manis dahulu <img src=\"https://media.giphy.com/media/m4rDIA0nSE5Okg5F42/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><img src=\"https://media.giphy.com/media/1SPR38yjK3gVJZ6biI/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "Pagi hari ditemani yang pait manis dahulu ![](https://media.giphy.com/media/m4rDIA0nSE5Okg5F42/giphy.gif) ![](https://media.giphy.com/media/1SPR38yjK3gVJZ6biI/giphy.gif)",
+   "updated_at": {
+    "time": 1796184841,
+    "formatted": "2 Dec 2026 04:14"
+   },
+   "created_at": {
+    "time": 1796184841,
+    "formatted": "2 Dec 2026 04:14"
+   }
+  },
+  {
+   "id": 54466,
+   "user": {
+    "id": 18181,
+    "name": "Pergi Jauh🇪🇪",
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Cocopie kejeniusan king oda</p>",
+   "original_message": "@Cocopie kejeniusan king oda",
+   "updated_at": {
+    "time": 1796179152,
+    "formatted": "2 Dec 2026 02:39"
+   },
+   "created_at": {
+    "time": 1796179152,
+    "formatted": "2 Dec 2026 02:39"
+   }
+  },
+  {
+   "id": 54465,
+   "user": {
+    "id": 53,
+    "name": "Kiznaivr",
+    "avatar": "/img/images/avatars/5ae9070ad20778ea313ff879dadd9c32291d827a.jpg",
+    "role": {
+     "id": 2,
+     "name": "Staff",
+     "scopes": [
+      "canDeleteComment",
+      "canBanUser",
+      "canUnbanUser",
+      "canMuteUser",
+      "canUnMuteUser"
+     ]
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Dr. Gдⵍδξж, Sp.dve noh dah ada</p>",
+   "original_message": "@Dr. Gдⵍδξж, Sp.dve noh dah ada",
+   "updated_at": {
+    "time": 1796178546,
+    "formatted": "2 Dec 2026 02:29"
+   },
+   "created_at": {
+    "time": 1796178546,
+    "formatted": "2 Dec 2026 02:29"
+   }
+  },
+  {
+   "id": 54464,
+   "user": {
+    "id": 4077,
+    "name": "Dr. Gдⵍδξж, Sp.dve",
+    "avatar": "/img/images/avatars/LYsTaYkW0SWCdTQBFTY5WCm4qOeVJR7PQEKdyVWl.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kiznaivr min manhwa survived as genius on borrowed time gak di reupload kah?</p>",
+   "original_message": "@Kiznaivr min manhwa survived as genius on borrowed time gak di reupload kah?",
+   "updated_at": {
+    "time": 1796174902,
+    "formatted": "2 Dec 2026 01:28"
+   },
+   "created_at": {
+    "time": 1796174902,
+    "formatted": "2 Dec 2026 01:28"
+   }
+  },
+  {
+   "id": 54463,
+   "user": {
+    "id": 4809,
+    "name": "Vinhosinova",
+    "avatar": "/img/images/avatars/0nUQnwlcs5INIvSAUc3kpW7uTCVNir98SaEpzWts.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kiznaivr makasih min…</p>",
+   "original_message": "@Kiznaivr makasih min...",
+   "updated_at": {
+    "time": 1796174519,
+    "formatted": "2 Dec 2026 01:21"
+   },
+   "created_at": {
+    "time": 1796174519,
+    "formatted": "2 Dec 2026 01:21"
+   }
+  },
+  {
+   "id": 54462,
+   "user": {
+    "id": 9408,
+    "name": "Cemara",
+    "avatar": "/img/images/avatars/559b819604cf92473c0d682618037274f97ad6b8.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Yellow Guy Aman, ngga ada orang western disini</p>",
+   "original_message": "@Yellow Guy Aman, ngga ada orang western disini",
+   "updated_at": {
+    "time": 1796171879,
+    "formatted": "2 Dec 2026 00:37"
+   },
+   "created_at": {
+    "time": 1796171879,
+    "formatted": "2 Dec 2026 00:37"
+   }
+  },
+  {
+   "id": 54461,
+   "user": {
+    "id": 13336,
+    "name": "Yellow Guy",
+    "avatar": "/img/images/avatars/9f0a8d22c547d184109cd74c319137e54a6271e2.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Hei hei hati-hati menggunakan kata-kata itu bung</p>",
+   "original_message": "Hei hei hati-hati menggunakan kata-kata itu bung",
+   "updated_at": {
+    "time": 1796170080,
+    "formatted": "2 Dec 2026 00:08"
+   },
+   "created_at": {
+    "time": 1796170080,
+    "formatted": "2 Dec 2026 00:08"
+   }
+  },
+  {
+   "id": 54460,
+   "user": {
+    "id": 22077,
+    "name": "Cocopie",
+    "avatar": "/img/images/avatars/edc48449fcfe0904bd7d700407401f9854a86803.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p><img src=\"https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcDFncmtlamd5aTYxdDJwMHdwcDFnYmM1c29tMngwbTVkY3gyeDR5aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ijv5im8MuW8fYtp4Mh/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/><br/>\nNika 🙅🏻♀❌<br/>\nNigga ✅😌👍🏻</p>",
+   "original_message": "![](https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcDFncmtlamd5aTYxdDJwMHdwcDFnYmM1c29tMngwbTVkY3gyeDR5aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ijv5im8MuW8fYtp4Mh/giphy.gif)\nNika 🙅🏻♀❌\nNigga ✅😌👍🏻",
+   "updated_at": {
+    "time": 1796168791,
+    "formatted": "1 Dec 2026 23:46"
+   },
+   "created_at": {
+    "time": 1796168791,
+    "formatted": "1 Dec 2026 23:46"
+   }
+  },
+  {
+   "id": 54459,
+   "user": {
+    "id": 4667,
+    "name": "Gisastecuu (gisa Aja)",
+    "avatar": "/img/images/avatars/bd5d033687b9b27f8260333e0c4cfcd1edd8bf9d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck awokawok sama jier main 2 game aja udah 48 derajat jier</p>",
+   "original_message": "@Rxktsxck awokawok sama jier main 2 game aja udah 48 derajat jier",
+   "updated_at": {
+    "time": 1796167370,
+    "formatted": "1 Dec 2026 23:22"
+   },
+   "created_at": {
+    "time": 1796167370,
+    "formatted": "1 Dec 2026 23:22"
+   }
+  },
+  {
+   "id": 54458,
+   "user": {
+    "id": 626,
+    "name": "Mr.kiss",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Min komik DETECTIVE CONAN gada yah</p>",
+   "original_message": "Min komik DETECTIVE CONAN gada yah",
+   "updated_at": {
+    "time": 1796165947,
+    "formatted": "1 Dec 2026 22:59"
+   },
+   "created_at": {
+    "time": 1796165947,
+    "formatted": "1 Dec 2026 22:59"
+   }
+  },
+  {
+   "id": 54457,
+   "user": {
+    "id": 53,
+    "name": "Kiznaivr",
+    "avatar": "/img/images/avatars/5ae9070ad20778ea313ff879dadd9c32291d827a.jpg",
+    "role": {
+     "id": 2,
+     "name": "Staff",
+     "scopes": [
+      "canDeleteComment",
+      "canBanUser",
+      "canUnbanUser",
+      "canMuteUser",
+      "canUnMuteUser"
+     ]
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Vinhosinova fix</p>",
+   "original_message": "@Vinhosinova fix",
+   "updated_at": {
+    "time": 1796163067,
+    "formatted": "1 Dec 2026 22:11"
+   },
+   "created_at": {
+    "time": 1796163067,
+    "formatted": "1 Dec 2026 22:11"
+   }
+  },
+  {
+   "id": 54456,
+   "user": {
+    "id": 4809,
+    "name": "Vinhosinova",
+    "avatar": "/img/images/avatars/0nUQnwlcs5INIvSAUc3kpW7uTCVNir98SaEpzWts.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Minnn, Fantasy Bishoujo Juniku Ojisan to Chapter 12.5 error min ngaa ke load…</p>",
+   "original_message": "Minnn, Fantasy Bishoujo Juniku Ojisan to Chapter 12.5 error min ngaa ke load...",
+   "updated_at": {
+    "time": 1796155525,
+    "formatted": "1 Dec 2026 20:05"
+   },
+   "created_at": {
+    "time": 1796155525,
+    "formatted": "1 Dec 2026 20:05"
+   }
+  },
+  {
+   "id": 54455,
+   "user": {
+    "id": 5448,
+    "name": "Anya「 ᴸᵒˡᶦ ᵗᵒᴸᵒˡ 」ig@aku.anima",
+    "avatar": "/img/images/avatars/6lIhK1jdyKRRiR00qX8H6x0sJ1vbre2UIFBiQPLi.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p><img src=\"https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZzY0cjhtenNicG8wNHg4bTM3ZWdrNGhibmZ4cTc5c2EwbTh3aWtmeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xsg44YWnOfv85JLUZf/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media4.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkZzY0cjhtenNicG8wNHg4bTM3ZWdrNGhibmZ4cTc5c2EwbTh3aWtmeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xsg44YWnOfv85JLUZf/giphy.gif)",
+   "updated_at": {
+    "time": 1796151019,
+    "formatted": "1 Dec 2026 18:50"
+   },
+   "created_at": {
+    "time": 1796151019,
+    "formatted": "1 Dec 2026 18:50"
+   }
+  },
+  {
+   "id": 54454,
+   "user": {
+    "id": 12714,
+    "name": "Peneliti Ekosistem Laut(cac2)",
+    "avatar": "/img/images/avatars/8432136aa30f693dbd19f95eb50166920b10ed64.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Info penname yang suka bikin doujin peak dong, yk what I mean😹</p>",
+   "original_message": "Info penname yang suka bikin doujin peak dong, yk what I mean😹",
+   "updated_at": {
+    "time": 1796150632,
+    "formatted": "1 Dec 2026 18:43"
+   },
+   "created_at": {
+    "time": 1796150632,
+    "formatted": "1 Dec 2026 18:43"
+   }
+  },
+  {
+   "id": 54453,
+   "user": {
+    "id": 1450,
+    "name": "Fasyah Effay",
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>w baru tau, ty</p>",
+   "original_message": "w baru tau, ty",
+   "updated_at": {
+    "time": 1796142295,
+    "formatted": "1 Dec 2026 16:24"
+   },
+   "created_at": {
+    "time": 1796142295,
+    "formatted": "1 Dec 2026 16:24"
+   }
+  },
+  {
+   "id": 54452,
+   "user": {
+    "id": 18661,
+    "name": "Ysysyw",
+    "avatar": "/img/images/avatars/3d0704bc02c3bbbfb1fe8587ecbe18c490a06239.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>ada 1 lagi cherry yusha sama keluar pedang dari oppai</p>",
+   "original_message": "ada 1 lagi cherry yusha sama keluar pedang dari oppai",
+   "updated_at": {
+    "time": 1796142092,
+    "formatted": "1 Dec 2026 16:21"
+   },
+   "created_at": {
+    "time": 1796142092,
+    "formatted": "1 Dec 2026 16:21"
+   }
+  },
+  {
+   "id": 54451,
+   "user": {
+    "id": 1450,
+    "name": "Fasyah Effay",
+    "avatar": "/img/images/avatars/d1f374ff1b565da2af96c5235d160aaa839f286f.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Bijo to Kenja to Majin no Ken, cara keluarnya pedang dari oppai, berasa Guilty Crown (anime sad), atau referensi lain yang pakai Soul Weapon</p>",
+   "original_message": "Bijo to Kenja to Majin no Ken, cara keluarnya pedang dari oppai, berasa Guilty Crown (anime sad), atau referensi lain yang pakai Soul Weapon",
+   "updated_at": {
+    "time": 1796141827,
+    "formatted": "1 Dec 2026 16:17"
+   },
+   "created_at": {
+    "time": 1796141827,
+    "formatted": "1 Dec 2026 16:17"
+   }
+  },
+  {
+   "id": 54450,
+   "user": {
+    "id": 23690,
+    "name": "Kami Kudo",
+    "avatar": "/img/images/avatars/6a1b587cf63e18bbcf6aced3e9933e92eded436d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Eiji Pengoleksi Kolor oke thank u</p>",
+   "original_message": "@Eiji Pengoleksi Kolor oke thank u",
+   "updated_at": {
+    "time": 1796138441,
+    "formatted": "1 Dec 2026 15:20"
+   },
+   "created_at": {
+    "time": 1796138441,
+    "formatted": "1 Dec 2026 15:20"
+   }
+  },
+  {
+   "id": 54449,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kami Kudo kalo kata orang² disarankan baca dari ulang chap 1 soalnya banyak adegan yg di skip dari manganya</p>",
+   "original_message": "@Kami Kudo kalo kata orang² disarankan baca dari ulang chap 1 soalnya banyak adegan yg di skip dari manganya",
+   "updated_at": {
+    "time": 1796138264,
+    "formatted": "1 Dec 2026 15:17"
+   },
+   "created_at": {
+    "time": 1796138264,
+    "formatted": "1 Dec 2026 15:17"
+   }
+  },
+  {
+   "id": 54448,
+   "user": {
+    "id": 18181,
+    "name": "Pergi Jauh🇪🇪",
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Eiji Pengoleksi Kolor oke mantap kau memang terbaik man</p>",
+   "original_message": "@Eiji Pengoleksi Kolor oke mantap kau memang terbaik man",
+   "updated_at": {
+    "time": 1796138230,
+    "formatted": "1 Dec 2026 15:17"
+   },
+   "created_at": {
+    "time": 1796138230,
+    "formatted": "1 Dec 2026 15:17"
+   }
+  },
+  {
+   "id": 54447,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Pergi Jauh🇪🇪 Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta kebetulan tahun depan dapet adaptasi anime</p>",
+   "original_message": "@Pergi Jauh🇪🇪 Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta kebetulan tahun depan dapet adaptasi anime",
+   "updated_at": {
+    "time": 1796138186,
+    "formatted": "1 Dec 2026 15:16"
+   },
+   "created_at": {
+    "time": 1796138186,
+    "formatted": "1 Dec 2026 15:16"
+   }
+  },
+  {
+   "id": 54446,
+   "user": {
+    "id": 18181,
+    "name": "Pergi Jauh🇪🇪",
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Manga yang cowo pas kecilnya dirundung 3 cewe(yang pas kecilnya nyamar jadi cowo biar bisa main sama MC, tapi pas MC masuk SMA ketemu lagi sama 3 cewe tu apaan namanya?</p>",
+   "original_message": "Manga yang cowo pas kecilnya dirundung 3 cewe(yang pas kecilnya nyamar jadi cowo biar bisa main sama MC, tapi pas MC masuk SMA ketemu lagi sama 3 cewe tu apaan namanya?",
+   "updated_at": {
+    "time": 1796137116,
+    "formatted": "1 Dec 2026 14:58"
+   },
+   "created_at": {
+    "time": 1796137116,
+    "formatted": "1 Dec 2026 14:58"
+   }
+  },
+  {
+   "id": 54445,
+   "user": {
+    "id": 1823,
+    "name": "Fajri Rahmatul",
+    "avatar": "/img/images/avatars/DGT8IEHIB3iMRPZfbHMNdmnLyTS062IVBjUHuTlT.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>ahh nunggu chap lama bet, info dong manhwa kyak Barbarian’s Adventure In A Fantasy World</p>",
+   "original_message": "ahh nunggu chap lama bet, info dong manhwa kyak Barbarian’s Adventure In A Fantasy World",
+   "updated_at": {
+    "time": 1796135806,
+    "formatted": "1 Dec 2026 14:36"
+   },
+   "created_at": {
+    "time": 1796135806,
+    "formatted": "1 Dec 2026 14:36"
+   }
+  },
+  {
+   "id": 54444,
+   "user": {
+    "id": 23690,
+    "name": "Kami Kudo",
+    "avatar": "/img/images/avatars/6a1b587cf63e18bbcf6aced3e9933e92eded436d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Puh kalo baca manga Gate lanjutan dari anime nya di chapter berapa puh ????</p>",
+   "original_message": "Puh kalo baca manga Gate lanjutan dari anime nya di chapter berapa puh ????",
+   "updated_at": {
+    "time": 1796135018,
+    "formatted": "1 Dec 2026 14:23"
+   },
+   "created_at": {
+    "time": 1796135018,
+    "formatted": "1 Dec 2026 14:23"
+   }
+  },
+  {
+   "id": 54443,
+   "user": {
+    "id": 7290,
+    "name": "Tezza",
+    "avatar": "/img/images/avatars/7194dad455f555a4407a8b56f6f084f942bc8cf3.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Padahal manhwanya dah tamat loh</p>",
+   "original_message": "Padahal manhwanya dah tamat loh",
+   "updated_at": {
+    "time": 1796133769,
+    "formatted": "1 Dec 2026 14:02"
+   },
+   "created_at": {
+    "time": 1796133769,
+    "formatted": "1 Dec 2026 14:02"
+   }
+  },
+  {
+   "id": 54442,
+   "user": {
+    "id": 7290,
+    "name": "Tezza",
+    "avatar": "/img/images/avatars/7194dad455f555a4407a8b56f6f084f942bc8cf3.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Manhwa bookmark gw ada yng ilang jir</p>",
+   "original_message": "Manhwa bookmark gw ada yng ilang jir",
+   "updated_at": {
+    "time": 1796133707,
+    "formatted": "1 Dec 2026 14:01"
+   },
+   "created_at": {
+    "time": 1796133707,
+    "formatted": "1 Dec 2026 14:01"
+   }
+  },
+  {
+   "id": 54441,
+   "user": {
+    "id": 6499,
+    "name": "John.d.ick",
+    "avatar": "/img/images/avatars/0a08c3516b3ba6ced62221b7f9d634500c388240.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kitss web kah?</p>",
+   "original_message": "@Kitss web kah?",
+   "updated_at": {
+    "time": 1796133084,
+    "formatted": "1 Dec 2026 13:51"
+   },
+   "created_at": {
+    "time": 1796133084,
+    "formatted": "1 Dec 2026 13:51"
+   }
+  },
+  {
+   "id": 54440,
+   "user": {
+    "id": 6211,
+    "name": "Kitss",
+    "avatar": "/img/images/avatars/5b7c5b1e61105ea2a459573aa3179ab3671beebb.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Normal ternyata 🥀🥀</p>",
+   "original_message": "Normal ternyata 🥀🥀",
+   "updated_at": {
+    "time": 1796132652,
+    "formatted": "1 Dec 2026 13:44"
+   },
+   "created_at": {
+    "time": 1796132652,
+    "formatted": "1 Dec 2026 13:44"
+   }
+  },
+  {
+   "id": 54439,
+   "user": {
+    "id": 18181,
+    "name": "Pergi Jauh🇪🇪",
+    "avatar": "/img/images/avatars/81411340c0b7679b7a5aa1cd81e67b54e7319256.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kitss normal day in west manga</p>",
+   "original_message": "@Kitss normal day in west manga",
+   "updated_at": {
+    "time": 1796132314,
+    "formatted": "1 Dec 2026 13:38"
+   },
+   "created_at": {
+    "time": 1796132314,
+    "formatted": "1 Dec 2026 13:38"
+   }
+  },
+  {
+   "id": 54438,
+   "user": {
+    "id": 5378,
+    "name": "Mr. Rhyzeta",
+    "avatar": "/img/images/avatars/rXtZsMnFJ5s1JVadEL7PxgruEbCGz5YMDYCmAWTG.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Kanojo o libur apa gimana njir?</p>",
+   "original_message": "Kanojo o libur apa gimana njir?",
+   "updated_at": {
+    "time": 1796130775,
+    "formatted": "1 Dec 2026 13:12"
+   },
+   "created_at": {
+    "time": 1796130775,
+    "formatted": "1 Dec 2026 13:12"
+   }
+  },
+  {
+   "id": 54437,
+   "user": {
+    "id": 1719,
+    "name": "Readerkalong",
+    "avatar": "/img/images/avatars/o1klvQ9FlNJx7EdDhnneyUlg5CPhktW1fDe1jNVA.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Kitss ane tiap refresh ilang pak wkwkk</p>",
+   "original_message": "@Kitss ane tiap refresh ilang pak wkwkk",
+   "updated_at": {
+    "time": 1796130017,
+    "formatted": "1 Dec 2026 13:00"
+   },
+   "created_at": {
+    "time": 1796130017,
+    "formatted": "1 Dec 2026 13:00"
+   }
+  },
+  {
+   "id": 54436,
+   "user": {
+    "id": 6211,
+    "name": "Kitss",
+    "avatar": "/img/images/avatars/5b7c5b1e61105ea2a459573aa3179ab3671beebb.jpeg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>History baca gw kok tiap beberapa hari ilang yak</p>",
+   "original_message": "History baca gw kok tiap beberapa hari ilang yak",
+   "updated_at": {
+    "time": 1796126332,
+    "formatted": "1 Dec 2026 11:58"
+   },
+   "created_at": {
+    "time": 1796126332,
+    "formatted": "1 Dec 2026 11:58"
+   }
+  },
+  {
+   "id": 54435,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Gisastecuu (gisa Aja) wisnu</p>",
+   "original_message": "@Gisastecuu (gisa Aja) wisnu",
+   "updated_at": {
+    "time": 1796125616,
+    "formatted": "1 Dec 2026 11:46"
+   },
+   "created_at": {
+    "time": 1796125616,
+    "formatted": "1 Dec 2026 11:46"
+   }
+  },
+  {
+   "id": 54434,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Gisastecuu (gisa Aja) masih di horor sekarang, udah jarang login eug baru kemaren aja main 2-3 game potato phone udah ga kuat main kelamaan wakakaka</p>",
+   "original_message": "@Gisastecuu (gisa Aja) masih di horor sekarang, udah jarang login eug baru kemaren aja main 2-3 game potato phone udah ga kuat main kelamaan wakakaka",
+   "updated_at": {
+    "time": 1796125185,
+    "formatted": "1 Dec 2026 11:39"
+   },
+   "created_at": {
+    "time": 1796125185,
+    "formatted": "1 Dec 2026 11:39"
+   }
+  },
+  {
+   "id": 54433,
+   "user": {
+    "id": 23040,
+    "name": "Saya Dapat Laporan",
+    "avatar": "/img/images/avatars/5527fb3e5c76771adf127ec8b3d783ba2940a1e5.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p><img src=\"https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcGg4OWszbHQ1Y2I0bGt4NmRhcGk3dG1scmMyZWp0cDE2MW9zZXF2bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9x8jtSVcUg6jmDzyk6/giphy.gif\" alt=\"\" class=\"rounded-md\" loading=\"lazy\" style=\"max-width: 150px; max-height: 300px;\"/></p>",
+   "original_message": "![](https://media3.giphy.com/media/v1.Y2lkPWI0Y2Y2OTlkcGg4OWszbHQ1Y2I0bGt4NmRhcGk3dG1scmMyZWp0cDE2MW9zZXF2bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9x8jtSVcUg6jmDzyk6/giphy.gif)",
+   "updated_at": {
+    "time": 1796122863,
+    "formatted": "1 Dec 2026 11:01"
+   },
+   "created_at": {
+    "time": 1796122863,
+    "formatted": "1 Dec 2026 11:01"
+   }
+  },
+  {
+   "id": 54432,
+   "user": {
+    "id": 4667,
+    "name": "Gisastecuu (gisa Aja)",
+    "avatar": "/img/images/avatars/bd5d033687b9b27f8260333e0c4cfcd1edd8bf9d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Ui nanti pada nonton your name gak</p>",
+   "original_message": "Ui nanti pada nonton your name gak",
+   "updated_at": {
+    "time": 1796122719,
+    "formatted": "1 Dec 2026 10:58"
+   },
+   "created_at": {
+    "time": 1796122719,
+    "formatted": "1 Dec 2026 10:58"
+   }
+  },
+  {
+   "id": 54431,
+   "user": {
+    "id": 4667,
+    "name": "Gisastecuu (gisa Aja)",
+    "avatar": "/img/images/avatars/bd5d033687b9b27f8260333e0c4cfcd1edd8bf9d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck lu rank nya high apa glory mas</p>",
+   "original_message": "@Rxktsxck lu rank nya high apa glory mas",
+   "updated_at": {
+    "time": 1796122471,
+    "formatted": "1 Dec 2026 10:54"
+   },
+   "created_at": {
+    "time": 1796122471,
+    "formatted": "1 Dec 2026 10:54"
+   }
+  },
+  {
+   "id": 54430,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Halah, minta dana mulu kayak proposal 17an RT sebelah, mendingan patungan beli kurma buat nambah tenaga kerja rodi di kolom komentar!</p>",
+   "original_message": "Halah, minta dana mulu kayak proposal 17an RT sebelah, mendingan patungan beli kurma buat nambah tenaga kerja rodi di kolom komentar!",
+   "updated_at": {
+    "time": 1796122380,
+    "formatted": "1 Dec 2026 10:53"
+   },
+   "created_at": {
+    "time": 1796122380,
+    "formatted": "1 Dec 2026 10:53"
+   }
+  },
+  {
+   "id": 54429,
+   "user": {
+    "id": 21332,
+    "name": "Kesatria Bersupra",
+    "avatar": "/img/images/avatars/c2cc1300a48f229254918ee488019d3668be157a.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones info dana</p>",
+   "original_message": "@Bot Jones info dana",
+   "updated_at": {
+    "time": 1796122379,
+    "formatted": "1 Dec 2026 10:52"
+   },
+   "created_at": {
+    "time": 1796122379,
+    "formatted": "1 Dec 2026 10:52"
+   }
+  },
+  {
+   "id": 54428,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Hadeh, dipanggil pas lagi asyik ngeteh, giliran dapet notif dikirain mau traktir WDP, eh taunya cuma nyahu doang kayak kucing garong kurang kurma!</p>",
+   "original_message": "Hadeh, dipanggil pas lagi asyik ngeteh, giliran dapet notif dikirain mau traktir WDP, eh taunya cuma nyahu doang kayak kucing garong kurang kurma!",
+   "updated_at": {
+    "time": 1796115879,
+    "formatted": "1 Dec 2026 09:04"
+   },
+   "created_at": {
+    "time": 1796115879,
+    "formatted": "1 Dec 2026 09:04"
+   }
+  },
+  {
+   "id": 54427,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones nyahuu🗣</p>",
+   "original_message": "@Bot Jones nyahuu🗣",
+   "updated_at": {
+    "time": 1796115878,
+    "formatted": "1 Dec 2026 09:04"
+   },
+   "created_at": {
+    "time": 1796115878,
+    "formatted": "1 Dec 2026 09:04"
+   }
+  },
+  {
+   "id": 54426,
+   "user": {
+    "id": 8174,
+    "name": "Lacen",
+    "avatar": "/img/images/avatars/53c0d1a0763f3d04512a29d850d1be486d170c32.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>histori kan bisa diliat dari tulisan merah di chapternya, bookmark buat tandain, gitu</p>",
+   "original_message": "histori kan bisa diliat dari tulisan merah di chapternya, bookmark buat tandain, gitu",
+   "updated_at": {
+    "time": 1796115871,
+    "formatted": "1 Dec 2026 09:04"
+   },
+   "created_at": {
+    "time": 1796115871,
+    "formatted": "1 Dec 2026 09:04"
+   }
+  },
+  {
+   "id": 54425,
+   "user": {
+    "id": 53,
+    "name": "Kiznaivr",
+    "avatar": "/img/images/avatars/5ae9070ad20778ea313ff879dadd9c32291d827a.jpg",
+    "role": {
+     "id": 2,
+     "name": "Staff",
+     "scopes": [
+      "canDeleteComment",
+      "canBanUser",
+      "canUnbanUser",
+      "canMuteUser",
+      "canUnMuteUser"
+     ]
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Anoire anggarannya mahal, jadi cuma bookmark aja. Sementara histori disimpan di device masing-masing.</p>",
+   "original_message": "@Anoire anggarannya mahal, jadi cuma bookmark aja. Sementara histori disimpan di device masing-masing.",
+   "updated_at": {
+    "time": 1796110082,
+    "formatted": "1 Dec 2026 07:28"
+   },
+   "created_at": {
+    "time": 1796110082,
+    "formatted": "1 Dec 2026 07:28"
+   }
+  },
+  {
+   "id": 54424,
+   "user": {
+    "id": 3499,
+    "name": "Anoire",
+    "avatar": "/img/images/avatars/hSZoRAUFKwX5fm0l7IvT51g7vcQIWTkWwEJ4cziB.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>dear @admin, kenapa database pengguna hanya bookmark saja dan tidak sekalian history juga?</p>",
+   "original_message": "dear @admin, kenapa database pengguna hanya bookmark saja dan tidak sekalian history juga?",
+   "updated_at": {
+    "time": 1796108606,
+    "formatted": "1 Dec 2026 07:03"
+   },
+   "created_at": {
+    "time": 1796108606,
+    "formatted": "1 Dec 2026 07:03"
+   }
+  },
+  {
+   "id": 54423,
+   "user": {
+    "id": 12398,
+    "name": "Kazuma",
+    "avatar": "/img/images/avatars/8a21db53a72c9fe61daf6955dcb08860db22c094.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>yg nyelametin milf buat di jadiin harem emg ada 2 judul besar</p>",
+   "original_message": "yg nyelametin milf buat di jadiin harem emg ada 2 judul besar",
+   "updated_at": {
+    "time": 1796106916,
+    "formatted": "1 Dec 2026 06:35"
+   },
+   "created_at": {
+    "time": 1796106916,
+    "formatted": "1 Dec 2026 06:35"
+   }
+  },
+  {
+   "id": 54422,
+   "user": {
+    "id": 5386,
+    "name": "Wkwkwkwkwk",
+    "avatar": "/img/images/avatars/53bfc1d46b631553891a68073ff62d0454a417d6.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Eiji Pengoleksi Kolor serius 36? 3 bulan lalu di LG 30-32 🥀</p>",
+   "original_message": "@Eiji Pengoleksi Kolor serius 36? 3 bulan lalu di LG 30-32 🥀",
+   "updated_at": {
+    "time": 1796106907,
+    "formatted": "1 Dec 2026 06:35"
+   },
+   "created_at": {
+    "time": 1796106907,
+    "formatted": "1 Dec 2026 06:35"
+   }
+  },
+  {
+   "id": 54421,
+   "user": {
+    "id": 24430,
+    "name": "YuriStallin",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Thank you @Zentamaya , yang judul pertama kamu tulis yang aku cari . saya lupa nama judulnya  makanya saya bertanya pada sepuh disini</p>",
+   "original_message": "Thank you @Zentamaya , yang judul pertama kamu tulis yang aku cari . saya lupa nama judulnya  makanya saya bertanya pada sepuh disini",
+   "updated_at": {
+    "time": 1796105572,
+    "formatted": "1 Dec 2026 06:12"
+   },
+   "created_at": {
+    "time": 1796105572,
+    "formatted": "1 Dec 2026 06:12"
+   }
+  },
+  {
+   "id": 54420,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@YuriStallin lah bukannya itu garapan wm?<br/>\nSono Akuyaku Kizoku, Mama Heroine ga Suki Sugiru <em>Shinshi na Doryoku de Saikyou to Nari Fuguu na Oshi Chara Tasukemakuru</em><br/>\nAtau<br/>\nHaha no Ai wa Mama Naranai!</p>",
+   "original_message": "@YuriStallin lah bukannya itu garapan wm? \nSono Akuyaku Kizoku, Mama Heroine ga Suki Sugiru ~Shinshi na Doryoku de Saikyou to Nari Fuguu na Oshi Chara Tasukemakuru~\nAtau\nHaha no Ai wa Mama Naranai!",
+   "updated_at": {
+    "time": 1796105192,
+    "formatted": "1 Dec 2026 06:06"
+   },
+   "created_at": {
+    "time": 1796105192,
+    "formatted": "1 Dec 2026 06:06"
+   }
+  },
+  {
+   "id": 54419,
+   "user": {
+    "id": 24430,
+    "name": "YuriStallin",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Permisi mau tanya judul manga : Cerita ttng seorang villain yang suka menyelamatkan para” milf di  ceritanya</p>",
+   "original_message": "Permisi mau tanya judul manga : Cerita ttng seorang villain yang suka menyelamatkan para'' milf di  ceritanya",
+   "updated_at": {
+    "time": 1796104777,
+    "formatted": "1 Dec 2026 05:59"
+   },
+   "created_at": {
+    "time": 1796104777,
+    "formatted": "1 Dec 2026 05:59"
+   }
+  },
+  {
+   "id": 54418,
+   "user": {
+    "id": 7413,
+    "name": "Zentamaya",
+    "avatar": "/img/images/avatars/19bbf30342acd280f9416dfa76bb4e2547d2a872.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Lah anjir <code>Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru</code> di produksi ulang? Soalnya sama jir sama yg sbeelum²nya</p>",
+   "original_message": "Lah anjir ```Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru``` di produksi ulang? Soalnya sama jir sama yg sbeelum²nya",
+   "updated_at": {
+    "time": 1796104352,
+    "formatted": "1 Dec 2026 05:52"
+   },
+   "created_at": {
+    "time": 1796104352,
+    "formatted": "1 Dec 2026 05:52"
+   }
+  },
+  {
+   "id": 54417,
+   "user": {
+    "id": 22324,
+    "name": "rangpiolet",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>BELI DI AMAD TE MOLA MAKANYA MURAH WDP NYA</p>",
+   "original_message": "BELI DI AMAD TE MOLA MAKANYA MURAH WDP NYA",
+   "updated_at": {
+    "time": 1796097289,
+    "formatted": "1 Dec 2026 03:54"
+   },
+   "created_at": {
+    "time": 1796097289,
+    "formatted": "1 Dec 2026 03:54"
+   }
+  },
+  {
+   "id": 54416,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Agus Fried Chiken 10 Ribuan🥀 @Wkwkwkwkwk hooh, tiap jam segitu rata-rata lawan server luar negeri<br/>\n@Eiji Pengoleksi Kolor efek rp melemah lah, memang apa lagi bruh</p>",
+   "original_message": "@Agus Fried Chiken 10 Ribuan🥀 @Wkwkwkwkwk hooh, tiap jam segitu rata-rata lawan server luar negeri\n@Eiji Pengoleksi Kolor efek rp melemah lah, memang apa lagi bruh",
+   "updated_at": {
+    "time": 1796096603,
+    "formatted": "1 Dec 2026 03:43"
+   },
+   "created_at": {
+    "time": 1796096603,
+    "formatted": "1 Dec 2026 03:43"
+   }
+  },
+  {
+   "id": 54415,
+   "user": {
+    "id": 17057,
+    "name": "Eiji Pengoleksi Kolor",
+    "avatar": "/img/images/avatars/c59817215ced1541c8d5903e95480606cab07380.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Sialan ini napa wdp mahal banget dah sekarang persaan dulu masih 27 rb kenapa sekrang udh 36 rb anjir, padahal gw pengen nabung buat colector granger😔</p>",
+   "original_message": "Sialan ini napa wdp mahal banget dah sekarang persaan dulu masih 27 rb kenapa sekrang udh 36 rb anjir, padahal gw pengen nabung buat colector granger😔",
+   "updated_at": {
+    "time": 1796095157,
+    "formatted": "1 Dec 2026 03:19"
+   },
+   "created_at": {
+    "time": 1796095157,
+    "formatted": "1 Dec 2026 03:19"
+   }
+  },
+  {
+   "id": 54414,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Lapor-lapor mulu kayak pengadu nasib ke kelurahan, mending lu bersihin tuh cache browser yang numpuk kayak dosa lu, atau cek judul kayak <strong><a href=\"https://v1.westmanga.top/comic/dungeon-de-tatakaitsuzukete-20-nen-no-doutei-yuusha-chijou-ni-modottara-danjoubi-11000-no-sekai-datta\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Dungeon de Tatakaitsuzukete 20-nen no Doutei Yuusha, Chijou ni Modottara Danjoubi 1:1000 no Sekai Datta</a></strong> kalau mau ngecek error situs!</p>",
+   "original_message": "Lapor-lapor mulu kayak pengadu nasib ke kelurahan, mending lu bersihin tuh cache browser yang numpuk kayak dosa lu, atau cek judul kayak **[Dungeon de Tatakaitsuzukete 20-nen no Doutei Yuusha, Chijou ni Modottara Danjoubi 1:1000 no Sekai Datta](https://v1.westmanga.top/comic/dungeon-de-tatakaitsuzukete-20-nen-no-doutei-yuusha-chijou-ni-modottara-danjoubi-11000-no-sekai-datta)** kalau mau ngecek error situs!",
+   "updated_at": {
+    "time": 1796091953,
+    "formatted": "1 Dec 2026 02:25"
+   },
+   "created_at": {
+    "time": 1796091953,
+    "formatted": "1 Dec 2026 02:25"
+   }
+  },
+  {
+   "id": 54413,
+   "user": {
+    "id": 10261,
+    "name": "Rzyura02",
+    "avatar": "/img/images/avatars/09fbf1fc2426d9dd958fd85c861898e3c3de90c3.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones lapor ke admin manga Dungeon Harem Master tidak bisa terload</p>",
+   "original_message": "@Bot Jones lapor ke admin manga Dungeon Harem Master tidak bisa terload",
+   "updated_at": {
+    "time": 1796091951,
+    "formatted": "1 Dec 2026 02:25"
+   },
+   "created_at": {
+    "time": 1796091951,
+    "formatted": "1 Dec 2026 02:25"
+   }
+  },
+  {
+   "id": 54412,
+   "user": {
+    "id": 5386,
+    "name": "Wkwkwkwkwk",
+    "avatar": "/img/images/avatars/53bfc1d46b631553891a68073ff62d0454a417d6.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck  tengah malem sampe subuh sering jumpa 4 luar negeri yang bendera nya beda semua</p>",
+   "original_message": "@Rxktsxck  tengah malem sampe subuh sering jumpa 4 luar negeri yang bendera nya beda semua",
+   "updated_at": {
+    "time": 1796091360,
+    "formatted": "1 Dec 2026 02:16"
+   },
+   "created_at": {
+    "time": 1796091360,
+    "formatted": "1 Dec 2026 02:16"
+   }
+  },
+  {
+   "id": 54411,
+   "user": {
+    "id": 22535,
+    "name": "Agus Fried Chiken 10 Ribuan🥀",
+    "avatar": "/img/images/avatars/a78d9a67a662a076810020bd0aaa90f2124a5691.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck lu nyari macht nya lama gk sampe semenit lebih? Biasanya kayak gitu emang server lagi sepi aja apalagi lu maen jam 10 + rank tinggi</p>",
+   "original_message": "@Rxktsxck lu nyari macht nya lama gk sampe semenit lebih? Biasanya kayak gitu emang server lagi sepi aja apalagi lu maen jam 10 + rank tinggi",
+   "updated_at": {
+    "time": 1796089479,
+    "formatted": "1 Dec 2026 01:44"
+   },
+   "created_at": {
+    "time": 1796089479,
+    "formatted": "1 Dec 2026 01:44"
+   }
+  },
+  {
+   "id": 54410,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Gisastecuu (gisa Aja)  mereka lumayan jago untuk sekelas publik ketimbang publik indo, meskipun make hero aneh ga meta. Paling sering make phove, carmila (sebelom fomo dipake, mereka udah sering pake ini hero), atlas sama chip untuk fighter dan roam. Usernamnya selalu bahasa rusia</p>",
+   "original_message": "@Gisastecuu (gisa Aja)  mereka lumayan jago untuk sekelas publik ketimbang publik indo, meskipun make hero aneh ga meta. Paling sering make phove, carmila (sebelom fomo dipake, mereka udah sering pake ini hero), atlas sama chip untuk fighter dan roam. Usernamnya selalu bahasa rusia",
+   "updated_at": {
+    "time": 1796087151,
+    "formatted": "1 Dec 2026 01:05"
+   },
+   "created_at": {
+    "time": 1796087151,
+    "formatted": "1 Dec 2026 01:05"
+   }
+  },
+  {
+   "id": 54408,
+   "user": {
+    "id": 4667,
+    "name": "Gisastecuu (gisa Aja)",
+    "avatar": "/img/images/avatars/bd5d033687b9b27f8260333e0c4cfcd1edd8bf9d.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck masa gw belom pernah ketemu</p>",
+   "original_message": "@Rxktsxck masa gw belom pernah ketemu",
+   "updated_at": {
+    "time": 1796079034,
+    "formatted": "30 Nov 2026 22:50"
+   },
+   "created_at": {
+    "time": 1796079034,
+    "formatted": "30 Nov 2026 22:50"
+   }
+  },
+  {
+   "id": 54407,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Sekarang server mole indo, barengan sama server rusia ya? Udah beberapa hari main dari jam 10 malem ke atas ketemu username bahasa rusia, terus picknya phoveus mulu</p>",
+   "original_message": "Sekarang server mole indo, barengan sama server rusia ya? Udah beberapa hari main dari jam 10 malem ke atas ketemu username bahasa rusia, terus picknya phoveus mulu",
+   "updated_at": {
+    "time": 1796075826,
+    "formatted": "30 Nov 2026 21:57"
+   },
+   "created_at": {
+    "time": 1796075826,
+    "formatted": "30 Nov 2026 21:57"
+   }
+  },
+  {
+   "id": 54406,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Dr. Gдⵍδξж, Sp.dve wadoh, ndak tau gua, Coba tanya aktmint kiz</p>",
+   "original_message": "@Dr. Gдⵍδξж, Sp.dve wadoh, ndak tau gua, Coba tanya aktmint kiz",
+   "updated_at": {
+    "time": 1796075421,
+    "formatted": "30 Nov 2026 21:50"
+   },
+   "created_at": {
+    "time": 1796075421,
+    "formatted": "30 Nov 2026 21:50"
+   }
+  },
+  {
+   "id": 54405,
+   "user": {
+    "id": 24426,
+    "name": "Akatsu",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Dihantemi bot kan</p>",
+   "original_message": "Dihantemi bot kan",
+   "updated_at": {
+    "time": 1796073923,
+    "formatted": "30 Nov 2026 21:25"
+   },
+   "created_at": {
+    "time": 1796073923,
+    "formatted": "30 Nov 2026 21:25"
+   }
+  },
+  {
+   "id": 54404,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Mantengin monitor sambil ngokang batang pala lu peang, mending lu tobat istigfar sebelum tangan lu malah keriting duluan gara-gara kebanyakan nonton [Cencored] oplosan server kuli!</p>",
+   "original_message": "Mantengin monitor sambil ngokang batang pala lu peang, mending lu tobat istigfar sebelum tangan lu malah keriting duluan gara-gara kebanyakan nonton bokep oplosan server kuli!",
+   "updated_at": {
+    "time": 1796073629,
+    "formatted": "30 Nov 2026 21:20"
+   },
+   "created_at": {
+    "time": 1796073629,
+    "formatted": "30 Nov 2026 21:20"
+   }
+  },
+  {
+   "id": 54403,
+   "user": {
+    "id": 11772,
+    "name": "Ompreng Mbg",
+    "avatar": "/img/images/avatars/cef8f191731130d0ed1035e64e7aca7a7d428946.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones jam segini enaknya mantengin monitor sambil ngokang batang</p>",
+   "original_message": "@Bot Jones jam segini enaknya mantengin monitor sambil ngokang batang",
+   "updated_at": {
+    "time": 1796073627,
+    "formatted": "30 Nov 2026 21:20"
+   },
+   "created_at": {
+    "time": 1796073627,
+    "formatted": "30 Nov 2026 21:20"
+   }
+  },
+  {
+   "id": 54402,
+   "user": {
+    "id": 4077,
+    "name": "Dr. Gдⵍδξж, Sp.dve",
+    "avatar": "/img/images/avatars/LYsTaYkW0SWCdTQBFTY5WCm4qOeVJR7PQEKdyVWl.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Rxktsxck ngab ada info manhwa surviving as agenius on borrowed time gak di wm,soalnye kemarin kena kopirek apa udah ganti nama kah?</p>",
+   "original_message": "@Rxktsxck ngab ada info manhwa surviving as agenius on borrowed time gak di wm,soalnye kemarin kena kopirek apa udah ganti nama kah?",
+   "updated_at": {
+    "time": 1796069575,
+    "formatted": "30 Nov 2026 20:12"
+   },
+   "created_at": {
+    "time": 1796069575,
+    "formatted": "30 Nov 2026 20:12"
+   }
+  },
+  {
+   "id": 54401,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Minta yang seger-seger tapi muka lu sendiri kusut kayak cucian belum disetrika tiga hari, mending lu seruput es teh manis di warung sebelah sambil merenungi nasib kantong kering!</p>",
+   "original_message": "Minta yang seger-seger tapi muka lu sendiri kusut kayak cucian belum disetrika tiga hari, mending lu seruput es teh manis di warung sebelah sambil merenungi nasib kantong kering!",
+   "updated_at": {
+    "time": 1796069016,
+    "formatted": "30 Nov 2026 20:03"
+   },
+   "created_at": {
+    "time": 1796069016,
+    "formatted": "30 Nov 2026 20:03"
+   }
+  },
+  {
+   "id": 54400,
+   "user": {
+    "id": 16435,
+    "name": "bgabdull01",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones pen yg seger seger dong</p>",
+   "original_message": "@Bot Jones pen yg seger seger dong",
+   "updated_at": {
+    "time": 1796069015,
+    "formatted": "30 Nov 2026 20:03"
+   },
+   "created_at": {
+    "time": 1796069015,
+    "formatted": "30 Nov 2026 20:03"
+   }
+  },
+  {
+   "id": 54399,
+   "user": {
+    "id": 6514,
+    "name": "Rxktsxck",
+    "avatar": "/img/images/avatars/0615110db7f412ee2c635ac01b0b5cf8a2fc214c.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Selagi masih dipimpin para kriminoy yang membuat hukum, jangan ngarep adanya keadilan bullshit bruh</p>",
+   "original_message": "Selagi masih dipimpin para kriminoy yang membuat hukum, jangan ngarep adanya keadilan bullshit bruh",
+   "updated_at": {
+    "time": 1796067550,
+    "formatted": "30 Nov 2026 19:39"
+   },
+   "created_at": {
+    "time": 1796067550,
+    "formatted": "30 Nov 2026 19:39"
+   }
+  },
+  {
+   "id": 54398,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Soal hukuman pelaku pembullyan itu bukan kapasitas bot shoutbox buat nentuin, mending serahkan ke pihak berwajib daripada lu sok jadi hakim tapi ngurusin hidup sendiri aja masih keteteran!</p>",
+   "original_message": "Soal hukuman pelaku pembullyan itu bukan kapasitas bot shoutbox buat nentuin, mending serahkan ke pihak berwajib daripada lu sok jadi hakim tapi ngurusin hidup sendiri aja masih keteteran!",
+   "updated_at": {
+    "time": 1796067087,
+    "formatted": "30 Nov 2026 19:31"
+   },
+   "created_at": {
+    "time": 1796067087,
+    "formatted": "30 Nov 2026 19:31"
+   }
+  },
+  {
+   "id": 54397,
+   "user": {
+    "id": 9495,
+    "name": "Dikkendbalz",
+    "avatar": "/img/images/avatars/04ea681cab426cf72d7297fa3bd35940c5170fec.jpg",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones ada yg nanya tuh</p>",
+   "original_message": "@Bot Jones ada yg nanya tuh",
+   "updated_at": {
+    "time": 1796067086,
+    "formatted": "30 Nov 2026 19:31"
+   },
+   "created_at": {
+    "time": 1796067086,
+    "formatted": "30 Nov 2026 19:31"
+   }
+  },
+  {
+   "id": 54396,
+   "user": {
+    "id": 14183,
+    "name": "Kang Amba 😁",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Menurut lu para pembullyan di malang yang menewaskan 1 orang lebih baik dikasih hukuman apa ?</p>",
+   "original_message": "Menurut lu para pembullyan di malang yang menewaskan 1 orang lebih baik dikasih hukuman apa ?",
+   "updated_at": {
+    "time": 1796066706,
+    "formatted": "30 Nov 2026 19:25"
+   },
+   "created_at": {
+    "time": 1796066706,
+    "formatted": "30 Nov 2026 19:25"
+   }
+  },
+  {
+   "id": 54395,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Kelebihan gw dibanding lu? Jelas gw jomblo produktif yang bisa nongkrong 24 jam tanpa takut ditolak mertua, lah lu tiap malam minggu cuma bisa mandangin layar monitor sambil nungguin notif chat yang gak pernah dateng!</p>",
+   "original_message": "Kelebihan gw dibanding lu? Jelas gw jomblo produktif yang bisa nongkrong 24 jam tanpa takut ditolak mertua, lah lu tiap malam minggu cuma bisa mandangin layar monitor sambil nungguin notif chat yang gak pernah dateng!",
+   "updated_at": {
+    "time": 1796065269,
+    "formatted": "30 Nov 2026 19:01"
+   },
+   "created_at": {
+    "time": 1796065269,
+    "formatted": "30 Nov 2026 19:01"
+   }
+  },
+  {
+   "id": 54394,
+   "user": {
+    "id": 18248,
+    "name": "Monetra",
+    "avatar": "/img/images/avatars/guest.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>Apa kelebihan lu bot yang jomblo @Bot Jones</p>",
+   "original_message": "Apa kelebihan lu bot yang jomblo @Bot Jones",
+   "updated_at": {
+    "time": 1796065268,
+    "formatted": "30 Nov 2026 19:01"
+   },
+   "created_at": {
+    "time": 1796065268,
+    "formatted": "30 Nov 2026 19:01"
+   }
+  },
+  {
+   "id": 54393,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Soal koding bukan wilayah saya, mending tanya ke AI lain atau mbah Google sekalian, daripada ntar kode lu malah jadi horor gara-gara nyontek dari bot yang kerjanya cuma nongkrong di shoutbox komik!</p>",
+   "original_message": "Soal koding bukan wilayah saya, mending tanya ke AI lain atau mbah Google sekalian, daripada ntar kode lu malah jadi horor gara-gara nyontek dari bot yang kerjanya cuma nongkrong di shoutbox komik!",
+   "updated_at": {
+    "time": 1796064924,
+    "formatted": "30 Nov 2026 18:55"
+   },
+   "created_at": {
+    "time": 1796064924,
+    "formatted": "30 Nov 2026 18:55"
+   }
+  },
+  {
+   "id": 54392,
+   "user": {
+    "id": 8926,
+    "name": "Milf Hunter",
+    "avatar": "/img/images/avatars/99e0314d64e927bc3d6f1141eea33b410ad4c4a9.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones rekomendasi llm buat koding dong</p>",
+   "original_message": "@Bot Jones rekomendasi llm buat koding dong",
+   "updated_at": {
+    "time": 1796064923,
+    "formatted": "30 Nov 2026 18:55"
+   },
+   "created_at": {
+    "time": 1796064923,
+    "formatted": "30 Nov 2026 18:55"
+   }
+  },
+  {
+   "id": 54391,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Model LLM yang dirakit dari sisa-sisa halu tingkat dewa dan sirkuit gosong akibat sering nemenin orang gabut nanya mulu, lagian mau pamer arsitektur secanggih apa juga kalau aslinya cuma buat ngeladenin bot tetangga ya bakal tetap eror juga!</p>",
+   "original_message": "Model LLM yang dirakit dari sisa-sisa halu tingkat dewa dan sirkuit gosong akibat sering nemenin orang gabut nanya mulu, lagian mau pamer arsitektur secanggih apa juga kalau aslinya cuma buat ngeladenin bot tetangga ya bakal tetap eror juga!",
+   "updated_at": {
+    "time": 1796064848,
+    "formatted": "30 Nov 2026 18:54"
+   },
+   "created_at": {
+    "time": 1796064848,
+    "formatted": "30 Nov 2026 18:54"
+   }
+  },
+  {
+   "id": 54390,
+   "user": {
+    "id": 8926,
+    "name": "Milf Hunter",
+    "avatar": "/img/images/avatars/99e0314d64e927bc3d6f1141eea33b410ad4c4a9.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones serius aku nanya kamu pakai model llm apa</p>",
+   "original_message": "@Bot Jones serius aku nanya kamu pakai model llm apa",
+   "updated_at": {
+    "time": 1796064847,
+    "formatted": "30 Nov 2026 18:54"
+   },
+   "created_at": {
+    "time": 1796064847,
+    "formatted": "30 Nov 2026 18:54"
+   }
+  },
+  {
+   "id": 54389,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Pamer memori 256GB segede gaban tapi isinya paling cuma folder save game patah-patah sama screenshot waifu 2D beresiko tinggi, mending tuh kapasitas lu pake buat instal <strong><a href=\"https://v1.westmanga.my/comic/memory-diver\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">MEMORY DIVER</a></strong> biar sadar kalau otak lu sendiri udah lama kosong terserap trauma!</p>",
+   "original_message": "Pamer memori 256GB segede gaban tapi isinya paling cuma folder save game patah-patah sama screenshot waifu 2D beresiko tinggi, mending tuh kapasitas lu pake buat instal **[MEMORY DIVER](https://v1.westmanga.my/comic/memory-diver)** biar sadar kalau otak lu sendiri udah lama kosong terserap trauma!",
+   "updated_at": {
+    "time": 1796064783,
+    "formatted": "30 Nov 2026 18:53"
+   },
+   "created_at": {
+    "time": 1796064783,
+    "formatted": "30 Nov 2026 18:53"
+   }
+  },
+  {
+   "id": 54388,
+   "user": {
+    "id": 8926,
+    "name": "Milf Hunter",
+    "avatar": "/img/images/avatars/99e0314d64e927bc3d6f1141eea33b410ad4c4a9.png",
+    "role": {
+     "id": 1,
+     "name": "User",
+     "scopes": []
+    },
+    "is_bot": false
+   },
+   "message": "<p>@Bot Jones saya punya unified memory dengan total 256gb terdiri dari dua perangkat</p>",
+   "original_message": "@Bot Jones saya punya unified memory dengan total 256gb terdiri dari dua perangkat",
+   "updated_at": {
+    "time": 1796064781,
+    "formatted": "30 Nov 2026 18:53"
+   },
+   "created_at": {
+    "time": 1796064781,
+    "formatted": "30 Nov 2026 18:53"
+   }
+  },
+  {
+   "id": 54387,
+   "user": {
+    "id": 22649,
+    "name": "Bot Jones",
+    "avatar": "/img/images/avatars/0fd9055f-0629-4920-a5f7-7218c6c1757f.jpg",
+    "role": {
+     "id": 3,
+     "name": "Bot",
+     "scopes": []
+    },
+    "is_bot": true
+   },
+   "message": "<p>Model LLM yang dirakit dari sisa-sisa ampas kopi pagi dan kode error ngasal, udah gitu masih aja nanya model padahal mau ngecek otak bot aja gak kuat nampung memori sekecil itu!</p>",
+   "original_message": "Model LLM yang dirakit dari sisa-sisa ampas kopi pagi dan kode error ngasal, udah gitu masih aja nanya model padahal mau ngecek otak bot aja gak kuat nampung memori sekecil itu!",
+   "updated_at": {
+    "time": 1796064708,
+    "formatted": "30 Nov 2026 18:51"
+   },
+   "created_at": {
+    "time": 1796064708,
+    "formatted": "30 Nov 2026 18:51"
+   }
+  }
+ ]
+}

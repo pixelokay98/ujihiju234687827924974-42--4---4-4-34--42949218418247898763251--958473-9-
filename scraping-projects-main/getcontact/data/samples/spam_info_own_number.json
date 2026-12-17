@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "requestId": "475g-REQ-6b136b0e51b3c",
+    "httpStatusCode": 200
+  },
+  "result": {
+    "cleared": false,
+    "spamCountFor24Hour": "64,425",
+    "spamCountFor6Hour": "",
+    "dailyCallSpam": "95,437",
+    "allTimesCallSpam": "1,769,026,025",
+    "spamImage": "https://s3-v2.cdngtc.com/spam_image_1bdb95140b2d7911c3a8339f950901b4.5cdeafb6edc22.png",
+    "spamVideo": "https://www.youtube.com/watch?v=Z0MGqY5K-WA",
+    "spamSetting": false,
+    "spamCountDiff": null,
+    "country": "Indonesia",
+    "countryCode": "ID"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/app_version",
+  "status": 200,
+  "seconds": 0.62,
+  "note": "diambil ulang 9 Desember 2026: respons disimpan apa adanya (utuh, tanpa disamarkan, tanpa potongan) sesuai aturan sampel baru 2026-12-09",
+  "sample": {
+    "body": "7d33c517eb9abb1305926760bb4cb41412ba07e0"
+  }
+}

@@ -1,0 +1,878 @@
+{
+ "data": {
+  "playlistV2": {
+   "__typename": "Playlist",
+   "content": {
+    "__typename": "PlaylistItemsPage",
+    "items": [
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 178822
+        },
+        "uri": "spotify:track:1o9mAOmNm3wT2NdyGV1Ard"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 225834
+        },
+        "uri": "spotify:track:3h5T5JypYU7huFiVYhv1dr"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 224877
+        },
+        "uri": "spotify:track:4HCOHRCSQelz2GPX8iTamO"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 181270
+        },
+        "uri": "spotify:track:70cHKK8bHAfJrOGVnfRG9J"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 208810
+        },
+        "uri": "spotify:track:2sFepQNyl1WjpROruP8bJ0"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 151500
+        },
+        "uri": "spotify:track:0eAuGrXyGFYwur9ARUe7LJ"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 198840
+        },
+        "uri": "spotify:track:3zOYmiNOuyDL0ClxJcEJ0T"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 297090
+        },
+        "uri": "spotify:track:4EoJ151oQ5jY48z4RhSE96"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 173975
+        },
+        "uri": "spotify:track:7ujApz6iFP3PmKIDGcaGbe"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 223069
+        },
+        "uri": "spotify:track:7bxaFZ1O3cHkgLKMsdC3xR"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 197949
+        },
+        "uri": "spotify:track:20jbSiX29FDX4oQxBXyUEi"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 191500
+        },
+        "uri": "spotify:track:7koaKeYj2Xkw1vItkRUlX4"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 248866
+        },
+        "uri": "spotify:track:0QPdjsMOUhwouq1NS3HwfQ"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 232226
+        },
+        "uri": "spotify:track:65DbTqJKhbwqYbZ1Okr0rc"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 184000
+        },
+        "uri": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 180740
+        },
+        "uri": "spotify:track:4qW3BbQAwZsrnu8a3ZRdyT"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 225868
+        },
+        "uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 223448
+        },
+        "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 97960
+        },
+        "uri": "spotify:track:7yNf9YjeO5JXUE3JEBgnYc"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 223935
+        },
+        "uri": "spotify:track:3XmwAZpIMNpTJy8faw3ajD"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 184927
+        },
+        "uri": "spotify:track:02HyFYmpzt02VJ8k0CqxKj"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 238505
+        },
+        "uri": "spotify:track:3FZoov0ORtnr8TznSNI1y2"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 161219
+        },
+        "uri": "spotify:track:4h3tY2zV4easaHEAbHVmgj"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 158494
+        },
+        "uri": "spotify:track:3ouNEk0tv5TTi8VWMe1xbX"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 339410
+        },
+        "uri": "spotify:track:7MZHqgTVTnN6xZGYAcEEAf"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 197142
+        },
+        "uri": "spotify:track:55lijDD6OAjLFFUHU9tcDm"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 204068
+        },
+        "uri": "spotify:track:5y2ijHECwFYWqcAHKTZgzD"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 219864
+        },
+        "uri": "spotify:track:6QKpHmO41jkd9pTp0FfmHs"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 286967
+        },
+        "uri": "spotify:track:4W6yulge3h7FSy0zGFrNKs"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 149663
+        },
+        "uri": "spotify:track:3lIHa4fUwNKOCSS5k3Za0i"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 209680
+        },
+        "uri": "spotify:track:4LfCY65LvojKjWEnU7fNN4"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 219743
+        },
+        "uri": "spotify:track:3oTuTpF1F3A7rEC6RKsMRz"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 260000
+        },
+        "uri": "spotify:track:30YpKShBDGUAGfUx2BfVIb"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 237344
+        },
+        "uri": "spotify:track:514joG57v4yKTsfQmz7stz"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 237117
+        },
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 170859
+        },
+        "uri": "spotify:track:36idurZmYRjJ56KQ8JD9bN"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 156393
+        },
+        "uri": "spotify:track:7e4zDInS6tA2jwzphvs2Ay"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 183803
+        },
+        "uri": "spotify:track:0GfWxo8gFJKgQ96tBrq3qo"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 184761
+        },
+        "uri": "spotify:track:1DwscornXpj8fmOmYVlqZt"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 169000
+        },
+        "uri": "spotify:track:6sGIMrtIzQjdzNndVxe397"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 181911
+        },
+        "uri": "spotify:track:0pMoUGdpD8nupNP1mSdZUn"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 209066
+        },
+        "uri": "spotify:track:7tICCrK3CcyRFKza7yrR0z"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 220588
+        },
+        "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 175970
+        },
+        "uri": "spotify:track:3DS1UrDXwnpnYZsLjNnugt"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 177428
+        },
+        "uri": "spotify:track:2oWFJJW9d1bIra3zHjR6GO"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 173433
+        },
+        "uri": "spotify:track:0FZd4IaxB12sUTKSUUGwWq"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 156106
+        },
+        "uri": "spotify:track:4TnnvhiNjsYdcHxODzNiKA"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 111655
+        },
+        "uri": "spotify:track:6VDw2mGBIa4csypjOhS6JT"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 189898
+        },
+        "uri": "spotify:track:37UCSVSqiPGdR1DijOFyYY"
+       }
+      }
+     },
+     {
+      "itemV2": {
+       "__typename": "TrackResponseWrapper",
+       "data": {
+        "__typename": "Track",
+        "trackDuration": {
+         "totalMilliseconds": 159007
+        },
+        "uri": "spotify:track:68lbSrXDORS51pmyjZv712"
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 50
+    },
+    "totalCount": 50
+   },
+   "abuseReportingEnabled": false,
+   "attributes": [
+    {
+     "key": "uri",
+     "value": "spotify:user:spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+    },
+    {
+     "key": "status",
+     "value": "PUBLISHED"
+    },
+    {
+     "key": "isAlgotorial",
+     "value": "false"
+    },
+    {
+     "key": "editorial_profile",
+     "value": "true"
+    },
+    {
+     "key": "moveFollowersJobId",
+     "value": "f4e857d1-a699-47fe-b5ea-d3d036ebc357"
+    },
+    {
+     "key": "primary_color",
+     "value": "#FFFFFF"
+    },
+    {
+     "key": "clips_header_entrypoint",
+     "value": "enabled"
+    },
+    {
+     "key": "recs.hasArtists",
+     "value": "spotify:artist:2LkkwxA19J8C52wPQl5bG6,spotify:artist:790FomKkXshlbRYZFtlgla,spotify:artist:1gR0gsQYfi6joyO1dlp76N,spotify:artist:2qanRMyA5bNuTvz1dK45OP,spotify:artist:45dkTj5sMRSjrmBSBeiHym"
+    },
+    {
+     "key": "autoplay",
+     "value": "spotify:playlist:37i9dQZF1DX0kbJZpiYdZl"
+    },
+    {
+     "key": "decorationUri",
+     "value": "spotify:track:1o9mAOmNm3wT2NdyGV1Ard"
+    },
+    {
+     "key": "header_image_url_desktop",
+     "value": "https://i.scdn.co/image/ab6768640000fe89e2b11dfc3ed63e350a40024a"
+    },
+    {
+     "key": "image_url",
+     "value": "https://i.scdn.co/image/ab67686d00003ae0642378840a62c19b857e4052"
+    },
+    {
+     "key": "episode_description",
+     "value": "The hottest 50. Cover: Jamie Miller"
+    },
+    {
+     "key": "is_video_first",
+     "value": "false"
+    },
+    {
+     "key": "correlation-id",
+     "value": "ssp~0661bae0f3e2cc3642b03b81e2dc36f13ef8"
+    }
+   ],
+   "basePermission": "VIEWER",
+   "currentUserCapabilities": {
+    "canAbuseReport": true,
+    "canAdministratePermissions": false,
+    "canCancelMembership": false,
+    "canEditItems": false,
+    "canEditMetadata": false,
+    "canMixPlaylist": false,
+    "canView": true
+   },
+   "description": "The hottest 50. Cover: Jamie Miller",
+   "followers": 33500932,
+   "following": false,
+   "format": "format-shows-shuffle",
+   "images": {
+    "items": [
+     {
+      "sources": [
+       {
+        "height": null,
+        "url": "https://i.scdn.co/image/ab67706f00000002e348e0feea8739b7d101c3d2",
+        "width": null
+       }
+      ]
+     }
+    ]
+   },
+   "members": {
+    "items": [
+     {
+      "isOwner": true,
+      "permissionLevel": "CONTRIBUTOR",
+      "user": {
+       "data": {
+        "__typename": "User",
+        "avatar": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab67757000003b8255c25988a6ac314394d3fbf5",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6775700000ee8555c25988a6ac314394d3fbf5",
+           "width": 300
+          }
+         ]
+        },
+        "name": "Spotify",
+        "socialHandle": null,
+        "uri": "spotify:user:spotify",
+        "username": "spotify"
+       }
+      }
+     }
+    ],
+    "totalCount": 1
+   },
+   "name": "Today\u2019s Top Hits",
+   "ownerV2": {
+    "data": {
+     "__typename": "User",
+     "avatar": {
+      "sources": [
+       {
+        "height": 64,
+        "url": "https://i.scdn.co/image/ab67757000003b8255c25988a6ac314394d3fbf5",
+        "width": 64
+       },
+       {
+        "height": 300,
+        "url": "https://i.scdn.co/image/ab6775700000ee8555c25988a6ac314394d3fbf5",
+        "width": 300
+       }
+      ]
+     },
+     "name": "Spotify",
+     "socialHandle": null,
+     "uri": "spotify:user:spotify",
+     "username": "spotify"
+    }
+   },
+   "revisionId": "AAAAAKaMvl76RSQEvFHF09bHQ8CkEKbP",
+   "sharingInfo": {
+    "shareId": "RyeBQsOJSX-2MT8ilUDa-A",
+    "shareUrl": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M?si=RyeBQsOJSX-2MT8ilUDa-A"
+   },
+   "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+   "visualIdentity": {
+    "squareCoverImage": {
+     "__typename": "VisualIdentityImage",
+     "extractedColorSet": {
+      "encoreBaseSetTextColor": {
+       "alpha": 255,
+       "blue": 240,
+       "green": 224,
+       "red": 208
+      },
+      "highContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 98,
+        "green": 85,
+        "red": 71
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 64,
+        "green": 52,
+        "red": 40
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 223,
+        "green": 207,
+        "red": 192
+       }
+      },
+      "higherContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 67,
+        "green": 54,
+        "red": 42
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 101,
+        "green": 87,
+        "red": 74
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 96,
+        "green": 215,
+        "red": 30
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 223,
+        "green": 207,
+        "red": 192
+       }
+      },
+      "minContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 170,
+        "green": 155,
+        "red": 140
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 145,
+        "green": 130,
+        "red": 116
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       }
+      }
+     }
+    }
+   },
+   "watchFeedEntrypoint": null
+  }
+ }
+}

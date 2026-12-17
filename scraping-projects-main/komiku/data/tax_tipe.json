@@ -1,0 +1,30 @@
+[
+ {
+  "id": 1602,
+  "count": 1,
+  "link": "https://secure.komikid.org/tipe/chapter/",
+  "name": "Chapter",
+  "slug": "chapter"
+ },
+ {
+  "id": 42,
+  "count": 4335,
+  "link": "https://secure.komikid.org/tipe/manga/",
+  "name": "Manga",
+  "slug": "manga"
+ },
+ {
+  "id": 63,
+  "count": 1859,
+  "link": "https://secure.komikid.org/tipe/manhua/",
+  "name": "Manhua",
+  "slug": "manhua"
+ },
+ {
+  "id": 48,
+  "count": 1988,
+  "link": "https://secure.komikid.org/tipe/manhwa/",
+  "name": "Manhwa",
+  "slug": "manhwa"
+ }
+]

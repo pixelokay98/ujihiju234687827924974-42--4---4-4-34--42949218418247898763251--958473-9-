@@ -1,0 +1,27 @@
+{
+ "id": 1,
+ "name": "RobloHunks",
+ "description": "",
+ "owner": {
+  "hasVerifiedBadge": false,
+  "userId": 1179762,
+  "username": "RobloTim",
+  "displayName": "RobloTim"
+ },
+ "shout": null,
+ "memberCount": 301650,
+ "isBuildersClubOnly": false,
+ "publicEntryAllowed": true,
+ "hasVerifiedBadge": false,
+ "hasSocialModules": true,
+ "communityTier": {
+  "groupId": 1,
+  "currentTier": 2,
+  "previousTier": null,
+  "tierUpdatedTime": null,
+  "lastEvaluatedTime": "2026-08-19T22:53:36.844Z",
+  "capabilities": {
+   "isEligibleForUnrestrictedMessages": false
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "data": {
+  "searchV2": {
+   "chipOrder": {
+    "items": [
+     {
+      "typeName": "EPISODES"
+     }
+    ]
+   },
+   "episodes": {
+    "totalCount": 1000
+   },
+   "query": "Taylor Swift",
+   "topResultsV2": {
+    "itemsV2": [
+     {
+      "item": {
+       "__typename": "EpisodeResponseWrapper",
+       "data": {
+        "__typename": "Episode",
+        "contentRating": {
+         "label": "NONE"
+        },
+        "coverArt": {
+         "extractedColors": {
+          "colorDark": {
+           "hex": "#277CB3",
+           "isFallback": false
+          }
+         },
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6765630000f68dd90bc868d7a20ce760eef105",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab67656300005f1fd90bc868d7a20ce760eef105",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab6765630000ba8ad90bc868d7a20ce760eef105",
+           "width": 640
+          }
+         ]
+        },
+        "description": "Is Taylor Swift repeating the very mistakes that almost destroyed her a decade ago? This week on Critical Condition, Shay unpacks her high-stakes narrative downfall: from overexposure and charting tactics to the polarizing release of The Life of a Showgirl and her high-profile Madison Square Garden wedding to Travis Kelce. We explore her pattern of subtle industry bullying, her icy rift with Olivia Rodrigo, and how her relentless refusal to share the spotlight might ultimately tarnish her legacy. Plus, we break down how her relationship with her fanbase has turned increasingly cold, transforming Swifties from a community into a cash cow. Full episode available now on YouTube, Apple Podcasts, and Spotify.Sponsor Critical Condition: \u2060https://public.liveread.io/media-kit/criticalHost and Writer: Shay Omi @isittherightword on \u2060TikTok\u2060 and \u2060Instagram\u2060Producer: Aubrey Little via \u2060\u2060The Paragon CollectiveEditor: Dwight James IIIIntro Song: Chris Little\u00a0#CriticalCondition #TaylorSwift #OliviaRodrigo #MattyHealy #ErasTour #PopCulture Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "duration": {
+         "totalMilliseconds": 3995200
+        },
+        "gatedEntityRelations": [],
+        "mediaTypes": [
+         "VIDEO",
+         "AUDIO"
+        ],
+        "name": "Taylor Swift is Losing Control of the Narrative",
+        "playability": {
+         "reason": "PLAYABLE"
+        },
+        "playedState": {
+         "playPositionMilliseconds": 0,
+         "state": "NOT_STARTED"
+        },
+        "podcastV2": {
+         "__typename": "PodcastResponseWrapper",
+         "data": {
+          "__typename": "Podcast",
+          "coverArt": {
+           "sources": [
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab6765630000f68dbf3d1548cc1c824dee84515b",
+             "width": 64
+            },
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67656300005f1fbf3d1548cc1c824dee84515b",
+             "width": 300
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab6765630000ba8abf3d1548cc1c824dee84515b",
+             "width": 640
+            }
+           ]
+          },
+          "mediaType": "MIXED",
+          "name": "Critical Condition",
+          "publisher": {
+           "name": "Shay Omi"
+          },
+          "uri": "spotify:show:0346J5Cl7E0wJ0bWrqLlhr"
+         }
+        },
+        "releaseDate": {
+         "isoString": "2026-09-16T07:00:00Z",
+         "precision": "MINUTE"
+        },
+        "restrictions": {
+         "paywallContent": false
+        },
+        "uri": "spotify:episode:7h6wMS0SJgIdZtiS7t5hTY",
+        "videoPreviewThumbnail": {
+         "__typename": "VideoThumbnailImage",
+         "imagePreview": {
+          "data": {
+           "__typename": "ImageV2",
+           "sources": [
+            {
+             "maxHeight": 720,
+             "maxWidth": 1280,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae3374282c9c4494fea553d5fc"
+            },
+            {
+             "maxHeight": 360,
+             "maxWidth": 640,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e73374282c9c4494fea553d5fc"
+            }
+           ]
+          }
+         }
+        },
+        "visualIdentity": {
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 254,
+            "green": 194,
+            "red": 111
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 138,
+             "green": 85,
+             "red": 0
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 99,
+             "green": 49,
+             "red": 0
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 214,
+             "red": 145
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 102,
+             "green": 51,
+             "red": 0
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 140,
+             "green": 87,
+             "red": 40
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 214,
+             "red": 145
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 184,
+             "green": 128,
+             "red": 40
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 153,
+             "green": 99,
+             "red": 0
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "matchedFields": []
+     }
+    ],
+    "nextTopHitPageToken": "OgQAAAAQ"
+   },
+   "tracksV2": {
+    "totalCount": 0
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "b2df19ad-dee9-c47f-4e34-cc75dcbd4e3a/cujZ"
+   },
+   "/searchV2/topResultsV2": {
+    "search-api": "b2df19ad-dee9-c47f-4e34-cc75dcbd4e3a/FPlP"
+   }
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "request": "GET /anime/detail?id=hack-g-u-returner",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "75",
+  "x-ratelimit-reset": "1796823800"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "id": "hack-g-u-returner",
+   "title": ".hack//G.U. Returner",
+   "alt_titles": [],
+   "synopsis": ".hack//G.U. Returner – Karakter dari .hack // G.U sebelumnya. Game dan .hack // Roots menerima email dari Ovan. Dia meminta mereka untuk pergi ke Hidden Forbidden Festival di mana diatur festival musim panas yang misterius. Di sana mereka menemukan AIDA Chim Chim yang ingin hidup berdampingan secara damai dengan para pemain Dunia lainnya. Itu kemudian berubah menjadi kata “Returner”, sehingga mereka menganggap itu berarti bahwa Ovan akan kembali ke Dunia. (Sumber: ANN)",
+   "poster": "https://anime.omnifylabs.sbs/proxy/image/K2lS6skoOyQbvujmuxq_OUDMfzpZsPlb2Oxkjeoa_G5wdO3lMVk2d77COE6dRy82mTveonenPQsmR-aAU2p-loZGN8ke3G6o2XeJoGbvmLcMqFCTiFRyrZRS2hxOReacyy3sNKijhQUqTD3as2ETC6ZExVo84ecqyqrU2fOE4KcG8eHs8yq9rf0szv144vCH-Xfu0vDdXVtadVFiJcDPP5bRa2Wl9gYBrhGOHla-qRd-Bm7b.png",
+   "rating": "6.8",
+   "status": "Completed",
+   "type": "OVA",
+   "origin": "JP",
+   "duration": "24 Menit",
+   "studio": "Bee Train",
+   "season": "2007",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Sci-Fi",
+    "Adventure",
+    "Game",
+    "Magic"
+   ],
+   "views": 4084,
+   "favorites": 10,
+   "updated_at": "2026-10-17T02:25:53.291Z",
+   "uploaded_ago": "1 bulan lalu",
+   "episodes": [
+    {
+     "episode_number": 1,
+     "title": ".hack//G.U. Returner Episode 1",
+     "episode_id": "hack-g-u-returner-ep-1",
+     "released_at": "2026-10-16T16:15:41.775Z",
+     "uploaded_ago": "1 bulan lalu"
+    }
+   ],
+   "characters": [
+    {
+     "name": "Ovan",
+     "role": "Main",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/vr9MsOWluLFGTOxT3WLShi2N2UHvR4nYSC9tSKxIvGlGzHhY0_O-r21gP_sFY95f_D3OM1gKjEtQP4dKs1AZwcY0iYYkIJGYxK0_1O89RUBhYQE2opaUAlwUOlU87pKOkx_1_57OEJyPLOoC2nUCrdZnNS9_IqeQs-PqPRcitxINFDKvWA1UeXCWNGkbJvH-UHtRljwJldL0r99f5c3NRpC-xTrGW7e7GQ.png",
+     "voice_actor": {
+      "name": "Hiroki Touchi",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/K_qt4kvEB6afLepU55mgqX55g3O-xYkk29ftDOrIuBUIzSNvtP90Gq7jps6O1Q_oKYrCR_DrE0ooHTLspmu-jcWN6piWC46Atc_uTj59VQscnFwvHKlNYEYNKQ64CnJ6byqQMXYcKL7d7m3DMdrc3du_fNQoASnn2OOMLL2WaxZySy6GvfGM9hpNn6w3_YvnBGKa6L4QxcLdzLb4vtIXjeHc4mCGAO9a.png"
+     }
+    },
+    {
+     "name": "Haseo",
+     "role": "Main",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/nnl-Pgaxc8PcVZXla-9fOi4lLGGr2nNEMNuu4LMDwyXOJGvSH3kHspnWWUG7WrZXlFzzHrfX4ZjPy5bVxwdOzLuc87ndJVAhdKTx1Ig1F4jTBPaclzc21iygBmB6kN_zXmGVxE0uaC8U88WSxSJ-Jr2uZ9QxhKCs7HluikMnle6IOk3kuXU_bfReDsLjdzbsd8oIJEXPvRI02RPvPQ76UVDqOD5zpytisg.png",
+     "voice_actor": {
+      "name": "Takahiro Sakurai",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/yUfAcBHxrgQzrbjKHVjF_jGfjYZ5E-1WRLQ7xRU6k3saaHsF2HjZjMu_KbmeEcbp2gMpNzztW1ZjzwbeclENCiPYpZbDq0-yxLYuFPk-wjq-TmMMzwluewd3f8zTWbjTNLhJMxu8S5kQxW9nLEOxFd1SlJ8ui-iTMh2RJzdduzN5nvrU9i-vkdku04Co5atI3QBVwC8YS4o8LW3yonBIFSPbvGiHXvMe.png"
+     }
+    },
+    {
+     "name": "Shino",
+     "role": "Main",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/5cwK0Xyilxo-x1FZomXTpfzALO-xpeXkiczrBWCrMnp0iWXvY8rHGOlUehUgK5Ey3CpeU3LhpbTzaubpu8cH7j1i0k2eTBDlYeg2tVXdcTj9gT583TU5-fmkjaPgXzdhe6LM8SpqQ-wrumlTxsNx7D144oz_Ub-PhLHYgxpSmPWGnZFc9e0tJdZP919kgwm4D0DM5XDNDDMd1TY.png",
+     "voice_actor": {
+      "name": "Kaori Nazuka",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/LC8kaV5m2TnGcZY6QULzjPnGTG1FWinauFI7bFWd6Fz7dd0kCjh5nxaMQfp_gbQIB7EkLTjxcu_8mmcGs1hbrFX2r3subadG3WcS98i3LWQC96otkU4K7tD_ibsNepOb7O12W1_kUAv2CGGIDp6MlBF-JB_2fSmisTUaYaA6Kc-nlplUg0y14FR0xBakIxmI-6Q_pNfnTbyJbvWRYFX_8wMK-2YBr7sC.png"
+     }
+    },
+    {
+     "name": "Atoli",
+     "role": "Main",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/FJ7W4K05MmTGBGJe5DTag5OwJ1fQDaLEdwYyPU_J1G8gml0MfnvGUY9H_krtYtuSDkH7DS19P7U6PksBN0cB__3CSPUBBy7XMAXYWnO3HYEJEu9z4NpLblw99-CBWOaEwxATf4Tgi9F8QyKgUpF07JW8C8kBMOUf43r2VuktMmNNfp5eOR8GDw7PGS2ravAXzMLlBpfCtyhwkU8oBg.png",
+     "voice_actor": {
+      "name": "Ayako Kawasumi",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/IkgaqKyXt1WGjoPAbbpZS8A0nAUkeY0NfY3VQtx6um2RveqL3uVifE_asSZveSaghHMGJp0tOmLE3zAVYCFq2n_uaGGqMdhdn0MNmxy8qWUKVqImcwP589QorkARqOFKFmhnV2bsadG2dkcXu_iQGtbrd92OVPyWtsC1XaX7a8m00DkV4SP5luWZDFwOL6fhUA0RJIt0YCBFkHMJbwrkIP0UXRy69twf.png"
+     }
+    },
+    {
+     "name": "Tabby",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/Am7rJdIbGVFy-RinToxvhCEIAkCGAvuj3DkDT712S11B_Bdmfta5k5Pg-CPmdMdPyFAym8ulpUqMta8544IF5fyTkN1bSQNyEkY9jkpuOFdvxoSbZBRd0yu-76Ud8TBtwLF8xUrBQryr5Cf07TyAtLSwyE84TdVQnlEfKk3bQLkBzzf2TUUifasaOZvB3phyhF8OW4PNA7x8ayo.png",
+     "voice_actor": {
+      "name": "Megumi Toyoguchi",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/9XnqRVz5UX9D74TuagO8bnrEtEAI8GXb0kd4lfF7qnGkQRccGr48S1-DXK3vgW93W3ETm_gYR4tjloN88T5Btjq4wSxnpkw4rufree9eayIPeRs92HNhSiqzn-mjhzF5uLhYdXRxiBPbvkLQCqotXw9yJ8CypsiDXxIMMFmVZq4ZTNqrwlPWGbLMfLFRol0ceOXzg10YkuepNI5mY4TybOA0mwu1cl_U.png"
+     }
+    },
+    {
+     "name": "Sakisaka",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/EHg2Tjt4f9dGCAQf9yk0IieM08NU3HRxq2e2frl4JO2qddLTo0WgdExnx-3J_4LI-PG2u0Mc9qnl0Sox77axEBCJ9c08-1N0TjX5Pbp9Qk6CBZYj9o75YQ_qQyPtfnAVdBNLmOPFMrS5MS2DBXqoFUsZpGp0n8SIzL5BZsS1-iWTm95aHxm4_HL0wfqbRN6SAj7ll0SNgXoFhjM.png",
+     "voice_actor": {
+      "name": "Ryoutarou Okiayu",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/7CLA2QSe2WMqq2p_KnVViqkvDajLE18OKUoMaIxsw52fyboluSYSOS8csKgko_4cdXWfbCcvxQlyqy5iWx9vE8T9Feg483JCxBYAytaU3tmrMi90fa5HawdSaiJNk3G9bTqvQOSJSDH_rTGqgp7LMvMFP9AU2yY3p9W_SQLxW-cdJZb6v3XBiRl-dtUQS_1AFwxQlWuJBZfTvfSxIfTo-mz2-4FBIn1a.png"
+     }
+    },
+    {
+     "name": "Kuhn",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/t7oE5ILcoqZqOJ5lG1-kD4JfIdpu9HjOA8q6a-HsWWkYP0JgmldcOKOZ30hO952OSiKIz4cuqe9_whacn1tHv4hovUZeE5ULN3PrP_MBiG3kAsFltJZGm8jpTAuX7KtJlsImV4yKKXS66Hylattc5KXmq4BH2ubNUYRBH4oA77f1t9hQ8NMiOg3AQpYJ8DK4HjgbisCk8NRfKLc3zw.png",
+     "voice_actor": {
+      "name": "Shinichirou Miki",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/_cerAV6s_rNonV6IPrtdSvnjtgSBWwWP5P0V75zlMNJ44RAN6dz_ObIPWG1Zlq0yncJ0j0E0bnHQulHwxHt_CWoESRM3VV9d0ABsJE9jmlGLUxh16qtaYgmEUWl1LLw4pT0swQg_bPEnciJ-JDwI6El-wgbwe0Gg3pdvzgbpwIcOyKiyaFB77U6rlL8j7BC_JcyZuhITTG4xvDi2c7jy7JeW9O9x5kNn.png"
+     }
+    },
+    {
+     "name": "Sakubo",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/KYkAiCxUOkCRLyZ8k3d1D1k1v4P690NphJYZlRO8wj6GMkgZzFIK0JK-bmpAkspxuDMD5Hc9nw6bx7MBlWegLPm3suHrxwbbooCR8deaSKuzqKgdgR-z3OHxtxcifIXKLPGFY0YhbH-K3AUcfJksosfkyDehpBMeDdjPvA58Jo90v-ZQbaJyXS9m_eeytBxtzYvIqw2V3uFpmX2utA.png",
+     "voice_actor": {
+      "name": "Megumi Toyoguchi",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/9XnqRVz5UX9D74TuagO8bnrEtEAI8GXb0kd4lfF7qnGkQRccGr48S1-DXK3vgW93W3ETm_gYR4tjloN88T5Btjq4wSxnpkw4rufree9eayIPeRs92HNhSiqzn-mjhzF5uLhYdXRxiBPbvkLQCqotXw9yJ8CypsiDXxIMMFmVZq4ZTNqrwlPWGbLMfLFRol0ceOXzg10YkuepNI5mY4TybOA0mwu1cl_U.png"
+     }
+    },
+    {
+     "name": "Endrance",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/Ccc6DLi2WHriI_NBBDUlGuDT1q42D4T53tU2H_12hdwdj3moe5IUHgCuZtYFw0wjsqRZp3pRqXVYkep38Ppt_YIxtTfO4V0eumLYKzmlWpBJZxVbYLf-PvyMHIQF6WMGZYVvXQR-jq0cD02tTBdUqr_sFQGwTkilx0yy0JPGqBkvOWKYMbByIqlOfMEIC2bC3gpracADOL73d-Hv_Q.png",
+     "voice_actor": {
+      "name": "Mitsuki Saiga",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/3QC32yEo4dfPU15SIELIwcPstwGS02x94aoI7_8VY1H0q3qlwQz5smTGotQXGsD3_O09-h4uKNw7lys29L-JztjfejXX4QnBDgkWxcvDznD8s1IXZlWKEor4r9yDhIi3TOaDERoIK87g07HIr-XZGs6cdqQ42T7POGFSzrdO9_xQiOI8E_-GXHUrEfgrW-mHFiqyVlpkgdMfKw58Di4TTtXgGIB_gvQw.png"
+     }
+    },
+    {
+     "name": "Aina",
+     "role": "Supporting",
+     "image": "https://anime.omnifylabs.sbs/proxy/image/W2rWrtdbqVoRCv5GzNPCdWJdAjVU9ymOXWnnH6kvhKT-blhFvp_NvxP1pLZ58ggopT8Bmut2NaabEsaM051lJcPImFU2m9zPBtJEk1Zlk42HOSGvuBcrB7nlxo20JAAIYfPxRzxjRTKGK6nw-1sukc1pti0xxuKIEvvSl3AulZzV3vV028_GNRNzHqu7zqwKCxhsPnn6z28UJqq8XQ.png",
+     "voice_actor": {
+      "name": "Atsuko Enomoto",
+      "image": "https://anime.omnifylabs.sbs/proxy/image/MPNdpFfrJqsDsmbxU1jIfmQNGneP1xDYmX8W-IFS7BYCJK-8Pny0iqKqwhNNSjoYROLvzXhHG_ZKje0lDX_f53Yg2JJ7df2jKdaPo73HAkfSuP17fzFINKsg6_M7N2Vhk4gtQdEybSI-kIGTIZKoe7urESlg1R0cx2LgTZxqQnZH5T5r_071BCTi7eF8q7Xm52hjtjnCmoCguaz1JI2EKFXBLvR-ZY24.png"
+     }
+    }
+   ],
+   "relations": [
+    {
+     "id": "hack-g-u-trilogy",
+     "anime_id": "hack-g-u-trilogy",
+     "relation_type": "Prequel",
+     "title": ".hack//G.U. Trilogy",
+     "type": "Movie",
+     "status": "Completed",
+     "rating": "6.7",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/bf1guBQF_HEADyW42HqXHsHPb7JpvDiGtgvtNGW8-UXQ1YgjW7sno3k4oRvQc2nyHZWnhux-0OMxltpBfIRGPhaDKMJTsLvnxCHLcrBN-cv3wyjJdBJRG1z8flZeVQOuYFJk5s3_7wD7nhW_UYcMqBA1raDTSjGoe4_uWMkefOCUxycvrIA0q3pqB1Zty2cAKYdM0LG3D6V8qjNxtHvM_64jPJFsCwT3eIy9ceEE1tGwBnr0rw.png"
+    },
+    {
+     "id": "hack-roots",
+     "anime_id": "hack-roots",
+     "relation_type": "Parent",
+     "title": ".hack//Roots",
+     "type": "TV",
+     "status": "Completed",
+     "rating": "6.5",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/pU0Cf1GuGTLS-WSfV3EM-RX3QVnBxv2kws-QQMZgwymfQZ6AJ7VIShmqal7iGxeoJYwHIzeBqbFBfbNz37b4fvDfot1pLxJZxPBRs0oK3QXxDV3d_3_3zM9bARLTLNf_huBNsT9hmFsLzwWxoKuVLdBjhcFLIHPp6wUzHtbMzfE8lJ4nn78FdxJeBm-x3jwP1Ge14fJmDSwsMkJn2s0uO2EwHUu2APMmdRnNgZ4Dm7d-sN65.png"
+    },
+    {
+     "id": "hack-sign",
+     "anime_id": "hack-sign",
+     "relation_type": "Alternative",
+     "title": ".hack//SIGN",
+     "type": "TV",
+     "status": "Completed",
+     "rating": "6.6",
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/nymG-wXwr8_440jtNY7IthkrYqFRbv0uIGzGe6J_X55RK8Y7lY-mlme33N-2VFRndXvSxeiFTk1PUIkw0w9xmONoFlsIImL7f6CS-xKhm20tYOp3BPWtsVPR6pzpVAlP_-jWExys9yW4dllML0CKJhJv52-YF-lN908L7GU1TV28mdFexz18Zl8JurPCgoDGPi2eYOPznO0lEsUVBceLbFjBq4GsOIlHfnDOcEQg-IvkGu8.png"
+    }
+   ]
+  }
+ }
+}

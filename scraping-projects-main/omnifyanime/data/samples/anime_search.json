@@ -1,0 +1,186 @@
+{
+ "request": "GET /anime/search?q=gintama&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823851"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "gintama",
+    "title": "Gintama",
+    "alt_titles": [
+     "銀魂",
+     "Gin Tama",
+     "Silver Soul",
+     "גינטאמה",
+     "Гинтама",
+     "Gintama.",
+     "Gintama’",
+     "Gintama°",
+     "Gintama Season 1 – Season 3",
+     "Gintama (Fix)"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/FP2BI_fJ9ill7xxzYeolmKalDOAwhL0T0QUd6dN7WMqgMej_c-furLQy0Z9Bn6ftdochuncNO2PnnAVq8v7C1cA7AHs8DG7FpqJx26vATKO0FtvdbPs8eiL13_x9Zmmtmgv1i8tvdNaDpRYgBDT9ro3rJqbgQAaYsOl8Jcw6wI3sGDe_3tLiRAuhofPqEg1DjTGsm0mLrSm9-TJuCH9452NpV4wjaxm9-k4ldHTbxUXuWHk.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/0R1L0-UNrAXqDpR6nTn2Fqrk9MdBmoWOwuYCV_u41Z_Ohu_ax0Hw_oT19b4uihwCtvsW2BsbZ4uhN1rHXrBl4O-w5xmYa8NQZbMiyn4PB6OuZMBUHSnVeQEZ9gVf32JXUap1cHJX04NnTRp6Cf1hLqvv8JpTtVlyhsPccsSvSRJEWj7UOVJCLMvDBi4BADbEdIdn38zRmtO92xKUqquPL5iSjGQ6i5S_b6B0IA.png",
+    "rating": "8.5",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi",
+     "Shounen",
+     "Parody",
+     "Historical",
+     "Samurai"
+    ],
+    "views": 303803,
+    "favorites": 16637,
+    "current_episode": 200,
+    "available_qualities": [
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "gintama-shirogane-no-tamashii-hen-sub-indo-1",
+    "title": "Gintama.: Shirogane no Tamashii-hen",
+    "alt_titles": [
+     "Gintama.: Silver Soul Arc",
+     "銀魂. 銀ノ魂篇"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/XTLsPKX7MRjdRWGT_j8VpKUNm00qGg1fOlfBtVjecvYUMESXuGxOYLH0WBzRaX0qXBBJG0vibxGvN4VxVoT8NXbekWZ8pl3ehKf0Bvc__f_dWwaihovfzV1VjC9wn7poAE6rRogCPjKIqNunHD7DOWXbZ0IYxBz00pYwgm1_bJn8mB67Qqm291YTXPw4yHP3tsh91sKNFIM8v1HuQPn12pzUHrzTffcfRhNVq28r1j8S_Hi9EGs.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/akii5dAfPAHwLr69Xax3ofHRynZUOUenYY2wW8A46i4xjeNZWELB6Bv1CD12kgLEpBBnD9wQ5PuZHBLTs4dBOINgXIhyZKnPILwY6j81IgWN2rcjPUqQl4F4PeDEhafcuF-DObyFsnU-ZJsYddNANiNw-RLASDz4ehhIPKcSOrB_0Gfy-3d2bRi3fo7L-Ju4eoiG8wLEFZ0swywS_YYc0Em30W-gRsJUfNwCO_bFgw.png",
+    "rating": "10.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi",
+     "Historical",
+     "Shounen",
+     "Parody",
+     "Samurai"
+    ],
+    "views": 61717,
+    "favorites": 1207,
+    "current_episode": 12,
+    "available_qualities": [
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "gintama-enchousen",
+    "title": "Gintama’: Enchousen",
+    "alt_titles": [
+     "Gintama': Enchousen"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/bcLeKZ1YQRFNUTip8FilwTv5ruPb7pVdXz7FOfhTvlWrUk0hGy_DeRC6DZLaBLMQBZpmi2qSb7rxCNe2u41jhyXPfLSsX3TjsTFiK_B5jIv6uDD4IXQw0sceSZTyjvHPRkfEq1JDua_vPOPRzqlfE-7qvv8L7gP4IDUR0o9sef_oUqJq.png",
+    "rating": "9.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi"
+    ],
+    "current_episode": 13,
+    "available_qualities": [
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "gintama-the-final",
+    "title": "Gintama: The Final",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/wHngPrPCFTtB8tiatU0wMpzwNbgoRyfdFnXs0qwmNYTOu_mDJSzeP_GDzlkzkflFKS3153Ki8rrHTIiipbKBLdSUMADVIxoQADd48hiwoLusbCz7aZX1N7LECOI9kVnwE9XC2hd3K1JgUzdK9vF5dMD2bhTpnCWEaT-7PfM4kIYC6ZI3EVPUxrRfOgSJut_YbTNE9GUVLcwEaGuU9A.png",
+    "rating": "9.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi"
+    ],
+    "current_episode": 1,
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "gintama-shirogane-no-tamashii-hen-kouhan-sen",
+    "title": "Gintama.: Shirogane no Tamashii-hen - Kouhan-sen",
+    "alt_titles": [
+     "Gintama.: Silver Soul Arc - Second Half War",
+     "銀魂. 銀ノ魂篇2",
+     "Gintama.: Silver Soul Arc 2",
+     "Gintama. Silver Soul Arc Season 2",
+     "Gintama.: Shirogane no Tamashii-hen Season 2",
+     "Gintama.: Shirogane no Tamashii-hen – Kouhan-sen"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/Mn9puW2RLg2vAj4lNFMTfuHa7SXgXA-CyPePim0FsQ625M5OHO3JxbouZ565JLnT51WA7MmFfMJ9ptJu6Q7yX8NvSXjOGYDhHSYaRnmlH2hHQ0CGQLIGBu7vdULVmoOKYSySc9U5OYn3-3a9NbnPjXjYcoPJPTO57lFc6CiJd9K2YCNjFibs7XTqsULoOHzVgIGENRxTRHPFUk5Kj60P0Vy_IZ6GSbx1-AZztE4ICDiqJT7RQzc.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/T00v9rRfFZgCwKzp7TNFnY6QfEyM4S5xHn7PxlZkih7n7FnYmRFy3dygwoahb94_fuz5fIiHA_s7Y34MW0Jd9l8dpu3YdgmhqekdZ682rpa-ltMQVuUzYjSz_32I9KvMf70vuUZsQ61qEUO2WEcjpzMeh_1UZyTdgnosAKgs5t6zfOZg0AC8HG6mQyK4pazMVRMf-tka2Ld-Qd1w9nMlRnDjEIVVxKr0c5pzDugiWg.png",
+    "rating": "8.7",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi",
+     "Shounen",
+     "Samurai",
+     "Parody",
+     "Historical"
+    ],
+    "views": 57388,
+    "favorites": 1197,
+    "available_qualities": [
+     "720p",
+     "480p",
+     "360p"
+    ]
+   }
+  ]
+ }
+}

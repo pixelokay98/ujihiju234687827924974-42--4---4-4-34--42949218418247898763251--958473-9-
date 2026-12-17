@@ -1,0 +1,728 @@
+country,plan,amount,currency,usd_approx,raw
+AD,Premium Individual,11.99,EUR,13.01,"Después, 11,99 €/mes"
+AD,Premium para Estudiantes,6.49,EUR,7.04,"Después, 6,49 €/mes"
+AD,Premium Duo,16.99,EUR,18.43,"16,99 € al mes"
+AD,Premium Familiar,20.99,EUR,22.77,"20,99 € al mes"
+AE,Premium Standard,23.99,AED,6.53,23.99 د.إ. شهرياً بعد ذلك
+AE,Premium Platinum,59.99,AED,16.33,59.99 د.إ./الشهر
+AE,Premium للطلاب,12.99,AED,3.54,12.99 د.إ. شهرياً بعد ذلك
+AG,Premium Individual,6.49,USD,6.49,US$6.49/month after
+AG,Premium Student,3.49,USD,3.49,US$3.49/month after
+AG,Premium Duo,8.99,USD,8.99,US$8.99 / month
+AG,Premium Family,11.49,USD,11.49,US$11.49 / month
+AL,Premium Individual,5.99,EUR,6.5,€5.99/month after
+AL,Premium Student,3.29,EUR,3.57,€3.29/month after
+AL,Premium Duo,8.49,EUR,9.21,€8.49 / month
+AL,Premium Family,10.49,EUR,11.38,€10.49 / month
+AM,Premium Individual,5.49,USD,5.49,US$5.49/month after
+AM,Premium Student,2.99,USD,2.99,US$2.99/month after
+AM,Premium Duo,7.49,USD,7.49,US$7.49 / month
+AM,Premium Family,9.49,USD,9.49,US$9.49 / month
+AO,Premium Individual,3.29,USD,3.29,US$3.29/month after
+AO,Premium Student,1.69,USD,1.69,US$1.69/month after
+AO,Premium Duo,4.49,USD,4.49,US$4.49 / month
+AO,Premium Family,5.79,USD,5.79,US$5.79 / month
+AR,Premium Individual,4499.0,ARS,2.78,"Después, cuesta $ 4.499*** al mes"
+AR,Premium para Estudiantes,2299.0,ARS,1.42,"Después, cuesta $ 2.299*** al mes"
+AR,Premium Duo,5999.0,ARS,3.71,$ 5.999*** al mes
+AR,Premium Familiar,7599.0,ARS,4.7,$ 7.599*** al mes
+AT,Premium Individual,12.99,EUR,14.09,"Danach € 12,99/Monat"
+AT,Premium Student,6.99,EUR,7.58,"Danach € 6,99/Monat"
+AT,Premium Duo,16.99,EUR,18.43,"€ 16,99/Monat"
+AT,Premium Family,20.99,EUR,22.77,"€ 20,99/Monat"
+AU,Premium Individual,15.99,AUD,10.61,$15.99/month after
+AU,Premium Student,7.99,AUD,5.3,$7.99/month after
+AU,Premium Duo,22.99,AUD,15.25,$22.99 / month
+AU,Premium Family,27.99,AUD,18.57,$27.99 / month
+AZ,Premium Fərdi,5.49,USD,5.49,"Sonra aylıq 5,49 US$"
+AZ,Premium Tələbə,2.99,USD,2.99,"Sonra aylıq 2,99 US$"
+AZ,Premium Duo,7.49,USD,7.49,"7,49 US$/ay"
+AZ,Premium Ailə,9.49,USD,9.49,"9,49 US$/ay"
+BA,Premium Individual,5.99,EUR,6.5,€5.99/month after
+BA,Premium Student,3.29,EUR,3.57,€3.29/month after
+BA,Premium Duo,8.49,EUR,9.21,€8.49 / month
+BA,Premium Family,10.49,EUR,11.38,€10.49 / month
+BB,Premium Individual,6.49,USD,6.49,US$6.49/month after
+BB,Premium Student,3.49,USD,3.49,US$3.49/month after
+BB,Premium Duo,8.99,USD,8.99,US$8.99 / month
+BB,Premium Family,11.49,USD,11.49,US$11.49 / month
+BD,Premium ইন্ডিভিজুয়াল,219.0,,,তার পরে ২১৯৳টাকা/মাসে
+BD,Premium স্টুডেন্ট,109.0,,,তার পরে ১০৯৳টাকা/মাসে
+BD,Premium ডুও,299.0,,,২৯৯৳ টাকা / মাস
+BD,Premium ফ্যামিলি,379.0,,,৩৭৯৳ টাকা / মাস
+BE,Premium Personnel,13.99,EUR,15.18,"13,99 €/mois ensuite"
+BE,Premium Étudiants,6.99,EUR,7.58,"6,99 €/mois ensuite"
+BE,Premium Duo,19.99,EUR,21.68,"19,99 €/mois"
+BE,Premium Famille,23.99,EUR,26.02,"23,99 €/mois"
+BF,Premium Individual,3.29,USD,3.29,US$3.29/month after
+BF,Premium Student,1.69,USD,1.69,US$1.69/month after
+BF,Premium Duo,4.49,USD,4.49,US$4.49 / month
+BF,Premium Family,5.79,USD,5.79,US$5.79 / month
+BG,Premium Individual,5.62,EUR,6.1,"5,62 €/месец след това"
+BG,Premium Student,2.81,EUR,3.05,"2,81 €/месец след това"
+BG,Premium Duo,7.92,EUR,8.59,"7,92 €/месец"
+BG,Premium Family,9.97,EUR,10.81,"9,97 €/месец"
+BH,Premium للأفراد,5.0,USD,5.0,٥٫٤٩ US$ شهرياً بعد ذلك
+BH,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+BH,Premium للثنائي,7.0,USD,7.0,٧٫٤٩ US$/الشهر
+BH,Premium للعائلة,9.0,USD,9.0,٩٫٤٩ US$/الشهر
+BI,Premium Individual,3.29,USD,3.29,$3.29/month after
+BI,Premium Student,1.69,USD,1.69,$1.69/month after
+BI,Premium Duo,4.49,USD,4.49,$4.49 / month
+BI,Premium Family,5.79,USD,5.79,$5.79 / month
+BJ,Premium Individual,3.29,USD,3.29,US$3.29/month after
+BJ,Premium Student,1.69,USD,1.69,US$1.69/month after
+BJ,Premium Duo,4.49,USD,4.49,US$4.49 / month
+BJ,Premium Family,5.79,USD,5.79,US$5.79 / month
+BN,Premium Individual,7.49,USD,7.49,US$7.49/month after
+BN,Premium Student,3.99,USD,3.99,US$3.99/month after
+BN,Premium Duo,10.49,USD,10.49,US$10.49 / month
+BN,Premium Family,12.99,USD,12.99,US$12.99 / month
+BO,Premium Individual,6.49,USD,6.49,"Después, USD 6,49 por mes"
+BO,Premium para Estudiantes,3.49,USD,3.49,"Después, USD 3,49 por mes"
+BO,Premium Duo,8.99,USD,8.99,"USD 8,99 al mes"
+BO,Premium Familiar,11.49,USD,11.49,"USD 11,49 al mes"
+BR,Premium Individual,23.9,BRL,4.28,R$23.90/month after
+BR,Premium Student,12.9,BRL,2.31,R$12.90/month after
+BR,Premium Duo,31.9,BRL,5.71,R$31.90 / month
+BR,Premium Family,40.9,BRL,7.32,R$40.90 / month
+BS,Premium Individual,6.49,USD,6.49,US$6.49/month after
+BS,Premium Student,3.49,USD,3.49,US$3.49/month after
+BS,Premium Duo,8.99,USD,8.99,US$8.99 / month
+BS,Premium Family,11.49,USD,11.49,US$11.49 / month
+BT,Premium Individual,3.29,USD,3.29,US$3.29/month after
+BT,Premium Student,1.69,USD,1.69,US$1.69/month after
+BT,Premium Duo,4.49,USD,4.49,US$4.49 / month
+BT,Premium Family,5.79,USD,5.79,US$5.79 / month
+BW,Premium Individual,3.29,USD,3.29,US$3.29/month after
+BW,Premium Student,1.69,USD,1.69,US$1.69/month after
+BW,Premium Duo,4.49,USD,4.49,US$4.49 / month
+BW,Premium Family,5.79,USD,5.79,US$5.79 / month
+BY,Premium Individual,5.49,USD,5.49,US$5.49/month after
+BY,Premium Student,2.99,USD,2.99,US$2.99/month after
+BY,Premium Duo,7.49,USD,7.49,US$7.49 / month
+BY,Premium Family,9.49,USD,9.49,US$9.49 / month
+BZ,Premium Individual,6.49,USD,6.49,US$6.49/month after
+BZ,Premium Student,3.49,USD,3.49,US$3.49/month after
+BZ,Premium Duo,8.99,USD,8.99,US$8.99 / month
+BZ,Premium Family,11.49,USD,11.49,US$11.49 / month
+CA,Premium Individual,13.99,CAD,9.83,$13.99 / month after. Cancel anytime.
+CA,Premium Student,6.39,CAD,4.49,$6.39 / month after. Cancel anytime.
+CA,Premium Duo,19.99,CAD,14.04,$19.99 / month
+CA,Premium Family,23.99,CAD,16.85,$23.99 / month
+CD,Premium Personnel,3.29,USD,3.29,"3,29 $US/mois ensuite"
+CD,Premium Étudiants,1.69,USD,1.69,"1,69 $US/mois ensuite"
+CD,Premium Duo,4.49,USD,4.49,"4,49 $US/mois"
+CD,Premium Famille,5.79,USD,5.79,"5,79 $US/mois"
+CG,Premium Individual,3.29,USD,3.29,US$3.29/month after
+CG,Premium Student,1.69,USD,1.69,US$1.69/month after
+CH,Premium Individual,15.95,CHF,18.79,Danach CHF 15.95/Monat
+CH,Premium Student,8.95,CHF,10.54,Danach CHF 8.95/Monat
+CH,Premium Duo,21.95,CHF,25.85,CHF 21.95/Monat
+CH,Premium Family,26.95,CHF,31.74,CHF 26.95/Monat
+CI,Premium Individual,3.29,USD,3.29,US$3.29/month after
+CI,Premium Student,1.69,USD,1.69,US$1.69/month after
+CI,Premium Duo,4.49,USD,4.49,US$4.49 / month
+CI,Premium Family,5.79,USD,5.79,US$5.79 / month
+CL,Premium Individual,4950.0,CLP,4.81,"Después, $4.950 por mes"
+CL,Premium para Estudiantes,2700.0,CLP,2.62,"Después, $2.700 por mes"
+CL,Premium Duo,6750.0,CLP,6.56,$6.750 al mes
+CL,Premium Familiar,8250.0,CLP,8.02,$8.250 al mes
+CM,Premium Individual,3.29,USD,3.29,US$3.29/month after
+CM,Premium Student,1.69,USD,1.69,US$1.69/month after
+CM,Premium Duo,4.49,USD,4.49,US$4.49 / month
+CM,Premium Family,5.79,USD,5.79,US$5.79 / month
+CO,Premium Individual,18500.0,COP,5.38,"COP 18,500/month after"
+CO,Premium Student,10100.0,COP,2.94,"COP 10,100/month after"
+CO,Premium Duo,24500.0,COP,7.12,"COP 24,500 / month"
+CO,Premium Family,30500.0,COP,8.87,"COP 30,500 / month"
+CR,Premium Individual,6.99,USD,6.99,"Después, USD 6,99*** por mes"
+CR,Premium para Estudiantes,3.99,USD,3.99,"Después, USD 3,99*** por mes"
+CR,Premium Duo,8.99,USD,8.99,"USD 8,99*** al mes"
+CR,Premium Familiar 4,10.99,USD,10.99,"USD 10,99*** al mes"
+CR,Premium Familiar 6,11.99,USD,11.99,"USD 11,99*** al mes"
+CV,Premium Individual,3.29,USD,3.29,US$3.29/month after
+CV,Premium Student,1.69,USD,1.69,US$1.69/month after
+CV,Premium Duo,4.49,USD,4.49,US$4.49 / month
+CV,Premium Family,5.79,USD,5.79,US$5.79 / month
+CW,Premium Individual,6.49,USD,6.49,US$6.49/month after
+CW,Premium Student,3.49,USD,3.49,US$3.49/month after
+CW,Premium Duo,8.99,USD,8.99,US$8.99 / month
+CW,Premium Family,11.49,USD,11.49,US$11.49 / month
+CY,Premium Individual,8.99,EUR,9.75,€8.99/month after
+CY,Premium Student,4.99,EUR,5.41,€4.99/month after
+CY,Premium Duo,11.99,EUR,13.01,€11.99 / month
+CY,Premium Family,14.99,EUR,16.26,€14.99 / month
+CZ,Premium Individual,185.0,CZK,8.25,Potom 185 Kč/měsíc
+CZ,Premium Student,97.0,CZK,4.33,Potom 97 Kč/měsíc
+CZ,Premium Duo,249.0,CZK,11.1,249 Kč/měsíc
+CZ,Premium Family,299.0,CZK,13.33,299 Kč/měsíc
+DE,Premium Individual,12.99,EUR,14.09,"Danach 12,99 €/Monat"
+DE,Premium Student,6.99,EUR,7.58,"Danach 6,99 €/Monat"
+DE,Premium Duo,17.99,EUR,19.51,"17,99 €/Monat"
+DE,Premium Family,21.99,EUR,23.85,"21,99 €/Monat"
+DJ,Premium Individual,3.29,USD,3.29,US$3.29/month after
+DJ,Premium Student,1.69,USD,1.69,US$1.69/month after
+DJ,Premium Duo,4.49,USD,4.49,US$4.49 / month
+DJ,Premium Family,5.79,USD,5.79,US$5.79 / month
+DK,Premium Individual,129.0,DKK,18.74,Derefter 129 kr./måned
+DK,Premium Student,65.0,DKK,9.44,Derefter 65 kr./måned
+DK,Premium Duo,189.0,DKK,27.45,189 kr./måneden
+DK,Premium Family,229.0,DKK,33.26,229 kr./måneden
+DM,Premium Individual,6.49,USD,6.49,US$6.49/month after
+DM,Premium Student,3.49,USD,3.49,US$3.49/month after
+DM,Premium Duo,8.99,USD,8.99,US$8.99 / month
+DM,Premium Family,11.49,USD,11.49,US$11.49 / month
+DO,Premium Individual,6.49,USD,6.49,"Después, US$6.49 por mes"
+DO,Premium para Estudiantes,3.49,USD,3.49,"Después, US$3.49 por mes"
+DO,Premium Duo,8.99,USD,8.99,US$8.99 al mes
+DO,Premium Familiar 4,10.99,USD,10.99,US$10.99 al mes
+DO,Premium Familiar 6,11.99,USD,11.99,US$11.99 al mes
+DZ,Premium للأفراد,4.99,USD,4.99,"بتمن 4,99 US$/شهرياً من بعد."
+DZ,Premium للطلاب,2.49,USD,2.49,"بتمن 2,49 US$/شهرياً من بعد."
+DZ,Premium للثنائي,6.49,USD,6.49,"6,49 US$ شهرياً"
+DZ,Premium للعائلة,7.99,USD,7.99,"7,99 US$ شهرياً"
+EC,Premium Individual,6.99,USD,6.99,"Después, $6,99*** por mes"
+EC,Premium para Estudiantes,3.99,USD,3.99,"Después, $3,99*** por mes"
+EC,Premium Duo,8.99,USD,8.99,"$8,99*** al mes"
+EC,Premium Familiar,10.99,USD,10.99,"$10,99*** al mes"
+EE,Premium Individual,11.99,EUR,13.01,€11.99/month after
+EE,Premium Student,6.49,EUR,7.04,€6.49/month after
+EE,Premium Duo,15.99,EUR,17.34,€15.99 / month
+EE,Premium Family,19.99,EUR,21.68,€19.99 / month
+EG,Premium Individual,79.0,EGP,1.46,EGP 79/month after
+EG,Premium Student,39.0,EGP,0.72,EGP 39/month after
+EG,Premium Duo,109.0,EGP,2.02,EGP 109 / month
+EG,Premium Family,139.0,EGP,2.57,EGP 139 / month
+ES,Premium Individual,11.99,EUR,13.01,"Después, 11,99 €/mes"
+ES,Premium para Estudiantes,6.49,EUR,7.04,"Después, 6,49 €/mes"
+ES,Premium Duo,16.99,EUR,18.43,"16,99 € al mes"
+ES,Premium Familiar,20.99,EUR,22.77,"20,99 € al mes"
+ET,Premium ግለሰብ,3.29,USD,3.29,US$3.29/በወር በኋላ
+ET,Premium ተማሪ,1.69,USD,1.69,US$1.69/በወር በኋላ
+ET,Premium ጥምር,4.49,USD,4.49,US$4.49 /ወር
+ET,Premium ቤተሰብ,5.79,USD,5.79,US$5.79 /ወር
+FI,Yksilö-Premium,12.99,EUR,14.09,"Myöhemmin 12,99 €/kk"
+FI,Opiskelija-Premium,7.49,EUR,8.12,"Myöhemmin 7,49 €/kk"
+FI,Duo-Premium,18.49,EUR,20.06,"18,49 € kuukaudessa"
+FI,Perhe-Premium,21.99,EUR,23.85,"21,99 € kuukaudessa"
+FJ,Premium Individual,5.49,USD,5.49,US$5.49/month after
+FJ,Premium Student,2.99,USD,2.99,US$2.99/month after
+FJ,Premium Duo,7.49,USD,7.49,US$7.49 / month
+FJ,Premium Family,9.49,USD,9.49,US$9.49 / month
+FM,Premium Individual,5.49,USD,5.49,US$5.49/month after
+FM,Premium Student,2.99,USD,2.99,US$2.99/month after
+FM,Premium Duo,7.49,USD,7.49,US$7.49 / month
+FM,Premium Family,9.49,USD,9.49,US$9.49 / month
+FR,Premium Personnel,12.14,EUR,13.17,"12,14 €/mois ensuite"
+FR,Premium Étudiants,7.07,EUR,7.67,"7,07 €/mois ensuite"
+FR,Premium Duo,17.2,EUR,18.66,"17,20 €/mois"
+FR,Premium Famille,21.24,EUR,23.04,"21,24 €/mois"
+GA,Premium Individual,3.29,USD,3.29,US$3.29/month after
+GA,Premium Student,1.69,USD,1.69,US$1.69/month after
+GA,Premium Duo,4.49,USD,4.49,US$4.49 / month
+GA,Premium Family,5.79,USD,5.79,US$5.79 / month
+GD,Premium Individual,6.49,USD,6.49,US$6.49/month after
+GD,Premium Student,3.49,USD,3.49,US$3.49/month after
+GD,Premium Duo,8.99,USD,8.99,US$8.99 / month
+GD,Premium Family,11.49,USD,11.49,US$11.49 / month
+GE,Premium Individual,5.49,USD,5.49,"5,49 US$/month after"
+GE,Premium Student,2.99,USD,2.99,"2,99 US$/month after"
+GE,Premium Duo,7.49,USD,7.49,"7,49 US$ / month"
+GE,Premium Family,9.49,USD,9.49,"9,49 US$ / month"
+GH,Premium Individual,24.0,GHS,2.02,GH₵24/month after
+GH,Premium Student,12.0,GHS,1.01,GH₵12/month after
+GH,Premium Duo,33.0,GHS,2.78,GH₵33 / month
+GH,Premium Family,43.0,GHS,3.62,GH₵43 / month
+GM,Premium Individual,3.29,USD,3.29,US$3.29/month after
+GM,Premium Student,1.69,USD,1.69,US$1.69/month after
+GM,Premium Duo,4.49,USD,4.49,US$4.49 / month
+GM,Premium Family,5.79,USD,5.79,US$5.79 / month
+GN,Premium Individual,3.29,USD,3.29,US$3.29/month after
+GN,Premium Student,1.69,USD,1.69,US$1.69/month after
+GN,Premium Duo,4.49,USD,4.49,US$4.49 / month
+GN,Premium Family,5.79,USD,5.79,US$5.79 / month
+GQ,Premium Individual,3.29,USD,3.29,US$3.29/month after
+GQ,Premium Student,1.69,USD,1.69,US$1.69/month after
+GQ,Premium Duo,4.49,USD,4.49,US$4.49 / month
+GQ,Premium Family,5.79,USD,5.79,US$5.79 / month
+GR,Premium Individual,8.99,EUR,9.75,"8,99 €/μήνα στη συνέχεια"
+GR,Premium Student,4.99,EUR,5.41,"4,99 €/μήνα στη συνέχεια"
+GR,Premium Duo,11.99,EUR,13.01,"11,99 € / μήνα"
+GR,Premium Family,14.99,EUR,16.26,"14,99 € / μήνα"
+GT,Premium Individual,6.49,USD,6.49,"Después, USD 6.49 por mes"
+GT,Premium para Estudiantes,3.49,USD,3.49,"Después, USD 3.49 por mes"
+GT,Premium Duo,7.99,USD,7.99,USD 7.99 al mes
+GT,Premium Familiar,9.99,USD,9.99,USD 9.99 al mes
+GW,Premium Individual,3.29,USD,3.29,US$3.29/month after
+GW,Premium Student,1.69,USD,1.69,US$1.69/month after
+GW,Premium Duo,4.49,USD,4.49,US$4.49 / month
+GW,Premium Family,5.79,USD,5.79,US$5.79 / month
+GY,Premium Individual,6.49,USD,6.49,US$6.49/month after
+GY,Premium Student,3.49,USD,3.49,US$3.49/month after
+GY,Premium Duo,8.99,USD,8.99,US$8.99 / month
+GY,Premium Family,11.49,USD,11.49,US$11.49 / month
+HK,Premium Individual,78.0,HKD,9.95,HK$78/month after
+HK,Premium Student,48.0,HKD,6.13,HK$48/month after
+HK,Premium Duo,98.0,HKD,12.51,HK$98 / month
+HK,Premium Family,128.0,HKD,16.33,HK$128 / month
+HN,Premium Individual,6.49,USD,6.49,"Después, USD 6.49 por mes"
+HN,Premium para Estudiantes,3.49,USD,3.49,"Después, USD 3.49 por mes"
+HN,Premium Duo,8.99,USD,8.99,USD 8.99 al mes
+HN,Premium Familiar,11.49,USD,11.49,USD 11.49 al mes
+HR,Premium Individual,6.99,EUR,7.58,€6.99/month after
+HR,Premium Student,3.99,EUR,4.33,€3.99/month after
+HR,Premium Duo,9.99,EUR,10.84,€9.99 / month
+HR,Premium Family,12.49,EUR,13.55,€12.49 / month
+HT,Premium Individual,3.29,USD,3.29,US$3.29/month after
+HT,Premium Student,1.69,USD,1.69,US$1.69/month after
+HT,Premium Duo,4.49,USD,4.49,US$4.49 / month
+HT,Premium Family,5.79,USD,5.79,US$5.79 / month
+HU,Egyéni Premium csomag,2190.0,HUF,6.44,Utána 2190 Ft/hó
+HU,Hallgatói Premium,1190.0,HUF,3.5,Utána 1190 Ft/hó
+HU,Premium Duo,3090.0,HUF,9.09,3090 Ft/hó
+HU,Családi Premium 4,3690.0,HUF,10.86,3690 Ft/hó
+HU,Családi Premium 6,4090.0,HUF,12.03,4090 Ft/hó
+ID,Premium Standard,59900.0,IDR,3.25,Rp 59.900/month after
+ID,Premium Platinum,119900.0,IDR,6.51,Rp 119.900/month after
+ID,Premium Student,29900.0,IDR,1.62,Rp 29.900/month after
+IE,Premium Individual,12.99,EUR,14.09,€12.99/month after
+IE,Premium Student,6.99,EUR,7.58,€6.99/month after
+IE,Premium Duo,18.99,EUR,20.6,€18.99 / month
+IE,Premium Family,22.99,EUR,24.94,€22.99 / month
+IL,Premium Individual,23.9,ILS,7.31,₪23.90/month after
+IL,Premium Student,12.9,ILS,3.94,₪12.90/month after
+IL,Premium Duo,33.9,ILS,10.37,₪33.90 / month
+IL,Premium Family,39.9,ILS,12.2,₪39.90 / month
+IN,Premium Standard,139.0,INR,1.49,₹139/month after
+IN,Premium Platinum,299.0,INR,3.21,₹299 / month
+IN,Premium Student,69.0,INR,0.74,₹69/month after
+IQ,Premium للأفراد,4.0,,,٤٬٩٠٠ د.ع. شهرياً بعد ذلك
+IQ,Premium للطلاب,2.0,,,٢٬٤٥٠ د.ع. شهرياً بعد ذلك
+IQ,Premium للثنائي,6.0,,,٦٬٧٠٠ د.ع./الشهر
+IQ,Premium للعائلة,8.0,,,٨٬٤٠٠ د.ع./الشهر
+IS,Premium Individual,12.99,EUR,14.09,€12.99/month after
+IS,Premium Student,7.49,EUR,8.12,€7.49/month after
+IS,Premium Duo,18.49,EUR,20.06,€18.49 / month
+IS,Premium Family,21.99,EUR,23.85,€21.99 / month
+IT,Premium Individual,11.99,EUR,13.01,"Dopo, 11,99 € al mese"
+IT,Premium Student,6.49,EUR,7.04,"Dopo, 6,49 € al mese"
+IT,Premium Duo,16.99,EUR,18.43,"16,99 € / mese"
+IT,Premium Family,20.99,EUR,22.77,"20,99 € / mese"
+JM,Premium Individual,6.49,USD,6.49,US$6.49/month after
+JM,Premium Student,3.49,USD,3.49,US$3.49/month after
+JM,Premium Duo,8.99,USD,8.99,US$8.99 / month
+JM,Premium Family,11.49,USD,11.49,US$11.49 / month
+JO,Premium للأفراد,5.0,USD,5.0,٥٫٤٩ US$ شهرياً بعد ذلك
+JO,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+JO,Premium للثنائي,7.0,USD,7.0,٧٫٤٩ US$/الشهر
+JO,Premium للعائلة,9.0,USD,9.0,٩٫٤٩ US$/الشهر
+JP,Premium Standard,1080.0,JPY,6.71,"キャンペーン期間終了後は月額￥1,080"
+JP,Premium Student,580.0,JPY,3.61,キャンペーン期間終了後は月額￥580
+JP,Premium Duo,1480.0,JPY,9.2,"月額￥1,480"
+JP,Premium Family,1880.0,JPY,11.69,"月額￥1,880"
+KE,Premium Individual,419.0,,,Ksh 419/month after
+KE,Premium Student,209.0,,,Ksh 209/month after
+KE,Premium Duo,549.0,,,Ksh 549 / month
+KE,Premium Family,669.0,,,Ksh 669 / month
+KG,Premium Individual,5.49,USD,5.49,US$5.49/month after
+KG,Premium Student,2.99,USD,2.99,US$2.99/month after
+KG,Premium Duo,7.49,USD,7.49,US$7.49 / month
+KG,Premium Family,9.49,USD,9.49,US$9.49 / month
+KH,Premium Individual,3.29,USD,3.29,US$3.29/month after
+KH,Premium Student,1.69,USD,1.69,US$1.69/month after
+KH,Premium Duo,4.49,USD,4.49,US$4.49 / month
+KH,Premium Family,5.79,USD,5.79,US$5.79 / month
+KI,Premium Individual,12.99,USD,12.99,$12.99/month after
+KI,Premium Student,6.99,USD,6.99,$6.99/month after
+KI,Premium Duo,17.99,USD,17.99,$17.99 / month
+KI,Premium Family,22.49,USD,22.49,$22.49 / month
+KM,Premium Individual,3.29,USD,3.29,US$3.29/month after
+KM,Premium Student,1.69,USD,1.69,US$1.69/month after
+KM,Premium Duo,4.49,USD,4.49,US$4.49 / month
+KM,Premium Family,5.79,USD,5.79,US$5.79 / month
+KN,Premium Individual,6.49,USD,6.49,US$6.49/month after
+KN,Premium Student,3.49,USD,3.49,US$3.49/month after
+KN,Premium Duo,8.99,USD,8.99,US$8.99 / month
+KN,Premium Family,11.49,USD,11.49,US$11.49 / month
+KR,Premium Individual,11990.0,KRW,9.04,"₩11,990 (incl. VAT)/month after"
+KR,Premium Basic,6600.0,KRW,4.97,"₩6,600 (incl. VAT)/month after"
+KR,Premium Student,6600.0,KRW,4.97,"₩6,600 (incl. VAT)/month after"
+KR,Premium Duo,17985.0,KRW,13.56,"₩17,985 (incl. VAT) / month"
+KW,Premium للأفراد,5.0,USD,5.0,٥٫٤٩ US$ شهرياً بعد ذلك
+KW,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+KW,Premium للثنائي,7.0,USD,7.0,٧٫٤٩ US$/الشهر
+KW,Premium للعائلة,9.0,USD,9.0,٩٫٤٩ US$/الشهر
+KZ,Premium Individual,4.99,USD,4.99,US$4.99/month after
+KZ,Premium Student,2.49,USD,2.49,US$2.49/month after
+KZ,Premium Duo,6.49,USD,6.49,US$6.49 / month
+KZ,Premium Family,7.99,USD,7.99,US$7.99 / month
+LA,Premium Individual,3.29,USD,3.29,US$3.29/month after
+LA,Premium Student,1.69,USD,1.69,US$1.69/month after
+LA,Premium Duo,4.49,USD,4.49,US$4.49 / month
+LA,Premium Family,5.79,USD,5.79,US$5.79 / month
+LB,Premium للأفراد,5.0,USD,5.0,٥٫٤٩ US$ شهرياً بعد ذلك
+LB,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+LB,Premium للثنائي,7.0,USD,7.0,٧٫٤٩ US$/الشهر
+LB,Premium للعائلة,9.0,USD,9.0,٩٫٤٩ US$/الشهر
+LC,Premium Individual,6.49,USD,6.49,US$6.49/month after
+LC,Premium Student,3.49,USD,3.49,US$3.49/month after
+LC,Premium Duo,8.99,USD,8.99,US$8.99 / month
+LC,Premium Family,11.49,USD,11.49,US$11.49 / month
+LI,Premium Individual,15.95,CHF,18.79,Danach CHF 15.95/Monat
+LI,Premium Student,8.95,CHF,10.54,Danach CHF 8.95/Monat
+LI,Premium Duo,21.95,CHF,25.85,CHF 21.95/Monat
+LI,Premium Family,26.95,CHF,31.74,CHF 26.95/Monat
+LK,Premium Individual,749.0,LKR,2.25,LKR 749/month after
+LK,Premium Student,375.0,LKR,1.13,LKR 375/month after
+LK,Premium Duo,969.0,LKR,2.91,LKR 969 / month
+LK,Premium Family,1269.0,LKR,3.81,"LKR 1,269 / month"
+LR,Premium Individual,3.29,USD,3.29,US$3.29/month after
+LR,Premium Student,1.69,USD,1.69,US$1.69/month after
+LR,Premium Duo,4.49,USD,4.49,US$4.49 / month
+LR,Premium Family,5.79,USD,5.79,US$5.79 / month
+LS,Premium Individual,3.29,USD,3.29,US$3.29/month after
+LS,Premium Student,1.69,USD,1.69,US$1.69/month after
+LS,Premium Duo,4.49,USD,4.49,US$4.49 / month
+LS,Premium Family,5.79,USD,5.79,US$5.79 / month
+LT,Premium Individual,8.99,EUR,9.75,€8.99/month after
+LT,Premium Student,4.99,EUR,5.41,€4.99/month after
+LT,Premium Duo,11.99,EUR,13.01,€11.99 / month
+LT,Premium Family,14.99,EUR,16.26,€14.99 / month
+LU,Premium Individual,13.99,EUR,15.18,"Danach 13,99 €/Monat"
+LU,Premium Student,6.99,EUR,7.58,"Danach 6,99 €/Monat"
+LU,Premium Duo,19.99,EUR,21.68,"19,99 €/Monat"
+LU,Premium Family,23.99,EUR,26.02,"23,99 €/Monat"
+LV,Premium Individual,11.99,EUR,13.01,€11.99/month after
+LV,Premium Student,6.49,EUR,7.04,€6.49/month after
+LV,Premium Duo,15.99,EUR,17.34,€15.99 / month
+LV,Premium Family,19.99,EUR,21.68,€19.99 / month
+LY,Premium للأفراد,3.29,USD,3.29,"بتمن 3,29 US$/شهرياً من بعد."
+LY,Premium للطلاب,1.69,USD,1.69,"بتمن 1,69 US$/شهرياً من بعد."
+MA,Premium للأفراد,45.0,MAD,4.45,بتمن 45 د.م./شهرياً من بعد.
+MA,Premium للطلاب,23.0,MAD,2.28,بتمن 23 د.م./شهرياً من بعد.
+MA,Premium للثنائي,60.0,MAD,5.94,بتمن 60 د.م./شهرياً من بعد.
+MA,Premium للعائلة,75.0,MAD,7.42,بتمن 75 د.م./شهرياً من بعد.
+MC,Premium Personnel,11.99,EUR,13.01,"11,99 €/mois ensuite"
+MC,Premium Étudiants,6.99,EUR,7.58,"6,99 €/mois ensuite"
+MC,Premium Duo,16.99,EUR,18.43,"16,99 €/mois"
+MC,Premium Famille,20.99,EUR,22.77,"20,99 €/mois"
+MD,Premium Individual,5.49,USD,5.49,US$5.49/month after
+MD,Premium Student,2.99,USD,2.99,US$2.99/month after
+MD,Premium Duo,7.49,USD,7.49,US$7.49 / month
+MD,Premium Family,9.49,USD,9.49,US$9.49 / month
+ME,Premium Individual,5.99,EUR,6.5,€5.99/month after
+ME,Premium Student,3.29,EUR,3.57,€3.29/month after
+ME,Premium Duo,8.49,EUR,9.21,€8.49 / month
+ME,Premium Family,10.49,EUR,11.38,€10.49 / month
+MG,Premium Individual,3.29,USD,3.29,US$3.29/month after
+MG,Premium Student,1.69,USD,1.69,US$1.69/month after
+MG,Premium Duo,4.49,USD,4.49,US$4.49 / month
+MG,Premium Family,5.79,USD,5.79,US$5.79 / month
+MH,Premium Individual,10.99,USD,10.99,$10.99 / month after
+MH,Premium Student,5.49,USD,5.49,$5.49 / month after
+MH,Premium Duo,14.99,USD,14.99,$14.99 / month
+MH,Premium Family,18.99,USD,18.99,$18.99 / month
+MK,Premium Individual,5.99,EUR,6.5,€5.99/month after
+MK,Premium Student,3.29,EUR,3.57,€3.29/month after
+MK,Premium Duo,8.49,EUR,9.21,€8.49 / month
+MK,Premium Family,10.49,EUR,11.38,€10.49 / month
+ML,Premium Individual,3.29,USD,3.29,US$3.29/month after
+ML,Premium Student,1.69,USD,1.69,US$1.69/month after
+ML,Premium Duo,4.49,USD,4.49,US$4.49 / month
+ML,Premium Family,5.79,USD,5.79,US$5.79 / month
+MN,Premium Individual,5.49,USD,5.49,US$5.49/month after
+MN,Premium Student,2.99,USD,2.99,US$2.99/month after
+MN,Premium Duo,7.49,USD,7.49,US$7.49 / month
+MN,Premium Family,9.49,USD,9.49,US$9.49 / month
+MO,Premium Individual,7.49,USD,7.49,US$7.49/month after
+MO,Premium Student,3.99,USD,3.99,US$3.99/month after
+MO,Premium Duo,10.49,USD,10.49,US$10.49 / month
+MO,Premium Family,12.99,USD,12.99,US$12.99 / month
+MR,Premium للأفراد,3.0,USD,3.0,بتمن ٣٫٢٩ US$/شهرياً من بعد.
+MR,Premium للطلاب,1.0,USD,1.0,بتمن ١٫٦٩ US$/شهرياً من بعد.
+MR,Premium للثنائي,4.0,USD,4.0,٤٫٤٩ US$ شهرياً
+MR,Premium للعائلة,5.0,USD,5.0,٥٫٧٩ US$ شهرياً
+MT,Premium Individual,8.99,EUR,9.75,€8.99/month after
+MT,Premium Student,4.99,EUR,5.41,€4.99/month after
+MT,Premium Duo,11.99,EUR,13.01,€11.99 / month
+MT,Premium Family,14.99,EUR,16.26,€14.99 / month
+MU,Premium Individual,3.29,USD,3.29,US$3.29/month after
+MU,Premium Student,1.69,USD,1.69,US$1.69/month after
+MU,Premium Duo,4.49,USD,4.49,US$4.49 / month
+MU,Premium Family,5.79,USD,5.79,US$5.79 / month
+MV,Premium للأفراد,5.49,USD,5.49,5.49 US$ شهرياً بعد ذلك
+MV,Premium للطلاب,2.99,USD,2.99,2.99 US$ شهرياً بعد ذلك
+MV,Premium للثنائي,7.49,USD,7.49,7.49 US$/الشهر
+MV,Premium للعائلة,9.49,USD,9.49,9.49 US$/الشهر
+MW,Premium Individual,3.29,USD,3.29,US$3.29/month after
+MW,Premium Student,1.69,USD,1.69,US$1.69/month after
+MW,Premium Duo,4.49,USD,4.49,US$4.49 / month
+MW,Premium Family,5.79,USD,5.79,US$5.79 / month
+MX,Premium Individual,139.0,MXN,7.1,"Después, cuesta $139 por mes"
+MX,Premium para Estudiantes,74.0,MXN,3.78,"Después, cuesta $74 por mes"
+MX,Premium Duo,189.0,MXN,9.66,$189/mes
+MX,Premium Familiar,239.0,MXN,12.21,$239/mes
+MY,Premium Individual,17.5,MYR,4.2,RM 17.50/month after
+MY,Premium Student,9.5,MYR,2.28,RM 9.50/month after
+MY,Premium Duo,24.5,MYR,5.89,RM 24.50/month after
+MY,Premium Family,27.9,MYR,6.7,RM 27.90 / month
+MZ,Premium Individual,3.29,USD,3.29,US$3.29/month after
+MZ,Premium Student,1.69,USD,1.69,US$1.69/month after
+MZ,Premium Duo,4.49,USD,4.49,US$4.49 / month
+MZ,Premium Family,5.79,USD,5.79,US$5.79 / month
+NA,Premium Individu,3.29,USD,3.29,"USD 3,29/maand daarna"
+NA,Premium Student,1.69,USD,1.69,"USD 1,69/maand daarna"
+NA,Premium Duo,4.49,USD,4.49,"USD 4,49/maand"
+NA,Premium Familie,5.79,USD,5.79,"USD 5,79/maand"
+NE,Premium Individual,3.29,USD,3.29,US$3.29/month after
+NE,Premium Student,1.69,USD,1.69,US$1.69/month after
+NE,Premium Duo,4.49,USD,4.49,US$4.49 / month
+NE,Premium Family,5.79,USD,5.79,US$5.79 / month
+NG,Premium Individual,1600.0,NGN,1.18,"₦1,600/month after"
+NG,Premium Student,800.0,NGN,0.59,₦800/month after
+NG,Premium Duo,2100.0,NGN,1.54,"₦2,100 / month"
+NG,Premium Family,2500.0,NGN,1.84,"₦2,500 / month"
+NI,Premium Individual,6.49,USD,6.49,"Después, USD 6.49 por mes"
+NI,Premium para Estudiantes,3.49,USD,3.49,"Después, USD 3.49 por mes"
+NI,Premium Duo,8.99,USD,8.99,USD 8.99 al mes
+NI,Premium Familiar,11.49,USD,11.49,USD 11.49 al mes
+NL,Premium Individual,13.99,EUR,15.18,"Daarna € 13,99 per maand"
+NL,Premium Student,6.99,EUR,7.58,"Daarna € 6,99 per maand"
+NL,Premium Duo,19.99,EUR,21.68,"€ 19,99 per maand"
+NL,Premium Family,23.99,EUR,26.02,"€ 23,99 per maand"
+NO,Premium Individual,139.0,NOK,14.15,139 kr/month after
+NO,Premium Student,75.0,NOK,7.63,75 kr/month after
+NO,Premium Duo,189.0,NOK,19.24,189 kr / month
+NO,Premium Family,219.0,NOK,22.29,219 kr / month
+NP,Premium Individual,3.29,USD,3.29,US$3.29/month after
+NP,Premium Student,1.69,USD,1.69,US$1.69/month after
+NP,Premium Duo,4.49,USD,4.49,US$4.49 / month
+NP,Premium Family,5.79,USD,5.79,US$5.79 / month
+NR,Premium Individual,12.99,USD,12.99,$12.99/month after
+NR,Premium Student,6.99,USD,6.99,$6.99/month after
+NR,Premium Duo,17.99,USD,17.99,$17.99 / month
+NR,Premium Family,22.49,USD,22.49,$22.49 / month
+NZ,Premium Individual,20.99,NZD,11.39,$20.99/month after
+NZ,Premium Student,10.49,NZD,5.69,$10.49/month after
+NZ,Premium Duo,28.99,NZD,15.73,$28.99 / month
+NZ,Premium Family,33.99,NZD,18.45,$33.99 / month
+OM,Premium للأفراد,5.0,USD,5.0,٥٫٤٩ US$ شهرياً بعد ذلك
+OM,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+OM,Premium للثنائي,7.0,USD,7.0,٧٫٤٩ US$/الشهر
+OM,Premium للعائلة,9.0,USD,9.0,٩٫٤٩ US$/الشهر
+PA,Premium Individual,6.99,USD,6.99,"Después, USD 6.99 por mes"
+PA,Premium para Estudiantes,3.99,USD,3.99,"Después, USD 3.99 por mes"
+PA,Premium Duo,9.99,USD,9.99,USD 9.99 al mes
+PA,Premium Familiar,12.99,USD,12.99,USD 12.99 al mes
+PE,Premium Individual,20.9,,,"Después, S/ 20.90 por mes"
+PE,Premium para Estudiantes,11.9,,,"Después, S/ 11.90 por mes"
+PE,Premium Duo,26.9,,,S/ 26.90 al mes
+PE,Premium Familiar,32.9,,,S/ 32.90 al mes
+PG,Premium Individual,5.49,USD,5.49,US$5.49/month after
+PG,Premium Student,2.99,USD,2.99,US$2.99/month after
+PG,Premium Duo,7.49,USD,7.49,US$7.49 / month
+PG,Premium Family,9.49,USD,9.49,US$9.49 / month
+PH,Premium Individual,169.0,PHP,2.64,₱169 / month after
+PH,Premium Student,85.0,PHP,1.33,₱85 / month after
+PH,Premium Duo,229.0,PHP,3.58,₱229 / month after
+PH,Premium Family,279.0,PHP,4.36,₱279 / month after
+PK,Premium Individual,379.0,PKR,1.37,Rs 379/month after
+PK,Premium Student,199.0,PKR,0.72,Rs 199/month after
+PK,Premium Duo,519.0,PKR,1.88,Rs 519 / month
+PK,Premium Family,679.0,PKR,2.46,Rs 679 / month
+PL,Premium Individual,26.99,PLN,6.61,"Po tym okresie 26,99 zł/miesiąc."
+PL,Premium Student,14.49,PLN,3.55,"Po tym okresie 14,49 zł/miesiąc."
+PL,Premium Duo,36.99,PLN,9.06,"36,99 zł miesięcznie"
+PL,Premium Family,45.99,PLN,11.27,"45,99 zł miesięcznie"
+PS,Premium للأفراد,4.0,USD,4.0,٤٫٩٩ US$ شهرياً بعد ذلك
+PS,Premium للطلاب,2.0,USD,2.0,٢٫٩٩ US$ شهرياً بعد ذلك
+PS,Premium للثنائي,6.0,USD,6.0,٦٫٤٩ US$/الشهر
+PS,Premium للعائلة,7.0,USD,7.0,٧٫٩٩ US$/الشهر
+PT,Premium Individual,8.99,EUR,9.75,€8.99/month after
+PT,Premium Student,4.99,EUR,5.41,€4.99/month after
+PT,Premium Duo,11.99,EUR,13.01,€11.99 / month
+PT,Premium Family 4,15.49,EUR,16.8,€15.49 / month
+PT,Premium Family 6,16.99,EUR,18.43,€16.99 / month
+PW,Premium Individual,10.99,USD,10.99,US$10.99/month after
+PW,Premium Student,5.49,USD,5.49,US$5.49/month after
+PW,Premium Duo,14.99,USD,14.99,US$14.99 / month
+PW,Premium Family,18.99,USD,18.99,US$18.99 / month
+PY,Premium Individual,5.99,USD,5.99,"Después, USD 5,99*** por mes"
+PY,Premium para Estudiantes,2.99,USD,2.99,"Después, USD 2,99*** por mes"
+PY,Premium Duo,7.99,USD,7.99,"USD 7,99*** al mes"
+PY,Premium Familiar,9.99,USD,9.99,"USD 9,99*** al mes"
+QA,Premium للأفراد,21.0,QAR,5.77,٢١٫٩٩ ر.ق. شهرياً بعد ذلك
+QA,Premium للطلاب,10.0,QAR,2.75,١٠٫٩٩ ر.ق. شهرياً بعد ذلك
+QA,Premium للثنائي,29.0,QAR,7.97,٢٩٫٩٩ ر.ق./الشهر
+QA,Premium للعائلة,37.0,QAR,10.16,٣٧٫٩٩ ر.ق./الشهر
+RO,Premium Individual,26.0,RON,5.29,26 RON/month after
+RO,Premium Student,14.0,RON,2.85,14 RON/month after
+RO,Premium Duo,35.0,RON,7.12,35 RON / month
+RO,Premium Family,42.0,RON,8.54,42 RON / month
+RS,Premium Individual,5.99,EUR,6.5,€5.99/month after
+RS,Premium Student,3.29,EUR,3.57,€3.29 / month
+RS,Premium Duo,8.49,EUR,9.21,€8.49 / month
+RS,Premium Family,10.49,EUR,11.38,€10.49 / month
+RW,Premium Individual,3.29,USD,3.29,US$3.29/month after
+RW,Premium Student,1.69,USD,1.69,US$1.69/month after
+RW,Premium Duo,4.49,USD,4.49,US$4.49 / month
+RW,Premium Family,5.79,USD,5.79,US$5.79 / month
+SA,Premium Standard,23.0,SAR,6.13,٢٣٫٩٩ ر.س. شهريًا بعد كذا
+SA,Premium Platinum,59.0,SAR,15.73,٥٩٫٩٩ ر.س. شهريًا
+SA,Premium للطلاب,12.0,SAR,3.2,١٢٫٩٩ ر.س. شهريًا بعد كذا
+SB,Premium Individual,5.49,USD,5.49,US$5.49/month after
+SB,Premium Student,2.99,USD,2.99,US$2.99/month after
+SB,Premium Duo,7.49,USD,7.49,US$7.49 / month
+SB,Premium Family,9.49,USD,9.49,US$9.49 / month
+SC,Premium Individual,5.49,USD,5.49,US$5.49/month after
+SC,Premium Student,2.99,USD,2.99,US$2.99/month after
+SC,Premium Duo,7.49,USD,7.49,US$7.49 / month
+SC,Premium Family,9.49,USD,9.49,US$9.49 / month
+SE,Premium Individual,149.0,SEK,14.43,149 kr/månad därefter
+SE,Premium Student,70.0,SEK,6.78,70 kr/månad därefter
+SE,Premium Duo,199.0,SEK,19.27,199 kr/månad
+SE,Premium Family,249.0,SEK,24.11,249 kr/månad
+SG,Premium Individual,11.98,SGD,9.26,$11.98/month after
+SG,Premium Student,6.48,SGD,5.01,$6.48/month after
+SG,Premium Duo,16.98,SGD,13.12,$16.98 / month
+SG,Premium Family,20.98,SGD,16.21,$20.98 / month
+SI,Premium Individual,6.99,EUR,7.58,€6.99/month after
+SI,Premium Student,3.99,EUR,4.33,€3.99/month after
+SI,Premium Duo,9.99,EUR,10.84,€9.99 / month
+SI,Premium Family,12.49,EUR,13.55,€12.49 / month
+SK,Premium Individual,6.99,EUR,7.58,€6.99/month after
+SK,Premium Student,3.99,EUR,4.33,€3.99/month after
+SK,Premium Duo,9.99,EUR,10.84,€9.99 / month
+SK,Premium Family 4,11.99,EUR,13.01,€11.99 / month
+SK,Premium Family 6,12.99,EUR,14.09,€12.99 / month
+SL,Premium Individual,3.29,USD,3.29,US$3.29/month after
+SL,Premium Student,1.69,USD,1.69,US$1.69/month after
+SL,Premium Duo,4.49,USD,4.49,US$4.49 / month
+SL,Premium Family,5.79,USD,5.79,US$5.79 / month
+SM,Premium Individual,11.99,EUR,13.01,€11.99/month after
+SM,Premium Student,6.49,EUR,7.04,€6.49/month after
+SM,Premium Duo,16.99,EUR,18.43,€16.99 / month
+SM,Premium Family,20.99,EUR,22.77,€20.99 / month
+SN,Premium Individual,3.29,USD,3.29,US$3.29/month after
+SN,Premium Student,1.69,USD,1.69,US$1.69/month after
+SN,Premium Duo,4.49,USD,4.49,US$4.49 / month
+SN,Premium Family,5.79,USD,5.79,US$5.79 / month
+SR,Premium Individual,6.49,USD,6.49,US$6.49/month after
+SR,Premium Student,3.49,USD,3.49,US$3.49/month after
+SR,Premium Duo,8.99,USD,8.99,US$8.99 / month
+SR,Premium Family,11.49,USD,11.49,US$11.49 / month
+ST,Premium Individual,3.29,USD,3.29,US$3.29/month after
+ST,Premium Student,1.69,USD,1.69,US$1.69/month after
+ST,Premium Duo,4.49,USD,4.49,US$4.49 / month
+ST,Premium Family,5.79,USD,5.79,US$5.79 / month
+SV,Premium Individual,6.49,USD,6.49,"Después, $6.49 por mes"
+SV,Premium para Estudiantes,3.49,USD,3.49,"Después, $3.49 por mes"
+SV,Premium Duo,8.99,USD,8.99,$8.99 al mes
+SV,Premium Familiar,11.99,USD,11.99,$11.99 al mes
+SZ,Premium Individual,3.29,USD,3.29,US$3.29/month after
+SZ,Premium Student,1.69,USD,1.69,US$1.69/month after
+SZ,Premium Duo,4.49,USD,4.49,US$4.49 / month
+SZ,Premium Family,5.79,USD,5.79,US$5.79 / month
+TD,Premium Individual,3.29,USD,3.29,US$3.29/month after
+TD,Premium Student,1.69,USD,1.69,US$1.69/month after
+TD,Premium Duo,4.49,USD,4.49,US$4.49 / month
+TD,Premium Family,5.79,USD,5.79,US$5.79 / month
+TG,Premium Individual,3.29,USD,3.29,US$3.29/month after
+TG,Premium Student,1.69,USD,1.69,US$1.69/month after
+TG,Premium Duo,4.49,USD,4.49,US$4.49 / month
+TG,Premium Family,5.79,USD,5.79,US$5.79 / month
+TH,Premium Individual,149.0,THB,4.38,THB 149/month after
+TH,Premium Student,79.0,THB,2.32,THB 79/month after
+TH,Premium Duo,209.0,THB,6.14,THB 209/month after
+TH,Premium Family,249.0,THB,7.32,THB 249/month after
+TJ,Premium Individual,5.49,USD,5.49,US$5.49/month after
+TJ,Premium Student,2.99,USD,2.99,US$2.99/month after
+TL,Premium Individual,5.49,USD,5.49,US$5.49/month after
+TL,Premium Student,2.99,USD,2.99,US$2.99/month after
+TL,Premium Duo,7.49,USD,7.49,US$7.49 / month
+TL,Premium Family,9.49,USD,9.49,US$9.49 / month
+TN,Premium للأفراد,12.5,TND,4.05,"بتمن 12,50 د.ت./شهرياً من بعد."
+TN,Premium للثنائي,16.5,TND,5.35,"بتمن 16,50 د.ت./شهرياً من بعد."
+TN,Premium للعائلة,19.9,TND,6.45,"بتمن 19,90 د.ت./شهرياً من بعد."
+TO,Premium Individual,5.49,USD,5.49,US$5.49/month after
+TO,Premium Student,2.99,USD,2.99,US$2.99/month after
+TO,Premium Duo,7.49,USD,7.49,US$7.49 / month
+TO,Premium Family,9.49,USD,9.49,US$9.49 / month
+TR,Premium Individual,115.0,TRY,2.26,TRY 115/month after
+TR,Premium Student,60.0,TRY,1.18,TRY 60/month after
+TR,Premium Duo,159.0,TRY,3.12,TRY 159 / month
+TR,Premium Family,199.0,TRY,3.91,TRY 199 / month
+TT,Premium Individual,6.49,USD,6.49,US$6.49/month after
+TT,Premium Student,3.49,USD,3.49,US$3.49/month after
+TT,Premium Duo,8.99,USD,8.99,US$8.99 / month
+TT,Premium Family,11.49,USD,11.49,US$11.49 / month
+TV,Premium Individual,12.99,USD,12.99,$12.99/month after
+TV,Premium Student,6.99,USD,6.99,$6.99/month after
+TV,Premium Duo,17.99,USD,17.99,$17.99 / month
+TV,Premium Family,22.49,USD,22.49,$22.49 / month
+TW,Premium Individual,168.0,TWD,5.1,後續每月只要 $168
+TW,Premium Student,88.0,TWD,2.67,後續每月只要 $88
+TW,Premium Duo,228.0,TWD,6.92,每月 $228
+TW,Premium Family,298.0,TWD,9.04,每月 $298
+TZ,Premium Individual,7500.0,,,"TSh 7,500/month after"
+TZ,Premium Student,4000.0,,,"TSh 4,000/month after"
+TZ,Premium Duo,10000.0,,,"TSh 10,000 / month"
+TZ,Premium Family,13000.0,,,"TSh 13,000 / month"
+UA,Premium Individual,4.99,USD,4.99,"4,99 US$/month after"
+UA,Premium Student,2.49,USD,2.49,"2,49 US$/month after"
+UA,Premium Duo,6.49,USD,6.49,"6,49 US$ / month"
+UA,Premium Family,7.99,USD,7.99,"7,99 US$ / month"
+UG,Premium Individual,11000.0,,,"USh 11,000/month after"
+UG,Premium Student,5500.0,,,"USh 5,500/month after"
+UG,Premium Duo,15000.0,,,"USh 15,000 / month"
+UG,Premium Family,19000.0,,,"USh 19,000 / month"
+UK,Premium Individual,12.99,GBP,16.91,£12.99/month after
+UK,Premium Student,5.99,GBP,7.8,£5.99/month after
+UK,Premium Duo,17.99,GBP,23.41,£17.99 / month
+UK,Premium Family,21.99,GBP,28.62,£21.99 / month
+US,Premium Individual,12.99,USD,12.99,$12.99 / month after
+US,Premium Student,6.99,USD,6.99,$6.99 / month after
+US,Premium Duo,18.99,USD,18.99,$18.99 / month
+US,Premium Family,21.99,USD,21.99,$21.99 / month
+UY,Premium Individual,8.99,USD,8.99,"Después, US$ 8,99 por mes"
+UY,Premium para Estudiantes,4.99,USD,4.99,"Después, US$ 4,99 por mes"
+UY,Premium Duo,11.99,USD,11.99,"US$ 11,99 al mes"
+UY,Premium Familiar,14.99,USD,14.99,"US$ 14,99 al mes"
+UZ,Premium Individual,5.49,USD,5.49,US$5.49/month after
+UZ,Premium Student,2.99,USD,2.99,US$2.99/month after
+UZ,Premium Duo,7.49,USD,7.49,US$7.49 / month
+UZ,Premium Family,9.49,USD,9.49,US$9.49 / month
+VC,Premium Individual,6.49,USD,6.49,US$6.49/month after
+VC,Premium Student,3.49,USD,3.49,US$3.49/month after
+VC,Premium Duo,8.99,USD,8.99,US$8.99 / month
+VC,Premium Family,11.49,USD,11.49,US$11.49 / month
+VE,Premium Individual,6.49,USD,6.49,US$6.49/month after
+VE,Premium Student,3.49,USD,3.49,US$3.49/month after
+VE,Premium Duo,8.99,USD,8.99,US$8.99 / month
+VE,Premium Family,11.49,USD,11.49,US$11.49 / month
+VN,Premium Individual,65000.0,VND,2.48,"₫65,000/month after"
+VN,Premium Student,33000.0,VND,1.26,"₫33,000/month after"
+VU,Premium Individual,5.49,USD,5.49,US$5.49/month after
+VU,Premium Student,2.99,USD,2.99,US$2.99/month after
+VU,Premium Duo,7.49,USD,7.49,US$7.49 / month
+VU,Premium Family,9.49,USD,9.49,US$9.49 / month
+WS,Premium Individual,5.49,USD,5.49,US$5.49/month after
+WS,Premium Student,2.99,USD,2.99,US$2.99/month after
+WS,Premium Duo,7.49,USD,7.49,US$7.49 / month
+WS,Premium Family,9.49,USD,9.49,US$9.49 / month
+XK,Premium Individual,5.99,EUR,6.5,€5.99/month after
+XK,Premium Student,3.29,EUR,3.57,€3.29/month after
+XK,Premium Duo,8.49,EUR,9.21,€8.49 / month
+XK,Premium Family,10.49,EUR,11.38,€10.49 / month
+ZA,Premium Standard,69.99,ZAR,4.03,"R 69,99/month after"
+ZA,Premium Platinum,179.99,ZAR,10.36,"R 179,99 / month"
+ZA,Premium Student,37.99,ZAR,2.19,"R 37,99/month after"
+ZM,Premium Individual,3.29,USD,3.29,US$3.29/month after
+ZM,Premium Student,1.69,USD,1.69,US$1.69/month after
+ZM,Premium Duo,4.49,USD,4.49,US$4.49 / month
+ZM,Premium Family,5.79,USD,5.79,US$5.79 / month
+ZW,Premium Individual,3.29,USD,3.29,US$3.29/month after
+ZW,Premium Student,1.69,USD,1.69,US$1.69/month after
+ZW,Premium Duo,4.49,USD,4.49,US$4.49 / month
+ZW,Premium Family,5.79,USD,5.79,US$5.79 / month

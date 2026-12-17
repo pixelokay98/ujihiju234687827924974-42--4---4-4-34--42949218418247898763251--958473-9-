@@ -1,0 +1,263 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "onPlatformReputationTrait": {
+    "verification": {
+     "aiPersona": null,
+     "isRegistered": true,
+     "isVerified": true
+    }
+   },
+   "profile": {
+    "biography": {
+     "text": "And, baby, that\u2019s sh0w business f0r y0u \u2764\ufe0f\u200d&#x1f525;",
+     "type": "AUTOBIOGRAPHY"
+    },
+    "externalLinks": {
+     "items": [
+      {
+       "name": "FACEBOOK",
+       "url": "https://facebook.com/TaylorSwift"
+      },
+      {
+       "name": "INSTAGRAM",
+       "url": "https://instagram.com/taylorswift"
+      },
+      {
+       "name": "TWITTER",
+       "url": "https://twitter.com/taylorswift13"
+      }
+     ]
+    },
+    "name": "Taylor Swift"
+   },
+   "stats": {
+    "followers": 167425296,
+    "monthlyListeners": 95963246,
+    "topCities": {
+     "items": [
+      {
+       "city": "Quezon City",
+       "country": "PH",
+       "numberOfListeners": 1288313,
+       "region": "00"
+      },
+      {
+       "city": "London",
+       "country": "GB",
+       "numberOfListeners": 1229931,
+       "region": "ENG"
+      },
+      {
+       "city": "Jakarta",
+       "country": "ID",
+       "numberOfListeners": 1066019,
+       "region": "JK"
+      },
+      {
+       "city": "S\u00e3o Paulo",
+       "country": "BR",
+       "numberOfListeners": 1060040,
+       "region": "SP"
+      },
+      {
+       "city": "Sydney",
+       "country": "AU",
+       "numberOfListeners": 1051337,
+       "region": "NSW"
+      }
+     ]
+    },
+    "worldRank": 6
+   },
+   "visuals": {
+    "avatarImage": {
+     "sources": [
+      {
+       "height": 640,
+       "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+       "width": 640
+      },
+      {
+       "height": 160,
+       "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+       "width": 160
+      },
+      {
+       "height": 320,
+       "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+       "width": 320
+      }
+     ]
+    },
+    "gallery": {
+     "items": [
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd42bf054eaed60a69249718908",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd464d14cdfef28e4d6f1662b92",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd4cfb500c2d2059c6cf61f507c",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd409089d68fc0ca6159308501f",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd4e2ce92c3e52e64888165b515",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/c58123a1be80feff0618700a1513b935bb533534",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/53352eaa695ba3f9bdcb85f854db74647dbf13d5",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ff4274a6ba4a992bf6559b8a1c2ed89a88520277",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/0d210fdaebb1898d91d7fe4ee3d94e96474695aa",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/41b04a780de285bb7ddcb5762034a27f18f7ec14",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/bf8710e22941026e0236ae06342dd0fa124ce5a9",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/9c833978203ca62ea13202e9d729b1a574e16f4b",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/c2d1c283624213760bc32ec8adce1fe144ae5b1a",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/e2789900977e1eadc0d39430c0be8ccc3423eecb",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/5dc490f10f4bad0c71fa9d873b9aca79ade3607a",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/074730a7c319fcb3f4fd6bda7bbc5c7c5cb4e04a",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/b5c6fec7aaea0e70715e86b6aefe1d21330425e7",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/1188cc78e9174abaa112c1bc436a94b3000b9f0d",
+         "width": 640
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

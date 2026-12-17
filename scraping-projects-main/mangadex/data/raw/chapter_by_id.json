@@ -1,0 +1,267 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "88fe2954-5fe9-4d05-bcfa-da19f9a74beb",
+  "type": "chapter",
+  "attributes": {
+   "volume": "1",
+   "chapter": "14",
+   "title": null,
+   "translatedLanguage": "en",
+   "externalUrl": null,
+   "isUnavailable": false,
+   "publishAt": "2024-01-06T23:45:33+00:00",
+   "readableAt": "2024-01-06T23:45:33+00:00",
+   "createdAt": "2024-01-06T23:45:32+00:00",
+   "updatedAt": "2024-01-06T23:47:41+00:00",
+   "version": 3,
+   "pages": 16
+  },
+  "relationships": [
+   {
+    "id": "a4ae587f-9958-4250-a50f-45f9025dd8e0",
+    "type": "scanlation_group",
+    "attributes": {
+     "name": "Princess Alliance",
+     "altNames": [],
+     "locked": true,
+     "website": null,
+     "ircServer": null,
+     "ircChannel": null,
+     "discord": "fbbFtmnkXu",
+     "contactEmail": null,
+     "description": "﻿![](https://i.imgur.com/mqEy9Xv.png)  \n  \nHello! We're **Princess Alliance,** a ~~cult~~ group  \nmade up of very nice, very sleep deprived,  \nand overworked masos!﻿  \n  \n  \n**Our current projects**:   \n1. *The Flower That Wields a Sword*\n2. *The Saintess Is Stuck in the Wall!* (NSFW)\n\n \n  \n﻿  \n﻿**We're also recruiting for:**  \n⚔️ Korean Translators      \n﻿⚔️ Cleaner/Redrawer  \n﻿⚔️ Typesetter\n(other positions are also welcome)\n  \n  \n  \nIf you're interested in joining the alliance,  \nslide into our Discord! See you there ﻿❦",
+     "twitter": null,
+     "mangaUpdates": "https://www.mangaupdates.com/group/060j541/princess-alliance",
+     "focusedLanguages": [
+      "en"
+     ],
+     "official": false,
+     "verified": false,
+     "inactive": false,
+     "publishDelay": null,
+     "exLicensed": false,
+     "createdAt": "2021-04-19T21:45:59+00:00",
+     "updatedAt": "2026-09-21T15:04:07+00:00",
+     "version": 23
+    }
+   },
+   {
+    "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "I Met the Male Lead in Prison"
+     },
+     "altTitles": [
+      {
+       "ko": "감방에서 남자주인공을 만났습니다 (2023)"
+      },
+      {
+       "ko-ro": "Gambangeseo Namjajuingongeul Mannassseubnida (2023)"
+      },
+      {
+       "ko-ro": "Gambang'eseo Namjajuingong'eul Mannassseubnida (2023)"
+      },
+      {
+       "en": "I Met the Male Lead in Prison (2023)"
+      },
+      {
+       "es": "Conocí al protagonista masculino en una celda (2023)"
+      },
+      {
+       "ru": "Я встретилась с главным героем в тюрьме (2023)"
+      },
+      {
+       "th": "ฉันเจอพระเอกนิยายในห้องขัง"
+      },
+      {
+       "mn": "Би шоронд эрэгтэй гол дүртэй уулзсан (2023)"
+      },
+      {
+       "ja": "監獄で主人公に出会いました"
+      },
+      {
+       "zh": "在监狱捡到忠犬男主 (2023)"
+      },
+      {
+       "zh": "在监狱里驯服了忠犬系男主人公 (2023)"
+      },
+      {
+       "zh-hk": "獄見忠犬男主角"
+      }
+     ],
+     "description": {
+      "en": "I met the male lead in the prison. I know he's supposed to be a 19+ tragedy novel male lead, but... Why is he like that?\n\n\"Woof! Woof! Woof! Grrr.\"\n\nIt was said that he was cursed to turn into a beast... So, what is it like to awaken from the curse?\n\n\"T-t-take responsibility, or d-don't touch me!\"\n\nI just felt relieved, thinking there wouldn't be any romantic feelings or involvement between me and the male lead.\n\n\"One year later. P-please meet me... on the day I get out of here!\"\n\nMeeting him didn't seem too difficult, so I agreed. So I was released first, but...\n\n**\n\n”Come on in. My lovely little sister who's as charming as the flower.\"\n\nOn the day I was released, the man who approached me turned out to be my brother.\nI was the villain's sister.\n\n\"You went through a lot on my behalf, didn't you? I've been waiting for you.\"\n\n…Fuck. On top of it all, I’m the precious little sister of the villain who is the male lead’s nemesis?\n\n**\n\nThree years later, when we met again, the male lead smiled with a completely different face.\n\n\"Hello, Iyana. I'm going to kidnap you from now on.\""
+     },
+     "isLocked": false,
+     "links": {
+      "al": "172112",
+      "ap": "i-met-the-male-lead-in-prison-hyeseong",
+      "mu": "16u9fqe",
+      "nu": "i-met-the-male-lead-in-prison",
+      "mal": "164385",
+      "raw": "https://page.kakao.com/content/62917908?tab_type=about",
+      "engtl": "https://tapas.io/series/i-met-the-male-lead-in-prison-comic/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": 2023,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "65761a2a-415e-47f3-bef2-a9dababba7a6",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reverse Harem"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2023-10-31T16:22:45+00:00",
+     "updatedAt": "2025-02-16T14:35:54+00:00",
+     "version": 14,
+     "availableTranslatedLanguages": [
+      "es-la",
+      "fr",
+      "en",
+      "pl"
+     ],
+     "latestUploadedChapter": "62f90ede-eef7-46e3-b5cb-6a13e518901a"
+    }
+   },
+   {
+    "id": "a1641d05-782b-4d9b-aa1e-ff70d6fadca9",
+    "type": "user",
+    "attributes": {
+     "username": "deeandra",
+     "roles": [
+      "ROLE_GROUP_LEADER",
+      "ROLE_GROUP_MEMBER",
+      "ROLE_MEMBER",
+      "ROLE_POWER_UPLOADER"
+     ],
+     "avatarFileName": "3d6e0161-131e-4750-8dea-ad33e67a1fed.jpg",
+     "bannerFileName": null,
+     "version": 2976
+    }
+   }
+  ]
+ }
+}

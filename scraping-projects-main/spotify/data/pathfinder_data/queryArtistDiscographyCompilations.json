@@ -1,0 +1,102 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "discography": {
+    "compilations": {
+     "items": [
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02c246cd7fb142b383672627c8",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851c246cd7fb142b383672627c8",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273c246cd7fb142b383672627c8",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2024-10-03T00:00:00Z",
+           "precision": "DAY",
+           "year": 2024
+          },
+          "id": "30gDvYhEgyTbGEdCIY8FWV",
+          "name": "THE TORTURED POETS DEPARTMENT | TS The Eras Tour Setlist",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "v0KEx_zIQFqNnNV_bUDFGA",
+           "shareUrl": "https://open.spotify.com/album/30gDvYhEgyTbGEdCIY8FWV?si=v0KEx_zIQFqNnNV_bUDFGA"
+          },
+          "tracks": {
+           "totalCount": 7
+          },
+          "type": "COMPILATION",
+          "uri": "spotify:album:30gDvYhEgyTbGEdCIY8FWV"
+         },
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e026b5a4de1a256a0e2c4a95480",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048516b5a4de1a256a0e2c4a95480",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2736b5a4de1a256a0e2c4a95480",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2024-10-03T00:00:00Z",
+           "precision": "DAY",
+           "year": 2024
+          },
+          "id": "1SsTMu7mxaf9MySWLkIwc2",
+          "name": "THE TORTURED POETS DEPARTMENT | TS The Eras Tour Setlist",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "hV8pIyqqRaia7VMss9cbBQ",
+           "shareUrl": "https://open.spotify.com/album/1SsTMu7mxaf9MySWLkIwc2?si=hV8pIyqqRaia7VMss9cbBQ"
+          },
+          "tracks": {
+           "totalCount": 7
+          },
+          "type": "COMPILATION",
+          "uri": "spotify:album:1SsTMu7mxaf9MySWLkIwc2"
+         }
+        ]
+       }
+      }
+     ],
+     "totalCount": 1
+    }
+   }
+  }
+ }
+}

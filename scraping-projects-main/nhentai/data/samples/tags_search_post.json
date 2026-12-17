@@ -1,0 +1,31 @@
+{
+ "_request": "POST /api/v2/tags/search",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": [
+  {
+   "id": 157478,
+   "type": "artist",
+   "name": "naruto",
+   "slug": "naruto",
+   "url": "/artist/naruto/",
+   "count": 4,
+   "description": null,
+   "is_community": null,
+   "pending_describe_id": null,
+   "links": null
+  },
+  {
+   "id": 87978,
+   "type": "artist",
+   "name": "naruto seijin",
+   "slug": "naruto-seijin",
+   "url": "/artist/naruto-seijin/",
+   "count": 2,
+   "description": null,
+   "is_community": null,
+   "pending_describe_id": null,
+   "links": null
+  }
+ ]
+}

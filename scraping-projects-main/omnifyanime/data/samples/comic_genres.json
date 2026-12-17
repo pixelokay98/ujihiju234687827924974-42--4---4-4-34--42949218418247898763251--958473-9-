@@ -1,0 +1,77 @@
+{
+  "request": "GET /comic/genres",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "74",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "data": {
+      "genres": [
+        {
+          "id": 23,
+          "name": "Romance",
+          "slug": "romance",
+          "count": 53333
+        },
+        {
+          "id": 11,
+          "name": "Drama",
+          "slug": "drama",
+          "count": 42395
+        },
+        {
+          "id": 9,
+          "name": "Comedy",
+          "slug": "comedy",
+          "count": 37104
+        },
+        {
+          "id": 12,
+          "name": "Fantasy",
+          "slug": "fantasy",
+          "count": 28688
+        },
+        {
+          "id": 25,
+          "name": "Slice of Life",
+          "slug": "slice-of-life",
+          "count": 24120
+        }
+      ],
+      "demographics": [
+        {
+          "id": 2,
+          "name": "Shounen",
+          "slug": "shounen",
+          "count": 17119
+        },
+        {
+          "id": 4,
+          "name": "Seinen",
+          "slug": "seinen",
+          "count": 16563
+        },
+        {
+          "id": 1,
+          "name": "Shoujo",
+          "slug": "shoujo",
+          "count": 15849
+        },
+        {
+          "id": 3,
+          "name": "Josei",
+          "slug": "josei",
+          "count": 13256
+        }
+      ]
+    }
+  }
+}

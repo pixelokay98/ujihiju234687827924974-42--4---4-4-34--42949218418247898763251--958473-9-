@@ -1,0 +1,33 @@
+{
+ "data": {
+  "users": [
+   {
+    "__typename": "User",
+    "avatar": {
+     "extractedColors": {
+      "colorDark": {
+       "hex": "#10893F"
+      }
+     },
+     "sources": [
+      {
+       "height": 64,
+       "url": "https://i.scdn.co/image/ab67757000003b8255c25988a6ac314394d3fbf5",
+       "width": 64
+      },
+      {
+       "height": 300,
+       "url": "https://i.scdn.co/image/ab6775700000ee8555c25988a6ac314394d3fbf5",
+       "width": 300
+      }
+     ]
+    },
+    "id": "spotify",
+    "name": "Spotify",
+    "socialHandle": null,
+    "uri": "spotify:user:spotify",
+    "username": "spotify"
+   }
+  ]
+ }
+}

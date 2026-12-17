@@ -1,0 +1,11 @@
+{
+ "_request": "GET /api/v2/galleries/699530/comments?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [],
+  "num_pages": 0,
+  "per_page": 5,
+  "total": 0
+ }
+}

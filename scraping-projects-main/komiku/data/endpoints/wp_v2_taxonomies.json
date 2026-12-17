@@ -1,0 +1,605 @@
+{
+ "category": {
+  "name": "Kategori",
+  "slug": "category",
+  "description": "",
+  "types": [
+   "post"
+  ],
+  "hierarchical": true,
+  "rest_base": "categories",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "post_tag": {
+  "name": "Tag",
+  "slug": "post_tag",
+  "description": "",
+  "types": [
+   "post",
+   "manga"
+  ],
+  "hierarchical": false,
+  "rest_base": "tags",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tags"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "nav_menu": {
+  "name": "Menu Navigasi",
+  "slug": "nav_menu",
+  "description": "",
+  "types": [
+   "nav_menu_item"
+  ],
+  "hierarchical": false,
+  "rest_base": "menus",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/menus"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "wp_pattern_category": {
+  "name": "Kategori Pola",
+  "slug": "wp_pattern_category",
+  "description": "",
+  "types": [
+   "wp_block"
+  ],
+  "hierarchical": false,
+  "rest_base": "wp_pattern_category",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/wp_pattern_category"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "berwarna": {
+  "name": "Berwarna",
+  "slug": "berwarna",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": false,
+  "rest_base": "berwarna",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/berwarna"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "blacklist": {
+  "name": "Blacklist",
+  "slug": "blacklist",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "blacklist",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/blacklist"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "cache": {
+  "name": "Cache",
+  "slug": "cache",
+  "description": "",
+  "types": [
+   "post",
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "cache",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/cache"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "genre": {
+  "name": "Genre",
+  "slug": "genre",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": false,
+  "rest_base": "genre",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genre"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "genreutama": {
+  "name": "Konsep",
+  "slug": "genreutama",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "genreutama",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/genreutama"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "notif": {
+  "name": "Notif",
+  "slug": "notif",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": false,
+  "rest_base": "notif",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/notif"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "check": {
+  "name": "Perlu Pengecekan",
+  "slug": "check",
+  "description": "",
+  "types": [
+   "post",
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "check",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/check"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "ratemanga": {
+  "name": "Rating Usia",
+  "slug": "ratemanga",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "ratemanga",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/ratemanga"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "series": {
+  "name": "Series",
+  "slug": "series",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": false,
+  "rest_base": "series",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/series"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "servergambar": {
+  "name": "servergambar",
+  "slug": "servergambar",
+  "description": "",
+  "types": [
+   "post"
+  ],
+  "hierarchical": true,
+  "rest_base": "servergambar",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/servergambar"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "stag": {
+  "name": "stag",
+  "slug": "stag",
+  "description": "",
+  "types": [
+   "setting"
+  ],
+  "hierarchical": true,
+  "rest_base": "stag",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "statusmanga": {
+  "name": "Status",
+  "slug": "statusmanga",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "statusmanga",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/statusmanga"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "other": {
+  "name": "Tambahan",
+  "slug": "other",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "other",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/other"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "tipe": {
+  "name": "Tipe",
+  "slug": "tipe",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "tipe",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/tipe"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "update": {
+  "name": "Update",
+  "slug": "update",
+  "description": "",
+  "types": [
+   "manga"
+  ],
+  "hierarchical": true,
+  "rest_base": "update",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/update"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ "upload": {
+  "name": "Upload",
+  "slug": "upload",
+  "description": "",
+  "types": [
+   "post"
+  ],
+  "hierarchical": true,
+  "rest_base": "upload",
+  "rest_namespace": "wp/v2",
+  "_links": {
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies"
+    }
+   ],
+   "wp:items": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/upload"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+}

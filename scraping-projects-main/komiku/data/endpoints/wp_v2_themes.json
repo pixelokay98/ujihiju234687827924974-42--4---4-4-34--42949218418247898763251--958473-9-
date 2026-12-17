@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_view_themes",
+ "message": "Maaf, Anda tidak diizinkan untuk melihat tema.",
+ "data": {
+  "status": 401
+ }
+}

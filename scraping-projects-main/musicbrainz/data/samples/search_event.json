@@ -1,0 +1,169 @@
+{
+  "created": "2026-12-09T02:45:51.912Z",
+  "count": 131666,
+  "offset": 0,
+  "events": [
+    {
+      "id": "a1031320-e817-4905-86f8-b76a2edfb2b2",
+      "score": 100,
+      "name": "Dal-Tones at Schooners",
+      "life-span": {
+        "begin": "1987-08-21",
+        "end": "1987-08-21"
+      },
+      "relations": [
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "dcef01e9-e9aa-4d6b-8e74-e7eeb30a4b0a",
+            "name": "Dal-Tones",
+            "sort-name": "Dal-Tones"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2071c69d-294d-473f-9df5-aac64c259458",
+      "type": "Concert",
+      "score": 100,
+      "name": "Ougenweide",
+      "disambiguation": "Ousflug '79, Köln",
+      "life-span": {
+        "begin": "1979-03-27",
+        "end": "1979-03-27"
+      },
+      "time": "20:00:00",
+      "relations": [
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "503155f3-1689-44a3-b9a1-c70d831001d1",
+            "name": "Ougenweide",
+            "sort-name": "Ougenweide"
+          }
+        },
+        {
+          "type": "held at",
+          "type-id": "e2c6f697-07dc-38b1-be0b-83d740165532",
+          "direction": "backward",
+          "place": {
+            "id": "0429c69c-7fc9-401c-bb46-bbdbab34c8a6",
+            "name": "Sartory‐Säle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0d3b1f0e-aa65-46f0-923a-c60d85ecd2bf",
+      "score": 100,
+      "name": "Giant Headway at Bar of Soap",
+      "life-span": {
+        "begin": "1987-08-29",
+        "end": "1987-08-29"
+      },
+      "relations": [
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "d70c71ea-6df1-420e-a8c2-2c8ce1880b1d",
+            "name": "Giant Headway",
+            "sort-name": "Giant Headway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "57904407-8892-4128-9084-50534bb8477d",
+      "type": "Concert",
+      "score": 100,
+      "name": "Aro Valley Summer Sounds",
+      "disambiguation": "Wellington, New Zealand, concert series",
+      "life-span": {
+        "begin": "2018-11-24",
+        "end": "2019-03-09"
+      },
+      "relations": [
+        {
+          "type": "held at",
+          "type-id": "e2c6f697-07dc-38b1-be0b-83d740165532",
+          "direction": "backward",
+          "place": {
+            "id": "819b01fe-326b-4a40-a3e0-9d70f1acec57",
+            "name": "Aro Valley Hall"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0a58e339-714e-452e-97d3-79b41b80c902",
+      "type": "Concert",
+      "score": 100,
+      "name": "Revenge of Noise #1",
+      "life-span": {
+        "begin": "1994-03-13",
+        "end": "1994-03-13"
+      },
+      "time": "18:40:00",
+      "relations": [
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "0397ecc7-fab6-4d8b-bcad-2f155c0bd6cb",
+            "name": "Commando Bruno Sanmartino",
+            "sort-name": "Commando Bruno Sanmartino",
+            "disambiguation": "Japanese noise group"
+          }
+        },
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "7e199c07-31f8-4f8d-9bc0-e06e54def3d2",
+            "name": "Pain Jerk",
+            "sort-name": "Pain Jerk",
+            "disambiguation": "Japanese noise"
+          }
+        },
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "c57d8c1f-e8a9-442e-9700-1821f165460a",
+            "name": "Aube",
+            "sort-name": "Aube",
+            "disambiguation": "Japanese noise musician"
+          }
+        },
+        {
+          "type": "main performer",
+          "type-id": "936c7c95-3156-3889-a062-8a0cd57f8946",
+          "direction": "backward",
+          "artist": {
+            "id": "b3e7b064-4149-432c-bae6-0bd23d240b0b",
+            "name": "Thirdorgan",
+            "sort-name": "Thirdorgan"
+          }
+        },
+        {
+          "type": "held at",
+          "type-id": "e2c6f697-07dc-38b1-be0b-83d740165532",
+          "direction": "backward",
+          "place": {
+            "id": "0d3957b8-a137-47a8-afb2-b2b7253c54c0",
+            "name": "Showboat"
+          }
+        }
+      ]
+    }
+  ]
+}

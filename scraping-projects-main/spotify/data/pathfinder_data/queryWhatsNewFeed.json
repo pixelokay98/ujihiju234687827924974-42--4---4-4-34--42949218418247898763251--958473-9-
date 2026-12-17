@@ -1,0 +1,13 @@
+{
+ "data": {
+  "whatsNewFeedItems": {
+   "items": [],
+   "pagingInfo": {
+    "limit": 0,
+    "nextOffset": null,
+    "offset": 0
+   },
+   "totalCount": 0
+  }
+ }
+}

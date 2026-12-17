@@ -1,0 +1,7 @@
+{
+ "code": "rest_forbidden",
+ "message": "Maaf, Anda tidak diizinkan membuat permintaan oEmbed terproxy.",
+ "data": {
+  "status": 401
+ }
+}

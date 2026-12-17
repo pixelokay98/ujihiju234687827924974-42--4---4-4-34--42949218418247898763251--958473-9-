@@ -1,0 +1,22 @@
+{
+ "data": {
+  "extractedColors": [
+   {
+    "__typename": "ExtractedColors",
+    "colorRaw": {
+     "hex": "#F0E8D8",
+     "isFallback": false
+    },
+    "colorDark": {
+     "hex": "#7B776E",
+     "isFallback": false
+    },
+    "colorLight": {
+     "hex": "#F0E8D8",
+     "isFallback": false
+    }
+   }
+  ]
+ },
+ "note": "respons nyata pathfinder fetchExtractedColors dengan token anonim embed, 2026-12-03"
+}

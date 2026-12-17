@@ -1,0 +1,1357 @@
+{
+ "count": 169,
+ "data": [
+  {
+   "manga_id": "4a0b6c8f-1500-4e14-b2ed-364c72fa2963",
+   "title": "Chronicles Of The Demon Faction",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912161924_s78aoq.jpg",
+   "last_read_chapter_id": "d5787c2d-d662-4ef5-a5ca-abaa26a9e717",
+   "last_read_chapter_number": 38,
+   "last_read_chapter_time": "2026-12-02T05:00:23.393967Z"
+  },
+  {
+   "manga_id": "4df769c3-3209-4745-a2c2-e547d44e080a",
+   "title": "The Demon King Overrun By Heroes",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912879746_ci19st.jpg",
+   "last_read_chapter_id": "c5fd359a-86fd-49ea-b189-3c25b90ba94a",
+   "last_read_chapter_number": 58,
+   "last_read_chapter_time": "2026-11-29T15:50:21.794498Z"
+  },
+  {
+   "manga_id": "d5d062e6-6ddb-445d-a3e4-2eba67cca1da",
+   "title": "The Great Heavenly Demon Sovereign",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909258854_yjgmrf.jpg",
+   "last_read_chapter_id": "a5b70b15-5f77-4a04-a355-ac7e839065b3",
+   "last_read_chapter_number": 51,
+   "last_read_chapter_time": "2026-11-29T03:47:03.431495Z"
+  },
+  {
+   "manga_id": "acfe5d90-ef3d-4be8-80b1-86f706f82c4b",
+   "title": "Duke Pendragon",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/71e730887c2d.png",
+   "last_read_chapter_id": "0fa8d717-dcc2-4366-955d-f2a75a576608",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-11-27T09:23:57.353439Z"
+  },
+  {
+   "manga_id": "5b4b4108-5815-488a-a19f-838725271b42",
+   "title": "Kuro no Shoukanshi",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/c186203a29d4.jpeg",
+   "last_read_chapter_id": "24bcdfa8-4024-4c3a-8448-81afd389caee",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-11-25T17:51:37.085525Z"
+  },
+  {
+   "manga_id": "0e4ccd4c-8f98-41d5-aefd-3f50fd4a141b",
+   "title": "The Max Level Hero has Returned!",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1769332123952_quyar1.jpg",
+   "last_read_chapter_id": "c44a3068-5604-4391-ae39-95ce4817bbe1",
+   "last_read_chapter_number": 254,
+   "last_read_chapter_time": "2026-11-25T13:53:22.813955Z"
+  },
+  {
+   "manga_id": "3857c0df-8b26-46db-98d5-e6d1ad3c57b6",
+   "title": "The Wrong Way to use Healing Magic",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/162a29dfcbe3.jpeg",
+   "last_read_chapter_id": "2b9e166b-ff45-40c5-9a60-a7c00e5aa36c",
+   "last_read_chapter_number": 8,
+   "last_read_chapter_time": "2026-11-21T06:29:25.020194Z"
+  },
+  {
+   "manga_id": "4af98cfe-4b03-477b-ab32-f59df3641a40",
+   "title": "The Demon King’s Channel",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1780383120066_mfbyk1.jpg",
+   "last_read_chapter_id": "a28247ae-45ae-450c-8486-014afcaec7cd",
+   "last_read_chapter_number": 50,
+   "last_read_chapter_time": "2026-11-21T04:17:28.531754Z"
+  },
+  {
+   "manga_id": "3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
+   "title": "Copy Skills With Affinity!",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909936472_cqbgrl.jpg",
+   "last_read_chapter_id": "c1097ed7-1727-4b17-9e79-99b06b322b6a",
+   "last_read_chapter_number": 14,
+   "last_read_chapter_time": "2026-11-20T02:31:03.506916Z"
+  },
+  {
+   "manga_id": "da50a279-afdf-4c41-b8e1-48aa76398980",
+   "title": "Mushoku Tensei Isekai Ittara Honki Dasu",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/28ac55861a86.jpeg",
+   "last_read_chapter_id": "c8e4f1f5-01ab-49bb-b950-eeeda827ed49",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-11-19T11:00:30.334547Z"
+  },
+  {
+   "manga_id": "879a3e03-80bd-4389-88a8-0d3619743454",
+   "title": "Healing at the Academy Convenience Store",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1787675500558_k9d2w5.png",
+   "last_read_chapter_id": "ae3a08b6-5dc2-4a9e-90a2-41341232bd71",
+   "last_read_chapter_number": 24,
+   "last_read_chapter_time": "2026-11-19T10:48:06.998083Z"
+  },
+  {
+   "manga_id": "9a1b642b-b371-4b1b-b951-db119c04848d",
+   "title": "Day walker",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/6d213a37c609.jpeg",
+   "last_read_chapter_id": "f115dff4-44f5-406e-9fc2-307841131d74",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-11-19T07:50:30.113399Z"
+  },
+  {
+   "manga_id": "112a2b26-6a9e-4ca0-9992-6ec64fd06f62",
+   "title": "Infinite Titles",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1792974488954_wt52s5.webp",
+   "last_read_chapter_id": "58396bad-a5f4-4777-bf70-45837221ee55",
+   "last_read_chapter_number": 12,
+   "last_read_chapter_time": "2026-11-19T07:49:28.691314Z"
+  },
+  {
+   "manga_id": "09803a0f-c88f-4d1a-9e52-685fbb419e69",
+   "title": "Ghost Story Club (Remake)",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/7805baea-24d0-4958-859f-04d5f58dd50b.jpg",
+   "last_read_chapter_id": "6893d255-f8b4-41fe-884b-e2da831a853f",
+   "last_read_chapter_number": 4,
+   "last_read_chapter_time": "2026-11-19T07:45:26.725744Z"
+  },
+  {
+   "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
+   "title": "The Dark Magician Transmigrates After 66666 Years",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925536809_4314qw.jpg",
+   "last_read_chapter_id": "a5634840-6b7d-4be7-89ad-5b31d41973e6",
+   "last_read_chapter_number": 205,
+   "last_read_chapter_time": "2026-11-10T22:03:01Z"
+  },
+  {
+   "manga_id": "fe8d0f33-5e33-4025-bfd6-2746f1588bb0",
+   "title": "How To Live As The Vampire Lord",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918621454_3t5qfj.jpg",
+   "last_read_chapter_id": "631ed6b1-49ea-4578-898c-f181650de4d8",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-11-06T08:23:57Z"
+  },
+  {
+   "manga_id": "a61d6822-6001-45f1-99f5-501c81441583",
+   "title": "Chronicles Of The Demon-Slaying Cultivator",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920535538_q97rq1.jpg",
+   "last_read_chapter_id": "b20bed52-bf4b-4a61-8fc2-d2fd223dc77d",
+   "last_read_chapter_number": 21,
+   "last_read_chapter_time": "2026-11-06T01:51:46Z"
+  },
+  {
+   "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
+   "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919682014_2x40le.jpg",
+   "last_read_chapter_id": "eacf752a-f204-4cdb-b5ba-e13a17a0a848",
+   "last_read_chapter_number": 30,
+   "last_read_chapter_time": "2026-11-05T13:38:08Z"
+  },
+  {
+   "manga_id": "bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+   "title": "The Academy’s Weapon Replicator",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919252329_66y7kt.jpg",
+   "last_read_chapter_id": "39e36711-da1c-438e-9a59-38c694e8944c",
+   "last_read_chapter_number": 25,
+   "last_read_chapter_time": "2026-11-05T11:20:32Z"
+  },
+  {
+   "manga_id": "17bf4405-fc8e-4573-8140-c708f3d1937b",
+   "title": "Got A Gallery In The Wild",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922565996_f4wa1z.jpg",
+   "last_read_chapter_id": "380e06e9-eaee-44fd-b2d3-072ca6a29f95",
+   "last_read_chapter_number": 12,
+   "last_read_chapter_time": "2026-11-02T10:31:48Z"
+  },
+  {
+   "manga_id": "79180172-90b5-41a9-a577-60b259e83026",
+   "title": "World Extinction War",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919120713_lp153f.jpg",
+   "last_read_chapter_id": "88d929f6-7994-4198-9364-f95d7b665c72",
+   "last_read_chapter_number": 8,
+   "last_read_chapter_time": "2026-10-31T10:00:55Z"
+  },
+  {
+   "manga_id": "75776a81-4095-4ee6-9313-4e98245fb2fa",
+   "title": "Shadow Slave",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925803064_8immce.jpg",
+   "last_read_chapter_id": "144deffe-fb11-495a-94d1-ad070270a873",
+   "last_read_chapter_number": 15,
+   "last_read_chapter_time": "2026-10-30T14:00:14Z"
+  },
+  {
+   "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
+   "title": "Became The Patron Of Villains",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/06b7fcc3-026d-47e5-b12d-78e68f8547fd.jpg",
+   "last_read_chapter_id": "6ef9ce7f-b277-4de6-b515-dad20e4e0886",
+   "last_read_chapter_number": 59,
+   "last_read_chapter_time": "2026-10-30T11:09:19Z"
+  },
+  {
+   "manga_id": "db0d7504-5e1f-4159-8966-84dfa07fb08f",
+   "title": "The Crazy Villain Regains His Sanity",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921775518_gt75tj.jpg",
+   "last_read_chapter_id": "e8806762-0364-4b1a-aa94-e66d9d0ee1ac",
+   "last_read_chapter_number": 23,
+   "last_read_chapter_time": "2026-10-30T09:59:19Z"
+  },
+  {
+   "manga_id": "703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
+   "title": "Revenge Of The Iron-Blooded Sword Hound",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924968475_nen7cy.jpg",
+   "last_read_chapter_id": "52f9026a-195d-41d7-973a-7bb6e08538f1",
+   "last_read_chapter_number": 186,
+   "last_read_chapter_time": "2026-10-27T16:26:49Z"
+  },
+  {
+   "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
+   "title": "Swordmaster’s Youngest Son",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909686609_cvr1ih.jpg",
+   "last_read_chapter_id": "9d7b77d4-6f69-4e36-a9d3-5e0be20ae705",
+   "last_read_chapter_number": 218,
+   "last_read_chapter_time": "2026-10-26T22:46:50Z"
+  },
+  {
+   "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
+   "title": "Terminally-Ill Genius Dark Knight",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795914053239_cx2hvs.jpg",
+   "last_read_chapter_id": "cf72a352-f24d-49b0-9148-40d35cfff877",
+   "last_read_chapter_number": 170,
+   "last_read_chapter_time": "2026-10-26T15:02:20Z"
+  },
+  {
+   "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
+   "title": "Villain to Kill",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/4db670da-427d-47fd-b49f-7f04bba302a0.jpg",
+   "last_read_chapter_id": "c542b88f-086b-48d8-bfa9-c7944b279f19",
+   "last_read_chapter_number": 257,
+   "last_read_chapter_time": "2026-10-26T14:56:37Z"
+  },
+  {
+   "manga_id": "dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
+   "title": "Infinite Mage",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796139680492_mzxl6u.jpg",
+   "last_read_chapter_id": "c321f0f9-70c8-40c5-a716-dff98f60b801",
+   "last_read_chapter_number": 191,
+   "last_read_chapter_time": "2026-10-23T08:41:35Z"
+  },
+  {
+   "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
+   "title": "Only I Have An EX-Grade Summon",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918699494_7ya9p3.jpg",
+   "last_read_chapter_id": "06bee70d-ec3d-4288-b80c-e75e991b848d",
+   "last_read_chapter_number": 44,
+   "last_read_chapter_time": "2026-10-22T22:19:00Z"
+  },
+  {
+   "manga_id": "0e65aff8-2b74-404a-8664-4363d0b9e45e",
+   "title": "I Married The Dragon I Killed",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922845325_uvrqal.jpg",
+   "last_read_chapter_id": "9637aa7b-a317-4cd7-9b2c-5cbef50594fa",
+   "last_read_chapter_number": 20,
+   "last_read_chapter_time": "2026-10-20T07:58:00Z"
+  },
+  {
+   "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
+   "title": "I Became The Master Of The Weakest Demon King",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1779466492126_kv00b7.jpg",
+   "last_read_chapter_id": "62c397c1-e16b-44a9-aa45-45bec89dbbc2",
+   "last_read_chapter_number": 39,
+   "last_read_chapter_time": "2026-10-20T07:50:02Z"
+  },
+  {
+   "manga_id": "887d8064-1be0-4810-ac92-ce205231d62f",
+   "title": "30 Years Have Passed Since The Prologue",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923667588_ikbp58.jpg",
+   "last_read_chapter_id": "7dada34c-6202-4462-b64a-7c6b115e6c77",
+   "last_read_chapter_number": 20,
+   "last_read_chapter_time": "2026-10-13T19:48:09Z"
+  },
+  {
+   "manga_id": "f32c876f-ebe6-42fa-8eec-8cb32eecd5b2",
+   "title": "The Regressor And The Blind Saintess",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1791446656231_4k8hf7.webp",
+   "last_read_chapter_id": "664436fa-f4ab-479f-8e87-342b21c8344a",
+   "last_read_chapter_number": 6,
+   "last_read_chapter_time": "2026-10-12T14:42:18Z"
+  },
+  {
+   "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
+   "title": "My Dad Is The Strongest Under Heaven",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912959792_samm94.jpg",
+   "last_read_chapter_id": "9ebb978f-5ff4-4ad2-8bea-ff8688da51eb",
+   "last_read_chapter_number": 4,
+   "last_read_chapter_time": "2026-10-03T12:09:13Z"
+  },
+  {
+   "manga_id": "8d36d3f0-b356-45c3-a78a-695fbbde92db",
+   "title": "Solo Swordmaster",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920287916_qnc3nl.jpg",
+   "last_read_chapter_id": "490b156e-30ad-40bf-a5c8-7d3467ed4c76",
+   "last_read_chapter_number": 18,
+   "last_read_chapter_time": "2026-10-03T06:29:32Z"
+  },
+  {
+   "manga_id": "a6dfca2a-2fde-414a-b28e-a8bc7492e69d",
+   "title": "The Genius Professor Wants To Take It Easy",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912341351_q1h4c0.jpg",
+   "last_read_chapter_id": "4dbeccbf-2796-47a5-89fa-8daa7f856a72",
+   "last_read_chapter_number": 2,
+   "last_read_chapter_time": "2026-10-02T21:30:29Z"
+  },
+  {
+   "manga_id": "36792fc1-3169-4b69-9ff1-51399a6d82bb",
+   "title": "Jungle Juice",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/956eaf65-88ab-4876-b522-4a2e63e8d103.jpg",
+   "last_read_chapter_id": "b1ae87dd-013b-4065-8b4a-2ea0d5781c38",
+   "last_read_chapter_number": 204,
+   "last_read_chapter_time": "2026-10-02T07:04:29Z"
+  },
+  {
+   "manga_id": "162ab027-3987-4397-b286-51341391de69",
+   "title": "Return Of The Dragon Girlfriend",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920937345_7iak90.jpg",
+   "last_read_chapter_id": "09327477-416f-485a-bb6d-196afcf709a5",
+   "last_read_chapter_number": 7,
+   "last_read_chapter_time": "2026-09-30T21:56:44Z"
+  },
+  {
+   "manga_id": "0f1b13dd-f1cb-48a4-93c5-b541207d5cb3",
+   "title": "The Knight King Who Returned With A God",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925705883_xd0j4r.jpg",
+   "last_read_chapter_id": "bd5e2575-4948-4fde-8148-8b29eecf23c9",
+   "last_read_chapter_number": 151,
+   "last_read_chapter_time": "2026-09-29T03:54:12Z"
+  },
+  {
+   "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
+   "title": "The Legendary Hero Is An Academy Honors Student",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909390668_smh32v.jpg",
+   "last_read_chapter_id": "ed73b179-9385-44c5-a2ed-f416faa2c007",
+   "last_read_chapter_number": 106,
+   "last_read_chapter_time": "2026-09-29T03:17:42Z"
+  },
+  {
+   "manga_id": "077e6226-a4b5-434d-a6fc-e39e4cdd3eb1",
+   "title": "Transcendence Due To A System Error",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1785766295687_e0f3g5.jpg",
+   "last_read_chapter_id": "e1fd0653-ec68-48aa-b75d-3e57f2a19894",
+   "last_read_chapter_number": 17,
+   "last_read_chapter_time": "2026-09-23T03:23:47Z"
+  },
+  {
+   "manga_id": "088e0611-f9d9-4732-a030-ede3c6f92a03",
+   "title": "Necromancer Academy’s Genius Summoner",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/b8cb389b-2f90-4811-8d84-44111ab25769.jpg",
+   "last_read_chapter_id": "af4c3921-60b1-493e-9661-2e5b9eb4eb9c",
+   "last_read_chapter_number": 215,
+   "last_read_chapter_time": "2026-09-10T02:03:14Z"
+  },
+  {
+   "manga_id": "4771811e-a278-44f7-b858-b4fb00741c04",
+   "title": "Heart-Pounding Ghostly Poem",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/99d1ccf6-14d5-439a-910d-07835d09df12.jpg",
+   "last_read_chapter_id": "4a675ebf-2d0b-4472-a85b-db70667bc3df",
+   "last_read_chapter_number": 41,
+   "last_read_chapter_time": "2026-09-10T01:39:51Z"
+  },
+  {
+   "manga_id": "76ed94ae-9d0e-4004-a034-590a55de568d",
+   "title": "Immortal's Way Of Life",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918790371_u8dv0g.jpg",
+   "last_read_chapter_id": "a095bfaf-a6bb-48f6-b387-30926f558978",
+   "last_read_chapter_number": 3,
+   "last_read_chapter_time": "2026-09-10T01:34:20Z"
+  },
+  {
+   "manga_id": "9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
+   "title": "Noble Lady Reformation Guide",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926290046_2iaqkh.jpg",
+   "last_read_chapter_id": "df946772-d516-4584-9cac-d9733831fb0c",
+   "last_read_chapter_number": 25,
+   "last_read_chapter_time": "2026-09-08T14:07:13Z"
+  },
+  {
+   "manga_id": "06070d63-78ac-4918-b004-dee77102f294",
+   "title": "I Became The Villain The Hero Is Obsessed With",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1769349484644_rpaj16.png",
+   "last_read_chapter_id": "bd15c7b3-cb0f-40c8-9b70-398364557b41",
+   "last_read_chapter_number": 59,
+   "last_read_chapter_time": "2026-07-15T23:20:34Z"
+  },
+  {
+   "manga_id": "ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
+   "title": "Solo Max-Level Newbie",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795910147595_iqgvc6.jpg",
+   "last_read_chapter_id": "ea7e9c0e-c605-4870-b79b-6ee444013044",
+   "last_read_chapter_number": 265,
+   "last_read_chapter_time": "2026-07-07T21:35:29Z"
+  },
+  {
+   "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
+   "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912430040_d4m0ex.jpg",
+   "last_read_chapter_id": "bdfa7590-60a2-40e2-a60c-dbc3042334ff",
+   "last_read_chapter_number": 75,
+   "last_read_chapter_time": "2026-06-15T09:42:38Z"
+  },
+  {
+   "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
+   "title": "The Regressed Mercenary’s Machinations",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925947932_4ua28b.jpg",
+   "last_read_chapter_id": "f526a575-e060-4930-b0e5-c65dfc1a633a",
+   "last_read_chapter_number": 85,
+   "last_read_chapter_time": "2026-06-14T06:22:17Z"
+  },
+  {
+   "manga_id": "f74fe88a-5228-4f13-bf7d-4168d0c37a83",
+   "title": "My Wife Waited for Me in the Wheat Field",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1781006064529_39yj84.jpg",
+   "last_read_chapter_id": "283cd424-2232-421d-8521-e637abeadbbd",
+   "last_read_chapter_number": 13,
+   "last_read_chapter_time": "2026-06-11T17:25:23Z"
+  },
+  {
+   "manga_id": "c44dc1b4-898d-404c-855e-910940c0496b",
+   "title": "The Novel Extra (Remake)",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926063544_kxclfh.jpg",
+   "last_read_chapter_id": "50764843-4107-4d13-85c3-0fe94201187f",
+   "last_read_chapter_number": 159,
+   "last_read_chapter_time": "2026-06-07T16:48:31Z"
+  },
+  {
+   "manga_id": "f9373657-375a-44fa-8603-2fb399b81d50",
+   "title": "Heroes, Demons & Villains",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/847e000621c5.webp",
+   "last_read_chapter_id": "a97ccbca-64eb-4859-bfa4-4d3ae5251759",
+   "last_read_chapter_number": 140,
+   "last_read_chapter_time": "2026-05-31T09:10:33Z"
+  },
+  {
+   "manga_id": "aaa84f12-811b-4433-a9d7-c71ba0700302",
+   "title": "The 100th Regression Of The Max-Level Player",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1778684661798_pmc5dv.jpg",
+   "last_read_chapter_id": "296ab5b7-72e5-4d4c-bc57-f30eac81e115",
+   "last_read_chapter_number": 85,
+   "last_read_chapter_time": "2026-05-26T20:31:07Z"
+  },
+  {
+   "manga_id": "8fdb6581-d444-4751-8098-8fc22f604681",
+   "title": "Kidnapped Dragons",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1770220468664_h0uda9.webp",
+   "last_read_chapter_id": "29f541ef-d81e-41c5-98e8-695137b4bfde",
+   "last_read_chapter_number": 37,
+   "last_read_chapter_time": "2026-05-22T23:35:52Z"
+  },
+  {
+   "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
+   "title": "The Last Adventurer",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/4354bb5e-9907-4500-b019-1bf45784c2cc.jpg",
+   "last_read_chapter_id": "bbd5a9c8-4c1b-42bc-a095-e858eee15cc1",
+   "last_read_chapter_number": 120,
+   "last_read_chapter_time": "2026-05-18T11:04:53Z"
+  },
+  {
+   "manga_id": "5b785cc3-edb0-489e-8c78-d199e6543413",
+   "title": "Academy’s Undercover Professor",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/f9b19e08630b.jpeg",
+   "last_read_chapter_id": "269cf626-fd63-4b78-bfab-df5f9ad288dd",
+   "last_read_chapter_number": 168,
+   "last_read_chapter_time": "2026-05-15T05:34:49Z"
+  },
+  {
+   "manga_id": "d650d69f-152a-4444-83e7-93e83bfa5f4f",
+   "title": "Sea of Blood, Mountain of Bones",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/9524d1c5-d442-47f4-8717-431a49d6819b.jpg",
+   "last_read_chapter_id": "d143d7cd-398f-4566-a6e3-8db50ea535dc",
+   "last_read_chapter_number": 27,
+   "last_read_chapter_time": "2026-05-12T08:09:38Z"
+  },
+  {
+   "manga_id": "9c3b5f3d-88ca-4736-9721-327f6fb013bd",
+   "title": "Ouritsu Mahou Gakuen no Saikasei: Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/0d3cbb27-c67a-4f7b-8f6e-77baf983ba2f.jpg",
+   "last_read_chapter_id": "0309cfc7-54ef-495e-b902-346e4949e01f",
+   "last_read_chapter_number": 19,
+   "last_read_chapter_time": "2026-05-04T04:54:14Z"
+  },
+  {
+   "manga_id": "eda86a93-42fc-4442-a672-da8f1c2f5624",
+   "title": "Shinigami News",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1770559935410_uqj5e3.jpg",
+   "last_read_chapter_id": "652499dd-b1d3-4798-aa8d-4f3670b7627e",
+   "last_read_chapter_number": 50,
+   "last_read_chapter_time": "2026-04-09T11:58:52Z"
+  },
+  {
+   "manga_id": "4f2f2720-15ed-460e-aa2b-45d6353de3b7",
+   "title": "Helmut: The Forsaken Child",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912540027_mra90e.jpg",
+   "last_read_chapter_id": "e1879bbb-f249-451a-981f-a0e915b94d67",
+   "last_read_chapter_number": 126,
+   "last_read_chapter_time": "2026-03-24T06:15:28Z"
+  },
+  {
+   "manga_id": "977280a5-eb42-474f-86f3-e63e07e468f6",
+   "title": "Job Change Log",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/0070399a-d7e5-47c2-a371-146d328741f3.jpg",
+   "last_read_chapter_id": "af28baf0-d282-4c8c-b087-63b5fef78f7d",
+   "last_read_chapter_number": 54,
+   "last_read_chapter_time": "2026-03-18T22:07:31Z"
+  },
+  {
+   "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
+   "title": "Legend of Northern Blade",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/6cc4beeae9df.jpeg",
+   "last_read_chapter_id": "fd1bb1da-1087-489a-97fa-edab96cd4804",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-03-18T12:06:12Z"
+  },
+  {
+   "manga_id": "082813df-a431-4b76-8dc6-78897e5104e8",
+   "title": "The Cold-Blooded Warrior",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/fa791e3f-fca7-4448-a2d6-160f9c5199b4.jpg",
+   "last_read_chapter_id": "403814a0-8fb3-47c8-9916-ef9c0c63c01a",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-03-18T11:49:07Z"
+  },
+  {
+   "manga_id": "081176a9-ebbd-42bf-8631-05f503e474f8",
+   "title": "Genius Archer’s Streaming",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/d81dc170-59bd-4279-aea1-cf68f6fd79f5.jpg",
+   "last_read_chapter_id": "460541f2-56c4-47a0-87c2-73f9bca2fdef",
+   "last_read_chapter_number": 61,
+   "last_read_chapter_time": "2026-03-16T13:28:36Z"
+  },
+  {
+   "manga_id": "89e78480-bdb4-437e-b31e-a9043aecb26c",
+   "title": "Quest Supremacy",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/5dfcf4e5cfe2.jpeg",
+   "last_read_chapter_id": "9f09f9c2-e779-4df2-ba9b-182dab59675f",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-03-14T08:53:41Z"
+  },
+  {
+   "manga_id": "294e2b53-bd51-416e-9831-4b2832363ec5",
+   "title": "Boundless Necromancer",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/222a52a4abe4.jpeg",
+   "last_read_chapter_id": "08cfba8a-9a89-4a4f-a4a6-1d66e8c2172e",
+   "last_read_chapter_number": 72,
+   "last_read_chapter_time": "2026-03-13T14:44:30Z"
+  },
+  {
+   "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
+   "title": "Legend Of Heavenly Chaos Demon",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922377257_kwbw05.jpg",
+   "last_read_chapter_id": "6171236d-9b3b-4fa5-988f-c0b91fe2267d",
+   "last_read_chapter_number": 16,
+   "last_read_chapter_time": "2026-03-13T14:34:41Z"
+  },
+  {
+   "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+   "title": "Nano Machine",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918941952_8332ku.jpg",
+   "last_read_chapter_id": "bd18c7da-a60b-4380-a776-96c8c7896366",
+   "last_read_chapter_number": 303,
+   "last_read_chapter_time": "2026-03-13T10:42:30Z"
+  },
+  {
+   "manga_id": "463de08c-44fe-4292-9d0d-d44c9e5e67f0",
+   "title": "Margrave’s Bastard Son Was The Emperor",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/3e288752f800.jpeg",
+   "last_read_chapter_id": "1ded48b1-638b-4f98-aa1d-b0cc0dc76b50",
+   "last_read_chapter_number": 34,
+   "last_read_chapter_time": "2026-03-11T13:02:46Z"
+  },
+  {
+   "manga_id": "4db59224-242e-43b0-8bfe-0c7d3ccb2196",
+   "title": "Reality Quest",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/f6b28b6b3634.webp",
+   "last_read_chapter_id": "d7412dc1-a226-4a88-b0a8-436d3f38c1a3",
+   "last_read_chapter_number": 195,
+   "last_read_chapter_time": "2026-03-11T11:47:36Z"
+  },
+  {
+   "manga_id": "08888cf1-daa0-4189-ada9-d06416f333fa",
+   "title": "The 18 Year Old Demon King",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1772287408519_sf253t.jpg",
+   "last_read_chapter_id": "7874ffff-41d4-4ece-a25a-3d9067451274",
+   "last_read_chapter_number": 30,
+   "last_read_chapter_time": "2026-03-11T10:26:34Z"
+  },
+  {
+   "manga_id": "88e7c6f4-0da7-43da-b7af-b53e3376a988",
+   "title": "Ice Lord",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/cd13f43c-c8b1-4cfe-a446-50645b3799f5.jpg",
+   "last_read_chapter_id": "30e0b8db-c2a4-442e-b421-6bf6fb052796",
+   "last_read_chapter_number": 65,
+   "last_read_chapter_time": "2026-03-10T08:10:18Z"
+  },
+  {
+   "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
+   "title": "SSS-Class Suicide Hunter",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918548338_0loy37.jpg",
+   "last_read_chapter_id": "dafc8a14-5b2e-499f-a2a4-c21611b5c53a",
+   "last_read_chapter_number": 111,
+   "last_read_chapter_time": "2026-03-01T15:39:43Z"
+  },
+  {
+   "manga_id": "090f5e8e-0581-42c7-bfd9-90b64df07138",
+   "title": "Perhaps Invincible",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1770006635928_rsncqp.jpg",
+   "last_read_chapter_id": "441fe329-2e09-4dd4-a141-b17340b60d82",
+   "last_read_chapter_number": 32,
+   "last_read_chapter_time": "2026-03-01T12:09:20Z"
+  },
+  {
+   "manga_id": "742d9721-7cb4-4cce-8aac-83e1ef3c9ab9",
+   "title": "Zodiac Girl",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/ba368de1-e495-4747-b66f-424cb74fafdc.jpg",
+   "last_read_chapter_id": "1533e74c-eab8-4633-9db0-087a142189c7",
+   "last_read_chapter_number": 34,
+   "last_read_chapter_time": "2026-02-28T23:07:19Z"
+  },
+  {
+   "manga_id": "81ea951a-bd16-40f5-9488-5115677cde8b",
+   "title": "Devious Son Of Heaven",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/825d8f193582.jpeg",
+   "last_read_chapter_id": "21986d0d-27f1-4164-83eb-4bb0b3f27fd0",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-27T11:09:55Z"
+  },
+  {
+   "manga_id": "8d05a538-1530-40fe-bc90-b1761ddbe98e",
+   "title": "Breakers",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/7fcb6804-368c-4bca-a589-665691c2d4d4.jpg",
+   "last_read_chapter_id": "b66be918-c7fe-4cc6-9b45-4de5814d9d40",
+   "last_read_chapter_number": 59,
+   "last_read_chapter_time": "2026-02-26T13:44:47Z"
+  },
+  {
+   "manga_id": "523524b4-cc87-4c2d-a91f-3d96b445a72f",
+   "title": "I Transmigrated Into Demon King Of Harem?",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/2d2dc576-e629-41e9-8838-2aa09442270f.jpg",
+   "last_read_chapter_id": "be26ab6d-be02-40a5-b2fc-53a16477eaaf",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-25T11:20:53Z"
+  },
+  {
+   "manga_id": "569329d4-1894-48f3-90b8-8964c8b811a7",
+   "title": "Never Die Extra",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/cf5d271d3c14.jpeg",
+   "last_read_chapter_id": "97df3e8e-f6f3-4535-aa8d-5b3ea7e1a446",
+   "last_read_chapter_number": 60,
+   "last_read_chapter_time": "2026-02-25T10:30:53Z"
+  },
+  {
+   "manga_id": "16ab4e4f-3026-4df1-8593-5c78b3c13f52",
+   "title": "Valhalla Saga",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/e521827c-dbaf-4bd1-a9c5-f93706eddb29.jpg",
+   "last_read_chapter_id": "f19f6c01-27bb-4607-a818-0d5ab5fdc7c5",
+   "last_read_chapter_number": 68,
+   "last_read_chapter_time": "2026-02-24T13:06:58Z"
+  },
+  {
+   "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
+   "title": "The Heavenly Demon Can’t Live A Normal Life",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922508814_ii18kp.jpg",
+   "last_read_chapter_id": "0069b69c-d834-4342-9b6e-998defc8d623",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-23T11:13:23Z"
+  },
+  {
+   "manga_id": "95886aae-6a51-4f78-882e-15a18b191753",
+   "title": "Eternally Regressing Knight",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/a31de1ab-f097-4b02-bcf8-dd662d6e1ac8.jpg",
+   "last_read_chapter_id": "e3eb88a4-869f-4eb5-9c7f-aa1febf80904",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-23T10:51:35Z"
+  },
+  {
+   "manga_id": "f97c11a5-f544-4a98-bcf9-9ea10abc9565",
+   "title": "Supreme Academy Genius",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1771267448679_fuzsmc.jpg",
+   "last_read_chapter_id": "ba3aff84-3b91-4a5a-bbf2-bf2243dbecfd",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-23T10:41:30Z"
+  },
+  {
+   "manga_id": "c5dcf101-4bbb-4381-b711-0ac99cc058c7",
+   "title": "Return of the Legendary Spear Knight",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/91f1ce1964aa.jpeg",
+   "last_read_chapter_id": "e06beaa7-df60-4f37-911f-22039c8026f5",
+   "last_read_chapter_number": 185,
+   "last_read_chapter_time": "2026-02-23T10:16:46Z"
+  },
+  {
+   "manga_id": "1eb59f95-f4e4-4488-a935-79dbaa27ddb8",
+   "title": "I’m Really Not The Demon God’s Lackey",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/e1383bacde86.jpeg",
+   "last_read_chapter_id": "61773cc7-86a6-4070-97cf-a30ab53380cb",
+   "last_read_chapter_number": 5,
+   "last_read_chapter_time": "2026-02-21T06:45:23Z"
+  },
+  {
+   "manga_id": "bfff63c1-e05b-4e6a-8651-4c68d2f0ef8f",
+   "title": "I Regressed to My Ruined Family",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/45033c4e892e.jpeg",
+   "last_read_chapter_id": "ad8cff53-b0d4-456f-a26c-298398bdc627",
+   "last_read_chapter_number": 23,
+   "last_read_chapter_time": "2026-02-20T05:03:54Z"
+  },
+  {
+   "manga_id": "c9ba77f3-0762-4a2d-87f2-de0ccfb3ccb5",
+   "title": "Dungeon Odyssey",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/25d534e4c4d6.webp",
+   "last_read_chapter_id": "a50545be-7e6f-494a-a631-c6d3f248fe7b",
+   "last_read_chapter_number": 13,
+   "last_read_chapter_time": "2026-02-20T04:48:44Z"
+  },
+  {
+   "manga_id": "59bfff84-ee6b-4ad0-bd1d-2107dd39872d",
+   "title": "The Villain Wants To Live",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912774514_2tikp0.jpg",
+   "last_read_chapter_id": "f6f5def3-4ac5-4265-84de-0b8dd47f70e2",
+   "last_read_chapter_number": 22,
+   "last_read_chapter_time": "2026-02-18T04:43:56Z"
+  },
+  {
+   "manga_id": "fa2897c2-9805-409e-a952-e5e25329b44f",
+   "title": "A Dragonslayer’s Peerless Regression",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924734787_bdnr7p.jpg",
+   "last_read_chapter_id": "25e8390f-7d0e-49f0-8bbd-0a7aa08ad86e",
+   "last_read_chapter_number": 31,
+   "last_read_chapter_time": "2026-02-17T11:22:40Z"
+  },
+  {
+   "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+   "title": "Overgeared",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913306001_31w1zd.jpg",
+   "last_read_chapter_id": "c2fea3ed-9070-475a-9535-d531bc29313f",
+   "last_read_chapter_number": 293,
+   "last_read_chapter_time": "2026-02-17T04:53:40Z"
+  },
+  {
+   "manga_id": "12eda76b-76ef-41ae-97a8-eb167e1ef24a",
+   "title": "Dungeon Architect",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/e997b3fc-fe20-4187-8648-d7fc36be5d15.jpg",
+   "last_read_chapter_id": "f24ee13c-042b-46fe-9371-2a30fafe1e7c",
+   "last_read_chapter_number": 36,
+   "last_read_chapter_time": "2026-02-14T15:49:59Z"
+  },
+  {
+   "manga_id": "72018856-9f3f-4ad5-8a34-9afb559d8446",
+   "title": "Dungeon Defense",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/a28cf5650c30.jpeg",
+   "last_read_chapter_id": "88b7c68f-bade-4b82-8ccc-973330e50c92",
+   "last_read_chapter_number": 42,
+   "last_read_chapter_time": "2026-02-13T15:20:14Z"
+  },
+  {
+   "manga_id": "eea477df-e92a-46e3-9cb0-d846ce7c158a",
+   "title": "The Unbeatable Dungeon’s Lazy Boss Monster",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/c907e066-9355-461b-83e6-77de1d244cf2.jpg",
+   "last_read_chapter_id": "c3119980-620a-45fd-99ff-47576fc600da",
+   "last_read_chapter_number": 113,
+   "last_read_chapter_time": "2026-02-13T08:26:54Z"
+  },
+  {
+   "manga_id": "bbc2b327-2a67-4fe0-908d-46b381a40d8b",
+   "title": "Survive As A Barbarian In The Game",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/5fd9f65821ce.jpeg",
+   "last_read_chapter_id": "30589931-957d-4a8e-a28f-0b2c6250a39d",
+   "last_read_chapter_number": 141,
+   "last_read_chapter_time": "2026-02-11T14:53:54Z"
+  },
+  {
+   "manga_id": "b249609d-5c21-4c7d-ab8d-1f1c70b77ffe",
+   "title": "I’m Going To Destroy This Country",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/61c3d5b5-aded-4024-b2f0-6352fa19745e.jpg",
+   "last_read_chapter_id": "2a58d662-cfab-4ecb-921a-25d7fc57c2a3",
+   "last_read_chapter_number": 5,
+   "last_read_chapter_time": "2026-02-08T12:35:02Z"
+  },
+  {
+   "manga_id": "dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
+   "title": "I Became The Tyrant Of A Defense Game",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/63e697d82f0e.jpeg",
+   "last_read_chapter_id": "c29816c4-820c-4dbb-8a42-26fdac938393",
+   "last_read_chapter_number": 165,
+   "last_read_chapter_time": "2026-02-08T07:02:03Z"
+  },
+  {
+   "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
+   "title": "The Great Mage Return After 4000 Years",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/d3ade66b-bb3a-4572-ac2f-3b4d3820bdd4.jpg",
+   "last_read_chapter_id": "53562079-75ed-4983-a26c-4fd91cbb30ae",
+   "last_read_chapter_number": 21,
+   "last_read_chapter_time": "2026-02-07T06:18:21Z"
+  },
+  {
+   "manga_id": "6af85dfd-d377-4292-aa60-6c001c4f7d3e",
+   "title": "Seoul Station Necromancer",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/a9dfdbee7e9d.jpeg",
+   "last_read_chapter_id": "fd017022-c5ff-455a-8e21-11083a889dde",
+   "last_read_chapter_number": 72,
+   "last_read_chapter_time": "2026-02-07T04:40:49Z"
+  },
+  {
+   "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
+   "title": "Pick Me Up",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919187735_l9bgdq.jpg",
+   "last_read_chapter_id": "55f26801-79df-4e5e-bf3a-032a60bed13e",
+   "last_read_chapter_number": 171,
+   "last_read_chapter_time": "2026-02-05T17:55:17Z"
+  },
+  {
+   "manga_id": "b6d45830-a43a-44bc-8bac-23d426938651",
+   "title": "Return Of The Martial Arts Genius",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/7a745e55edc7.jpeg",
+   "last_read_chapter_id": "7583d391-f5ef-4613-969d-fa88f821cafa",
+   "last_read_chapter_number": 106,
+   "last_read_chapter_time": "2026-02-03T13:08:21Z"
+  },
+  {
+   "manga_id": "a66c62ff-7507-45f8-9708-34cd7b1597c8",
+   "title": "The Ultimate Shut-In",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/419acb3d-b57d-48c6-a025-41cc3c5f06cc.jpg",
+   "last_read_chapter_id": "d5bfc31c-cc5d-44bf-a0fd-d00689f97852",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-03T07:34:48Z"
+  },
+  {
+   "manga_id": "c2883115-5b48-41d2-92b6-04e43056d66b",
+   "title": "The Nebula’s Civilization",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/e57c49ade0e3.webp",
+   "last_read_chapter_id": "ccf7c2e7-ec17-4240-845e-7e6a873df4f5",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-03T07:33:26Z"
+  },
+  {
+   "manga_id": "2bae604f-a7da-41a1-9fca-588d699b5507",
+   "title": "I Became The First Prince",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921640992_watdm4.jpg",
+   "last_read_chapter_id": "d9370e5a-cdea-4ced-ab05-11d58a942eda",
+   "last_read_chapter_number": 20,
+   "last_read_chapter_time": "2026-02-02T06:34:58Z"
+  },
+  {
+   "manga_id": "38ff1667-033d-4cfd-b5d8-4a7559ce1de5",
+   "title": "The Fox-Eyed Villain Of The Demon Academy",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/13e56d18-28e2-496d-bca0-4f4f455f43ec.jpg",
+   "last_read_chapter_id": "dcd2feb3-265b-4324-b057-4d4f65acecba",
+   "last_read_chapter_number": 60,
+   "last_read_chapter_time": "2026-02-02T04:15:39Z"
+  },
+  {
+   "manga_id": "96d8bafd-c79a-4e40-a5e9-c796ac4ebd94",
+   "title": "My School Life Pretending to Be a Worthless Person",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/7acd3f59fb8f.webp",
+   "last_read_chapter_id": "5d5c8174-d573-4d5a-8df9-a668c7ba11bb",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-02-01T13:20:17Z"
+  },
+  {
+   "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
+   "title": "The Return Of the Crazy Demon",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913167055_9q6kdc.jpg",
+   "last_read_chapter_id": "d9aacf5f-7f34-4890-a336-1aba44881535",
+   "last_read_chapter_number": 5,
+   "last_read_chapter_time": "2026-01-31T15:32:46Z"
+  },
+  {
+   "manga_id": "d096695f-e418-4eb3-9243-cc7e879be348",
+   "title": "Re:Life Player",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/312ed3a51051.jpeg",
+   "last_read_chapter_id": "d2082d85-f5b6-4fee-9ad6-a04d751b8b74",
+   "last_read_chapter_number": 65,
+   "last_read_chapter_time": "2026-01-31T13:28:35Z"
+  },
+  {
+   "manga_id": "3dbdf431-218f-492a-ae7e-85b8b885ac1b",
+   "title": "I Became a Munchkin Skill Thief",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1770013842437_xlyq1o.jpg",
+   "last_read_chapter_id": "c00c935b-1076-4912-98cc-025c4096d74d",
+   "last_read_chapter_number": 18,
+   "last_read_chapter_time": "2026-01-30T16:36:12Z"
+  },
+  {
+   "manga_id": "60c9ede7-932b-41fe-8c56-2605887c0ae1",
+   "title": "I Become a Legendary Arch Mage by Reading a Book",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/c44fcaf1c947.jpeg",
+   "last_read_chapter_id": "7c32415f-0b6c-4eda-8750-be0873131966",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-01-30T16:24:43Z"
+  },
+  {
+   "manga_id": "3bcb1d69-5d2c-458c-96bb-d208323afd91",
+   "title": "Genius Blacksmith’s Game",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/f7b157cb-1044-4f74-8264-8b6f4a22d431.jpg",
+   "last_read_chapter_id": "45fe6145-8215-4eb1-85e6-2700825ea47f",
+   "last_read_chapter_number": 38,
+   "last_read_chapter_time": "2026-01-30T05:57:57Z"
+  },
+  {
+   "manga_id": "ad121a30-678e-4df5-b71c-b6ea63d80921",
+   "title": "If I Don’t Die Soon, I Will Rule The Demon Realm",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/49519b47-efc8-4d9b-8e54-34e00a920dc3.jpg",
+   "last_read_chapter_id": "e44ae7c8-c334-4416-abd0-c99224a021c0",
+   "last_read_chapter_number": 3,
+   "last_read_chapter_time": "2026-01-24T15:59:36Z"
+  },
+  {
+   "manga_id": "d67e49b4-1bec-4e55-8e9e-26e2d6cc9f7c",
+   "title": "Updater",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/8b5b7675ccc9.jpeg",
+   "last_read_chapter_id": "5debe8e1-1636-467b-b78a-d0ec006f41df",
+   "last_read_chapter_number": 136,
+   "last_read_chapter_time": "2026-01-22T07:35:08Z"
+  },
+  {
+   "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
+   "title": "The Baby Raises a Villain",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1769497687175_bkbdh8.webp",
+   "last_read_chapter_id": "0851d7b9-a66a-4356-8614-4afd4a0df522",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2026-01-20T10:37:04Z"
+  },
+  {
+   "manga_id": "2af40e7b-6b2c-4563-8a0b-e38ae119160d",
+   "title": "Dukedom's Legendary Prodigy",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/09938054-a758-4a91-93f2-1135a475921a.jpg",
+   "last_read_chapter_id": "db2d5151-bc16-45fe-8505-dfd6748f87dc",
+   "last_read_chapter_number": 31,
+   "last_read_chapter_time": "2026-01-20T04:54:37Z"
+  },
+  {
+   "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
+   "title": "Regressor Instruction Manual",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/7a69b0881931.jpeg",
+   "last_read_chapter_id": "67a5b42b-a38b-43f8-ad79-0c1fe8a70f86",
+   "last_read_chapter_number": 53,
+   "last_read_chapter_time": "2026-01-20T04:46:28Z"
+  },
+  {
+   "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
+   "title": "The Beginning After The End",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1773370038223_ovk7rx.jpg",
+   "last_read_chapter_id": "bc42f42b-7a96-4597-bd21-e237ae349430",
+   "last_read_chapter_number": 225,
+   "last_read_chapter_time": "2026-01-19T15:56:39Z"
+  },
+  {
+   "manga_id": "2081d56d-72ee-464b-aa17-81657f6c5df4",
+   "title": "The Demon Prince Goes To the Academy",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/a01e134734b3.jpeg",
+   "last_read_chapter_id": "6efd9e42-c4b9-4e83-8a59-7f2359793382",
+   "last_read_chapter_number": 80,
+   "last_read_chapter_time": "2026-01-19T13:59:12Z"
+  },
+  {
+   "manga_id": "eb144391-253f-48cd-b7a8-411ab74656d4",
+   "title": "Bones",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/ba5692796672.jpeg",
+   "last_read_chapter_id": "30439c23-cdec-437d-b45a-28ca6e5ae6d9",
+   "last_read_chapter_number": 5,
+   "last_read_chapter_time": "2026-01-19T13:36:37Z"
+  },
+  {
+   "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
+   "title": "Superhuman Battlefield",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/da8bcce9-0533-4a79-ad84-6e5db1b11065.jpg",
+   "last_read_chapter_id": "8009c1e1-7971-4db1-8a8f-232371c6fc22",
+   "last_read_chapter_number": 151,
+   "last_read_chapter_time": "2026-01-19T13:17:01Z"
+  },
+  {
+   "manga_id": "48930586-8fa3-4163-8d52-772ba15f3eea",
+   "title": "Laws Of The Good Child",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/b57c13c1d5fa.jpeg",
+   "last_read_chapter_id": "8592268f-670c-413c-9889-7760c81b114c",
+   "last_read_chapter_number": 21,
+   "last_read_chapter_time": "2026-01-17T16:49:16Z"
+  },
+  {
+   "manga_id": "b95342cd-32a7-4d3d-9cc3-9b923dd764f7",
+   "title": "The Omni Guardian",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/3c6be40e-f428-4c58-b1f4-7b27e70833c0.jpg",
+   "last_read_chapter_id": "c929532d-263c-474e-afb0-7574df1c3070",
+   "last_read_chapter_number": 2,
+   "last_read_chapter_time": "2026-01-17T16:36:03Z"
+  },
+  {
+   "manga_id": "b9f402d9-169e-479d-af49-fe196430d585",
+   "title": "Return to Player",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/eedf18dc976d.jpeg",
+   "last_read_chapter_id": "4636ee84-ae60-469f-8b86-fb04c17c3c5f",
+   "last_read_chapter_number": 223,
+   "last_read_chapter_time": "2026-01-16T10:58:38Z"
+  },
+  {
+   "manga_id": "cfbfa453-75b2-42dc-9ac2-34aeeb1b750f",
+   "title": "Player",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/32d9d5e5-3446-410d-8220-ccd286465ff7.jpg",
+   "last_read_chapter_id": "c9e5b35b-0ff7-437d-aa58-dd58b0ed519c",
+   "last_read_chapter_number": 228,
+   "last_read_chapter_time": "2026-01-13T12:19:25Z"
+  },
+  {
+   "manga_id": "f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
+   "title": "The Martial God Who Regressed To Level 2",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923026783_evh3wh.jpg",
+   "last_read_chapter_id": "0500e805-fc69-402b-b1dc-744403226923",
+   "last_read_chapter_number": 109,
+   "last_read_chapter_time": "2026-01-08T23:37:43Z"
+  },
+  {
+   "manga_id": "d030ba79-95a2-4e1e-998e-af9a92bc340d",
+   "title": "The Sword God From A Fallen World",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/2fb7b7c4-135b-402b-b53c-570198e381e1.jpg",
+   "last_read_chapter_id": "2e9dce5e-2f46-4ebd-9aa7-f7fdb33f5e80",
+   "last_read_chapter_number": 46,
+   "last_read_chapter_time": "2026-01-08T10:03:37Z"
+  },
+  {
+   "manga_id": "4bf6c017-842e-48a1-8a2a-f6160c1d8d44",
+   "title": "Star-Embracing Swordmaster",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921078125_v03xf4.jpg",
+   "last_read_chapter_id": "2ba051ec-7eb8-45e5-bb4c-90239d247a8e",
+   "last_read_chapter_number": 104,
+   "last_read_chapter_time": "2026-01-08T04:45:53Z"
+  },
+  {
+   "manga_id": "2835965e-14ff-4344-9489-222489a384f4",
+   "title": "I Obtained a Mythic Item",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/d32027bf-1c48-4dde-8a13-508f28702326.jpg",
+   "last_read_chapter_id": "26395324-347d-4899-b5e4-723d5582d73a",
+   "last_read_chapter_number": 162,
+   "last_read_chapter_time": "2026-01-06T03:05:39Z"
+  },
+  {
+   "manga_id": "fc727dec-d1f5-43e8-a77d-37382f636659",
+   "title": "The Return of The Disaster Class Hero",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919384401_xthf8j.jpg",
+   "last_read_chapter_id": "f5b256dc-931c-406d-bd3b-609df2c2d550",
+   "last_read_chapter_number": 158,
+   "last_read_chapter_time": "2026-01-05T00:11:43Z"
+  },
+  {
+   "manga_id": "d6625b1a-661a-45a5-9398-c99d8a5e4e8b",
+   "title": "The Dark Swordsman Returns",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/501f1965-7ec4-4605-b48a-842619ea8f90.jpg",
+   "last_read_chapter_id": "1b10c804-19c6-4d95-a51e-52fb0c0d45e3",
+   "last_read_chapter_number": 30,
+   "last_read_chapter_time": "2026-01-04T13:03:44Z"
+  },
+  {
+   "manga_id": "cdc41d44-87ba-425d-a6b3-537a773767b1",
+   "title": "Black Haze",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/ba5390b2-8177-4d4d-a387-e803e039f6c1.jpg",
+   "last_read_chapter_id": "66b6f141-fcc1-40a5-b56e-58b67e9e53df",
+   "last_read_chapter_number": 53,
+   "last_read_chapter_time": "2026-01-04T09:31:11Z"
+  },
+  {
+   "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
+   "title": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/b714c6ec-2b40-4a66-bcfb-de0eadd2c55c.jpg",
+   "last_read_chapter_id": "84c9f79e-d13a-474e-a65d-fcae525e0644",
+   "last_read_chapter_number": 48,
+   "last_read_chapter_time": "2025-12-22T08:35:11Z"
+  },
+  {
+   "manga_id": "81b23d63-915c-4933-a4af-72f613718d02",
+   "title": "What Can I Do Alone?",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/a127a438-f281-43e8-ac7b-301ebe3d04d0.jpg",
+   "last_read_chapter_id": "f9fcf6b4-a886-486b-9750-535cc227457b",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-12-22T01:50:14Z"
+  },
+  {
+   "manga_id": "f3f71d2d-828a-4a82-ae42-0b43f204b57b",
+   "title": "The Genius Midfielder’s Pass Is Special",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/e4e1008c-245b-4723-92ef-2b4ce8d7a647.jpg",
+   "last_read_chapter_id": "0c1044ad-5d98-48df-8288-bff2441a6bc3",
+   "last_read_chapter_number": 34,
+   "last_read_chapter_time": "2025-12-18T04:19:59Z"
+  },
+  {
+   "manga_id": "a0115272-ce06-4c28-82e0-d4106df1abe3",
+   "title": "My Dad Is Too Strong",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/071063996180.jpeg",
+   "last_read_chapter_id": "8fe7b3ed-436c-4e7e-8065-0e61cdf08301",
+   "last_read_chapter_number": 6,
+   "last_read_chapter_time": "2025-12-18T04:18:23Z"
+  },
+  {
+   "manga_id": "f005f838-ec2e-4257-abcf-31b120a73e6d",
+   "title": "The Returned C-Rank Tank Won’t Die!",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/b5cf8d6a-7cc0-41ab-82a5-77ea46869fc1.jpg",
+   "last_read_chapter_id": "449a18a6-498a-4750-b794-b0967818cec0",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-12-18T04:01:42Z"
+  },
+  {
+   "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
+   "title": "The Demon Slayer’s Restaurant",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/06b96afd-7680-43d2-a966-b07579792ab2.jpg",
+   "last_read_chapter_id": "9b2266a3-5912-459c-8fab-e9ca527cdcc4",
+   "last_read_chapter_number": 33,
+   "last_read_chapter_time": "2025-12-08T07:53:37Z"
+  },
+  {
+   "manga_id": "ba8918da-e213-48eb-8174-9ba64c8ab685",
+   "title": "Barbarian’s Adventure In A Fantasy World",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925088250_xxgbxs.jpg",
+   "last_read_chapter_id": "06ee4bc4-6bc8-4f33-a9db-75fe2a88b158",
+   "last_read_chapter_number": 24,
+   "last_read_chapter_time": "2025-12-07T06:21:33Z"
+  },
+  {
+   "manga_id": "15495a79-526d-4349-b23d-ba2fa866a6bd",
+   "title": "I Start With 13 Hidden Traits",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795908937326_q1a20h.jpg",
+   "last_read_chapter_id": "6db15ba8-509c-4534-ac60-92793c57b1f6",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-12-06T15:49:33Z"
+  },
+  {
+   "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+   "title": "Talent Swallowing Magician",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920898540_ucdykz.jpg",
+   "last_read_chapter_id": "d6ec8656-5457-4eec-8f52-856463ef120f",
+   "last_read_chapter_number": 118,
+   "last_read_chapter_time": "2025-12-04T10:42:05Z"
+  },
+  {
+   "manga_id": "d09ef88a-65c5-461c-9c73-84d3c16231b9",
+   "title": "The Mad Dog Of The Duke’s Estate",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/f725c373-16a7-46d4-9103-c765c747363d.jpg",
+   "last_read_chapter_id": "36094c08-9a64-44fa-b224-5cafe15d10b2",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-11-18T06:01:23Z"
+  },
+  {
+   "manga_id": "a0b5651b-584b-4f5b-a4aa-8a68c15320c0",
+   "title": "Childhood Friend Of The Zenith",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924856581_ztitsb.jpg",
+   "last_read_chapter_id": "a6b131b7-b03e-4326-8369-094002c20fdd",
+   "last_read_chapter_number": 81,
+   "last_read_chapter_time": "2025-11-18T05:53:39Z"
+  },
+  {
+   "manga_id": "11a06a4c-6a3a-4239-852b-a4a2a5aef0dd",
+   "title": "The Second Eunuch Regains His Manhood",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/a67c8a4f-91f1-49b6-8d1a-c1edab36e52c.jpg",
+   "last_read_chapter_id": "dfefa56e-91c2-4c63-ade3-5551973caadd",
+   "last_read_chapter_number": 12,
+   "last_read_chapter_time": "2025-11-05T03:19:40Z"
+  },
+  {
+   "manga_id": "577d1b74-c93f-45cf-920a-7359413cf97d",
+   "title": "The Regressed Life Of A Back Alley Mage",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925885794_xo3lof.jpg",
+   "last_read_chapter_id": "9083fb80-399e-4890-b848-fb9b7618ddf8",
+   "last_read_chapter_number": 17,
+   "last_read_chapter_time": "2025-10-22T09:36:23Z"
+  },
+  {
+   "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
+   "title": "I Became A Childhood Friend of A Mid Level Boss",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/19c3306b36df.jpeg",
+   "last_read_chapter_id": "fb642e85-0c09-4331-abc0-efaf89d9f5c0",
+   "last_read_chapter_number": 29,
+   "last_read_chapter_time": "2025-09-25T08:07:50Z"
+  },
+  {
+   "manga_id": "d15c374a-4b0a-496b-81a3-359980acd081",
+   "title": "Player Who Returned 10,000 Years Later",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926197595_unr33l.jpg",
+   "last_read_chapter_id": "87689364-4b8d-4239-b924-4be44afa4ac2",
+   "last_read_chapter_number": 124,
+   "last_read_chapter_time": "2025-08-11T05:48:03Z"
+  },
+  {
+   "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
+   "title": "The Magic Tower's Problem Child",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/85aa4f27-2790-4a10-a43d-8d137dc09684.jpg",
+   "last_read_chapter_id": "c970d7aa-297d-4877-ae91-028245a55c75",
+   "last_read_chapter_number": 24,
+   "last_read_chapter_time": "2025-08-07T07:19:58Z"
+  },
+  {
+   "manga_id": "4a487647-ebb5-40b6-a849-e5b2976df32b",
+   "title": "The Constellations Are My Disciples",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/d4182d1a81c2.jpeg",
+   "last_read_chapter_id": "52c92161-a459-4bd3-a00b-5865c08688be",
+   "last_read_chapter_number": 122,
+   "last_read_chapter_time": "2025-08-07T06:52:31Z"
+  },
+  {
+   "manga_id": "8804aca6-6b04-4135-b0b6-0a9fc5095091",
+   "title": "Hard Carry Support",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/3205b698619f.webp",
+   "last_read_chapter_id": "45284c2d-cb39-4884-b1f6-57c486cedea8",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-07-19T05:29:57Z"
+  },
+  {
+   "manga_id": "baa5ae7c-2722-4a0d-ab9b-3e9f248c3a8c",
+   "title": "The End Has Come",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/cfd4679b-c264-4418-8371-c6284f1c0543.jpg",
+   "last_read_chapter_id": "714899cd-fcfa-4cec-981d-4e22ccbff683",
+   "last_read_chapter_number": 3,
+   "last_read_chapter_time": "2025-07-01T05:35:48Z"
+  },
+  {
+   "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
+   "title": "Archmage Restaurant",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/54bc53b7a8d0.png",
+   "last_read_chapter_id": "3a1558f4-8c64-40a1-8025-27f4b717d864",
+   "last_read_chapter_number": 68,
+   "last_read_chapter_time": "2025-06-25T01:49:25Z"
+  },
+  {
+   "manga_id": "6584c47f-e599-49e2-8593-f2e3489ce857",
+   "title": "Idle Player Returns as a God",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/2d411b96-ebb2-449a-9850-6fddb100dd76.jpg",
+   "last_read_chapter_id": "e0b9e847-0039-42e3-98e8-69964c04c772",
+   "last_read_chapter_number": 23,
+   "last_read_chapter_time": "2025-06-21T02:24:09Z"
+  },
+  {
+   "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
+   "title": "The Extra’s Academy Survival Guide",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913414206_b4k6rj.jpg",
+   "last_read_chapter_id": "fb002432-d967-4e25-bd36-72999b0115e4",
+   "last_read_chapter_number": 82,
+   "last_read_chapter_time": "2025-06-17T04:00:15Z"
+  },
+  {
+   "manga_id": "df972fcd-4b13-4121-924e-d7c044301cb5",
+   "title": "Academy’s Genius Swordmaster",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923422294_392735.jpg",
+   "last_read_chapter_id": "3b09c028-f022-4ff1-be8b-db289a1f750e",
+   "last_read_chapter_number": 92,
+   "last_read_chapter_time": "2025-06-17T02:35:28Z"
+  },
+  {
+   "manga_id": "b5f07831-f952-4919-af7c-aae4cadeb607",
+   "title": "The Regressed Son Of A Duke Is An Assassin",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924489746_q3pstj.jpg",
+   "last_read_chapter_id": "f1ff096a-a8b5-44d2-af30-d05f5d2688df",
+   "last_read_chapter_number": 79,
+   "last_read_chapter_time": "2025-06-16T07:22:24Z"
+  },
+  {
+   "manga_id": "d8efab60-cada-4d99-be3a-e813f75ba72f",
+   "title": "Limit-Breaking Genius Mage",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/7c8859c2-dbb0-4642-ac3a-11db77ee4e39.jpg",
+   "last_read_chapter_id": "825f3b63-d4cf-466d-8dd1-8f015241a2a5",
+   "last_read_chapter_number": 9,
+   "last_read_chapter_time": "2025-06-14T04:52:11Z"
+  },
+  {
+   "manga_id": "aa362ff7-fb0c-445e-8685-7f227a4966ad",
+   "title": "Love Letter From The Future",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/8c02902b-256f-4b32-bd2d-2a67c0309b57.jpg",
+   "last_read_chapter_id": "0c0229a4-9566-4715-b715-1ea3d38b9bea",
+   "last_read_chapter_number": 34,
+   "last_read_chapter_time": "2025-06-10T06:38:47Z"
+  },
+  {
+   "manga_id": "70fe4178-acce-4f7f-ac5b-58a353085e24",
+   "title": "Dragon-Devouring Mage",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/f8ad5a29daf1.jpeg",
+   "last_read_chapter_id": "a497381e-bc0a-4231-b562-732a29e3a28c",
+   "last_read_chapter_number": 67,
+   "last_read_chapter_time": "2025-05-31T11:59:26Z"
+  },
+  {
+   "manga_id": "5b4a479f-37ed-41b3-8cb0-0358f4b8fdfc",
+   "title": "Trash Of The Count’s Family",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/a7756115-9935-4f7d-ade7-aec87f7fa568.jpg",
+   "last_read_chapter_id": "ca181966-150e-42c1-85a9-a1ae7c874431",
+   "last_read_chapter_number": 13,
+   "last_read_chapter_time": "2025-05-24T06:41:02Z"
+  },
+  {
+   "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
+   "title": "Magic Academy’s Genius Blinker",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909774007_vuj5e1.jpg",
+   "last_read_chapter_id": "73b44777-f71c-4287-8dd6-79a4428dfb1b",
+   "last_read_chapter_number": 47,
+   "last_read_chapter_time": "2025-05-22T08:24:26Z"
+  },
+  {
+   "manga_id": "497565a9-a17f-48c5-aafc-837f5b4a72f6",
+   "title": "Artifact-Devouring Player",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/e8ee554b-ceec-4267-aa8e-1b8bc3c62cf1.jpg",
+   "last_read_chapter_id": "9e2632e3-fc72-47ae-91a0-4a2a52b998a7",
+   "last_read_chapter_number": 18,
+   "last_read_chapter_time": "2025-05-22T05:44:14Z"
+  },
+  {
+   "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
+   "title": "I Took over The Academy With a Single Sashimi Knife",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918308334_zun0dr.jpg",
+   "last_read_chapter_id": "f19588e7-7814-4491-bb9a-e3839bf48d8f",
+   "last_read_chapter_number": 40,
+   "last_read_chapter_time": "2025-05-16T09:18:44Z"
+  },
+  {
+   "manga_id": "73ac7058-ab0b-4660-8cb9-74e22f25fab5",
+   "title": "I’m Not That Kind of Talent",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/faddcdec-9227-40b9-bdd1-b87073684bf1.jpg",
+   "last_read_chapter_id": "fb6f87d8-3117-426d-96d1-a543d8b7d22d",
+   "last_read_chapter_number": 32,
+   "last_read_chapter_time": "2025-05-11T14:46:54Z"
+  },
+  {
+   "manga_id": "37e72b5f-6a11-4603-9b35-738e4a1d9997",
+   "title": "Lazy Prince Becomes A Genius",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795910020616_z6d7mo.jpg",
+   "last_read_chapter_id": "973e2dd1-afbc-4a60-874e-1db5c12852de",
+   "last_read_chapter_number": 138,
+   "last_read_chapter_time": "2025-05-06T12:44:28Z"
+  },
+  {
+   "manga_id": "c1dc6833-9526-48ec-8d7d-471fc12d450a",
+   "title": "The Lazy Swordmaster",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/b9f3bf5d50c5.jpeg",
+   "last_read_chapter_id": "b09677a7-fdd5-4315-bb3d-efc9fdce4f2d",
+   "last_read_chapter_number": 1,
+   "last_read_chapter_time": "2025-04-29T02:09:33Z"
+  },
+  {
+   "manga_id": "144e8335-df1e-4bd2-877c-15e4042d362d",
+   "title": "My Exclusive Tower Guide",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/f8d7ff8b384e.jpeg",
+   "last_read_chapter_id": "720f9361-5304-4de4-8a6c-4376a7399105",
+   "last_read_chapter_number": 62,
+   "last_read_chapter_time": "2025-04-22T04:23:10Z"
+  },
+  {
+   "manga_id": "96146b21-e04c-43bf-8a41-45fb105eec52",
+   "title": "Damn Reincarnation",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/cover/banner_1794619154888_maqr3y.jpeg",
+   "last_read_chapter_id": "7b28250f-44e9-4122-ac37-a9c1012e98ec",
+   "last_read_chapter_number": 81,
+   "last_read_chapter_time": "2025-04-07T08:29:19Z"
+  },
+  {
+   "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
+   "title": "Ranker's Return (Remake)",
+   "cover_image_url": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921442979_0gcimx.jpg",
+   "last_read_chapter_id": "431f7657-a741-49a1-af63-b55cc8b58837",
+   "last_read_chapter_number": 184,
+   "last_read_chapter_time": "2025-03-26T01:40:18Z"
+  },
+  {
+   "manga_id": "d62e901f-7882-4ca9-9915-4a82f0de971f",
+   "title": "Fated To Be Loved By Villains",
+   "cover_image_url": "https://cdn.shinigami.gg/assets/image/3cd0dbc2-ffe9-46f1-a00b-1fafda8fa14c.jpg",
+   "last_read_chapter_id": "2af16799-b2a5-4373-a9b7-6cbe02ba77f7",
+   "last_read_chapter_number": 21,
+   "last_read_chapter_time": "2025-03-10T02:34:11Z"
+  }
+ ]
+}

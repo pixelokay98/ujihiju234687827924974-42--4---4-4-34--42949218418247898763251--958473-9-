@@ -1,0 +1,47 @@
+[
+ {
+  "name": "queryArtistRelatedVideos",
+  "status": "DATA",
+  "note": "artistUnion"
+ },
+ {
+  "name": "queryNpvArtist",
+  "status": "DATA",
+  "note": "artistUnion,trackUnion"
+ },
+ {
+  "name": "fetchExtractedColors",
+  "status": "DATA",
+  "note": "extractedColors"
+ },
+ {
+  "name": "getDynamicColorsByUris",
+  "status": "DATA",
+  "note": "dynamicColors"
+ },
+ {
+  "name": "home",
+  "status": "ERROR",
+  "note": "invalid variable `$homeEndUserIntegration`: found JSON map for GraphQL type `HomeEndUserIntegration!`"
+ },
+ {
+  "name": "browseAll",
+  "status": "ERROR",
+  "note": "invalid variable `$browseEndUserIntegration`: found JSON map for GraphQL type `BrowseEndUserIntegration!`"
+ },
+ {
+  "name": "npvPageContent",
+  "status": "ERROR",
+  "note": "invalid variable `$endUserIntegration`: found JSON map for GraphQL type `EndUserIntegration!`"
+ },
+ {
+  "name": "centralisedStatePlayerOptions",
+  "status": "ERROR",
+  "note": "missing input value at `$deviceInfo.clientVersion`: for required GraphQL type `ID!`"
+ },
+ {
+  "name": "getAlbum",
+  "status": "ERROR",
+  "note": "HTTP fetch failed from 'pathfinder': 500: Internal Server Error"
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "endpoint": "/v2.8/account",
+  "httpStatus": 404,
+  "meta": {
+    "httpStatusCode": 404,
+    "errorCode": "404003",
+    "errorMessage": "Page not found"
+  },
+  "resultKeys": [],
+  "response": {
+    "meta": {
+      "requestId": "475g-REQ-6b136b0653095",
+      "httpStatusCode": 404,
+      "errorMessage": "Page not found",
+      "errorCode": "404003"
+    }
+  }
+}

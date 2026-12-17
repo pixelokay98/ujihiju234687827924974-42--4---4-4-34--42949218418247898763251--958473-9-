@@ -1,0 +1,367 @@
+{
+ "users_by_id": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://users.roblox.com/v1/users/1"
+ },
+ "users_by_ids": {
+  "status": 200,
+  "method": "POST",
+  "url": "https://users.roblox.com/v1/users"
+ },
+ "users_by_usernames": {
+  "status": 200,
+  "method": "POST",
+  "url": "https://users.roblox.com/v1/usernames/users"
+ },
+ "users_search": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://users.roblox.com/v1/users/search?keyword=builderman&limit=10"
+ },
+ "users_username_history": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://users.roblox.com/v1/users/156/username-history?limit=10"
+ },
+ "friends_list": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/friends"
+ },
+ "friends_followers": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/followers?limit=10"
+ },
+ "friends_followings": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/followings?limit=10"
+ },
+ "friends_followers_count": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/followers/count"
+ },
+ "friends_followings_count": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/followings/count"
+ },
+ "friends_count": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/1/friends/count"
+ },
+ "friends_metadata": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/metadata"
+ },
+ "presence_users": {
+  "status": 200,
+  "method": "POST",
+  "url": "https://presence.roblox.com/v1/presence/users"
+ },
+ "avatar_currently_wearing": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://avatar.roblox.com/v1/users/1/currently-wearing"
+ },
+ "avatar_user": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://avatar.roblox.com/v1/users/1/avatar"
+ },
+ "avatar_rules": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://avatar.roblox.com/v1/avatar-rules"
+ },
+ "thumbnails_user_avatar": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/users/avatar?userIds=1&size=420x420&format=Png&isCircular=false"
+ },
+ "thumbnails_user_headshot": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=1&size=150x150&format=Png&isCircular=false"
+ },
+ "thumbnails_user_bust": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/users/avatar-bust?userIds=1&size=150x150&format=Png&isCircular=false"
+ },
+ "thumbnails_group_icon": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/groups/icons?groupIds=1&size=150x150&format=Png&isCircular=false"
+ },
+ "thumbnails_asset": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/assets?assetIds=301811432&size=420x420&format=Png"
+ },
+ "groups_by_id": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/groups/1"
+ },
+ "groups_roles": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/groups/1/roles"
+ },
+ "groups_members": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/groups/1/users?limit=100&sortOrder=Asc"
+ },
+ "groups_user_roles": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/users/1/groups/roles"
+ },
+ "groups_search": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/groups/search?keyword=roblox&limit=100&sortOrder=Asc"
+ },
+ "groups_metadata": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://groups.roblox.com/v1/groups/metadata"
+ },
+ "games_user_games": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v2/users/1/games?limit=50&sortOrder=Desc"
+ },
+ "games_by_universe": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games?universeIds=295594"
+ },
+ "games_favorites_count": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/295594/favorites/count"
+ },
+ "games_media": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/295594/media"
+ },
+ "games_product_info": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/games-product-info?universeIds=295594"
+ },
+ "games_playability": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/multiget-playability-status?universeIds=295594"
+ },
+ "games_votes_legacy": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/votes?universeIds=295594"
+ },
+ "games_recommendations": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/recommendations/game/295594"
+ },
+ "thumbnails_game_icon": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://thumbnails.roblox.com/v1/games/icons?universeIds=295594&size=512x512&format=Png"
+ },
+ "badges_universe": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://badges.roblox.com/v1/universes/295594/badges?limit=10"
+ },
+ "develop_universe": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://develop.roblox.com/v1/universes/295594"
+ },
+ "develop_universe_places": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://develop.roblox.com/v1/universes/295594/places?limit=10"
+ },
+ "badges_user_roblox": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://badges.roblox.com/v1/users/1/badges?limit=10&sortOrder=Asc"
+ },
+ "badges_user_builderman": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://badges.roblox.com/v1/users/156/badges?limit=10&sortOrder=Asc"
+ },
+ "badges_metadata": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://badges.roblox.com/v1/badges/metadata"
+ },
+ "accountinformation_roblox_badges": {
+  "status": 404,
+  "method": "GET",
+  "url": "https://accountinformation.roblox.com/v1/users/1/roblox-badges"
+ },
+ "accountinformation_promotion_channels": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://accountinformation.roblox.com/v1/users/1/promotion-channels"
+ },
+ "catalog_categories": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://catalog.roblox.com/v1/categories"
+ },
+ "catalog_search_v2": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://catalog.roblox.com/v2/search/items/details?keyword=dominus&limit=60"
+ },
+ "catalog_item_details": {
+  "status": 403,
+  "method": "POST",
+  "url": "https://catalog.roblox.com/v1/catalog/items/details"
+ },
+ "catalog_asset_favorites_count": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://catalog.roblox.com/v1/favorites/assets/301811432/count"
+ },
+ "economy_asset_details": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://economy.roblox.com/v2/assets/301811432/details"
+ },
+ "marketplace_product_info": {
+  "status": 0,
+  "method": "GET",
+  "url": "https://marketplace.roblox.com/v1/productinfo?assetId=301811432"
+ },
+ "inventory_is_owned": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://inventory.roblox.com/v1/users/1/items/Asset/301811432/is-owned"
+ },
+ "inventory_can_view": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://inventory.roblox.com/v1/users/1/can-view-inventory"
+ },
+ "inventory_collectibles": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://inventory.roblox.com/v1/users/1/assets/collectibles?limit=100"
+ },
+ "inventory_v2_hats": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://inventory.roblox.com/v2/users/1/inventory?assetTypes=Hat&itemsPerPage=10"
+ },
+ "economy_group_currency": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://economy.roblox.com/v1/groups/1/currency"
+ },
+ "economy_user_currency": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://economy.roblox.com/v1/user/currency"
+ },
+ "develop_group_universes": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://develop.roblox.com/v1/groups/1/universes?limit=10"
+ },
+ "premiumfeatures_validate_membership": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://premiumfeatures.roblox.com/v1/users/1/validate-membership"
+ },
+ "trades_metadata": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://trades.roblox.com/v1/trades/metadata"
+ },
+ "trades_can_trade_with": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://trades.roblox.com/v1/users/156/can-trade-with"
+ },
+ "clientsettings_client_version": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://clientsettings.roblox.com/v2/client-version/WindowsPlayer"
+ },
+ "clientsettings_installer_cdns": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://clientsettings.roblox.com/v1/installer-cdns"
+ },
+ "locale_supported_locales": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://locale.roblox.com/v1/locales/supported-locales"
+ },
+ "followings_user_universes": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://followings.roblox.com/v2/users/1/universes"
+ },
+ "notifications_unread_count": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://notifications.roblox.com/v2/stream-notifications/unread-count"
+ },
+ "chat_conversations_probe": {
+  "status": 503,
+  "method": "POST",
+  "url": "https://chat.roblox.com/v2/get-user-conversations"
+ },
+ "search_catalog_json_legacy": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://search.roblox.com/catalog/json?Keyword=dominus&PageNumber=1"
+ },
+ "assetdelivery_asset_note": {
+  "status": 302,
+  "method": "GET",
+  "url": "https://assetdelivery.roblox.com/v1/asset?id=301811432"
+ },
+ "badges_by_id": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://badges.roblox.com/v1/badges/823979884544596"
+ },
+ "games_place_details": {
+  "status": 401,
+  "method": "GET",
+  "url": "https://games.roblox.com/v1/games/multiget-place-details?placeIds=14403"
+ },
+ "friends_list_builderman": {
+  "status": 403,
+  "method": "GET",
+  "url": "https://friends.roblox.com/v1/users/156/friends"
+ },
+ "accountinformation_roblox_badges_builderman": {
+  "status": 404,
+  "method": "GET",
+  "url": "https://accountinformation.roblox.com/v1/users/156/roblox-badges"
+ },
+ "assetdelivery_v2_asset": {
+  "status": 200,
+  "method": "GET",
+  "url": "https://assetdelivery.roblox.com/v2/assetId/301811432"
+ }
+}

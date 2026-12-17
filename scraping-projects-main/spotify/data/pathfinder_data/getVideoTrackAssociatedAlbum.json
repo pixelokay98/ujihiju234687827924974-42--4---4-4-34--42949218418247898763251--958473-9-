@@ -1,0 +1,15 @@
+{
+ "data": {
+  "trackUnion": {
+   "__typename": "Track",
+   "associationsV3": {
+    "audioAssociations": {
+     "__typename": "TrackAudioAssociationPage",
+     "items": []
+    }
+   },
+   "mediaType": "AUDIO",
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ }
+}

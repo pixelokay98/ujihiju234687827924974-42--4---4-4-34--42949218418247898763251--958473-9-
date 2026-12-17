@@ -1,0 +1,10 @@
+{
+ "code": "OK",
+ "message": "Data berhasil dimuat",
+ "title": "Komentar Terpopuler",
+ "series_data": {
+  "reaction_total": null,
+  "comment_total": null
+ },
+ "comment_data": []
+}

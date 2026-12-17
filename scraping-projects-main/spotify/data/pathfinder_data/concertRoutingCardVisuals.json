@@ -1,0 +1,29 @@
+{
+ "data": {
+  "lookupEntities": [
+   {
+    "__typename": "Entity",
+    "visualIdentityTrait": {
+     "squareCoverImage": {
+      "extractedColorSet": {
+       "higherContrast": {
+        "backgroundBase": {
+         "alpha": 255,
+         "blue": 0,
+         "green": 47,
+         "red": 74
+        },
+        "textSubdued": {
+         "alpha": 255,
+         "blue": 144,
+         "green": 201,
+         "red": 233
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

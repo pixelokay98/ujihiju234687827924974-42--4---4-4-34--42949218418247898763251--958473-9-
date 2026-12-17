@@ -1,0 +1,100 @@
+{
+ "responseContext": {
+  "visitorData": "Cgt6S0xFRjhnUlNFcyjMlMbYBjIKCgJVUxIEGgAgTg%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "MPLYt_p6BGcsuOpGt-1"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "has_unlimited_entitlement",
+      "value": "False"
+     },
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     {
+      "key": "GetBrowseTrackLyricsPage_rid",
+      "value": "0xda9e38f924098def"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMIuKyBpMa3mAMVXGdDBR35Jg9y"
+ },
+ "contents": {
+  "sectionListRenderer": {
+   "contents": [
+    {
+     "musicDescriptionShelfRenderer": {
+      "description": {
+       "runs": [
+        {
+         "text": "I heard you callin'\r\nOn the megaphone\r\nYou wanna see me all alone\r\nAs legend has it, you\r\nAre quite the pyro\r\nYou light the match to watch it blow\r\n\r\nAnd if you'd never come for me\r\nI might've drowned in the melancholy\r\nI swore my loyalty to me (me), myself (myself), and I (I)\r\nRight before you lit my sky up\r\n\r\nAll that time, I sat alone in my tower\r\nYou were just honing your powers\r\nNow I can see it all (see it all)\r\nLate one night, you dug me out of my grave and\r\nSaved my heart from the fate of Ophelia (Ophelia)\r\nKeep it one hundred on the land (land), the sea (sea), the sky\r\nPledge allegiance to your hands, your team, your vibes\r\nDon't care where the hell you've been (been)\r\n'Cause now (now) you're mine\r\nIt's 'bout to be the sleepless night you've been dreaming of\r\nThe fate of Ophelia\r\n\r\nThe eldest daughter of a nobleman\r\nOphelia lived in fantasy\r\nBut love was a cold bed full of scorpions\r\nThe venom stole her sanity\r\n\r\nAnd if you'd never come for me (come for me)\r\nI might've lingered in purgatory\r\nYou wrap around me like a chain (a chain), a crown (a crown), a vine (vine)\r\nPulling me into the fire\r\n\r\nAll that time, I sat alone in my tower\r\nYou were just honing your powers\r\nNow I can see it all (see it all)\r\nLate one night, you dug me out of my grave and\r\nSaved my heart from the fate of Ophelia (Ophelia)\r\nKeep it one hundred on the land (land), the sea (sea), the sky\r\nPledge allegiance to your hands, your team, your vibes\r\nDon't care where the hell you've been (been)\r\n'Cause now (now) you're mine\r\nIt's 'bout to be the sleepless night you've been dreaming of\r\nThe fate of Ophelia\r\n\r\n'Tis locked inside my memory\r\nAnd only you possess the key\r\nNo longer drowning and deceived\r\nAll because you came for me\r\nLocked inside my memory\r\nAnd only you possess the key\r\nNo longer drowning and deceived\r\nAll because you came for me\r\n\r\nAll that time, I sat alone in my tower\r\nYou were just honing your powers\r\nNow I can see it all (I can see it all)\r\nLate one night, you dug me out of my grave and\r\nSaved my heart from the fate of Ophelia (Ophelia)\r\nKeep it one hundred on the land (land), the sea (the sea), the sky\r\nPledge allegiance to your hands (your hands), your team, your vibes\r\nDon't care where the hell you've been (been)\r\n'Cause now ('cause now) you're mine\r\nIt's 'bout to be the sleepless night you've been dreaming of\r\nThe fate of Ophelia\r\n\r\nYou saved my heart from the fate of\r\nOphelia"
+        }
+       ]
+      },
+      "trackingParams": "CAIQ2fQEGAAiEwi4rIGkxreYAxVcZ0MFHfkmD3I=",
+      "maxCollapsedLines": 0,
+      "maxExpandedLines": 0,
+      "onShowCommands": [
+       {
+        "clickTrackingParams": "CAIQ2fQEGAAiEwi4rIGkxreYAxVcZ0MFHfkmD3LKAQTnCeoS",
+        "logLyricEventCommand": {
+         "serializedLyricInfo": "CgwwMDItMTg1OTc1MTQSD3RfcDZCR2NzdU9wR3QtMRgBIgwwMDItMTg1OTc1MTQ="
+        }
+       }
+      ],
+      "footer": {
+       "runs": [
+        {
+         "text": "Source: LyricFind"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "trackingParams": "CAEQui8iEwi4rIGkxreYAxVcZ0MFHfkmD3I="
+  }
+ },
+ "trackingParams": "CAAQhGciEwi4rIGkxreYAxVcZ0MFHfkmD3LKAQTnCeoS"
+}

@@ -1,0 +1,38 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "a1641d05-782b-4d9b-aa1e-ff70d6fadca9",
+  "type": "user",
+  "attributes": {
+   "username": "deeandra",
+   "roles": [
+    "ROLE_GROUP_LEADER",
+    "ROLE_GROUP_MEMBER",
+    "ROLE_MEMBER",
+    "ROLE_POWER_UPLOADER"
+   ],
+   "avatarFileName": "3d6e0161-131e-4750-8dea-ad33e67a1fed.jpg",
+   "bannerFileName": null,
+   "version": 2976
+  },
+  "relationships": [
+   {
+    "id": "a1641d05-782b-4d9b-aa1e-ff70d6fadca9",
+    "type": "user_profile"
+   },
+   {
+    "id": "337d8479-7b9b-4f82-a01a-5612d3ae882d",
+    "type": "scanlation_group"
+   },
+   {
+    "id": "a4ae587f-9958-4250-a50f-45f9025dd8e0",
+    "type": "scanlation_group"
+   },
+   {
+    "id": "c0efd1f4-8f59-42b5-9ba1-cd17bbb5b964",
+    "type": "scanlation_group"
+   }
+  ]
+ }
+}

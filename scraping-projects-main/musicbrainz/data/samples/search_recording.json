@@ -1,0 +1,478 @@
+{
+  "created": "2026-12-09T02:44:53.352Z",
+  "count": 41330863,
+  "offset": 0,
+  "recordings": [
+    {
+      "id": "876c53fc-3181-46a2-a30c-c5c9cd45aee7",
+      "score": 100,
+      "title": "No Pussy Blues",
+      "length": 248000,
+      "disambiguation": "part of “Two Hours to Jupiter” DJ‐mix",
+      "video": null,
+      "artist-credit": [
+        {
+          "name": "Grinderman",
+          "artist": {
+            "id": "611f1230-7c2b-4610-b9e6-5a4fcb6e3cc7",
+            "name": "Grinderman",
+            "sort-name": "Grinderman"
+          }
+        }
+      ],
+      "first-release-date": "2008",
+      "releases": [
+        {
+          "id": "e932c952-9217-4bfb-b330-784797965445",
+          "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+          "count": 2,
+          "title": "Two Hours to Jupiter",
+          "status": "Promotion",
+          "artist-credit": [
+            {
+              "name": "Adam Freeland",
+              "artist": {
+                "id": "51af3ae9-3f39-4b2c-bec3-ded427708590",
+                "name": "Adam Freeland",
+                "sort-name": "Freeland, Adam"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "f95ed19e-98de-40f6-8d29-3ab1f9b1e566",
+            "title": "Two Hours to Jupiter",
+            "secondary-types": [
+              "Compilation",
+              "DJ-mix"
+            ],
+            "secondary-type-ids": [
+              "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+              "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+            ]
+          },
+          "track-count": 34,
+          "media": [
+            {
+              "position": 1,
+              "format": "CD",
+              "track": [
+                {
+                  "id": "712734e0-0189-342b-87ac-b1f72e8fa04c",
+                  "number": "6",
+                  "title": "No Pussy Blues",
+                  "length": 248000
+                }
+              ],
+              "track-count": 19,
+              "track-offset": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f468547-60c3-44c3-b943-93492f316607",
+      "score": 100,
+      "title": "Blanket (Adam Freeland mix)",
+      "length": 378000,
+      "disambiguation": "part of “Two Hours to Jupiter” DJ‐mix",
+      "video": null,
+      "artist-credit": [
+        {
+          "name": "Autolux",
+          "artist": {
+            "id": "78404fdf-23b4-465e-ab02-21adf9ad6d28",
+            "name": "Autolux",
+            "sort-name": "Autolux"
+          }
+        }
+      ],
+      "first-release-date": "2008",
+      "releases": [
+        {
+          "id": "e932c952-9217-4bfb-b330-784797965445",
+          "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+          "count": 2,
+          "title": "Two Hours to Jupiter",
+          "status": "Promotion",
+          "artist-credit": [
+            {
+              "name": "Adam Freeland",
+              "artist": {
+                "id": "51af3ae9-3f39-4b2c-bec3-ded427708590",
+                "name": "Adam Freeland",
+                "sort-name": "Freeland, Adam"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "f95ed19e-98de-40f6-8d29-3ab1f9b1e566",
+            "title": "Two Hours to Jupiter",
+            "secondary-types": [
+              "Compilation",
+              "DJ-mix"
+            ],
+            "secondary-type-ids": [
+              "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+              "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+            ]
+          },
+          "track-count": 34,
+          "media": [
+            {
+              "position": 1,
+              "format": "CD",
+              "track": [
+                {
+                  "id": "acf8564b-8558-318e-8d2f-ab3c779da5df",
+                  "number": "9",
+                  "title": "Blanket (Adam Freeland mix)",
+                  "length": 378000
+                }
+              ],
+              "track-count": 19,
+              "track-offset": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfab0933-0b1e-43fa-8c19-f80a6a6a326a",
+      "score": 100,
+      "title": "Hiding In My Blanket",
+      "length": 217000,
+      "video": null,
+      "artist-credit": [
+        {
+          "name": "Mayu Wakisaka",
+          "artist": {
+            "id": "055580f7-b0d4-4548-acd8-8a6040d94334",
+            "name": "脇阪真由",
+            "sort-name": "Wakisaka, Mayu",
+            "aliases": [
+              {
+                "sort-name": "Wakisaka, Mayu",
+                "name": "Mayu Wakisaka",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "first-release-date": "2011-09-04",
+      "releases": [
+        {
+          "id": "0a449052-5ab2-4724-9122-af4fb71523b1",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "count": 1,
+          "title": "Into the Wild",
+          "status": "Official",
+          "artist-credit": [
+            {
+              "name": "Mayu Wakisaka",
+              "artist": {
+                "id": "055580f7-b0d4-4548-acd8-8a6040d94334",
+                "name": "脇阪真由",
+                "sort-name": "Wakisaka, Mayu"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "d5d7ed91-dbca-4964-8acd-eb7f50a78ff3",
+            "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Into the Wild",
+            "primary-type": "Album"
+          },
+          "track-count": 7,
+          "media": [
+            {
+              "position": 1,
+              "format": "Digital Media",
+              "track": [
+                {
+                  "id": "e42789f6-137d-3f97-8450-060023c59949",
+                  "number": "4",
+                  "title": "Hiding In My Blanket",
+                  "length": 217000
+                }
+              ],
+              "track-count": 7,
+              "track-offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a700f76b-d142-4fea-aa96-0d3f904e4b6b",
+      "score": 100,
+      "title": "Concerto Grosso",
+      "length": 230000,
+      "video": null,
+      "artist-credit": [
+        {
+          "name": "The European Philharmonic Orchestra",
+          "artist": {
+            "id": "e9f7ec49-8b45-4daf-9887-b18bbee095e2",
+            "name": "The European Philharmonic Orchestra",
+            "sort-name": "European Philharmonic Orchestra, The",
+            "disambiguation": "an Alfred Scholz pseudonym, NOT the Austrian orchestra of the same name"
+          }
+        }
+      ],
+      "first-release-date": "2000",
+      "releases": [
+        {
+          "id": "ee46be5c-26ed-4c57-9b19-6ec46480d52e",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "count": 5,
+          "title": "101 Famous Classical Masterpieces",
+          "status": "Official",
+          "artist-credit": [
+            {
+              "name": "Various Artists",
+              "artist": {
+                "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+                "name": "Various Artists",
+                "sort-name": "Various Artists",
+                "disambiguation": "add compilations to this artist"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "a6319a37-9ed8-43bd-a03b-26668cd25d8b",
+            "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "101 Famous Classical Masterpieces",
+            "primary-type": "Album",
+            "secondary-types": [
+              "Compilation"
+            ],
+            "secondary-type-ids": [
+              "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ]
+          },
+          "date": "2000",
+          "country": "CA",
+          "release-events": [
+            {
+              "date": "2000",
+              "area": {
+                "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+                "name": "Canada",
+                "sort-name": "Canada",
+                "iso-3166-1-codes": [
+                  "CA"
+                ]
+              }
+            }
+          ],
+          "track-count": 101,
+          "media": [
+            {
+              "position": 4,
+              "format": "CD",
+              "track": [
+                {
+                  "id": "fc26a66b-6569-320b-8d7c-ed447370b97e",
+                  "number": "16",
+                  "title": "Concerto Grosso",
+                  "length": 230000
+                }
+              ],
+              "track-count": 21,
+              "track-offset": 15
+            }
+          ]
+        },
+        {
+          "id": "c1a96726-1a25-4789-8738-dabcf3b0de4c",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "count": 5,
+          "title": "101 Classics: Classical Highlights from the Great Composers",
+          "status": "Official",
+          "artist-credit": [
+            {
+              "name": "Various Artists",
+              "artist": {
+                "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+                "name": "Various Artists",
+                "sort-name": "Various Artists",
+                "disambiguation": "add compilations to this artist"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "a6319a37-9ed8-43bd-a03b-26668cd25d8b",
+            "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "101 Famous Classical Masterpieces",
+            "primary-type": "Album",
+            "secondary-types": [
+              "Compilation"
+            ],
+            "secondary-type-ids": [
+              "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ]
+          },
+          "date": "2003",
+          "country": "HK",
+          "release-events": [
+            {
+              "date": "2003",
+              "area": {
+                "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+                "name": "Hong Kong",
+                "sort-name": "Hong Kong",
+                "iso-3166-1-codes": [
+                  "HK"
+                ]
+              }
+            }
+          ],
+          "track-count": 101,
+          "media": [
+            {
+              "position": 4,
+              "format": "CD",
+              "track": [
+                {
+                  "id": "a50b348d-f84b-435d-8688-0388f15b7968",
+                  "number": "16",
+                  "title": "Concerto Grosso no. 6, no. 2 in F major",
+                  "length": 230000
+                }
+              ],
+              "track-count": 21,
+              "track-offset": 15
+            }
+          ]
+        },
+        {
+          "id": "eb1c63b5-b2d7-447a-81ad-7891daa7ef74",
+          "count": 1,
+          "title": "Greatest Hits of the Classics, Volume 4",
+          "artist-credit": [
+            {
+              "name": "Various Artists",
+              "artist": {
+                "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+                "name": "Various Artists",
+                "sort-name": "Various Artists",
+                "disambiguation": "add compilations to this artist"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "12caac96-09cb-3390-9c31-e4be4726e276",
+            "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Greatest Hits of the Classics, Volume 4",
+            "primary-type": "Album",
+            "secondary-types": [
+              "Compilation"
+            ],
+            "secondary-type-ids": [
+              "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ]
+          },
+          "track-count": 21,
+          "media": [
+            {
+              "position": 1,
+              "format": "CD",
+              "track": [
+                {
+                  "id": "a65a87d6-d313-33c0-9310-167cffe2391b",
+                  "number": "16",
+                  "title": "Concerto Grosso",
+                  "length": 229000
+                }
+              ],
+              "track-count": 21,
+              "track-offset": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "001beb13-8fe3-417b-b483-e7d5a8940818",
+      "score": 100,
+      "title": "Room Full of Love",
+      "length": 202000,
+      "video": null,
+      "artist-credit": [
+        {
+          "name": "Mayu Wakisaka",
+          "artist": {
+            "id": "055580f7-b0d4-4548-acd8-8a6040d94334",
+            "name": "脇阪真由",
+            "sort-name": "Wakisaka, Mayu",
+            "aliases": [
+              {
+                "sort-name": "Wakisaka, Mayu",
+                "name": "Mayu Wakisaka",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "first-release-date": "2010-03-10",
+      "releases": [
+        {
+          "id": "fc3c0498-a63e-4baa-94a2-a026bbc49f87",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "count": 1,
+          "title": "Stars Won't Fall",
+          "status": "Official",
+          "artist-credit": [
+            {
+              "name": "Mayu Wakisaka",
+              "artist": {
+                "id": "055580f7-b0d4-4548-acd8-8a6040d94334",
+                "name": "脇阪真由",
+                "sort-name": "Wakisaka, Mayu"
+              }
+            }
+          ],
+          "release-group": {
+            "id": "dff521e4-fe30-42db-88a8-221aef08147d",
+            "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Stars Won't Fall",
+            "primary-type": "Album"
+          },
+          "track-count": 6,
+          "media": [
+            {
+              "position": 1,
+              "format": "Digital Media",
+              "track": [
+                {
+                  "id": "c8846aaa-5c39-3231-ac4b-e122da4215fc",
+                  "number": "2",
+                  "title": "Room Full of Love",
+                  "length": 202000
+                }
+              ],
+              "track-count": 6,
+              "track-offset": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

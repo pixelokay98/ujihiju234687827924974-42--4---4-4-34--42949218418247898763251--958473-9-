@@ -1,0 +1,58 @@
+{
+ "data": {
+  "episodeUnionV2": {
+   "__typename": "Episode",
+   "aiDubbedEpisodes": {
+    "items": []
+   },
+   "coverArt": {
+    "extractedColors": {
+     "colorDark": {
+      "hex": "#983020"
+     }
+    }
+   },
+   "gatedEntityRelations": [],
+   "htmlDescription": "<p>Semua di podcast ini adalah suara burung untuk masteran burung burung anda.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p>#lovebird #lovebirdindonesia #kicaumania #parblue #personatus #lovebirdenthusiast #lovebirdbreeder #euwing #kicaumaniaindonesia #fisheri #biolaeffect #biola #lovebirdcimahi #lovebirdngekekpanjang #lovebirdlovers #love #lovebirdsurabaya #biolaeuwing</p>\n<p><br /></p>",
+   "id": "2JthPa0KCZfuvKCBlxfCJs",
+   "name": "LOVE BIRD JUARA",
+   "originalEpisode": null,
+   "podcastV2": {
+    "data": {
+     "__typename": "Podcast",
+     "accessInfo": null,
+     "coverArt": {
+      "sources": [
+       {
+        "height": 64,
+        "url": "https://i.scdn.co/image/ab6765630000f68dc697c0089b47acc7fc180069",
+        "width": 64
+       },
+       {
+        "height": 300,
+        "url": "https://i.scdn.co/image/ab67656300005f1fc697c0089b47acc7fc180069",
+        "width": 300
+       },
+       {
+        "height": 640,
+        "url": "https://i.scdn.co/image/ab6765630000ba8ac697c0089b47acc7fc180069",
+        "width": 640
+       }
+      ]
+     },
+     "htmlDescription": "Audio Master burung yang nggak ngabisin kouta dari pada buka youtube mending buka spotify gak ngabis ngabisin Kouta SALAM KICAU MANIA. Kalo ada keritik dan saran bisa langsung email ke Winkeyamal&#64;gmail.com.<br/> https://saweria.co/PodcastKicauMania<br/> Terimakasih",
+     "name": "Kicau Mania",
+     "publisher": {
+      "name": "Kicau Mania"
+     },
+     "uri": "spotify:show:6dmBFZzWCCJvyngJ4pl9CA"
+    }
+   },
+   "transcripts": {
+    "items": []
+   },
+   "type": "PODCAST_EPISODE",
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs"
+  }
+ }
+}

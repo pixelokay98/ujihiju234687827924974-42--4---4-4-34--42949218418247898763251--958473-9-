@@ -1,0 +1,83 @@
+{
+ "request": "GET /comic/reviews?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489&limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "65",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "items": [
+    {
+     "id": "6631eea7-dd20-4faa-875f-81d12871052d",
+     "score": 10,
+     "content": "Recommended MC nya baik hati bgt ini",
+     "has_spoiler": false,
+     "likes": 0,
+     "created_at": "2026-12-09T09:45:10.057849Z",
+     "author": {
+      "name": "Forlorn",
+      "avatar": "https://anime.omnifylabs.sbs/proxy/image/zQQzh-nG8vie_pHMqBAp1D7TLVMLlaqsQbTVfkOtLcPrHX5IfmMH7emsemx1jZj0KQPLSY2MlA3RUWKP-Dqc2_iRxpGPdL4nyeUCyz-0AC7IzjxUskB7HXy12SvTT-uh73emyY8guQI2VLdx_qetFHbFKarhIDIrSi3WivaQNLQAX8-X-2qKJadGOWu2Jf-fSmuYpkOPZ17mvKQz7m5IuA0DENhUspQYAumFF7B8HqzjDgYfCFCpOQk.png"
+     }
+    },
+    {
+     "id": "89331806-e87a-4780-a48e-5a364af32d36",
+     "score": 10,
+     "content": "bgus lah buat pemula yg baru ngikutin murim bisa di katakan ini salah satu peak murim",
+     "has_spoiler": false,
+     "likes": 0,
+     "created_at": "2026-12-09T08:35:46.787937Z",
+     "author": {
+      "name": "BaaL",
+      "avatar": "https://anime.omnifylabs.sbs/proxy/image/HaKRpfaiv4O_aj2lCWmvwTnw9Djg5MD18qc5tcAq56DYt0FGcuHCgxd6guF-FwbY52ekKNk_FB1NjBYNXqe-Uc7cVOFNgCV0aJYDjRkCZCQpmGnPxsZV3-0wELMOhhiZgJZ2wOL00AQYAw1hrdgqJPeuAW0bHtkxF8HHUk6PA-M2iduvfHAERjcyKr_5LD6G3SZJjqJTkFZvHACkuKyzX91Ws24GOgyMoIDsu-K4G2MPzI3qp57V1n8.png"
+     }
+    },
+    {
+     "id": "e084c7fb-5cfe-408e-816e-914601f9701b",
+     "score": 10,
+     "content": "Udah berkali2 ulang, tetap gk ngebosenin",
+     "has_spoiler": false,
+     "likes": 0,
+     "created_at": "2026-12-09T05:59:49.775962Z",
+     "author": {
+      "name": "monarchfy",
+      "avatar": "https://anime.omnifylabs.sbs/proxy/image/3a5lZcEh_Ac9k0X872LctCdkIadRW8zZ9vwZ67lCIKAg74NHnMBPCowqf-H0JN6drmmwCli0AIt3E6vg-LN3Xiu7L9IP0bqHOhdVuNTUF7gyPc4jUlwYLxV5v8SGgIjTN-51zNWV4U5HME1PFAH1oQ.png"
+     }
+    },
+    {
+     "id": "e17bbf57-d45b-4c3e-9da9-dacca524ddb6",
+     "score": 10,
+     "content": "salah satu Manhwa dengan genre comendy top tier.\nRecomended banget buat yang cape sama dunia",
+     "has_spoiler": false,
+     "likes": 0,
+     "created_at": "2026-12-08T22:57:07.35673Z",
+     "author": {
+      "name": "𝕐𝕒𝕤𝕒𝕤𝕙𝕚𝕚 𝕩 𝕐𝕙𝕣𝕦𝕝",
+      "avatar": "https://anime.omnifylabs.sbs/proxy/image/fTfA3yuScnEac7CNgBdFI6ts4bGREDq5KOrHkXyx682YU4pL4dR3BiQTXP-gwj9CQpYJVuxTtWKGlj2JNRVUJSNEjW8b21eeN2XSxEWHMGd_af45mgTx3NTLB-y47HQSM2G1dqcs7YRwxnoWVn1NbYHR3B8744qQjLm6LUDSM3GVhzAthgnsuiZ2Ygx9RcCqEbC4cIzXcVYLVHGzO8Rxj9x-FdIWPJ7XSc-p6RLAz2rkXid2x2e6Yb8.png"
+     }
+    },
+    {
+     "id": "9824c03c-6a7e-4e73-8006-d108b487cc7f",
+     "score": 10,
+     "content": "Chung myung yg suka pecahin kepala org",
+     "has_spoiler": false,
+     "likes": 0,
+     "created_at": "2026-12-08T20:51:08.901113Z",
+     "author": {
+      "name": "kingsen",
+      "avatar": "https://anime.omnifylabs.sbs/proxy/image/cMfIMJxhh9p1U4YdbsG4wgUbc54w3da51ZvXTWIhDLIwekXRbdzAlveYhuo4n2g4DJiqmYOmychC0HQGXVJVieps6WrXNL2igjCHtU3bgBpGSfSB13Zes_irFdDOBWzmo-99PA8Bl3JWwbqIJRTOjQ_ZtTEFItak8u6b9vRe2OH9WSHL0LZRxz8WclP1sdvlKYgSZ1KQ-pJsQCVNRzw.png"
+     }
+    }
+   ],
+   "next_cursor": "eyJzMSI6ZmFsc2UsInMyIjoiMjAyNi0xMi0wOFQyMDo1MTowOC45MDExMTNaIiwiaSI6MTU4MjB9",
+   "has_next": true
+  }
+ }
+}

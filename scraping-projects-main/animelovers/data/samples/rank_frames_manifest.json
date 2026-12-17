@@ -1,0 +1,25 @@
+{
+ "version": 1790866825,
+ "base": "https://api.animeverse.id/assets/rank_frames/",
+ "files": [
+  {
+   "key": "LEGEND",
+   "file": "LEGEND.webp",
+   "size": 471584,
+   "sha256": "08b9aed297655330b9582f72427bb581a28b2fd09a168225a24f9eb5492c6d46"
+  },
+  {
+   "key": "MYTHIC",
+   "file": "MYTHIC.webp",
+   "size": 1052978,
+   "sha256": "a49ccf5e7298a08680535bcc741fd149c55637e5b10b3b5823387979dc8987da"
+  },
+  {
+   "key": "S",
+   "file": "S.webp",
+   "size": 339826,
+   "sha256": "5f4385f42333e180477a07269152ec6160707148ffa1d9dbe7d8f00fd27c830f"
+  }
+ ],
+ "total_files": 30
+}

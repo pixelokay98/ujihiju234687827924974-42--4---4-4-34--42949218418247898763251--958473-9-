@@ -1,0 +1,54 @@
+{
+ "playability": {
+  "status": "UNPLAYABLE",
+  "reason": "The page needs to be reloaded.",
+  "errorScreen": {
+   "playerErrorMessageRenderer": {
+    "reason": {
+     "runs": [
+      {
+       "text": "The page needs to be reloaded."
+      }
+     ]
+    },
+    "proceedButton": {
+     "buttonRenderer": {
+      "style": "STYLE_PRIMARY",
+      "isDisabled": false,
+      "text": {
+       "runs": [
+        {
+         "text": "Reload"
+        }
+       ]
+      },
+      "trackingParams": "CAEQ8FsiEwj1kNPFx7eYAxXy4ZQJHd6VLaQ=",
+      "command": {
+       "clickTrackingParams": "CAEQ8FsiEwj1kNPFx7eYAxXy4ZQJHd6VLaTKAQRG2PUp",
+       "signalAction": {
+        "signal": "RELOAD_PAGE"
+       }
+      }
+     }
+    },
+    "thumbnail": {
+     "thumbnails": [
+      {
+       "url": "//s.ytimg.com/yts/img/meh7-vflGevej7.png",
+       "width": 140,
+       "height": 100
+      }
+     ]
+    },
+    "icon": {
+     "iconType": "ERROR_OUTLINE"
+    }
+   }
+  },
+  "contextParams": "Q0FFU0FnZ0I="
+ },
+ "n_formats": 0,
+ "n_direct": 0,
+ "n_ciphered": 0,
+ "audio": []
+}

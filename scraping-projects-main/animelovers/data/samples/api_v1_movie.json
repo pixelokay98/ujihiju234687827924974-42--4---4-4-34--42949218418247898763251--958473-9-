@@ -1,0 +1,914 @@
+{
+ "success": true,
+ "message": "Updated series retrieved successfully",
+ "data": [
+  {
+   "id": 151443,
+   "url": "high-speed-movie-free-starting-days",
+   "judul": "High Speed! Movie: Free! Starting Days",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/8/76967l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154224,
+   "url": "kizumonogatari-i",
+   "judul": "Kizumonogatari I",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1783/112810l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/ac62adfb17c7eab9.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 336,
+   "url": "koimonogatari",
+   "judul": "Koimonogatari",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/15/series-336-anilist-9260-102012-67095ffd.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d75aae9b0986be95.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 148921,
+   "url": "battle-of-surabaya",
+   "judul": "Battle of Surabaya",
+   "cover": "https://i0.wp.com/upload.wikimedia.org/wikipedia/id/a/af/Battle_of_Surabaya.jpeg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 151435,
+   "url": "hotaru-no-haka",
+   "judul": "Hotaru no Haka",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1485/141208l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/4d6ba06eb03f28c1.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154014,
+   "url": "kono-sekai-no-katasumi-ni",
+   "judul": "Kono Sekai no Katasumi ni",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/87704l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c2a9d82ba644088e.jpg",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154010,
+   "url": "kaze-tachinu",
+   "judul": "Kaze Tachinu",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/8/52353l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/59267df9a53d523b.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153988,
+   "url": "vampire-hunter-d-2000",
+   "judul": "Vampire Hunter D (2000)",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1571/135153l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153987,
+   "url": "vampire-hunter-d-1985",
+   "judul": "Vampire Hunter D (1985)",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1825/137673l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153982,
+   "url": "berserk-ougon-jidai-hen-iii-kourin",
+   "judul": "Berserk: Ougon Jidai-hen III - Kourin",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/41305l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153981,
+   "url": "berserk-ougon-jidai-hen-ii-doldrey-kouryaku",
+   "judul": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/37193l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153980,
+   "url": "berserk-ougon-jidai-hen-i-haou-no-tamago",
+   "judul": "Berserk: Ougon Jidai-hen I - Haou no Tamago",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/62179l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153974,
+   "url": "virgin-punk-clockwork-girl",
+   "judul": "Virgin Punk: Clockwork Girl",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1320/148690l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/66906a20183f1dcb.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153971,
+   "url": "zutto-mae-kara-suki-deshita-kokuhaku-jikkou-iinkai",
+   "judul": "Zutto Mae kara Suki deshita. Kokuhaku Jikkou Iinkai",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/82121l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153969,
+   "url": "zunda-horizon",
+   "judul": "Zunda Horizon",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/8/83943l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153926,
+   "url": "yuuki-yuuna-wa-yuusha-de-aru-washio-sumi-no-shou-3-yakusoku",
+   "judul": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 3 - Yakusoku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/86984l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/488442003581b3fb.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153925,
+   "url": "yuuki-yuuna-wa-yuusha-de-aru-washio-sumi-no-shou-2-tamashii",
+   "judul": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 2 - Tamashii",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/9/86480l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e687a170f851809e.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153924,
+   "url": "yuuki-yuuna-wa-yuusha-de-aru-washio-sumi-no-shou-1-tomodachi",
+   "judul": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 1 - Tomodachi",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/86481l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2e021c8ad3119d52.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153916,
+   "url": "oomuro-ke-dear-sisters",
+   "judul": "Oomuro-ke: Dear Sisters",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1401/140053l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153915,
+   "url": "oomuro-ke-dear-friends",
+   "judul": "Oomuro-ke: Dear Friends",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1613/141223l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153880,
+   "url": "yoru-wa-mijikashi-arukeyo-otome",
+   "judul": "Yoru wa Mijikashi Arukeyo Otome",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/86940l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/8aaafc9ec46beb47.jpg",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153849,
+   "url": "yaneura-no-rudger",
+   "judul": "Yaneura no Rudger",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1032/139452l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153756,
+   "url": "yoake-tsugeru-lu-no-uta",
+   "judul": "Yoake Tsugeru Lu no Uta",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/84260l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153749,
+   "url": "yes-precure-5-movie-kagami-no-kuni-no-miracle-daibouken",
+   "judul": "Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken!",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1878/142472l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153746,
+   "url": "yes-precure-5-gogo-movie-okashi-no-kuni-no-happy-birthday",
+   "judul": "Yes! Precure 5 GoGo! Movie: Okashi no Kuni no Happy Birthday",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1889/142444l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153721,
+   "url": "yeon-ui-pyeonji",
+   "judul": "Yeon-ui Pyeonji",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1764/152299l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153719,
+   "url": "yatterman-the-movie-shin-yattermecha-dai-shuugou-omocha-no-kuni-de-dai-ketsudan-da-koron",
+   "judul": "Yatterman the Movie: Shin Yattermecha Dai Shuugou! Omocha no Kuni de Dai Ketsudan da Koron",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/10/22013l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153635,
+   "url": "overlord-movie-2-shikkoku-no-eiyuu",
+   "judul": "Overlord Movie 2: Shikkoku no Eiyuu",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/87758l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e7bf6f25142e84d1.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153634,
+   "url": "overlord-movie-1-fushisha-no-ou",
+   "judul": "Overlord Movie 1: Fushisha no Ou",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/87759l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/af10c2e8284e5fa0.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153631,
+   "url": "oushitsu-kyoushi-heine-movie",
+   "judul": "Oushitsu Kyoushi Heine Movie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1567/116866l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/715e6bed4c6f55c1.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153628,
+   "url": "ouritsu-uchuugun-honneamise-no-tsubasa",
+   "judul": "Ouritsu Uchuugun: Honneamise no Tsubasa",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1811/112663l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153623,
+   "url": "otome-game-no-hametsu-movie",
+   "judul": "Otome Game no Hametsu Movie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1360/138828l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153536,
+   "url": "shelter",
+   "judul": "Shelter",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1503/115760l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153526,
+   "url": "servamp-movie-alice-in-the-garden",
+   "judul": "Servamp Movie: Alice in the Garden",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/89004l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153517,
+   "url": "senpai-wa-otokonoko-movie-ame-nochi-hare",
+   "judul": "Senpai wa Otokonoko Movie: Ame Nochi Hare",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1469/146852l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153293,
+   "url": "sennen-joyuu",
+   "judul": "Sennen Joyuu",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1648/93626l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153283,
+   "url": "sengoku-basara-movie-the-last-party",
+   "judul": "Sengoku Basara Movie: The Last Party",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/13/50871l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d74f7e103787024d.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153280,
+   "url": "selector-destructed-wixoss-movie",
+   "judul": "Selector Destructed WIXOSS Movie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/83118l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153277,
+   "url": "sekaiichi-hatsukoi-valentine-hen",
+   "judul": "Sekaiichi Hatsukoi: Valentine-hen",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/55723l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153276,
+   "url": "sekaiichi-hatsukoi-movie-yokozawa-takafumi-no-baai",
+   "judul": "Sekaiichi Hatsukoi Movie: Yokozawa Takafumi no Baai",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/11/65927l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153210,
+   "url": "ooyukiumi-no-kaina-hoshi-no-kenja",
+   "judul": "Ooyukiumi no Kaina: Hoshi no Kenja",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1501/138171l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153165,
+   "url": "omoide-no-marnie",
+   "judul": "Omoide no Marnie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/64293l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153152,
+   "url": "odd-taxi-movie-in-the-woods",
+   "judul": "Odd Taxi Movie: In the Woods",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1390/120708l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153149,
+   "url": "x1999",
+   "judul": "X/1999",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/23579l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153133,
+   "url": "windaria",
+   "judul": "Windaria",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/25497l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/04e80102f5277a96.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153118,
+   "url": "watashi-no-kaoF",
+   "judul": "Watashi no Kao",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/13/69661l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153125,
+   "url": "byousoku-5-centimeter",
+   "judul": "Byousoku 5 Centimeter",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1410/112994l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153110,
+   "url": "wake-up-girls-shichinin-no-idol",
+   "judul": "Wake Up, Girls! Shichinin no Idol",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/10/57869l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153108,
+   "url": "wake-up-girls-seishun-no-kage",
+   "judul": "Wake Up, Girls! Seishun no Kage",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/6/75337l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153107,
+   "url": "wake-up-girls-beyond-the-bottom",
+   "judul": "Wake Up, Girls! Beyond the Bottom",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/76402l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6fb5e4d323ff7ea3.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153096,
+   "url": "violet-evergarden-movie",
+   "judul": "Violet Evergarden Movie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1825/110716l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153095,
+   "url": "violet-evergarden-gaiden-eien-to-jidou-shuki-ningyou",
+   "judul": "Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1667/112943l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e163ede483aa1703.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153093,
+   "url": "venus-senki",
+   "judul": "Venus Senki",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1305/100582l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153081,
+   "url": "kimi-no-suizou-wo-tabetai",
+   "judul": "Kimi no Suizou wo Tabetai",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1768/93291l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/3a66f77bd2ded928.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153079,
+   "url": "summer-ghost",
+   "judul": "Summer Ghost",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1651/117943l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153060,
+   "url": "ushiro-no-shoumen-daare",
+   "judul": "Ushiro no Shoumen Daare",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1693/133896l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153051,
+   "url": "sayonara-watashi-no-cramer-movie-first-touch",
+   "judul": "Sayonara Watashi no Cramer Movie: First Touch",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1482/111436l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/69130370014eb768.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153039,
+   "url": "sarusuberi-miss-hokusai",
+   "judul": "Sarusuberi: Miss Hokusai",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/72531l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153037,
+   "url": "un-go-inga-ron",
+   "judul": "Un-Go: Inga-ron",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1167/155057l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153023,
+   "url": "umibe-no-etranger",
+   "judul": "Umibe no Étranger",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1668/108792l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/827bad867eda510c.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153022,
+   "url": "umi-ga-kikoeru",
+   "judul": "Umi ga Kikoeru",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1498/131411l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153015,
+   "url": "uchuu-show-e-youkoso",
+   "judul": "Uchuu Show e Youkoso",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/8/20085l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152986,
+   "url": "sakasama-no-patema",
+   "judul": "Sakasama no Patema",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/12/52415l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152980,
+   "url": "sakigake-otokojuku-movie",
+   "judul": "Sakigake!! Otokojuku Movie",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1672/94168l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152973,
+   "url": "trinity-seven-movie-1-eternity-library-to-alchemic-girl",
+   "judul": "Trinity Seven Movie 1: Eternity Library to Alchemic Girl",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1031/112821l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152972,
+   "url": "trinity-seven-movie-2-heavens-library-to-crimson-lord",
+   "judul": "Trinity Seven Movie 2: Heavens Library to Crimson Lord",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1215/100764l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152964,
+   "url": "towa-no-quon-6-towa-no-quon",
+   "judul": "Towa no Quon 6: Towa no Quon",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/10/35131l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152963,
+   "url": "towa-no-quon-5-souzetsu-no-raifuku",
+   "judul": "Towa no Quon 5: Souzetsu no Raifuku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/34343l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b0f30534090db48f.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152962,
+   "url": "towa-no-quon-4-guren-no-shoushin",
+   "judul": "Towa no Quon 4: Guren no Shoushin",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1014/94473l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c68234bf66eee988.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152961,
+   "url": "towa-no-quon-3-mugen-no-renza",
+   "judul": "Towa no Quon 3: Mugen no Renza",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/32945l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/430bdc6edcb8905a.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152960,
+   "url": "towa-no-quon-2-konton-no-ranbu",
+   "judul": "Towa no Quon 2: Konton no Ranbu",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1159/112801l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/f2f09e034355b898.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152957,
+   "url": "towa-no-quon-1-utakata-no-kaben",
+   "judul": "Towa no Quon 1: Utakata no Kaben",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1092/112800l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e772943a40b8b3d6.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152951,
+   "url": "toshokan-sensou-kakumei-no-tsubasa",
+   "judul": "Toshokan Sensou: Kakumei no Tsubasa",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/9/39273l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152949,
+   "url": "tooi-san-wa-seishun-shitai-baka-to-smartphone-to-romance-to",
+   "judul": "Tooi-san wa Seishun Shitai! Baka to Smartphone to Romance to",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1199/150750l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152946,
+   "url": "tonari-no-yamada-kun",
+   "judul": "Tonari no Yamada-kun",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/6/64545l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152945,
+   "url": "tonari-no-totoro",
+   "judul": "Tonari no Totoro",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1110/147278l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2f520360ed6421d5.jpg",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152934,
+   "url": "tokyo-godfathers",
+   "judul": "Tokyo Godfathers",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1480/132791l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/603315a9fdc25c21.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152933,
+   "url": "tokyo-7th-sisters-bokura-wa-aozora-ni-naru",
+   "judul": "Tokyo 7th Sisters: Bokura wa Aozora ni Naru",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1757/114727l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152919,
+   "url": "ryuu-to-sobakasu-no-hime",
+   "judul": "Ryuu to Sobakasu no Hime",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1081/115716l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152909,
+   "url": "rurouni-kenshin-meiji-kenkaku-romantan-ishinshishi-e-no-chinkonka",
+   "judul": "Rurouni Kenshin: Meiji Kenkaku Romantan - Ishinshishi e no Chinkonka",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/4/47845l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1276ee41741d4f79.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152906,
+   "url": "toki-wo-kakeru-shoujo",
+   "judul": "Toki wo Kakeru Shoujo",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1/2432l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152901,
+   "url": "tobira-wo-akete",
+   "judul": "Tobira wo Akete",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1920/112411l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152900,
+   "url": "toaru-hikuushi-e-no-tsuioku",
+   "judul": "Toaru Hikuushi e no Tsuioku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/36903l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152895,
+   "url": "tiger-bunny-movie-2-the-rising",
+   "judul": "Tiger & Bunny Movie 2: The Rising",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/9/56915l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152888,
+   "url": "thedoraemons-mushimushi-pyonpyon-daisakusen",
+   "judul": "The☆Doraemons: Mushimushi Pyonpyon Daisakusen!",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1268/148581l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152887,
+   "url": "thedoraemons-kaitou-dorapin-nazo-no-chousenjou",
+   "judul": "The☆Doraemons: Kaitou Dorapin Nazo no Chousenjou!",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1073/134134l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152885,
+   "url": "the-sky-crawlers",
+   "judul": "The Sky Crawlers",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/8/8212l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152864,
+   "url": "rokudenashi-blues-1993",
+   "judul": "Rokudenashi Blues 1993",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/25147l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152861,
+   "url": "rockmanexe-movie-hikari-to-yami-no-program",
+   "judul": "Rockman.EXE Movie: Hikari to Yami no Program",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1426/135199l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b2fab5ab484c70fd.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152843,
+   "url": "the-first-slam-dunk",
+   "judul": "The First Slam Dunk",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1745/129284l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152829,
+   "url": "tensei-shitara-slime-datta-ken-movie-guren-no-kizuna-hen",
+   "judul": "Tensei shitara Slime Datta Ken Movie: Guren no Kizuna-hen",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1745/128238l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152824,
+   "url": "tenkuu-no-shiro-laputa",
+   "judul": "Tenkuu no Shiro Laputa",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/5/37799l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152801,
+   "url": "tannishou-wo-hiraku",
+   "judul": "Tannishou wo Hiraku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1962/115746l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152795,
+   "url": "tamako-love-story",
+   "judul": "Tamako Love Story",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1417/91333l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152788,
+   "url": "taifuu-no-noruda",
+   "judul": "Taifuu no Noruda",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/8/73450l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152785,
+   "url": "ta-ga-tame-no-alchemist",
+   "judul": "Ta ga Tame no Alchemist",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1257/116016l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152773,
+   "url": "biohazard-vendetta",
+   "judul": "Biohazard: Vendetta",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/6/83300l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152772,
+   "url": "biohazard-degeneration",
+   "judul": "Biohazard: Degeneration",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/4/11769l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a72876ca235ab52f.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152771,
+   "url": "biohazard-death-island",
+   "judul": "Biohazard: Death Island",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1140/152709l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d7d54f2336a08328.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 152770,
+   "url": "biohazard-damnation",
+   "judul": "Biohazard: Damnation",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1923/142010l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 100,
+  "total_pages": 7,
+  "total_items": 622
+ },
+ "timestamp": 1796830555,
+ "_note": "diambil ulang utuh 2026-12-09 (aturan sampel baru): 100 item halaman 1 dari total 622 (limit=100), tanpa potongan dan tanpa penyamaran"
+}

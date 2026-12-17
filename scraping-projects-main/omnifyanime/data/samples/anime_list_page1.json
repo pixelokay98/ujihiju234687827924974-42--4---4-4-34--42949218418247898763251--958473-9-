@@ -1,0 +1,55 @@
+{
+  "request": "GET /anime/list?page=1&per_page=5",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "78",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "pagination": {
+      "page": 1,
+      "per_page": 5,
+      "items_count": 5,
+      "total_items": 4865,
+      "total_pages": 973,
+      "has_next_page": true,
+      "has_prev_page": false,
+      "next_page": 2,
+      "prev_page": null
+    },
+    "data": [
+      {
+        "id": "hack-g-u-returner",
+        "title": ".hack//G.U. Returner",
+        "origin": "JP"
+      },
+      {
+        "id": "hack-g-u-trilogy",
+        "title": ".hack//G.U. Trilogy",
+        "origin": "JP"
+      },
+      {
+        "id": "hackgift",
+        "title": ".hack//Gift",
+        "origin": "JP"
+      },
+      {
+        "id": "hack-liminality",
+        "title": ".hack//Liminality",
+        "origin": "JP"
+      },
+      {
+        "id": "hack-quantum",
+        "title": ".hack//Quantum",
+        "origin": "JP"
+      }
+    ]
+  }
+}

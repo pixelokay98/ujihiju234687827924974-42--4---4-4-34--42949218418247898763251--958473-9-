@@ -1,0 +1,135 @@
+{
+ "request": "GET /anime/completed?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "76",
+  "x-ratelimit-reset": "1796823800"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "fool-night",
+    "title": "Fool Night",
+    "alt_titles": [
+     "フールナイト",
+     "Ночь дурака"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/9Y4J8J6wBbaHku9ZiAQt9iPgUgueFUgdlrkv202tI0sFmSD55dHQWb9qhvwRrWzTCg0XOLUVz4_Y8dX6jaHyVRxElXnGmGVzeDDIP01Hpk0V50r60eVyvcIZsbLSQ5h0Qea28iKXYigsWbT7qr0yP6ihP4gZe1DwgR-OVpACfPzBr7_Tl-HckBla9ATkN-E4f6J264-eqOEEIdo65sX8FsCl8jq3odvWTFuCzitvFOaz6tPOmtI.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/Be4mc3_su_sTKmtG0YKHBQ6jv-mmS7u2Radq57Yflh-t2-P26X-DprRGVpmldkqyxlQbQPVpny3bH_0GjQ119A31ZacNaB1GXQ0j4l0po1LDqM_ilNK0vZRhUZoROSuAMTQRmw0zojebhudCsc1VG3Qc-xL9hslQVZ7YOwVEIIxmOp-CodyXtJHRBYAuLO1wdc5KhmrsxrOByp7O_wTuXCoHNRtMr0Hfh9U7anchkKu3PCYYpA.png",
+    "rating": "7.8",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ],
+    "views": 38746,
+    "favorites": 597,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5139-li-xiongmao",
+    "title": "Li Xiongmao",
+    "alt_titles": [
+     "Raised by Demons: Panda Li",
+     "李熊猫"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/zHrpNXMtRgtuBL1x9B2_8nFLBoO1DMAWm5dFdAtZyH4-8MQqFz7xMijUm3_qaPmFxRApxJnsDO9mjFbWhdp0BoQjrqzPSyUOCldHhUjyWIVM-1Ac2_U2RyF-51F_3KfYyxogIoFCbSls6hDDBQqzso6ZgAhL_6HNxKHhNQaWMK8RnKy8c6kBIHqUcqdFoHfjNUnGrejuVY7DrLlct7L7jeQrWV1Q-eK8lJoQBxdVPjBnWVIgKqI.png",
+    "rating": "6.7",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Adventure"
+    ],
+    "views": 2351,
+    "favorites": 31,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5209-mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
+    "title": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+    "alt_titles": [
+     "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node",
+     "Onna no Ko wo Ippai Click Shimaasu"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/7TAFY2Y6HMVEanya9tG-aFXQci6wgGO1nZvytkclWiP6EZ2Rb0hgLtsizJdGKpsFw6UvgYllqju_TpcChD0HwPII1ENOyfdlkAHhIiT4FwmzdBrPP3jBBf9mhqhti0d5sHdYZ-Wglg5PIZeTEnPCmzvuKuI_ljoaxTd1MELu3fuUfZIdNV5DL9CEHF3gElIC4R4_qJ53P-DOK9h84kKHwmR6tMxp9fQiHY3qj4lhCB8vI0iEvhXlXFkm.png",
+    "rating": "5.7",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "available_qualities": []
+   },
+   {
+    "id": "km-3366-ao-no-exorcist-yosuga-hen",
+    "title": "Ao no Exorcist: Yosuga-hen",
+    "alt_titles": [
+     "Blue Exorcist -The Blue Night Saga-",
+     "青の祓魔師 終夜篇",
+     "Blue Exorcist Season 5"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/l43GPJHWOXqP7ot1SMUAg5j6j37lPAk_Q8N9UmfRTKbYlidEh1UNuh8Jz9ACKCRGs1lb6lGdd-GZeGBJ7N7LkUOUUddzRtpmILdNm1aQ8rD9h1VX7jmT65M5AR3fJItlj_-KjsnYzDQxEpWiGwJMUZtdhN3N0bTP-4c4CtpVmCsUGs-C1zwZTOGpuTzsnzs1Rg0j-6eYXADp7hi9bjMq-_oSbA6Ho1yP9pgItju-tkf-LotdbOw.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/KyYbYAc4YHn1v3jz0PO3fd7mvGfDt6_hNwIWBbEdmqlpdFNefvuNPXxvy-jk_cn7NQ-Ww8-EatP2Ge4sYdG0Hy0uHQiMvv5bcASAHB2C5e4rg1--o3dwMmbTQok3G9LIKDafkqoro9zkWrSqhBww6SxnTlCVuUX9VtwD1Pwh2s-8cA5PhmiYPDGK0BCKelc6fyDudr7uMk9pRGedVgA21vdKb61nhIPNHJ0gP_uQxPtuslrDyQ.png",
+    "rating": "8.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 30213,
+    "favorites": 553,
+    "available_qualities": []
+   },
+   {
+    "id": "km-3146-ao-no-exorcist-yuki-no-hate-hen",
+    "title": "Ao no Exorcist: Yuki no Hate-hen",
+    "alt_titles": [
+     "Blue Exorcist -Beyond the Snow Saga-",
+     "青の祓魔師 雪ノ果篇",
+     "Blue Exorcist Season 4"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/6XJTglXu0TqbYxk-wCe92rfBi3azPRH5CTUw0uQHK4EEMmI1IVOslXez6lHfHzYRxPjrQ9egpIKbnO-mFTCaHWCv8n18M0ts73E1ZYrSXtmA2Y07VK3XNVKg3OzBDwrPSuN7qiwaKMgecn1ie1C6W-jjBa8lbF-5WiY8Zr5k5xHvP0LS1yc4oHFbnOdSMdiTrMu1zwcT49Yd1sYCZOorAysCQDN6S02XMPReZzyWLlC-zi9bmFg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/jVPfUuACn2Pjo12D6-nW_J5Bhn5OIMlRMfYOtQVp2jspz1W0moWWdh3KzCIQ01DjfGWyXXSYmjDgVFLzFepDaOZk5hVLdIldYLfI_EHpPaorKiNqB47XrDDLyV1tsIW8s7YclelbMEscsigz0MzO-5DQoKXLdVX3wmWXtlJMmxaaVZyUM4ZVFnPPEE3bzpE9Mcuv-AQZ-pMdAYVQMBKL346vNQArUamvnTgI5XJ_-7-b6-yVSg.png",
+    "rating": "7.4",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 39125,
+    "favorites": 497,
+    "available_qualities": []
+   }
+  ]
+ }
+}

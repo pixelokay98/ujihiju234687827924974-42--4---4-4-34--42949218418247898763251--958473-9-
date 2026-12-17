@@ -1,0 +1,1433 @@
+[
+ {
+  "id": 3425363,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 771576,
+  "ref_type": "chapter",
+  "message": "Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru ada chapter baru: 26",
+  "link": "/view/monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-26",
+  "data": {
+   "chapter_id": 771576,
+   "chapter_number": "26",
+   "content_id": 513018,
+   "content_slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1796043475,
+   "formatted": "30 Nov 2026 12:57"
+  },
+  "updated_at": {
+   "time": 1796043475,
+   "formatted": "30 Nov 2026 12:57"
+  }
+ },
+ {
+  "id": 3378847,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 771302,
+  "ref_type": "chapter",
+  "message": "Kabeyaku Nado Fuyou to Tsuihousareta S-kyuu Boukensha, Skill wo Kushi shite Shijou Saikyou no Kunizukuri ada chapter baru: 27",
+  "link": "/view/kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-27",
+  "data": {
+   "chapter_id": 771302,
+   "chapter_number": "27",
+   "content_id": 540003,
+   "content_slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795952547,
+   "formatted": "29 Nov 2026 11:42"
+  },
+  "updated_at": {
+   "time": 1795952547,
+   "formatted": "29 Nov 2026 11:42"
+  }
+ },
+ {
+  "id": 3323579,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 770912,
+  "ref_type": "chapter",
+  "message": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu-zense ga kenja de eiyuu datta boku wa raisede wa jimini ikiru ada chapter baru: 56",
+  "link": "/view/nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-56",
+  "data": {
+   "chapter_id": 770912,
+   "chapter_number": "56",
+   "content_id": 23812,
+   "content_slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795834441,
+   "formatted": "28 Nov 2026 02:54"
+  },
+  "updated_at": {
+   "time": 1795834441,
+   "formatted": "28 Nov 2026 02:54"
+  }
+ },
+ {
+  "id": 3256469,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 770447,
+  "ref_type": "chapter",
+  "message": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu-zense ga kenja de eiyuu datta boku wa raisede wa jimini ikiru ada chapter baru: 55",
+  "link": "/view/nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-55",
+  "data": {
+   "chapter_id": 770447,
+   "chapter_number": "55",
+   "content_id": 23812,
+   "content_slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795694127,
+   "formatted": "26 Nov 2026 11:55"
+  },
+  "updated_at": {
+   "time": 1795694127,
+   "formatted": "26 Nov 2026 11:55"
+  }
+ },
+ {
+  "id": 3232001,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 770323,
+  "ref_type": "chapter",
+  "message": "Tono Kanri o Shite Miyou ada chapter baru: 99",
+  "link": "/view/tono-kanri-o-shite-miyou-chapter-99",
+  "data": {
+   "chapter_id": 770323,
+   "chapter_number": "99",
+   "content_id": 9563,
+   "content_slug": "tono-kanri-o-shite-miyou"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795656348,
+   "formatted": "26 Nov 2026 01:25"
+  },
+  "updated_at": {
+   "time": 1795656348,
+   "formatted": "26 Nov 2026 01:25"
+  }
+ },
+ {
+  "id": 3023639,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 769452,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuitekitandaga ada chapter baru: 12.2",
+  "link": "/view/yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-12-2",
+  "data": {
+   "chapter_id": 769452,
+   "chapter_number": "12.2",
+   "content_id": 657008,
+   "content_slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795180114,
+   "formatted": "20 Nov 2026 13:08"
+  },
+  "updated_at": {
+   "time": 1795180114,
+   "formatted": "20 Nov 2026 13:08"
+  }
+ },
+ {
+  "id": 3020831,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 769451,
+  "ref_type": "chapter",
+  "message": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu-zense ga kenja de eiyuu datta boku wa raisede wa jimini ikiru ada chapter baru: 54",
+  "link": "/view/nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-54",
+  "data": {
+   "chapter_id": 769451,
+   "chapter_number": "54",
+   "content_id": 23812,
+   "content_slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1795180086,
+   "formatted": "20 Nov 2026 13:08"
+  },
+  "updated_at": {
+   "time": 1795180086,
+   "formatted": "20 Nov 2026 13:08"
+  }
+ },
+ {
+  "id": 2839052,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 768719,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga? ada chapter baru: 49",
+  "link": "/view/yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-49",
+  "data": {
+   "chapter_id": 768719,
+   "chapter_number": "49",
+   "content_id": 128417,
+   "content_slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794823071,
+   "formatted": "16 Nov 2026 09:57"
+  },
+  "updated_at": {
+   "time": 1794823071,
+   "formatted": "16 Nov 2026 09:57"
+  }
+ },
+ {
+  "id": 2803788,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 768597,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 40",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-40",
+  "data": {
+   "chapter_id": 768597,
+   "chapter_number": "40",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794747956,
+   "formatted": "15 Nov 2026 13:05"
+  },
+  "updated_at": {
+   "time": 1794747956,
+   "formatted": "15 Nov 2026 13:05"
+  }
+ },
+ {
+  "id": 2726985,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 768006,
+  "ref_type": "chapter",
+  "message": "Berserk of Gluttony ada chapter baru: 86",
+  "link": "/view/berserk-of-gluttony-chapter-86",
+  "data": {
+   "chapter_id": 768006,
+   "chapter_number": "86",
+   "content_id": 1428,
+   "content_slug": "berserk-of-gluttony"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794568389,
+   "formatted": "13 Nov 2026 11:13"
+  },
+  "updated_at": {
+   "time": 1794568389,
+   "formatted": "13 Nov 2026 11:13"
+  }
+ },
+ {
+  "id": 2669604,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 767786,
+  "ref_type": "chapter",
+  "message": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu-zense ga kenja de eiyuu datta boku wa raisede wa jimini ikiru ada chapter baru: 53",
+  "link": "/view/nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-53",
+  "data": {
+   "chapter_id": 767786,
+   "chapter_number": "53",
+   "content_id": 23812,
+   "content_slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794447548,
+   "formatted": "12 Nov 2026 01:39"
+  },
+  "updated_at": {
+   "time": 1794447548,
+   "formatted": "12 Nov 2026 01:39"
+  }
+ },
+ {
+  "id": 2609977,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 767542,
+  "ref_type": "chapter",
+  "message": "Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru ada chapter baru: 25",
+  "link": "/view/monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-25",
+  "data": {
+   "chapter_id": 767542,
+   "chapter_number": "25",
+   "content_id": 513018,
+   "content_slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794316493,
+   "formatted": "10 Nov 2026 13:14"
+  },
+  "updated_at": {
+   "time": 1794316493,
+   "formatted": "10 Nov 2026 13:14"
+  }
+ },
+ {
+  "id": 2535813,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 767115,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 39",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-39",
+  "data": {
+   "chapter_id": 767115,
+   "chapter_number": "39",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794101953,
+   "formatted": "8 Nov 2026 01:39"
+  },
+  "updated_at": {
+   "time": 1794101953,
+   "formatted": "8 Nov 2026 01:39"
+  }
+ },
+ {
+  "id": 2491870,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 766901,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 38",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-38",
+  "data": {
+   "chapter_id": 766901,
+   "chapter_number": "38",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1794011238,
+   "formatted": "7 Nov 2026 00:27"
+  },
+  "updated_at": {
+   "time": 1794011238,
+   "formatted": "7 Nov 2026 00:27"
+  }
+ },
+ {
+  "id": 2462573,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 766752,
+  "ref_type": "chapter",
+  "message": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities ada chapter baru: 47",
+  "link": "/view/the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-47",
+  "data": {
+   "chapter_id": 766752,
+   "chapter_number": "47",
+   "content_id": 185692,
+   "content_slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793940911,
+   "formatted": "6 Nov 2026 04:55"
+  },
+  "updated_at": {
+   "time": 1793940911,
+   "formatted": "6 Nov 2026 04:55"
+  }
+ },
+ {
+  "id": 2381817,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 766452,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 37",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-37",
+  "data": {
+   "chapter_id": 766452,
+   "chapter_number": "37",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793767322,
+   "formatted": "4 Nov 2026 04:42"
+  },
+  "updated_at": {
+   "time": 1793767322,
+   "formatted": "4 Nov 2026 04:42"
+  }
+ },
+ {
+  "id": 2323303,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 766145,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 36",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-36",
+  "data": {
+   "chapter_id": 766145,
+   "chapter_number": "36",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793586253,
+   "formatted": "2 Nov 2026 02:24"
+  },
+  "updated_at": {
+   "time": 1793586253,
+   "formatted": "2 Nov 2026 02:24"
+  }
+ },
+ {
+  "id": 2261094,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765902,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 35",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-35",
+  "data": {
+   "chapter_id": 765902,
+   "chapter_number": "35",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793453922,
+   "formatted": "31 Oct 2026 13:38"
+  },
+  "updated_at": {
+   "time": 1793453922,
+   "formatted": "31 Oct 2026 13:38"
+  }
+ },
+ {
+  "id": 2256302,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765874,
+  "ref_type": "chapter",
+  "message": "Kabeyaku Nado Fuyou to Tsuihousareta S-kyuu Boukensha, Skill wo Kushi shite Shijou Saikyou no Kunizukuri ada chapter baru: 26",
+  "link": "/view/kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-26",
+  "data": {
+   "chapter_id": 765874,
+   "chapter_number": "26",
+   "content_id": 540003,
+   "content_slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793450958,
+   "formatted": "31 Oct 2026 12:49"
+  },
+  "updated_at": {
+   "time": 1793450958,
+   "formatted": "31 Oct 2026 12:49"
+  }
+ },
+ {
+  "id": 2131959,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765384,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga? ada chapter baru: 48",
+  "link": "/view/yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-48",
+  "data": {
+   "chapter_id": 765384,
+   "chapter_number": "48",
+   "content_id": 128417,
+   "content_slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270395,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793187815,
+   "formatted": "28 Oct 2026 11:43"
+  },
+  "updated_at": {
+   "time": 1793187815,
+   "formatted": "28 Oct 2026 11:43"
+  }
+ },
+ {
+  "id": 2128879,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765365,
+  "ref_type": "chapter",
+  "message": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities ada chapter baru: 46",
+  "link": "/view/the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-46",
+  "data": {
+   "chapter_id": 765365,
+   "chapter_number": "46",
+   "content_id": 185692,
+   "content_slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793185056,
+   "formatted": "28 Oct 2026 10:57"
+  },
+  "updated_at": {
+   "time": 1793185056,
+   "formatted": "28 Oct 2026 10:57"
+  }
+ },
+ {
+  "id": 2110468,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765295,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 34",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-34",
+  "data": {
+   "chapter_id": 765295,
+   "chapter_number": "34",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793150519,
+   "formatted": "28 Oct 2026 01:21"
+  },
+  "updated_at": {
+   "time": 1793150519,
+   "formatted": "28 Oct 2026 01:21"
+  }
+ },
+ {
+  "id": 2089136,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765160,
+  "ref_type": "chapter",
+  "message": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities ada chapter baru: 45",
+  "link": "/view/the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-45",
+  "data": {
+   "chapter_id": 765160,
+   "chapter_number": "45",
+   "content_id": 185692,
+   "content_slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793095423,
+   "formatted": "27 Oct 2026 10:03"
+  },
+  "updated_at": {
+   "time": 1793095423,
+   "formatted": "27 Oct 2026 10:03"
+  }
+ },
+ {
+  "id": 2075329,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 765095,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 157",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-157",
+  "data": {
+   "chapter_id": 765095,
+   "chapter_number": "157",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793066864,
+   "formatted": "27 Oct 2026 02:07"
+  },
+  "updated_at": {
+   "time": 1793066864,
+   "formatted": "27 Oct 2026 02:07"
+  }
+ },
+ {
+  "id": 2058110,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 764985,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 33",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-33",
+  "data": {
+   "chapter_id": 764985,
+   "chapter_number": "33",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793020118,
+   "formatted": "26 Oct 2026 13:08"
+  },
+  "updated_at": {
+   "time": 1793020118,
+   "formatted": "26 Oct 2026 13:08"
+  }
+ },
+ {
+  "id": 2051288,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 764926,
+  "ref_type": "chapter",
+  "message": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities ada chapter baru: 44",
+  "link": "/view/the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-44",
+  "data": {
+   "chapter_id": 764926,
+   "chapter_number": "44",
+   "content_id": 185692,
+   "content_slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793005708,
+   "formatted": "26 Oct 2026 09:08"
+  },
+  "updated_at": {
+   "time": 1793005708,
+   "formatted": "26 Oct 2026 09:08"
+  }
+ },
+ {
+  "id": 2050680,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 764925,
+  "ref_type": "chapter",
+  "message": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities ada chapter baru: 43",
+  "link": "/view/the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-43",
+  "data": {
+   "chapter_id": 764925,
+   "chapter_number": "43",
+   "content_id": 185692,
+   "content_slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1793005695,
+   "formatted": "26 Oct 2026 09:08"
+  },
+  "updated_at": {
+   "time": 1793005695,
+   "formatted": "26 Oct 2026 09:08"
+  }
+ },
+ {
+  "id": 2002924,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 764730,
+  "ref_type": "chapter",
+  "message": "Berserk of Gluttony ada chapter baru: 85",
+  "link": "/view/berserk-of-gluttony-chapter-85",
+  "data": {
+   "chapter_id": 764730,
+   "chapter_number": "85",
+   "content_id": 1428,
+   "content_slug": "berserk-of-gluttony"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792914074,
+   "formatted": "25 Oct 2026 07:41"
+  },
+  "updated_at": {
+   "time": 1792914074,
+   "formatted": "25 Oct 2026 07:41"
+  }
+ },
+ {
+  "id": 1958986,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 764322,
+  "ref_type": "chapter",
+  "message": "Boku no Kawaii Musume wa Futago no Kenja ada chapter baru: 32",
+  "link": "/view/boku-no-kawaii-musume-wa-futago-no-kenja-chapter-32",
+  "data": {
+   "chapter_id": 764322,
+   "chapter_number": "32",
+   "content_id": 50469,
+   "content_slug": "boku-no-kawaii-musume-wa-futago-no-kenja"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792809956,
+   "formatted": "24 Oct 2026 02:45"
+  },
+  "updated_at": {
+   "time": 1792809956,
+   "formatted": "24 Oct 2026 02:45"
+  }
+ },
+ {
+  "id": 1844688,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763907,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuitekitandaga ada chapter baru: 12.1",
+  "link": "/view/yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-12-1",
+  "data": {
+   "chapter_id": 763907,
+   "chapter_number": "12.1",
+   "content_id": 657008,
+   "content_slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792636137,
+   "formatted": "22 Oct 2026 02:28"
+  },
+  "updated_at": {
+   "time": 1792636137,
+   "formatted": "22 Oct 2026 02:28"
+  }
+ },
+ {
+  "id": 1787653,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763667,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 156",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-156",
+  "data": {
+   "chapter_id": 763667,
+   "chapter_number": "156",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792507986,
+   "formatted": "20 Oct 2026 14:53"
+  },
+  "updated_at": {
+   "time": 1792507986,
+   "formatted": "20 Oct 2026 14:53"
+  }
+ },
+ {
+  "id": 1736411,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763410,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 155",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-155",
+  "data": {
+   "chapter_id": 763410,
+   "chapter_number": "155",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792386730,
+   "formatted": "19 Oct 2026 05:12"
+  },
+  "updated_at": {
+   "time": 1792386730,
+   "formatted": "19 Oct 2026 05:12"
+  }
+ },
+ {
+  "id": 1727196,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763359,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga? ada chapter baru: 47",
+  "link": "/view/yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-47",
+  "data": {
+   "chapter_id": 763359,
+   "chapter_number": "47",
+   "content_id": 128417,
+   "content_slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792339631,
+   "formatted": "18 Oct 2026 16:07"
+  },
+  "updated_at": {
+   "time": 1792339631,
+   "formatted": "18 Oct 2026 16:07"
+  }
+ },
+ {
+  "id": 1726619,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763358,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga? ada chapter baru: 46",
+  "link": "/view/yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-46",
+  "data": {
+   "chapter_id": 763358,
+   "chapter_number": "46",
+   "content_id": 128417,
+   "content_slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792339617,
+   "formatted": "18 Oct 2026 16:06"
+  },
+  "updated_at": {
+   "time": 1792339617,
+   "formatted": "18 Oct 2026 16:06"
+  }
+ },
+ {
+  "id": 1726042,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763357,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga? ada chapter baru: 45",
+  "link": "/view/yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-45",
+  "data": {
+   "chapter_id": 763357,
+   "chapter_number": "45",
+   "content_id": 128417,
+   "content_slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792339592,
+   "formatted": "18 Oct 2026 16:06"
+  },
+  "updated_at": {
+   "time": 1792339592,
+   "formatted": "18 Oct 2026 16:06"
+  }
+ },
+ {
+  "id": 1705036,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763218,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 154",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-154",
+  "data": {
+   "chapter_id": 763218,
+   "chapter_number": "154",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792289538,
+   "formatted": "18 Oct 2026 02:12"
+  },
+  "updated_at": {
+   "time": 1792289538,
+   "formatted": "18 Oct 2026 02:12"
+  }
+ },
+ {
+  "id": 1674269,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763068,
+  "ref_type": "chapter",
+  "message": "Kyoukai Meikyuu to Ikai no Majutsushi ada chapter baru: 93.1",
+  "link": "/view/kyoukai-meikyuu-to-ikai-no-majutsushi-chapter-93-1",
+  "data": {
+   "chapter_id": 763068,
+   "chapter_number": "93.1",
+   "content_id": 10626,
+   "content_slug": "kyoukai-meikyuu-to-ikai-no-majutsushi"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792206382,
+   "formatted": "17 Oct 2026 03:06"
+  },
+  "updated_at": {
+   "time": 1792206382,
+   "formatted": "17 Oct 2026 03:06"
+  }
+ },
+ {
+  "id": 1673758,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 763067,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 153",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-153",
+  "data": {
+   "chapter_id": 763067,
+   "chapter_number": "153",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792206359,
+   "formatted": "17 Oct 2026 03:05"
+  },
+  "updated_at": {
+   "time": 1792206359,
+   "formatted": "17 Oct 2026 03:05"
+  }
+ },
+ {
+  "id": 1637699,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 762876,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 152",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-152",
+  "data": {
+   "chapter_id": 762876,
+   "chapter_number": "152",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1792121688,
+   "formatted": "16 Oct 2026 03:34"
+  },
+  "updated_at": {
+   "time": 1792121688,
+   "formatted": "16 Oct 2026 03:34"
+  }
+ },
+ {
+  "id": 1518532,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 762338,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 151",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-151",
+  "data": {
+   "chapter_id": 762338,
+   "chapter_number": "151",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270396,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1791859489,
+   "formatted": "13 Oct 2026 02:44"
+  },
+  "updated_at": {
+   "time": 1791859489,
+   "formatted": "13 Oct 2026 02:44"
+  }
+ },
+ {
+  "id": 1459594,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 761994,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 150",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-150",
+  "data": {
+   "chapter_id": 761994,
+   "chapter_number": "150",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1791768762,
+   "formatted": "12 Oct 2026 01:32"
+  },
+  "updated_at": {
+   "time": 1791768762,
+   "formatted": "12 Oct 2026 01:32"
+  }
+ },
+ {
+  "id": 1426892,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 761845,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 149",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-149",
+  "data": {
+   "chapter_id": 761845,
+   "chapter_number": "149",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1791688590,
+   "formatted": "11 Oct 2026 03:16"
+  },
+  "updated_at": {
+   "time": 1791688590,
+   "formatted": "11 Oct 2026 03:16"
+  }
+ },
+ {
+  "id": 1386696,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 761545,
+  "ref_type": "chapter",
+  "message": "Jitsu wa Ore Saikyou deshita? ada chapter baru: 148",
+  "link": "/view/jitsu-wa-ore-saikyou-deshita-chapter-148",
+  "data": {
+   "chapter_id": 761545,
+   "chapter_number": "148",
+   "content_id": 23762,
+   "content_slug": "jitsu-wa-ore-saikyou-deshita"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1791608416,
+   "formatted": "10 Oct 2026 05:00"
+  },
+  "updated_at": {
+   "time": 1791608416,
+   "formatted": "10 Oct 2026 05:00"
+  }
+ },
+ {
+  "id": 1190908,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 760710,
+  "ref_type": "chapter",
+  "message": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi \"yandere-ka\" Shitemasen Ka? ada chapter baru: 15",
+  "link": "/view/yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-15",
+  "data": {
+   "chapter_id": 760710,
+   "chapter_number": "15",
+   "content_id": 669940,
+   "content_slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1791109363,
+   "formatted": "4 Oct 2026 10:22"
+  },
+  "updated_at": {
+   "time": 1791109363,
+   "formatted": "4 Oct 2026 10:22"
+  }
+ },
+ {
+  "id": 1032274,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 759832,
+  "ref_type": "chapter",
+  "message": "Kabeyaku Nado Fuyou to Tsuihousareta S-kyuu Boukensha, Skill wo Kushi shite Shijou Saikyou no Kunizukuri ada chapter baru: 25",
+  "link": "/view/kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-25",
+  "data": {
+   "chapter_id": 759832,
+   "chapter_number": "25",
+   "content_id": 540003,
+   "content_slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1790668689,
+   "formatted": "29 Sep 2026 07:58"
+  },
+  "updated_at": {
+   "time": 1790668689,
+   "formatted": "29 Sep 2026 07:58"
+  }
+ },
+ {
+  "id": 963250,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 759502,
+  "ref_type": "chapter",
+  "message": "Berserk of Gluttony ada chapter baru: 84",
+  "link": "/view/berserk-of-gluttony-chapter-84",
+  "data": {
+   "chapter_id": 759502,
+   "chapter_number": "84",
+   "content_id": 1428,
+   "content_slug": "berserk-of-gluttony"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1790485495,
+   "formatted": "27 Sep 2026 05:04"
+  },
+  "updated_at": {
+   "time": 1790485495,
+   "formatted": "27 Sep 2026 05:04"
+  }
+ },
+ {
+  "id": 962862,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 759501,
+  "ref_type": "chapter",
+  "message": "Berserk of Gluttony ada chapter baru: 83",
+  "link": "/view/berserk-of-gluttony-chapter-83",
+  "data": {
+   "chapter_id": 759501,
+   "chapter_number": "83",
+   "content_id": 1428,
+   "content_slug": "berserk-of-gluttony"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1790485480,
+   "formatted": "27 Sep 2026 05:04"
+  },
+  "updated_at": {
+   "time": 1790485480,
+   "formatted": "27 Sep 2026 05:04"
+  }
+ },
+ {
+  "id": 852511,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 758973,
+  "ref_type": "chapter",
+  "message": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuitekitandaga ada chapter baru: 11.3",
+  "link": "/view/yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-11-3",
+  "data": {
+   "chapter_id": 758973,
+   "chapter_number": "11.3",
+   "content_id": 657008,
+   "content_slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1790247315,
+   "formatted": "24 Sep 2026 10:55"
+  },
+  "updated_at": {
+   "time": 1790247315,
+   "formatted": "24 Sep 2026 10:55"
+  }
+ },
+ {
+  "id": 734286,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 758419,
+  "ref_type": "chapter",
+  "message": "Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru ada chapter baru: 24",
+  "link": "/view/monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-24",
+  "data": {
+   "chapter_id": 758419,
+   "chapter_number": "24",
+   "content_id": 513018,
+   "content_slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1789998435,
+   "formatted": "21 Sep 2026 13:47"
+  },
+  "updated_at": {
+   "time": 1789998435,
+   "formatted": "21 Sep 2026 13:47"
+  }
+ },
+ {
+  "id": 705550,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 757953,
+  "ref_type": "chapter",
+  "message": "Tono Kanri o Shite Miyou ada chapter baru: 98",
+  "link": "/view/tono-kanri-o-shite-miyou-chapter-98",
+  "data": {
+   "chapter_id": 757953,
+   "chapter_number": "98",
+   "content_id": 9563,
+   "content_slug": "tono-kanri-o-shite-miyou"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1789910037,
+   "formatted": "20 Sep 2026 13:13"
+  },
+  "updated_at": {
+   "time": 1789910037,
+   "formatted": "20 Sep 2026 13:13"
+  }
+ },
+ {
+  "id": 516924,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 756818,
+  "ref_type": "chapter",
+  "message": "Tono Kanri o Shite Miyou ada chapter baru: 97",
+  "link": "/view/tono-kanri-o-shite-miyou-chapter-97",
+  "data": {
+   "chapter_id": 756818,
+   "chapter_number": "97",
+   "content_id": 9563,
+   "content_slug": "tono-kanri-o-shite-miyou"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1789530533,
+   "formatted": "16 Sep 2026 03:48"
+  },
+  "updated_at": {
+   "time": 1789530533,
+   "formatted": "16 Sep 2026 03:48"
+  }
+ },
+ {
+  "id": 326662,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 755645,
+  "ref_type": "chapter",
+  "message": "Tono Kanri o Shite Miyou ada chapter baru: 96",
+  "link": "/view/tono-kanri-o-shite-miyou-chapter-96",
+  "data": {
+   "chapter_id": 755645,
+   "chapter_number": "96",
+   "content_id": 9563,
+   "content_slug": "tono-kanri-o-shite-miyou"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1789130886,
+   "formatted": "11 Sep 2026 12:48"
+  },
+  "updated_at": {
+   "time": 1789130886,
+   "formatted": "11 Sep 2026 12:48"
+  }
+ },
+ {
+  "id": 135414,
+  "type": "BOOKMARK_UPDATE",
+  "ref_id": 754449,
+  "ref_type": "chapter",
+  "message": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi \"yandere-ka\" Shitemasen Ka? ada chapter baru: 14",
+  "link": "/view/yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-14",
+  "data": {
+   "chapter_id": 754449,
+   "chapter_number": "14",
+   "content_id": 669940,
+   "content_slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka"
+  },
+  "is_read": false,
+  "read_at": {
+   "time": 1796270397,
+   "formatted": "3 Dec 2026 03:59"
+  },
+  "created_at": {
+   "time": 1788692911,
+   "formatted": "6 Sep 2026 11:08"
+  },
+  "updated_at": {
+   "time": 1788692911,
+   "formatted": "6 Sep 2026 11:08"
+  }
+ }
+]

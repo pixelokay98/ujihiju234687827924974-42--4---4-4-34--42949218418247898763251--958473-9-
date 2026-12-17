@@ -1,0 +1,131 @@
+{
+  "genre-count": 2230,
+  "genres": [
+    {
+      "disambiguation": "",
+      "name": "2 tone",
+      "id": "18797864-41b0-4602-8241-adbee761774c"
+    },
+    {
+      "disambiguation": "",
+      "id": "db325bd7-ae64-40bd-966a-a3af3cef8bb9",
+      "name": "2-step"
+    },
+    {
+      "id": "99032cf7-a4e3-40ac-b943-293b44b9a65b",
+      "name": "3-step",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "bdc421e1-0164-4c14-9927-4217bfb25667",
+      "name": "aak"
+    },
+    {
+      "disambiguation": "",
+      "name": "abhang",
+      "id": "6e319459-3520-4079-8755-d8c9f35ce78e"
+    },
+    {
+      "disambiguation": "",
+      "name": "aboio",
+      "id": "62d54c07-87f0-428c-9d4a-62129ef6fc14"
+    },
+    {
+      "name": "abstract hip hop",
+      "id": "e009a9c2-c20c-40d9-9bb6-4e098676ea9c",
+      "disambiguation": ""
+    },
+    {
+      "name": "acholitronix",
+      "id": "c9c58bd8-bf69-428e-8c71-9e34d5916eda",
+      "disambiguation": ""
+    },
+    {
+      "id": "c755b4da-de34-4d64-909a-9447833315ce",
+      "name": "acid breaks",
+      "disambiguation": ""
+    },
+    {
+      "name": "acid house",
+      "id": "54c01942-22fd-4184-9877-1db0089b18f1",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "7dc2b20f-3953-4874-b9bf-41b8ba06d20c",
+      "name": "acid jazz"
+    },
+    {
+      "disambiguation": "",
+      "name": "acid rock",
+      "id": "ef063b60-3206-466c-a7d8-7d317fcdf9fc"
+    },
+    {
+      "id": "ba64013e-27bb-4f14-a530-8d25b296e0da",
+      "name": "acid techno",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "name": "acid trance",
+      "id": "267433bc-721d-4d60-8455-e6ed1e0b922f"
+    },
+    {
+      "name": "acidcore",
+      "id": "4bcbf8f0-e8bc-403c-93d4-cf2b4385cecd",
+      "disambiguation": ""
+    },
+    {
+      "name": "acousmatic",
+      "id": "0464c047-e7df-4555-a4e0-86c8620b2671",
+      "disambiguation": ""
+    },
+    {
+      "name": "acoustic blues",
+      "id": "37f85b9c-c3fc-4b5a-8545-51aeb78c8786",
+      "disambiguation": ""
+    },
+    {
+      "id": "9f1412ce-d501-4312-8336-37052f5d2ba9",
+      "name": "acoustic chicago blues",
+      "disambiguation": ""
+    },
+    {
+      "id": "00055e8b-b951-46e2-af1e-58b5624e7952",
+      "name": "acoustic rock",
+      "disambiguation": ""
+    },
+    {
+      "id": "1fe1e0e3-b1fd-4b56-ab97-5a0517341579",
+      "name": "acoustic texas blues",
+      "disambiguation": ""
+    },
+    {
+      "name": "adhan",
+      "id": "74e6bf8f-ce43-4a57-bdd4-fc9512a2d054",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "061610f9-6207-49d7-9a7c-b176eca7a3df",
+      "name": "adhunik geet"
+    },
+    {
+      "name": "afoxê",
+      "id": "d2d6de50-4dd8-4838-92ac-aa6d1e600bba",
+      "disambiguation": ""
+    },
+    {
+      "id": "7f1133a5-0d7b-43e6-b238-7dbf2a7de1e2",
+      "name": "african blues",
+      "disambiguation": ""
+    },
+    {
+      "name": "afro house",
+      "id": "07041357-bba4-415f-8b9b-5423ae05f907",
+      "disambiguation": ""
+    }
+  ],
+  "genre-offset": 0
+}

@@ -1,0 +1,24 @@
+{
+ "data": {
+  "playlistV2": {
+   "images": {
+    "items": [
+     {
+      "extractedColors": {
+       "colorDark": {
+        "hex": "#6F7780"
+       }
+      },
+      "sources": [
+       {
+        "height": null,
+        "url": "https://i.scdn.co/image/ab67706f00000002e348e0feea8739b7d101c3d2",
+        "width": null
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

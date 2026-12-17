@@ -1,0 +1,6 @@
+{
+  "method": "GET",
+  "path": "app/public-config",
+  "http": 200,
+  "body": "{\"status\":\"success\",\"data\":{\"enable_flag_splash\":true}}"
+}

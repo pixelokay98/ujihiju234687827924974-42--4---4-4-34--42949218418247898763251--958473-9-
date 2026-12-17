@@ -1,0 +1,46 @@
+{
+ "/api/histories": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/reading-history": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/reading-histories": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/notifications": {
+  "status": 200,
+  "sample": "{'data': [{'id': 3425363, 'type': 'BOOKMARK_UPDATE', 'ref_id': 771576, 'ref_type': 'chapter', 'message': 'Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru ada chapter baru: 26', 'link': '/view/monster-onna-kanbu-wa-osanaki-yuusha-wo-dekia"
+ },
+ "/api/user-settings": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/me": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/auth/user": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/user": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/settings": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/votes": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ },
+ "/api/chat/rooms": {
+  "status": 404,
+  "sample": "{'raw': '404 page not found'}"
+ }
+}

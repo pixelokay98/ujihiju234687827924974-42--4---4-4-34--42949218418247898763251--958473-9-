@@ -1,0 +1,417 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_0ab8c645-c1c2-4ddf-b47a-8acf07100a5f",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9030861031814761
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "0ab8c645-c1c2-4ddf-b47a-8acf07100a5f",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_1bf90aba-7822-4fe1-9e9d-c6a921850bb1",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8788296189250843
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "1bf90aba-7822-4fe1-9e9d-c6a921850bb1",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_244b12d9-8495-48d8-aa56-a4c03105297d",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9093988658431046
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "244b12d9-8495-48d8-aa56-a4c03105297d",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_2587e0be-184f-4061-8137-5d99cc40bea8",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8788296189250843
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "2587e0be-184f-4061-8137-5d99cc40bea8",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_2eab2ee8-f12d-4884-a8f1-e2493b1d99d6",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8908365611077371
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "2eab2ee8-f12d-4884-a8f1-e2493b1d99d6",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_318a5fee-dddb-4b62-bb86-9249f2e2a5c3",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8653412315345761
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "318a5fee-dddb-4b62-bb86-9249f2e2a5c3",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_3a436b85-37f8-423a-8302-42318117a120",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8798193700567238
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "3a436b85-37f8-423a-8302-42318117a120",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_4c657d2b-42f7-44ac-b4f0-8211c63194f4",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9250838613197465
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "4c657d2b-42f7-44ac-b4f0-8211c63194f4",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_6364b15c-3e69-40ba-aded-be36d11e9086",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8971766074718079
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "6364b15c-3e69-40ba-aded-be36d11e9086",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_69cb85e7-af5b-4b85-a6de-8167a4403867",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 1.0
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "69cb85e7-af5b-4b85-a6de-8167a4403867",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_73f1d96e-556b-4584-818f-91b0559df09a",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9059568239503845
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "73f1d96e-556b-4584-818f-91b0559df09a",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_7dd3a834-4911-4757-a74e-50b4dd332290",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9387788844761459
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "7dd3a834-4911-4757-a74e-50b4dd332290",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_84acadcf-141a-42a5-ba7a-104ffbdef753",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.931902966041263
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "84acadcf-141a-42a5-ba7a-104ffbdef753",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_999c4fd9-f1b0-491c-8beb-3ebbb1e9999b",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8648085285540615
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "999c4fd9-f1b0-491c-8beb-3ebbb1e9999b",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_a023015e-31c7-467a-b9d3-ea02b863ffe3",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8798994155712796
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "a023015e-31c7-467a-b9d3-ea02b863ffe3",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_a32a5b93-94a6-4b42-aed6-63c093336f13",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8798197968555285
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "a32a5b93-94a6-4b42-aed6-63c093336f13",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_a41202b8-b2fd-4e64-915a-1d792655f667",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8781788099254153
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "a41202b8-b2fd-4e64-915a-1d792655f667",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_d27918f3-5d9a-4a0d-87c9-95a7473c01a8",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8791297671442599
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "d27918f3-5d9a-4a0d-87c9-95a7473c01a8",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_d5284af2-3cd8-4b63-8f0a-58b02c742426",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8642781917303654
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "d5284af2-3cd8-4b63-8f0a-58b02c742426",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_e34a8f78-52cc-4629-b1d8-90da45f1cce4",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8788296189250843
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "e34a8f78-52cc-4629-b1d8-90da45f1cce4",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_e424ab14-c0c8-44a0-8152-ce230476be56",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.8721400378135457
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "e424ab14-c0c8-44a0-8152-ce230476be56",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_efee636b-2b65-488c-ad39-25a0d2a261f5",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9387224342770039
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "efee636b-2b65-488c-ad39-25a0d2a261f5",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_f731150b-c2e9-42ce-a5af-5604bcd83c3d",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9366425869653372
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "f731150b-c2e9-42ce-a5af-5604bcd83c3d",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736_ff385c29-f1ff-4963-8207-b86db304f764",
+   "type": "manga_recommendation",
+   "attributes": {
+    "score": 0.9578807301197237
+   },
+   "relationships": [
+    {
+     "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+     "type": "manga"
+    },
+    {
+     "id": "ff385c29-f1ff-4963-8207-b86db304f764",
+     "type": "manga"
+    }
+   ]
+  }
+ ],
+ "limit": 50,
+ "offset": 0,
+ "total": 24
+}

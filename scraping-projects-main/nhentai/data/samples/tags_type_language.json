@@ -1,0 +1,137 @@
+{
+ "_request": "GET /api/v2/tags/language?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 6346,
+    "type": "language",
+    "name": "japanese",
+    "slug": "japanese",
+    "url": "/language/japanese/",
+    "count": 349926,
+    "description": "A work made in or translated to Japanese."
+   },
+   {
+    "id": 17249,
+    "type": "language",
+    "name": "translated",
+    "slug": "translated",
+    "url": "/language/translated/",
+    "count": 293074
+   },
+   {
+    "id": 29963,
+    "type": "language",
+    "name": "chinese",
+    "slug": "chinese",
+    "url": "/language/chinese/",
+    "count": 166934,
+    "description": "A work made in or translated to Chinese."
+   },
+   {
+    "id": 12227,
+    "type": "language",
+    "name": "english",
+    "slug": "english",
+    "url": "/language/english/",
+    "count": 151978,
+    "description": "A work made in or translated to English."
+   },
+   {
+    "id": 165194,
+    "type": "language",
+    "name": "textless",
+    "slug": "textless",
+    "url": "/language/textless/",
+    "count": 11,
+    "description": "The lack of language or story to read in a given work.",
+    "is_community": true
+   },
+   {
+    "id": 145695,
+    "type": "language",
+    "name": "ukrainian",
+    "slug": "ukrainian",
+    "url": "/language/ukrainian/",
+    "count": 6
+   },
+   {
+    "id": 165826,
+    "type": "language",
+    "name": "textless narrative",
+    "slug": "textless-narrative",
+    "url": "/language/textless-narrative/",
+    "count": 3
+   },
+   {
+    "id": 160067,
+    "type": "language",
+    "name": "hebrew",
+    "slug": "hebrew",
+    "url": "/language/hebrew/",
+    "count": 2
+   },
+   {
+    "id": 141693,
+    "type": "language",
+    "name": "arabic",
+    "slug": "arabic",
+    "url": "/language/arabic/",
+    "count": 2
+   },
+   {
+    "id": 168289,
+    "type": "language",
+    "name": "japanese | definition revised please read the wiki",
+    "slug": "japanese-definition-revised-please-read-the-wiki",
+    "url": "/language/japanese-definition-revised-please-read-the-wiki/",
+    "count": 1
+   },
+   {
+    "id": 163209,
+    "type": "language",
+    "name": "khmer",
+    "slug": "khmer",
+    "url": "/language/khmer/",
+    "count": 1
+   },
+   {
+    "id": 158626,
+    "type": "language",
+    "name": "romanian",
+    "slug": "romanian",
+    "url": "/language/romanian/",
+    "count": 1
+   },
+   {
+    "id": 156976,
+    "type": "language",
+    "name": "greek",
+    "slug": "greek",
+    "url": "/language/greek/",
+    "count": 1
+   },
+   {
+    "id": 145530,
+    "type": "language",
+    "name": "turkish",
+    "slug": "turkish",
+    "url": "/language/turkish/",
+    "count": 1
+   },
+   {
+    "id": 142066,
+    "type": "language",
+    "name": "czech",
+    "slug": "czech",
+    "url": "/language/czech/",
+    "count": 1
+   }
+  ],
+  "num_pages": 1,
+  "per_page": 120,
+  "total": 15
+ }
+}

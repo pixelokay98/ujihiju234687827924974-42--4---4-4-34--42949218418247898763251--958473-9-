@@ -1,0 +1,21 @@
+{
+ "data": {
+  "extractedColors": [
+   {
+    "__typename": "ExtractedColors",
+    "colorDark": {
+     "hex": "#203040",
+     "isFallback": false
+    },
+    "colorLight": {
+     "hex": "#517AA2",
+     "isFallback": false
+    },
+    "colorRaw": {
+     "hex": "#203040",
+     "isFallback": false
+    }
+   }
+  ]
+ }
+}

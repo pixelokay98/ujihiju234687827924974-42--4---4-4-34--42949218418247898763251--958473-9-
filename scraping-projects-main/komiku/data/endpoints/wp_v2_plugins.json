@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_view_plugins",
+ "message": "Maaf, Anda tidak diizinkan mengelola plugin untuk situs ini.",
+ "data": {
+  "status": 401
+ }
+}

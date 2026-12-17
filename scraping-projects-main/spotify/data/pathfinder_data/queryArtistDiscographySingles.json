@@ -1,0 +1,607 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "discography": {
+    "singles": {
+     "items": [
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e0216bc19366517944ef91c6654",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d0000485116bc19366517944ef91c6654",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b27316bc19366517944ef91c6654",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-10-16T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "3rU7c934ngxDXPfjgXyzyu",
+          "name": "Patient Zero",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "Z_SVIM06Ri6G1YGkJne8VQ",
+           "shareUrl": "https://open.spotify.com/album/3rU7c934ngxDXPfjgXyzyu?si=Z_SVIM06Ri6G1YGkJne8VQ"
+          },
+          "tracks": {
+           "totalCount": 3
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:3rU7c934ngxDXPfjgXyzyu"
+         },
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e0225251c06d0220ed2f1becb00",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d0000485125251c06d0220ed2f1becb00",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b27325251c06d0220ed2f1becb00",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-10-16T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "3EB8m11r5Rls7NtOU7mkx5",
+          "name": "Patient Zero",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "GC4iM3FFRf6niK-zf85QFQ",
+           "shareUrl": "https://open.spotify.com/album/3EB8m11r5Rls7NtOU7mkx5?si=GC4iM3FFRf6niK-zf85QFQ"
+          },
+          "tracks": {
+           "totalCount": 3
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:3EB8m11r5Rls7NtOU7mkx5"
+         },
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02b2de0f5e12f0b369fde79953",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851b2de0f5e12f0b369fde79953",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273b2de0f5e12f0b369fde79953",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-09-25T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "3r3lR28Ybv6d5N5DPWfQ1L",
+          "name": "Patient Zero",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "vF-hSKpVQeSzuqfIiwYvlQ",
+           "shareUrl": "https://open.spotify.com/album/3r3lR28Ybv6d5N5DPWfQ1L?si=vF-hSKpVQeSzuqfIiwYvlQ"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:3r3lR28Ybv6d5N5DPWfQ1L"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02e8852f06eca817333d20e60b",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851e8852f06eca817333d20e60b",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273e8852f06eca817333d20e60b",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-06-12T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "4Ii9whWXI1O1H01ziECRaG",
+          "name": "I Knew It, I Knew You (From \"Toy Story 5\")",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "azlIlPE6TqCokP9QoP9PQA",
+           "shareUrl": "https://open.spotify.com/album/4Ii9whWXI1O1H01ziECRaG?si=azlIlPE6TqCokP9QoP9PQA"
+          },
+          "tracks": {
+           "totalCount": 3
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:4Ii9whWXI1O1H01ziECRaG"
+         },
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02a35a1d4983e2b4fd0094f910",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851a35a1d4983e2b4fd0094f910",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-06-05T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "3ZLIShtR6Fjs4nTWFpBUB6",
+          "name": "I Knew It, I Knew You (From \"Toy Story 5\")",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "eezogk4ETAW-iuC1Mc0-LQ",
+           "shareUrl": "https://open.spotify.com/album/3ZLIShtR6Fjs4nTWFpBUB6?si=eezogk4ETAW-iuC1Mc0-LQ"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:3ZLIShtR6Fjs4nTWFpBUB6"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02dc6e4c7774e0c77c210d3a31",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851dc6e4c7774e0c77c210d3a31",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273dc6e4c7774e0c77c210d3a31",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-03-31T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "71GTik4z9bbKKY2EmUvkDI",
+          "name": "Elizabeth Taylor",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "xJurW4V4RCGsSlTx1mbgOQ",
+           "shareUrl": "https://open.spotify.com/album/71GTik4z9bbKKY2EmUvkDI?si=xJurW4V4RCGsSlTx1mbgOQ"
+          },
+          "tracks": {
+           "totalCount": 3
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:71GTik4z9bbKKY2EmUvkDI"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02156ba090375f53d5c8fac5c3",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851156ba090375f53d5c8fac5c3",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273156ba090375f53d5c8fac5c3",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-20T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "1OioQUIAwZ6PE2V7UJUHX2",
+          "name": "Opalite (Chris Lake Remix)",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "59VNKOiKQ-msk-1mivUFUQ",
+           "shareUrl": "https://open.spotify.com/album/1OioQUIAwZ6PE2V7UJUHX2?si=59VNKOiKQ-msk-1mivUFUQ"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:1OioQUIAwZ6PE2V7UJUHX2"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e027796280b4d7e9692b354f902",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048517796280b4d7e9692b354f902",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2737796280b4d7e9692b354f902",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-19T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "5oO9uwBHZAawqYnmPpVUUi",
+          "name": "Opalite (BUNT. Remix)",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "yG6NRUHJQ8aDwXP9wLQ3PQ",
+           "shareUrl": "https://open.spotify.com/album/5oO9uwBHZAawqYnmPpVUUi?si=yG6NRUHJQ8aDwXP9wLQ3PQ"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:5oO9uwBHZAawqYnmPpVUUi"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e028100654494e42240857384d9",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048518100654494e42240857384d9",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2738100654494e42240857384d9",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-19T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "72hPyRss6soJeGQLEek1qr",
+          "name": "Opalite (Ely Oaks Remix)",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "ASC9fWdVQIOtbnzicKKaTA",
+           "shareUrl": "https://open.spotify.com/album/72hPyRss6soJeGQLEek1qr?si=ASC9fWdVQIOtbnzicKKaTA"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:72hPyRss6soJeGQLEek1qr"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02bcde9224bc1fb45f15c7bc56",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851bcde9224bc1fb45f15c7bc56",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273bcde9224bc1fb45f15c7bc56",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-19T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "6WNAGQ9MfrSyOFbMc66pCz",
+          "name": "Opalite (Skream Remix)",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "e8UGS95IRdOrjQMOPfbhFQ",
+           "shareUrl": "https://open.spotify.com/album/6WNAGQ9MfrSyOFbMc66pCz?si=e8UGS95IRdOrjQMOPfbhFQ"
+          },
+          "tracks": {
+           "totalCount": 1
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:6WNAGQ9MfrSyOFbMc66pCz"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e028b312c2d2873e7da95e316d2",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048518b312c2d2873e7da95e316d2",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2738b312c2d2873e7da95e316d2",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-13T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "0VBjFJFcHhu7QDocog6D3s",
+          "name": "Opalite [Official Music Video (Extended Versions)]",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "UMY9hqfVTJG_YYGsL6P6Qw",
+           "shareUrl": "https://open.spotify.com/album/0VBjFJFcHhu7QDocog6D3s?si=UMY9hqfVTJG_YYGsL6P6Qw"
+          },
+          "tracks": {
+           "totalCount": 4
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:0VBjFJFcHhu7QDocog6D3s"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e02c2458a6f0b5b67c1955d3bc3",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d00004851c2458a6f0b5b67c1955d3bc3",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b273c2458a6f0b5b67c1955d3bc3",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2026-02-06T00:00:00Z",
+           "precision": "DAY",
+           "year": 2026
+          },
+          "id": "3evV0p6SkiOZFt1rtWRco9",
+          "name": "Opalite",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "kXS44iu5SZmyVNN5RK6dWg",
+           "shareUrl": "https://open.spotify.com/album/3evV0p6SkiOZFt1rtWRco9?si=kXS44iu5SZmyVNN5RK6dWg"
+          },
+          "tracks": {
+           "totalCount": 2
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:3evV0p6SkiOZFt1rtWRco9"
+         }
+        ]
+       }
+      },
+      {
+       "releases": {
+        "items": [
+         {
+          "coverArt": {
+           "sources": [
+            {
+             "height": 300,
+             "url": "https://i.scdn.co/image/ab67616d00001e025a9197396cb52631e73364b9",
+             "width": 300
+            },
+            {
+             "height": 64,
+             "url": "https://i.scdn.co/image/ab67616d000048515a9197396cb52631e73364b9",
+             "width": 64
+            },
+            {
+             "height": 640,
+             "url": "https://i.scdn.co/image/ab67616d0000b2735a9197396cb52631e73364b9",
+             "width": 640
+            }
+           ]
+          },
+          "date": {
+           "isoString": "2025-11-28T00:00:00Z",
+           "precision": "DAY",
+           "year": 2025
+          },
+          "id": "264e9sevSUiitcQeM1y1C5",
+          "name": "The Fate of Ophelia (The Chainsmokers Remix)",
+          "playability": {
+           "playable": true,
+           "reason": "PLAYABLE"
+          },
+          "sharingInfo": {
+           "shareId": "YqcaDDiwSw2a59P7EItAgw",
+           "shareUrl": "https://open.spotify.com/album/264e9sevSUiitcQeM1y1C5?si=YqcaDDiwSw2a59P7EItAgw"
+          },
+          "tracks": {
+           "totalCount": 3
+          },
+          "type": "SINGLE",
+          "uri": "spotify:album:264e9sevSUiitcQeM1y1C5"
+         }
+        ]
+       }
+      }
+     ],
+     "totalCount": 80
+    }
+   }
+  }
+ }
+}

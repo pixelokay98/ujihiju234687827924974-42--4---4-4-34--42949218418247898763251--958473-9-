@@ -1,0 +1,54 @@
+{
+ "data": {
+  "searchV2": {
+   "query": "Taylor Swift",
+   "users": {
+    "items": [
+     {
+      "__typename": "UserResponseWrapper",
+      "data": {
+       "__typename": "User",
+       "avatar": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#4B8166",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67757000003b82dd413296ac0b14976b58bf94",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6775700000ee85dd413296ac0b14976b58bf94",
+          "width": 300
+         }
+        ]
+       },
+       "id": "zzlpwp9oqs59bqkasw2v6d96w",
+       "displayName": "Taylor Swift",
+       "socialHandle": null,
+       "uri": "spotify:user:zzlpwp9oqs59bqkasw2v6d96w",
+       "username": "zzlpwp9oqs59bqkasw2v6d96w"
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": null
+    },
+    "totalCount": 1
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "8eecdda0-c36b-64c8-f600-1e6111710540/ZyO7"
+   }
+  }
+ }
+}

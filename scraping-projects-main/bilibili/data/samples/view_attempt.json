@@ -1,0 +1,7 @@
+{
+ "_request": "GET https://api.bilibili.com/x/web-interface/view params={'bvid': 'BV1saktzVEHi', 'wts': '1796454961', 'w_rid': '386f975c14c99ddff5579918fe45adfc'}",
+ "_http": 412,
+ "code": -412,
+ "message": "request was banned",
+ "ttl": 1
+}

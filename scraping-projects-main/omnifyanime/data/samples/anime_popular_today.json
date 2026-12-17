@@ -1,0 +1,158 @@
+{
+ "request": "GET /anime/popular?period=today&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "69",
+  "x-ratelimit-reset": "1796823835"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "the-worlds-strongest-witch",
+    "title": "Sekai Saikyou no Majo, Hajimemashita",
+    "alt_titles": [
+     "The World's Strongest Witch",
+     "世界最強の魔女、始めました",
+     "Sekai Saikyou no Majo",
+     "Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
+     "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
+     "Sekamajo",
+     "せかまじょ",
+     "Hajimemashita",
+     "Aku Memulai Hidup Sebagai Penyihir Terkuat di Dunia"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/Kq47-brDIWtjxrZyAsDo7Vpaa0R5OPrE65vnceltyIns72a1UVHHRaOy6kXfKAY_3t9ROn381o_-LnCecswfaxCUe1fhspv3SjVx74fzu0gbSYlTgCmBDsyt1Yx_JcxNtBy_qhqoJfwc_CxnEtGeFVccU0oG5nxGDxY4HIkbzkohR0rGN1OkDsRNUVlYtWOWgUXgJG8hytMNK4N7unXazA6h_XsJlIQ7P2nwvsLNb_bOptRQ43s.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/HpkqSxmRh3WH8zLOtImMt6dXf9nr3Vmk84g2zLi3WH4dZEbl3Ya7dPjNxQerk5UNzhNd7XpditXCpH-kil0-wmKJeEPRJ3EVmGNK8IfmOBByCOGZWKPIXm8qBt81KMqtHbC-RhRVmTEn0Z8n-RxJIU_ip38XFcLx78owP-sHsoIObSdFlW_FO6qjKTAD7SR63IKOa9SniMvzFyavFyoE8fb1uTDNjxViClZizfTUyw.png",
+    "rating": "7.1",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy",
+     "Adventure"
+    ],
+    "views": 25365,
+    "favorites": 312,
+    "updated_at": "2026-12-09T13:26:21.000Z",
+    "uploaded_ago": "17 menit lalu",
+    "current_episode": 10,
+    "available_qualities": []
+   },
+   {
+    "id": "sasaki-to-pii-chan-season-2",
+    "title": "Sasaki to Pii-chan Season 2",
+    "alt_titles": [
+     "Sasaki and Peeps Season 2",
+     "佐々木とピーちゃん シーズン２",
+     "佐々木とピーちゃん 第２期",
+     "Sasaki to Pii-chan 2nd Season",
+     "ささピー 2",
+     "SasaPii 2",
+     "佐々木とピーちゃん Season2",
+     "Sasaki to P-chan"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/jrWSMr2Z5xA09uOKrqXcSay3ZsgYkGPGqpUKvoJm8mTEUmMXZ2VS9SpHnKZy_eVFFCy4Q9z9SqKcSZyVQ9zy7sYcwFLJUdiWQ8CQCX64pEK9v6CYkc-6doME45s3UszrNjhGVDHI_wCbG0nuaFcTLQVVSugACQ0dXuQDjk20_K8KpP6b3XPL1vBeXPvUeKh2SAoS6RFpdtcNXIzSmZhE15rkNj4oUm7VKcMB6qxzAGOporqlnC0.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/0GIQ_G8H-W6h8aQvxaN4rXiH2pfbfuEfYv1SJyXcgVZ0Wp2PUBFO6jcibmErVyBgQW1owTT3Kfb_Gu77kHp0Why66Q8L1XqLOsZ-mszBl3i8_0ssXJQAw6OwFsuhBthUSAe8HIdE8NzvLh3fUrM9tBpsYneFd1xhMwN_nRbBtkslVmwN_G_3jcoAOn9XC1iyiKYbpyuql610j2iv13Z0UByL_c_qqIPgQczfC5OZgg.png",
+    "rating": "7.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Mahou Shoujo",
+     "Adventure"
+    ],
+    "views": 17320,
+    "favorites": 222,
+    "updated_at": "2026-12-09T13:16:49.000Z",
+    "uploaded_ago": "26 menit lalu",
+    "current_episode": 10,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5337-huowang",
+    "title": "Huowang",
+    "alt_titles": [],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/efBpQrmvkrWgKN7xg6VRF9Nu5VWMNFUbH7F2DcpgH14ZMb1xtCLoaUeDD55tZV1IUEPFnoOIlXmo0rbFSlArMCfpkFHe_k7yEce9KyzuvQv0Br9pwAPj-p-Lvm0Ns3L_kEJ4g9oNJ-4vNQkjzTJsyyCDeSb0bYv3VWIY4VWDKtvvOx4FoVbvSjGs-4c2ArpvXUXVvQ-R7hZ1dsSlFzE00oockFaa8DHSqZFtpEMf46jxeVPth_uCCPjt.png",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "current_episode": 1,
+    "available_qualities": []
+   },
+   {
+    "id": "one-slash-to-the-heavens",
+    "title": "Yi Zhan Cangqiong",
+    "alt_titles": [
+     "GuAn",
+     "一斩苍穹",
+     "Gu An",
+     "One Slash to the Heavens"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/0oAOzKgHrdml5_dI8Ln7AX3bmwGAsW0ea2pj6EJuPUG7Fg6j_x4iL_B3p1rKuyf9RTK4kWf0FpFz1SUY6sN_Ql_-SiUu5RvMCAdtj7D8_wQVkoMLMV-PxEwDDDr1Uv3Xj0x30ijpXvTDIFrI_bOnsYkRyEJxhWAGp6jU9fSlvuScc9NYBXqnJZW3LgDhhg5I99GHgdUtCHbZ0ZX5G5A0HYCbaq30w3HcdQZ7LomJNpoaKhO0pfU.png",
+    "rating": "6.6",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 427,
+    "favorites": 10,
+    "updated_at": "2026-12-07T03:31:19.000Z",
+    "uploaded_ago": "2 hari lalu",
+    "current_episode": 21,
+    "available_qualities": []
+   },
+   {
+    "id": "the-guardian-of-daxia",
+    "title": "Da Xia Shou Mu Ren",
+    "alt_titles": [
+     "The Guardian of Daxia",
+     "大夏守墓人",
+     "Daxia Shou Mu Ren"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/-rwaZfEq-yYV4_sZNcmID2TAwIUEhyc8L5hzq_avlMCj7A9lOr-Evu8URZAblRdA9Oet-s9CpXBINwZ-jcbEap2QEnDa1XqCOv0y2tu9R6JJNZKtjES3nWiMJiF-d_JhbKaIBRheM8tjGtaXcKqUDvaWXS8ZRa8x_lPZcPoSU1Uzpd200bzok7xoXnD3V9tHdN8G-0wZUrdHFt_kaiOpS4z5I6S2oPzysEoaoedlJjG830EuCTc.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/FtfZxoY-jgtK_MFjJtnYW-riZY30AQLymbVq2Q-MHkmzOhyQIdhbt29ShXe9Ps8iOJhNR1bHZohTpYyDTkRRyaz9qa7nPqsWbF2YoDWLBOwhGCrFmYDz2WPDsYagFIdvgIspQzCDPm8AYBe15C8Zy4CrVxKZfjFw3Y3R84jLseFPNK0a8uNlrn055cjpTEsCMy0xilo5SwBE5sYVp1EpMHOy3EppzBvi8lK1A7TeeA.png",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 260,
+    "favorites": 3,
+    "updated_at": "2026-12-09T02:55:44.000Z",
+    "uploaded_ago": "10 jam lalu",
+    "current_episode": 23,
+    "available_qualities": []
+   }
+  ]
+ }
+}

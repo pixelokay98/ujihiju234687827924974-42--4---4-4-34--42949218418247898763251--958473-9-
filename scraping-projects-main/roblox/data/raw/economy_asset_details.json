@@ -1,0 +1,47 @@
+{
+ "TargetId": 301811432,
+ "ProductType": "Collectible Item",
+ "AssetId": 301811432,
+ "ProductId": 3327398900,
+ "Name": "Oakley Pants",
+ "Description": "",
+ "AssetTypeId": 12,
+ "Creator": {
+  "Id": 1,
+  "Name": "Roblox",
+  "CreatorType": "User",
+  "CreatorTargetId": 1,
+  "HasVerifiedBadge": true
+ },
+ "IconImageAssetId": 0,
+ "Created": "2015-09-30T00:23:04.237Z",
+ "Updated": "2025-06-16T18:48:18.563Z",
+ "PriceInRobux": 0,
+ "PriceInTickets": null,
+ "Sales": 0,
+ "IsNew": false,
+ "IsForSale": false,
+ "IsPublicDomain": false,
+ "IsLimited": false,
+ "IsLimitedUnique": false,
+ "Remaining": 0,
+ "MinimumMembershipLevel": 0,
+ "ContentRatingTypeId": 0,
+ "SaleAvailabilityLocations": null,
+ "SaleLocation": {
+  "SaleLocationType": 5,
+  "UniverseIds": []
+ },
+ "CollectibleItemId": "6c5e3be0-403d-41d1-a357-648e4c115b0d",
+ "CollectibleProductId": "1a62e6b3-98a5-41bd-b0b9-4bbb4fe7c293",
+ "CollectiblesItemDetails": {
+  "CollectibleLowestResalePrice": null,
+  "CollectibleLowestAvailableResaleProductId": null,
+  "CollectibleLowestAvailableResaleItemInstanceId": null,
+  "CollectibleQuantityLimitPerUser": null,
+  "IsForSale": false,
+  "TotalQuantity": 0,
+  "IsLimited": false
+ },
+ "TimedOptions": null
+}

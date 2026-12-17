@@ -1,0 +1,147 @@
+{
+ "namespace": "litespeed/v3",
+ "routes": {
+  "/litespeed/v3": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "GET"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "GET"
+     ],
+     "args": {
+      "namespace": {
+       "default": "litespeed/v3",
+       "required": false
+      },
+      "context": {
+       "default": "view",
+       "required": false
+      }
+     }
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3"
+     }
+    ]
+   }
+  },
+  "/litespeed/v3/ip_validate": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "POST"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "POST"
+     ],
+     "args": []
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3/ip_validate"
+     }
+    ]
+   }
+  },
+  "/litespeed/v3/wp_rest_echo": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "POST"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "POST"
+     ],
+     "args": []
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3/wp_rest_echo"
+     }
+    ]
+   }
+  },
+  "/litespeed/v3/ping": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "POST"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "POST"
+     ],
+     "args": []
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3/ping"
+     }
+    ]
+   }
+  },
+  "/litespeed/v3/cdn_status": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "POST"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "POST"
+     ],
+     "args": []
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3/cdn_status"
+     }
+    ]
+   }
+  },
+  "/litespeed/v3/err_domains": {
+   "namespace": "litespeed/v3",
+   "methods": [
+    "POST"
+   ],
+   "endpoints": [
+    {
+     "methods": [
+      "POST"
+     ],
+     "args": []
+    }
+   ],
+   "_links": {
+    "self": [
+     {
+      "href": "https://secure.komikid.org/wp-json/litespeed/v3/err_domains"
+     }
+    ]
+   }
+  }
+ },
+ "_links": {
+  "up": [
+   {
+    "href": "https://secure.komikid.org/wp-json/"
+   }
+  ]
+ }
+}

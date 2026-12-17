@@ -1,0 +1,58 @@
+{
+ "_request": "GET https://api.bilibili.com/x/v2/reply params={'type': 1, 'oid': 117730002869894, 'pn': 1, 'ps': 3}",
+ "_http": 200,
+ "code": 0,
+ "message": "OK",
+ "ttl": 1,
+ "data": {
+  "page": {
+   "num": 0,
+   "size": 0,
+   "count": 0,
+   "acount": 0
+  },
+  "config": {
+   "showtopic": 0,
+   "show_up_flag": false,
+   "read_only": false
+  },
+  "replies": null,
+  "upper": {
+   "mid": 0,
+   "top": null,
+   "vote": null
+  },
+  "top": null,
+  "vote": 0,
+  "blacklist": 0,
+  "assist": 0,
+  "mode": 0,
+  "support_mode": null,
+  "control": {
+   "input_disable": false,
+   "root_input_text": "",
+   "child_input_text": "",
+   "giveup_input_text": "",
+   "screenshot_icon_state": 0,
+   "upload_picture_icon_state": 0,
+   "answer_guide_text": "",
+   "answer_guide_icon_url": "",
+   "answer_guide_ios_url": "",
+   "answer_guide_android_url": "",
+   "bg_text": "",
+   "empty_page": null,
+   "show_type": 0,
+   "show_text": "",
+   "web_selection": false,
+   "disable_jump_emote": false,
+   "enable_charged": false,
+   "enable_cm_biz_helper": false,
+   "preload_resources": null
+  },
+  "folder": {
+   "has_folded": false,
+   "is_folded": false,
+   "rule": ""
+  }
+ }
+}

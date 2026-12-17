@@ -1,0 +1,1336 @@
+[
+ {
+  "id": 513018,
+  "title": "Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru",
+  "slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru",
+  "cover": "/img/images/covers/e0dadcb0-422c-11f1-98f0-5347424e95be.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 2708404,
+  "rating": 8.27,
+  "lastChapters": [
+   {
+    "id": 771576,
+    "content_id": 513018,
+    "number": "26",
+    "slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-26",
+    "updated_at": {
+     "time": 1796043475,
+     "formatted": "30 Nov 2026 12:57"
+    },
+    "created_at": {
+     "time": 1796043475,
+     "formatted": "30 Nov 2026 12:57"
+    }
+   },
+   {
+    "id": 767542,
+    "content_id": 513018,
+    "number": "25",
+    "slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-25",
+    "updated_at": {
+     "time": 1794316493,
+     "formatted": "10 Nov 2026 13:14"
+    },
+    "created_at": {
+     "time": 1794316493,
+     "formatted": "10 Nov 2026 13:14"
+    }
+   },
+   {
+    "id": 758419,
+    "content_id": 513018,
+    "number": "24",
+    "slug": "monster-onna-kanbu-wa-osanaki-yuusha-wo-dekiaisuru-chapter-24",
+    "updated_at": {
+     "time": 1789998435,
+     "formatted": "21 Sep 2026 13:47"
+    },
+    "created_at": {
+     "time": 1789998435,
+     "formatted": "21 Sep 2026 13:47"
+    }
+   }
+  ]
+ },
+ {
+  "id": 540003,
+  "title": "Kabeyaku Nado Fuyou to Tsuihousareta S-kyuu Boukensha, Skill wo Kushi shite Shijou Saikyou no Kunizukuri",
+  "slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri",
+  "cover": "/img/images/covers/fe835b4d-5191-49f0-8658-2b980508e9a2.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": false,
+  "total_views": 2293769,
+  "rating": 7.11,
+  "lastChapters": [
+   {
+    "id": 771302,
+    "content_id": 540003,
+    "number": "27",
+    "slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-27",
+    "updated_at": {
+     "time": 1795952547,
+     "formatted": "29 Nov 2026 11:42"
+    },
+    "created_at": {
+     "time": 1795952547,
+     "formatted": "29 Nov 2026 11:42"
+    }
+   },
+   {
+    "id": 765874,
+    "content_id": 540003,
+    "number": "26",
+    "slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-26",
+    "updated_at": {
+     "time": 1793450958,
+     "formatted": "31 Oct 2026 12:49"
+    },
+    "created_at": {
+     "time": 1793450958,
+     "formatted": "31 Oct 2026 12:49"
+    }
+   },
+   {
+    "id": 759832,
+    "content_id": 540003,
+    "number": "25",
+    "slug": "kabeyaku-nado-fuyou-to-tsuihousareta-s-kyuu-boukensha-skill-wo-kushi-shite-shijou-saikyou-no-kunizukuri-chapter-25",
+    "updated_at": {
+     "time": 1790668689,
+     "formatted": "29 Sep 2026 07:58"
+    },
+    "created_at": {
+     "time": 1790668689,
+     "formatted": "29 Sep 2026 07:58"
+    }
+   }
+  ]
+ },
+ {
+  "id": 23812,
+  "title": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu-zense ga kenja de eiyuu datta boku wa raisede wa jimini ikiru",
+  "slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru",
+  "cover": "/img/images/covers/9bc72c32-6339-40e5-90fd-88b5048e2554.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 1525274,
+  "rating": 7,
+  "lastChapters": [
+   {
+    "id": 770912,
+    "content_id": 23812,
+    "number": "56",
+    "slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-56",
+    "updated_at": {
+     "time": 1795834441,
+     "formatted": "28 Nov 2026 02:54"
+    },
+    "created_at": {
+     "time": 1795834441,
+     "formatted": "28 Nov 2026 02:54"
+    }
+   },
+   {
+    "id": 770447,
+    "content_id": 23812,
+    "number": "55",
+    "slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-55",
+    "updated_at": {
+     "time": 1795694127,
+     "formatted": "26 Nov 2026 11:55"
+    },
+    "created_at": {
+     "time": 1795694127,
+     "formatted": "26 Nov 2026 11:55"
+    }
+   },
+   {
+    "id": 769451,
+    "content_id": 23812,
+    "number": "54",
+    "slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu-zense-ga-kenja-de-eiyuu-datta-boku-wa-raisede-wa-jimini-ikiru-chapter-54",
+    "updated_at": {
+     "time": 1795180086,
+     "formatted": "20 Nov 2026 13:08"
+    },
+    "created_at": {
+     "time": 1795180086,
+     "formatted": "20 Nov 2026 13:08"
+    }
+   }
+  ]
+ },
+ {
+  "id": 9563,
+  "title": "Tono Kanri o Shite Miyou",
+  "slug": "tono-kanri-o-shite-miyou",
+  "cover": "/img/images/covers/7ed7e72b-039e-47ae-804f-bb85b2b46649.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 2686661,
+  "rating": 8.09,
+  "lastChapters": [
+   {
+    "id": 770323,
+    "content_id": 9563,
+    "number": "99",
+    "slug": "tono-kanri-o-shite-miyou-chapter-99",
+    "updated_at": {
+     "time": 1795656347,
+     "formatted": "26 Nov 2026 01:25"
+    },
+    "created_at": {
+     "time": 1795656347,
+     "formatted": "26 Nov 2026 01:25"
+    }
+   },
+   {
+    "id": 757953,
+    "content_id": 9563,
+    "number": "98",
+    "slug": "tono-kanri-o-shite-miyou-chapter-98",
+    "updated_at": {
+     "time": 1789910037,
+     "formatted": "20 Sep 2026 13:13"
+    },
+    "created_at": {
+     "time": 1789910037,
+     "formatted": "20 Sep 2026 13:13"
+    }
+   },
+   {
+    "id": 756818,
+    "content_id": 9563,
+    "number": "97",
+    "slug": "tono-kanri-o-shite-miyou-chapter-97",
+    "updated_at": {
+     "time": 1789530533,
+     "formatted": "16 Sep 2026 03:48"
+    },
+    "created_at": {
+     "time": 1789530533,
+     "formatted": "16 Sep 2026 03:48"
+    }
+   }
+  ]
+ },
+ {
+  "id": 657008,
+  "title": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuitekitandaga",
+  "slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga",
+  "cover": "/img/images/covers/ed694800-c490-11f0-a03b-55dd99de58a2.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 11109912,
+  "rating": 8.8,
+  "lastChapters": [
+   {
+    "id": 769452,
+    "content_id": 657008,
+    "number": "12.2",
+    "slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-12-2",
+    "updated_at": {
+     "time": 1795180114,
+     "formatted": "20 Nov 2026 13:08"
+    },
+    "created_at": {
+     "time": 1795180114,
+     "formatted": "20 Nov 2026 13:08"
+    }
+   },
+   {
+    "id": 763907,
+    "content_id": 657008,
+    "number": "12.1",
+    "slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-12-1",
+    "updated_at": {
+     "time": 1792636137,
+     "formatted": "22 Oct 2026 02:28"
+    },
+    "created_at": {
+     "time": 1792636137,
+     "formatted": "22 Oct 2026 02:28"
+    }
+   },
+   {
+    "id": 758973,
+    "content_id": 657008,
+    "number": "11.3",
+    "slug": "yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuitekitandaga-chapter-11-3",
+    "updated_at": {
+     "time": 1790247315,
+     "formatted": "24 Sep 2026 10:55"
+    },
+    "created_at": {
+     "time": 1790247315,
+     "formatted": "24 Sep 2026 10:55"
+    }
+   }
+  ]
+ },
+ {
+  "id": 128417,
+  "title": "Yuusha Party wo Tsuihou sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ......nanode Dai Seijo, Omae ni Ottekorarete wa Komaru no daga?",
+  "slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga",
+  "cover": "/img/images/covers/98442fbe-1d86-4636-933d-46c4e628dca2.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": false,
+  "total_views": 1123426,
+  "rating": 7.5,
+  "lastChapters": [
+   {
+    "id": 768719,
+    "content_id": 128417,
+    "number": "49",
+    "slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-49",
+    "updated_at": {
+     "time": 1794823071,
+     "formatted": "16 Nov 2026 09:57"
+    },
+    "created_at": {
+     "time": 1794823071,
+     "formatted": "16 Nov 2026 09:57"
+    }
+   },
+   {
+    "id": 765384,
+    "content_id": 128417,
+    "number": "48",
+    "slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-48",
+    "updated_at": {
+     "time": 1793187815,
+     "formatted": "28 Oct 2026 11:43"
+    },
+    "created_at": {
+     "time": 1793187815,
+     "formatted": "28 Oct 2026 11:43"
+    }
+   },
+   {
+    "id": 763359,
+    "content_id": 128417,
+    "number": "47",
+    "slug": "yuusha-party-wo-tsuihosareta-ore-daga-ore-kara-sudattekureta-you-de-ureshii-nanode-dai-seijo-omae-ni-ottekorarete-wa-komaru-no-daga-chapter-47",
+    "updated_at": {
+     "time": 1792339631,
+     "formatted": "18 Oct 2026 16:07"
+    },
+    "created_at": {
+     "time": 1792339631,
+     "formatted": "18 Oct 2026 16:07"
+    }
+   }
+  ]
+ },
+ {
+  "id": 50469,
+  "title": "Boku no Kawaii Musume wa Futago no Kenja",
+  "slug": "boku-no-kawaii-musume-wa-futago-no-kenja",
+  "cover": "/img/images/covers/b4714807-78e3-4fe6-a2d8-96160630a8e6.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 567732,
+  "rating": 0,
+  "lastChapters": [
+   {
+    "id": 768597,
+    "content_id": 50469,
+    "number": "40",
+    "slug": "boku-no-kawaii-musume-wa-futago-no-kenja-chapter-40",
+    "updated_at": {
+     "time": 1794747956,
+     "formatted": "15 Nov 2026 13:05"
+    },
+    "created_at": {
+     "time": 1794747956,
+     "formatted": "15 Nov 2026 13:05"
+    }
+   },
+   {
+    "id": 767115,
+    "content_id": 50469,
+    "number": "39",
+    "slug": "boku-no-kawaii-musume-wa-futago-no-kenja-chapter-39",
+    "updated_at": {
+     "time": 1794101953,
+     "formatted": "8 Nov 2026 01:39"
+    },
+    "created_at": {
+     "time": 1794101953,
+     "formatted": "8 Nov 2026 01:39"
+    }
+   },
+   {
+    "id": 766901,
+    "content_id": 50469,
+    "number": "38",
+    "slug": "boku-no-kawaii-musume-wa-futago-no-kenja-chapter-38",
+    "updated_at": {
+     "time": 1794011238,
+     "formatted": "7 Nov 2026 00:27"
+    },
+    "created_at": {
+     "time": 1794011238,
+     "formatted": "7 Nov 2026 00:27"
+    }
+   }
+  ]
+ },
+ {
+  "id": 1428,
+  "title": "Berserk of Gluttony",
+  "slug": "berserk-of-gluttony",
+  "cover": "/img/images/covers/8439dfe8-4a6f-4aa0-a9e2-6fca3e5e276d.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": false,
+  "total_views": 961567,
+  "rating": 7.77,
+  "lastChapters": [
+   {
+    "id": 768006,
+    "content_id": 1428,
+    "number": "86",
+    "slug": "berserk-of-gluttony-chapter-86",
+    "updated_at": {
+     "time": 1794568389,
+     "formatted": "13 Nov 2026 11:13"
+    },
+    "created_at": {
+     "time": 1794568389,
+     "formatted": "13 Nov 2026 11:13"
+    }
+   },
+   {
+    "id": 764730,
+    "content_id": 1428,
+    "number": "85",
+    "slug": "berserk-of-gluttony-chapter-85",
+    "updated_at": {
+     "time": 1792914074,
+     "formatted": "25 Oct 2026 07:41"
+    },
+    "created_at": {
+     "time": 1792914074,
+     "formatted": "25 Oct 2026 07:41"
+    }
+   },
+   {
+    "id": 759502,
+    "content_id": 1428,
+    "number": "84",
+    "slug": "berserk-of-gluttony-chapter-84",
+    "updated_at": {
+     "time": 1790485495,
+     "formatted": "27 Sep 2026 05:04"
+    },
+    "created_at": {
+     "time": 1790485495,
+     "formatted": "27 Sep 2026 05:04"
+    }
+   }
+  ]
+ },
+ {
+  "id": 185692,
+  "title": "The Incompetent Prince Who Has Been Banished Wants To Hide His Abilities",
+  "slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities",
+  "cover": "/img/images/covers/6cf5d9ed-f4c7-4c8f-b6c3-15c3aee8726a.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": false,
+  "total_views": 845392,
+  "rating": 7.5,
+  "lastChapters": [
+   {
+    "id": 766752,
+    "content_id": 185692,
+    "number": "47",
+    "slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-47",
+    "updated_at": {
+     "time": 1793940911,
+     "formatted": "6 Nov 2026 04:55"
+    },
+    "created_at": {
+     "time": 1793940911,
+     "formatted": "6 Nov 2026 04:55"
+    }
+   },
+   {
+    "id": 765365,
+    "content_id": 185692,
+    "number": "46",
+    "slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-46",
+    "updated_at": {
+     "time": 1793185056,
+     "formatted": "28 Oct 2026 10:57"
+    },
+    "created_at": {
+     "time": 1793185056,
+     "formatted": "28 Oct 2026 10:57"
+    }
+   },
+   {
+    "id": 765160,
+    "content_id": 185692,
+    "number": "45",
+    "slug": "the-incompetent-prince-who-has-been-banished-wants-to-hide-his-abilities-chapter-45",
+    "updated_at": {
+     "time": 1793095423,
+     "formatted": "27 Oct 2026 10:03"
+    },
+    "created_at": {
+     "time": 1793095423,
+     "formatted": "27 Oct 2026 10:03"
+    }
+   }
+  ]
+ },
+ {
+  "id": 23762,
+  "title": "Jitsu wa Ore Saikyou deshita?",
+  "slug": "jitsu-wa-ore-saikyou-deshita",
+  "cover": "/img/images/covers/596e7648-f260-4b2f-a6ed-e251773ac863.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 1850939,
+  "rating": 7.1,
+  "lastChapters": [
+   {
+    "id": 765095,
+    "content_id": 23762,
+    "number": "157",
+    "slug": "jitsu-wa-ore-saikyou-deshita-chapter-157",
+    "updated_at": {
+     "time": 1793066863,
+     "formatted": "27 Oct 2026 02:07"
+    },
+    "created_at": {
+     "time": 1793066863,
+     "formatted": "27 Oct 2026 02:07"
+    }
+   },
+   {
+    "id": 763667,
+    "content_id": 23762,
+    "number": "156",
+    "slug": "jitsu-wa-ore-saikyou-deshita-chapter-156",
+    "updated_at": {
+     "time": 1792507986,
+     "formatted": "20 Oct 2026 14:53"
+    },
+    "created_at": {
+     "time": 1792507986,
+     "formatted": "20 Oct 2026 14:53"
+    }
+   },
+   {
+    "id": 763410,
+    "content_id": 23762,
+    "number": "155",
+    "slug": "jitsu-wa-ore-saikyou-deshita-chapter-155",
+    "updated_at": {
+     "time": 1792386730,
+     "formatted": "19 Oct 2026 05:12"
+    },
+    "created_at": {
+     "time": 1792386730,
+     "formatted": "19 Oct 2026 05:12"
+    }
+   }
+  ]
+ },
+ {
+  "id": 10626,
+  "title": "Kyoukai Meikyuu to Ikai no Majutsushi",
+  "slug": "kyoukai-meikyuu-to-ikai-no-majutsushi",
+  "cover": "/img/images/covers/0cd9e3ba-3f90-4b97-822d-abe9582263a2.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 931360,
+  "rating": 7.5,
+  "lastChapters": [
+   {
+    "id": 763068,
+    "content_id": 10626,
+    "number": "93.1",
+    "slug": "kyoukai-meikyuu-to-ikai-no-majutsushi-chapter-93-1",
+    "updated_at": {
+     "time": 1792206382,
+     "formatted": "17 Oct 2026 03:06"
+    },
+    "created_at": {
+     "time": 1792206382,
+     "formatted": "17 Oct 2026 03:06"
+    }
+   },
+   {
+    "id": 737185,
+    "content_id": 10626,
+    "number": "92",
+    "slug": "kyoukai-meikyuu-to-ikai-no-majutsushi-chapter-92-bahasa-indonesia",
+    "updated_at": {
+     "time": 1781804793,
+     "formatted": "18 Jun 2026 17:46"
+    },
+    "created_at": {
+     "time": 1781804793,
+     "formatted": "18 Jun 2026 17:46"
+    }
+   },
+   {
+    "id": 735801,
+    "content_id": 10626,
+    "number": "91",
+    "slug": "kyoukai-meikyuu-to-ikai-no-majutsushi-chapter-91-bahasa-indonesia",
+    "updated_at": {
+     "time": 1781202412,
+     "formatted": "11 Jun 2026 18:26"
+    },
+    "created_at": {
+     "time": 1781202412,
+     "formatted": "11 Jun 2026 18:26"
+    }
+   }
+  ]
+ },
+ {
+  "id": 669940,
+  "title": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi \"yandere-ka\" Shitemasen Ka?",
+  "slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka",
+  "cover": "/img/images/covers/aaf2de00-883a-11f1-8291-23c384d7b83e.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 541519,
+  "rating": 8.7,
+  "lastChapters": [
+   {
+    "id": 760710,
+    "content_id": 669940,
+    "number": "15",
+    "slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-15",
+    "updated_at": {
+     "time": 1791109362,
+     "formatted": "4 Oct 2026 10:22"
+    },
+    "created_at": {
+     "time": 1791109362,
+     "formatted": "4 Oct 2026 10:22"
+    }
+   },
+   {
+    "id": 754449,
+    "content_id": 669940,
+    "number": "14",
+    "slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-14",
+    "updated_at": {
+     "time": 1788692911,
+     "formatted": "6 Sep 2026 11:08"
+    },
+    "created_at": {
+     "time": 1788692911,
+     "formatted": "6 Sep 2026 11:08"
+    }
+   },
+   {
+    "id": 745206,
+    "content_id": 669940,
+    "number": "13",
+    "slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-13-bahasa-indonesia",
+    "updated_at": {
+     "time": 1785017192,
+     "formatted": "25 Jul 2026 22:06"
+    },
+    "created_at": {
+     "time": 1785017192,
+     "formatted": "25 Jul 2026 22:06"
+    }
+   }
+  ]
+ },
+ {
+  "id": 238064,
+  "title": "Netoge no Yome ga Ninki Idol datta ken ~Cool-kei no kanojo wa genjitsu demo yome no tsumori de iru~",
+  "slug": "netoge-no-yome-ga-ninki-idol-datta-ken-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru",
+  "cover": "/img/images/covers/50c71d02-a3fa-4ee6-9049-433be747bc27.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 1737872,
+  "rating": 8.36,
+  "lastChapters": [
+   {
+    "id": 746442,
+    "content_id": 238064,
+    "number": "46",
+    "slug": "netoge-no-yome-ga-ninki-idol-datta-ken-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru-chapter-46-bahasa-indonesia",
+    "updated_at": {
+     "time": 1785668522,
+     "formatted": "2 Aug 2026 11:02"
+    },
+    "created_at": {
+     "time": 1785668522,
+     "formatted": "2 Aug 2026 11:02"
+    }
+   },
+   {
+    "id": 743509,
+    "content_id": 238064,
+    "number": "45",
+    "slug": "netoge-no-yome-ga-ninki-idol-datta-ken-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru-chapter-45-bahasa-indonesia",
+    "updated_at": {
+     "time": 1784232320,
+     "formatted": "16 Jul 2026 20:05"
+    },
+    "created_at": {
+     "time": 1784232320,
+     "formatted": "16 Jul 2026 20:05"
+    }
+   },
+   {
+    "id": 732482,
+    "content_id": 238064,
+    "number": "44",
+    "slug": "netoge-no-yome-ga-ninki-idol-datta-ken-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru-chapter-44-bahasa-indonesia",
+    "updated_at": {
+     "time": 1779655775,
+     "formatted": "24 May 2026 20:49"
+    },
+    "created_at": {
+     "time": 1779655775,
+     "formatted": "24 May 2026 20:49"
+    }
+   }
+  ]
+ },
+ {
+  "id": 670396,
+  "title": "Yarikon de Ita Game Sekai no Akuyaku Mob ni Tensei Shimashita ~Game Chishiki Tsukatte Kimama ni Iki Tetara, Nazeka Aritoarayuru Tokoro de na ga Shirewatatte Ita~",
+  "slug": "yarikon-de-ita-game-sekai-no-akuyaku-mob-ni-tensei-shimashita-game-chishiki-tsukatte-kimama-ni-iki-tetara-nazeka-aritoarayuru-tokoro-de-na-ga-shirewatatte-ita",
+  "cover": "/img/images/covers/967f9820-2a0a-11f1-8312-9def62f341e0.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": true,
+  "is_project": false,
+  "total_views": 363344,
+  "rating": 7,
+  "lastChapters": [
+   {
+    "id": 745653,
+    "content_id": 670396,
+    "number": "30",
+    "slug": "yarikon-de-ita-game-sekai-no-akuyaku-mob-ni-tensei-shimashita-game-chishiki-tsukatte-kimama-ni-iki-tetara-nazeka-aritoarayuru-tokoro-de-na-ga-shirewatatte-ita-chapter-30-bahasa-indonesia",
+    "updated_at": {
+     "time": 1785263065,
+     "formatted": "28 Jul 2026 18:24"
+    },
+    "created_at": {
+     "time": 1785263065,
+     "formatted": "28 Jul 2026 18:24"
+    }
+   },
+   {
+    "id": 740104,
+    "content_id": 670396,
+    "number": "29",
+    "slug": "yarikon-de-ita-game-sekai-no-akuyaku-mob-ni-tensei-shimashita-game-chishiki-tsukatte-kimama-ni-iki-tetara-nazeka-aritoarayuru-tokoro-de-na-ga-shirewatatte-ita-chapter-29-bahasa-indonesia",
+    "updated_at": {
+     "time": 1783160582,
+     "formatted": "4 Jul 2026 10:23"
+    },
+    "created_at": {
+     "time": 1783160582,
+     "formatted": "4 Jul 2026 10:23"
+    }
+   },
+   {
+    "id": 738911,
+    "content_id": 670396,
+    "number": "28",
+    "slug": "yarikon-de-ita-game-sekai-no-akuyaku-mob-ni-tensei-shimashita-game-chishiki-tsukatte-kimama-ni-iki-tetara-nazeka-aritoarayuru-tokoro-de-na-ga-shirewatatte-ita-chapter-28-bahasa-indonesia",
+    "updated_at": {
+     "time": 1782636450,
+     "formatted": "28 Jun 2026 08:47"
+    },
+    "created_at": {
+     "time": 1782636450,
+     "formatted": "28 Jun 2026 08:47"
+    }
+   }
+  ]
+ },
+ {
+  "id": 275687,
+  "title": "Isekai Rakuraku Survival",
+  "slug": "isekai-rakuraku-survival",
+  "cover": "/img/images/covers/33a81c22-2beb-48bd-b208-d63ff95db5b4.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 2007322,
+  "rating": 7,
+  "lastChapters": [
+   {
+    "id": 745586,
+    "content_id": 275687,
+    "number": "64",
+    "slug": "isekai-rakuraku-survival-chapter-64-bahasa-indonesia",
+    "updated_at": {
+     "time": 1785236870,
+     "formatted": "28 Jul 2026 11:07"
+    },
+    "created_at": {
+     "time": 1785236870,
+     "formatted": "28 Jul 2026 11:07"
+    }
+   },
+   {
+    "id": 744802,
+    "content_id": 275687,
+    "number": "63",
+    "slug": "isekai-rakuraku-survival-chapter-63-bahasa-indonesia",
+    "updated_at": {
+     "time": 1784807393,
+     "formatted": "23 Jul 2026 11:49"
+    },
+    "created_at": {
+     "time": 1784807386,
+     "formatted": "23 Jul 2026 11:49"
+    }
+   },
+   {
+    "id": 728239,
+    "content_id": 275687,
+    "number": "62",
+    "slug": "isekai-rakuraku-survival-chapter-62-bahasa-indonesia",
+    "updated_at": {
+     "time": 1777713235,
+     "formatted": "2 May 2026 09:13"
+    },
+    "created_at": {
+     "time": 1777713235,
+     "formatted": "2 May 2026 09:13"
+    }
+   }
+  ]
+ },
+ {
+  "id": 36554,
+  "title": "Isekai de Kojiin wo Hiraita kedo, Naze ka Darehitori Sudatou to Shinai Ken",
+  "slug": "sekai-de-kojiin-wo-hiraita-kedo-naze-ka-darehitori-sudatou-to-shinai-ken",
+  "cover": "/img/images/covers/9ff242d4-a74f-47a1-840f-83199e152ae5.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": false,
+  "total_views": 732410,
+  "rating": 7.5,
+  "lastChapters": [
+   {
+    "id": 744455,
+    "content_id": 36554,
+    "number": "76",
+    "slug": "isekai-de-kojiin-wo-hiraita-kedo-naze-ka-darehitori-sudatou-to-shinai-ken-chapter-76-bahasa-indonesia",
+    "updated_at": {
+     "time": 1784642153,
+     "formatted": "21 Jul 2026 13:55"
+    },
+    "created_at": {
+     "time": 1784642153,
+     "formatted": "21 Jul 2026 13:55"
+    }
+   },
+   {
+    "id": 744305,
+    "content_id": 36554,
+    "number": "75",
+    "slug": "isekai-de-kojiin-wo-hiraita-kedo-naze-ka-darehitori-sudatou-to-shinai-ken-chapter-75-bahasa-indonesia",
+    "updated_at": {
+     "time": 1784552359,
+     "formatted": "20 Jul 2026 12:59"
+    },
+    "created_at": {
+     "time": 1784552359,
+     "formatted": "20 Jul 2026 12:59"
+    }
+   },
+   {
+    "id": 744085,
+    "content_id": 36554,
+    "number": "74",
+    "slug": "isekai-de-kojiin-wo-hiraita-kedo-naze-ka-darehitori-sudatou-to-shinai-ken-chapter-74-bahasa-indonesia",
+    "updated_at": {
+     "time": 1784467871,
+     "formatted": "19 Jul 2026 13:31"
+    },
+    "created_at": {
+     "time": 1784467871,
+     "formatted": "19 Jul 2026 13:31"
+    }
+   }
+  ]
+ },
+ {
+  "id": 326737,
+  "title": "That Time I Got Reincarnated With Talent ~I’ll Work Hard Even if I Go to Another World~",
+  "slug": "that-time-i-got-reincarnated-with-talent-ill-work-hard-even-if-i-go-to-another-world",
+  "cover": "/img/images/covers/6d18be74-cb95-4632-a2ec-7f7887535743.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 1457766,
+  "rating": 0,
+  "lastChapters": [
+   {
+    "id": 731717,
+    "content_id": 326737,
+    "number": "29",
+    "slug": "that-time-i-got-reincarnated-with-talent-ill-work-hard-even-if-i-go-to-another-world-chapter-29-bahasa-indonesia",
+    "updated_at": {
+     "time": 1779383921,
+     "formatted": "21 May 2026 17:18"
+    },
+    "created_at": {
+     "time": 1779383915,
+     "formatted": "21 May 2026 17:18"
+    }
+   },
+   {
+    "id": 728551,
+    "content_id": 326737,
+    "number": "28",
+    "slug": "that-time-i-got-reincarnated-with-talent-ill-work-hard-even-if-i-go-to-another-world-chapter-28-bahasa-indonesia",
+    "updated_at": {
+     "time": 1777877134,
+     "formatted": "4 May 2026 06:45"
+    },
+    "created_at": {
+     "time": 1777877128,
+     "formatted": "4 May 2026 06:45"
+    }
+   },
+   {
+    "id": 717747,
+    "content_id": 326737,
+    "number": "27",
+    "slug": "that-time-i-got-reincarnated-with-talent-ill-work-hard-even-if-i-go-to-another-world-chapter-27-bahasa-indonesia",
+    "updated_at": {
+     "time": 1772563666,
+     "formatted": "3 Mar 2026 18:47"
+    },
+    "created_at": {
+     "time": 1772563666,
+     "formatted": "3 Mar 2026 18:47"
+    }
+   }
+  ]
+ },
+ {
+  "id": 25001,
+  "title": "Maou Toubatsu Shita Ato Medachitakunai node Guild Master ni Natta",
+  "slug": "maou-toubatsu-shita-ato-medachitakunai-node-guild-master-ni-natta",
+  "cover": "/img/images/covers/eefbd632-e91d-44d1-ab0a-926237d1157a.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "completed",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 1991831,
+  "rating": 7.1,
+  "lastChapters": [
+   {
+    "id": 730521,
+    "content_id": 25001,
+    "number": "74-END",
+    "slug": "maou-toubatsu-shita-ato-medachitakunai-node-guild-master-ni-natta-chapter-74-end-bahasa-indonesia",
+    "updated_at": {
+     "time": 1778871055,
+     "formatted": "15 May 2026 18:50"
+    },
+    "created_at": {
+     "time": 1778871055,
+     "formatted": "15 May 2026 18:50"
+    }
+   },
+   {
+    "id": 729174,
+    "content_id": 25001,
+    "number": "73",
+    "slug": "maou-toubatsu-shita-ato-medachitakunai-node-guild-master-ni-natta-chapter-73-bahasa-indonesia",
+    "updated_at": {
+     "time": 1778176106,
+     "formatted": "7 May 2026 17:48"
+    },
+    "created_at": {
+     "time": 1778176106,
+     "formatted": "7 May 2026 17:48"
+    }
+   },
+   {
+    "id": 721833,
+    "content_id": 25001,
+    "number": "72",
+    "slug": "maou-toubatsu-shita-ato-medachitakunai-node-guild-master-ni-natta-chapter-72-bahasa-indonesia",
+    "updated_at": {
+     "time": 1774941468,
+     "formatted": "31 Mar 2026 07:17"
+    },
+    "created_at": {
+     "time": 1774941468,
+     "formatted": "31 Mar 2026 07:17"
+    }
+   }
+  ]
+ },
+ {
+  "id": 182402,
+  "title": "Eeh, Tamer wa Tsukaenai tte Party kara Tsuiho Shita yo ne?",
+  "slug": "eeh-tamer-wa-tsukaenai-tte-party-kara-tsuiho-shita-yo-ne",
+  "cover": "/img/images/covers/698cce8a-1077-4fbe-b62c-98956b820acf.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": false,
+  "total_views": 492244,
+  "rating": 7,
+  "lastChapters": [
+   {
+    "id": 728933,
+    "content_id": 182402,
+    "number": "28.5",
+    "slug": "eeh-tamer-wa-tsukaenai-tte-party-kara-tsuiho-shita-yo-ne-chapter-28-5-bahasa-indonesia",
+    "updated_at": {
+     "time": 1778073792,
+     "formatted": "6 May 2026 13:23"
+    },
+    "created_at": {
+     "time": 1778073792,
+     "formatted": "6 May 2026 13:23"
+    }
+   },
+   {
+    "id": 728932,
+    "content_id": 182402,
+    "number": "28",
+    "slug": "eeh-tamer-wa-tsukaenai-tte-party-kara-tsuiho-shita-yo-ne-chapter-28-bahasa-indonesia",
+    "updated_at": {
+     "time": 1778073788,
+     "formatted": "6 May 2026 13:23"
+    },
+    "created_at": {
+     "time": 1778073788,
+     "formatted": "6 May 2026 13:23"
+    }
+   },
+   {
+    "id": 727112,
+    "content_id": 182402,
+    "number": "27.5",
+    "slug": "eeh-tamer-wa-tsukaenai-tte-party-kara-tsuiho-shita-yo-ne-chapter-27-5-bahasa-indonesia",
+    "updated_at": {
+     "time": 1777379232,
+     "formatted": "28 Apr 2026 12:27"
+    },
+    "created_at": {
+     "time": 1777379232,
+     "formatted": "28 Apr 2026 12:27"
+    }
+   }
+  ]
+ },
+ {
+  "id": 52177,
+  "title": "HAZURE SKILL『GA CHA』 DE TSUIHO SARETA ORE HA, WAGA MAMA OSANANAJIMI WO ZETSUEN SHI KAKUSEI SURU BANNO CHI TOSS KILL WO GET SHITE, MEZASE RAKURAKU SAIKYO SLOW LIFE!",
+  "slug": "hazure-skill-ga-cha-de-tsuiho-sareta-ore-ha-waga-mama-osananajimi-wo-zetsuen-shi-kakusei-suru-banno-chi-toss-kill-wo-get-shite-mezase-rakuraku-saikyo-slow-life",
+  "cover": "/img/images/covers/9b8a4501-d7f6-4c1e-810d-bdac6fb56c82.jpeg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": true,
+  "total_views": 1183759,
+  "rating": 0,
+  "lastChapters": [
+   {
+    "id": 719814,
+    "content_id": 52177,
+    "number": "29",
+    "slug": "hazure-skillga-cha-de-tsuiho-sareta-ore-ha-waga-mama-osananajimi-wo-zetsuen-shi-kakusei-suru-banno-chi-toss-kill-wo-get-shite-mezase-rakuraku-saikyo-slow-life-chapter-29-bahasa-indonesia",
+    "updated_at": {
+     "time": 1773722438,
+     "formatted": "17 Mar 2026 04:40"
+    },
+    "created_at": {
+     "time": 1773722438,
+     "formatted": "17 Mar 2026 04:40"
+    }
+   },
+   {
+    "id": 697164,
+    "content_id": 52177,
+    "number": "7.2",
+    "slug": "hazure-skillga-cha-de-tsuiho-sareta-ore-ha-waga-mama-osananajimi-wo-zetsuen-shi-kakusei-suru-banno-chi-toss-kill-wo-get-shite-mezase-rakuraku-saikyo-slow-life-chapter-7-2-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761446737,
+     "formatted": "26 Oct 2025 02:45"
+    },
+    "created_at": {
+     "time": 1761446737,
+     "formatted": "26 Oct 2025 02:45"
+    }
+   },
+   {
+    "id": 692403,
+    "content_id": 52177,
+    "number": "28",
+    "slug": "hazure-skillga-cha-de-tsuiho-sareta-ore-ha-waga-mama-osananajimi-wo-zetsuen-shi-kakusei-suru-banno-chi-toss-kill-wo-get-shite-mezase-rakuraku-saikyo-slow-life-chapter-28-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761446913,
+     "formatted": "26 Oct 2025 02:48"
+    },
+    "created_at": {
+     "time": 1758996936,
+     "formatted": "27 Sep 2025 18:15"
+    }
+   }
+  ]
+ },
+ {
+  "id": 26135,
+  "title": "Hazure Skill “Kage ga Usui” o Motsu Guild Shokuin ga Jitsuha Densetsu no Ansatsusha",
+  "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsuha-densetsu-no-ansatsusha",
+  "cover": "/img/images/covers/a99f0413-ec2a-4b61-9d7b-896fe8415998.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 1638780,
+  "rating": 7.1,
+  "lastChapters": [
+   {
+    "id": 715926,
+    "content_id": 26135,
+    "number": "46",
+    "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsuha-densetsu-no-ansatsusha-chapter-46-bahasa-indonesia",
+    "updated_at": {
+     "time": 1771646275,
+     "formatted": "21 Feb 2026 03:57"
+    },
+    "created_at": {
+     "time": 1771646275,
+     "formatted": "21 Feb 2026 03:57"
+    }
+   },
+   {
+    "id": 699475,
+    "content_id": 26135,
+    "number": "45",
+    "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsuha-densetsu-no-ansatsusha-chapter-45-bahasa-indonesia",
+    "updated_at": {
+     "time": 1762800894,
+     "formatted": "10 Nov 2025 18:54"
+    },
+    "created_at": {
+     "time": 1762800894,
+     "formatted": "10 Nov 2025 18:54"
+    }
+   },
+   {
+    "id": 699116,
+    "content_id": 26135,
+    "number": "44",
+    "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsuha-densetsu-no-ansatsusha-chapter-44-bahasa-indonesia",
+    "updated_at": {
+     "time": 1762627387,
+     "formatted": "8 Nov 2025 18:43"
+    },
+    "created_at": {
+     "time": 1762627387,
+     "formatted": "8 Nov 2025 18:43"
+    }
+   }
+  ]
+ },
+ {
+  "id": 50875,
+  "title": "Retire Shita Ningyoushi No MMO Kikou Jojishi",
+  "slug": "retire-shita-ningyoushi-no-mmo-kikou-jojishi",
+  "cover": "/img/images/covers/a48e0431-d89b-42a0-8064-928f074f0893.png",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": true,
+  "color": false,
+  "is_project": true,
+  "total_views": 541849,
+  "rating": 7.5,
+  "lastChapters": [
+   {
+    "id": 696545,
+    "content_id": 50875,
+    "number": "5",
+    "slug": "retire-shita-ningyoushi-no-mmo-kikou-jojishi-chapter-5-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761116907,
+     "formatted": "22 Oct 2025 07:08"
+    },
+    "created_at": {
+     "time": 1761116907,
+     "formatted": "22 Oct 2025 07:08"
+    }
+   },
+   {
+    "id": 539294,
+    "content_id": 50875,
+    "number": "25",
+    "slug": "retire-shita-ningyoushi-no-mmo-kikou-jojishi-chapter-25-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761117010,
+     "formatted": "22 Oct 2025 07:10"
+    },
+    "created_at": {
+     "time": 1728041619,
+     "formatted": "4 Oct 2024 11:33"
+    }
+   },
+   {
+    "id": 330994,
+    "content_id": 50875,
+    "number": "24.2",
+    "slug": "retire-shita-ningyoushi-no-mmo-kikou-jojishi-chapter-24-2-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761117007,
+     "formatted": "22 Oct 2025 07:10"
+    },
+    "created_at": {
+     "time": 1692795936,
+     "formatted": "23 Aug 2023 13:05"
+    }
+   }
+  ]
+ },
+ {
+  "id": 48939,
+  "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?",
+  "slug": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta",
+  "cover": "/img/images/covers/a3079fa0-fefd-49cb-9027-063cc20dcecd.jpg",
+  "content_type": "comic",
+  "country_id": "JP",
+  "status": "ongoing",
+  "hot": false,
+  "color": false,
+  "is_project": false,
+  "total_views": 37009,
+  "rating": 0,
+  "lastChapters": [
+   {
+    "id": 48971,
+    "content_id": 48939,
+    "number": "31",
+    "slug": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta-chapter-31-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761162495,
+     "formatted": "22 Oct 2025 19:48"
+    },
+    "created_at": {
+     "time": 1600854993,
+     "formatted": "23 Sep 2020 09:56"
+    }
+   },
+   {
+    "id": 48970,
+    "content_id": 48939,
+    "number": "30",
+    "slug": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta-chapter-30-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761162493,
+     "formatted": "22 Oct 2025 19:48"
+    },
+    "created_at": {
+     "time": 1600426398,
+     "formatted": "18 Sep 2020 10:53"
+    }
+   },
+   {
+    "id": 48969,
+    "content_id": 48939,
+    "number": "29",
+    "slug": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta-chapter-29-bahasa-indonesia",
+    "updated_at": {
+     "time": 1761162491,
+     "formatted": "22 Oct 2025 19:48"
+    },
+    "created_at": {
+     "time": 1600426349,
+     "formatted": "18 Sep 2020 10:52"
+    }
+   }
+  ]
+ }
+]

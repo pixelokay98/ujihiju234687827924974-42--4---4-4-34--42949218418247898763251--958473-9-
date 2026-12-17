@@ -1,0 +1,51 @@
+[
+ {
+  "id": 11,
+  "count": 0,
+  "description": "",
+  "link": "https://secure.komikid.org/cache/clear/",
+  "name": "clear",
+  "slug": "clear",
+  "taxonomy": "cache",
+  "parent": 0,
+  "meta": [],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/cache/11",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/cache"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/taxonomies/cache"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/posts?cache=11"
+    },
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/manga?cache=11"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

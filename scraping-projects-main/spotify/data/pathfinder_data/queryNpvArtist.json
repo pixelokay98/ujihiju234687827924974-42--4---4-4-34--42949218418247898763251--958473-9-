@@ -1,0 +1,298 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "goods": {
+    "concerts": {
+     "items": [],
+     "totalCount": 0
+    }
+   },
+   "headerImage": {
+    "data": {
+     "__typename": "ImageV2",
+     "sources": [
+      {
+       "maxHeight": 640,
+       "maxWidth": 1494,
+       "url": "https://image-cdn-ak.spotifycdn.com/image/ab676186000001943b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "maxHeight": 1080,
+       "maxWidth": 1920,
+       "url": "https://i2o.scdn.co/image/ab676186000016673b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "maxHeight": 1080,
+       "maxWidth": 1920,
+       "url": "https://i2o.scdn.co/image/ab676186000016673b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "maxHeight": 641,
+       "maxWidth": 1495,
+       "url": "https://image-cdn-ak.spotifycdn.com/image/ab67618600009d803b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "maxHeight": 1140,
+       "maxWidth": 2660,
+       "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761860000eab13b4424dc244fb1e1f454ca2b"
+      }
+     ]
+    }
+   },
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "onPlatformReputationTrait": {
+    "verification": {
+     "aiPersona": null,
+     "isRegistered": true,
+     "isVerified": true
+    }
+   },
+   "profile": {
+    "biography": {
+     "text": "And, baby, that\u2019s sh0w business f0r y0u \u2764\ufe0f\u200d&#x1f525;",
+     "type": "AUTOBIOGRAPHY"
+    },
+    "externalLinks": {
+     "items": [
+      {
+       "name": "FACEBOOK",
+       "url": "https://facebook.com/TaylorSwift"
+      },
+      {
+       "name": "INSTAGRAM",
+       "url": "https://instagram.com/taylorswift"
+      },
+      {
+       "name": "TWITTER",
+       "url": "https://twitter.com/taylorswift13"
+      }
+     ]
+    },
+    "name": "Taylor Swift"
+   },
+   "stats": {
+    "followers": 167425296,
+    "monthlyListeners": 95963246,
+    "topCities": {
+     "items": [
+      {
+       "city": "Quezon City",
+       "country": "PH",
+       "numberOfListeners": 1288313,
+       "region": "00"
+      },
+      {
+       "city": "London",
+       "country": "GB",
+       "numberOfListeners": 1229931,
+       "region": "ENG"
+      },
+      {
+       "city": "Jakarta",
+       "country": "ID",
+       "numberOfListeners": 1066019,
+       "region": "JK"
+      },
+      {
+       "city": "S\u00e3o Paulo",
+       "country": "BR",
+       "numberOfListeners": 1060040,
+       "region": "SP"
+      },
+      {
+       "city": "Sydney",
+       "country": "AU",
+       "numberOfListeners": 1051337,
+       "region": "NSW"
+      }
+     ]
+    },
+    "worldRank": 6
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "visuals": {
+    "avatarImage": {
+     "sources": [
+      {
+       "height": 640,
+       "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+       "width": 640
+      },
+      {
+       "height": 160,
+       "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+       "width": 160
+      },
+      {
+       "height": 320,
+       "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+       "width": 320
+      }
+     ]
+    },
+    "gallery": {
+     "items": [
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd42bf054eaed60a69249718908",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd464d14cdfef28e4d6f1662b92",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd4cfb500c2d2059c6cf61f507c",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd409089d68fc0ca6159308501f",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6761670000ecd4e2ce92c3e52e64888165b515",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/c58123a1be80feff0618700a1513b935bb533534",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/53352eaa695ba3f9bdcb85f854db74647dbf13d5",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ff4274a6ba4a992bf6559b8a1c2ed89a88520277",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/0d210fdaebb1898d91d7fe4ee3d94e96474695aa",
+         "width": 640
+        }
+       ]
+      },
+      {
+       "sources": [
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/41b04a780de285bb7ddcb5762034a27f18f7ec14",
+         "width": 640
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "trackUnion": {
+   "__typename": "Track",
+   "associationsV3": {
+    "unmappedVideoTrackAssociations": {
+     "items": []
+    }
+   },
+   "canvas": null,
+   "creditsTrait": {
+    "contributors": {
+     "items": [
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Main Artist",
+       "roleGroup": {
+        "name": "Artist"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Composer",
+       "roleGroup": {
+        "name": "Composition & Lyrics"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": "https://artists.spotify.com/songwriter/1Pk7rcCDQIzm46M7Z50xDh"
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Lyricist",
+       "roleGroup": {
+        "name": "Composition & Lyrics"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": "https://artists.spotify.com/songwriter/1Pk7rcCDQIzm46M7Z50xDh"
+      }
+     ]
+    },
+    "sources": {
+     "items": [
+      {
+       "name": "Taylor Swift"
+      }
+     ]
+    }
+   },
+   "merch": {
+    "items": [],
+    "totalCount": 0
+   },
+   "relatedVideos": {
+    "__typename": "RelatedVideoPage",
+    "items": [],
+    "totalCount": 0
+   }
+  }
+ }
+}

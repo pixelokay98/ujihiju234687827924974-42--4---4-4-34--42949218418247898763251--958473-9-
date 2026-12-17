@@ -1,0 +1,19 @@
+{
+ "success": true,
+ "message": "Episode retrieved successfully",
+ "data": {
+  "episode": "1",
+  "id": 148630,
+  "series": {
+   "cover": "https://myanimelist.net/images/anime/2/88336l.jpg",
+   "id": 153308,
+   "judul": "Black Clover",
+   "url": "black-clover"
+  },
+  "series_id": 153308,
+  "thumbnail": "https://assets.animekita.org/thumbnails/2026/04/07/941fc4b0-853d-4c6b-97d1-0e2517a9a956.jpg",
+  "title": null,
+  "url": "al-153308-1"
+ },
+ "timestamp": 1796830567
+}

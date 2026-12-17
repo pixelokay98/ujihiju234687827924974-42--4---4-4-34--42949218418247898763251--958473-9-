@@ -1,0 +1,362 @@
+{
+  "created": "2026-12-09T02:44:50.684Z",
+  "count": 6001327,
+  "offset": 0,
+  "releases": [
+    {
+      "id": "38ee0a7f-7e14-4bf7-87cc-caebe056133b",
+      "score": 100,
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "27f40232-89c8-37c3-a316-e183847b61a0",
+      "count": 1,
+      "title": "Grace",
+      "status": "Official",
+      "text-representation": {
+        "language": "eng",
+        "script": "Latn"
+      },
+      "artist-credit": [
+        {
+          "name": "Tribes of Neurot",
+          "artist": {
+            "id": "187b6e7d-6186-41d3-aaba-76474713965e",
+            "name": "Tribes of Neurot",
+            "sort-name": "Tribes of Neurot"
+          }
+        }
+      ],
+      "release-group": {
+        "id": "153573bb-59c4-36e5-9fb9-1ff5fc25c4a4",
+        "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "title": "Grace",
+        "primary-type": "Album"
+      },
+      "date": "1999-07-13",
+      "country": "US",
+      "release-events": [
+        {
+          "date": "1999-07-13",
+          "area": {
+            "id": "489ce91b-6658-3307-9877-795b68554c98",
+            "name": "United States",
+            "sort-name": "United States",
+            "iso-3166-1-codes": [
+              "US"
+            ]
+          }
+        }
+      ],
+      "barcode": "658457100523",
+      "asin": "B00000JJ2D",
+      "label-info": [
+        {
+          "catalog-number": "5",
+          "label": {
+            "id": "90f4b73e-9367-4020-86c3-34ea4bb83014",
+            "name": "Neurot Recordings"
+          }
+        }
+      ],
+      "track-count": 11,
+      "media": [
+        {
+          "id": "19cb9dff-e8d9-3acd-a024-3641192f42c9",
+          "format": "CD",
+          "disc-count": 1,
+          "track-count": 11
+        }
+      ]
+    },
+    {
+      "id": "180b3fe3-4eb4-40c2-b65d-0d88de4d5f97",
+      "score": 100,
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+      "artist-credit-id": "7e85c78c-a783-3292-a703-3ad865a81d73",
+      "count": 2,
+      "title": ".hack//Liminality Original Soundtrack",
+      "status": "Official",
+      "packaging": "Jewel Case",
+      "text-representation": {
+        "language": "jpn",
+        "script": "Latn"
+      },
+      "artist-credit": [
+        {
+          "name": "梶浦由記",
+          "artist": {
+            "id": "67e344da-ec54-4e26-b2a4-8351d744a14c",
+            "name": "梶浦由記",
+            "sort-name": "Kajiura, Yuki"
+          }
+        }
+      ],
+      "release-group": {
+        "id": "eac2a470-d758-3fbe-a87e-f2e4be5d78e9",
+        "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+        "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "title": ".hack//Liminality Original Soundtrack",
+        "primary-type": "Album",
+        "secondary-types": [
+          "Soundtrack"
+        ],
+        "secondary-type-ids": [
+          "22a628ad-c082-3c4f-b1b6-d41665107b88"
+        ]
+      },
+      "date": "2002-09-21",
+      "country": "JP",
+      "release-events": [
+        {
+          "date": "2002-09-21",
+          "area": {
+            "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+            "name": "Japan",
+            "sort-name": "Japan",
+            "iso-3166-1-codes": [
+              "JP"
+            ]
+          }
+        }
+      ],
+      "barcode": "4988002437702",
+      "asin": "B00006HBQT",
+      "label-info": [
+        {
+          "catalog-number": "VIZL-70",
+          "label": {
+            "id": "f31e1603-a456-4397-950e-e1a051487f75",
+            "name": "Victor"
+          }
+        }
+      ],
+      "track-count": 24,
+      "media": [
+        {
+          "id": "94d397a2-6db4-3db8-afb1-a2a3c0d33608",
+          "format": "CD",
+          "disc-count": 3,
+          "track-count": 20
+        },
+        {
+          "id": "ff3f2d40-966c-37e9-b677-5827c15f8386",
+          "format": "CD",
+          "disc-count": 3,
+          "track-count": 4
+        }
+      ]
+    },
+    {
+      "id": "003e4113-6dac-445a-889c-62668ec9f675",
+      "score": 100,
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+      "artist-credit-id": "4ff3dba5-ab48-3e57-ba47-6720e8620ed7",
+      "count": 1,
+      "title": "Stunt",
+      "status": "Official",
+      "packaging": "Jewel Case",
+      "text-representation": {
+        "language": "eng",
+        "script": "Latn"
+      },
+      "artist-credit": [
+        {
+          "name": "Barenaked Ladies",
+          "artist": {
+            "id": "86e736b4-93e2-40ff-9e1c-fb7c63fef5f6",
+            "name": "Barenaked Ladies",
+            "sort-name": "Barenaked Ladies"
+          }
+        }
+      ],
+      "release-group": {
+        "id": "48981955-4c0d-3ade-b11c-d2e5f29ed981",
+        "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "title": "Stunt",
+        "primary-type": "Album"
+      },
+      "date": "1998-07-07",
+      "country": "US",
+      "release-events": [
+        {
+          "date": "1998-07-07",
+          "area": {
+            "id": "489ce91b-6658-3307-9877-795b68554c98",
+            "name": "United States",
+            "sort-name": "United States",
+            "iso-3166-1-codes": [
+              "US"
+            ]
+          }
+        }
+      ],
+      "barcode": "093624696322",
+      "asin": "B000007NDA",
+      "label-info": [
+        {
+          "catalog-number": "9 46963-2",
+          "label": {
+            "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+            "name": "Reprise Records"
+          }
+        }
+      ],
+      "track-count": 13,
+      "media": [
+        {
+          "id": "cdbe85bd-14de-3fcb-bf31-fe0c4b089659",
+          "format": "CD",
+          "disc-count": 7,
+          "track-count": 13
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "alternative rock"
+        }
+      ]
+    },
+    {
+      "id": "505ed899-6ccc-409b-9385-25a4f201951a",
+      "score": 100,
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+      "artist-credit-id": "7f9e9372-f297-3e24-a28c-f85c82dff94c",
+      "count": 1,
+      "title": "Never Mind the Camera Crew, Here’s the Loud Family",
+      "status": "Official",
+      "packaging": "Cassette Case",
+      "text-representation": {
+        "language": "eng",
+        "script": "Latn"
+      },
+      "artist-credit": [
+        {
+          "name": "The Loud Family",
+          "artist": {
+            "id": "7c7c564f-554f-4600-9f0f-ab0de3059315",
+            "name": "The Loud Family",
+            "sort-name": "Loud Family, The"
+          }
+        }
+      ],
+      "release-group": {
+        "id": "d1a4f0fa-1523-341d-ac72-417043a7c784",
+        "type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+        "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+        "title": "Never Mind the Camera Crew, Here’s the Loud Family",
+        "primary-type": "EP"
+      },
+      "date": "1993",
+      "country": "US",
+      "release-events": [
+        {
+          "date": "1993",
+          "area": {
+            "id": "489ce91b-6658-3307-9877-795b68554c98",
+            "name": "United States",
+            "sort-name": "United States",
+            "iso-3166-1-codes": [
+              "US"
+            ]
+          }
+        }
+      ],
+      "barcode": "",
+      "label-info": [
+        {
+          "catalog-number": "[none]",
+          "label": {
+            "id": "0dc156ed-4e11-4684-bd22-3b7982579a3b",
+            "name": "Alias Records"
+          }
+        }
+      ],
+      "track-count": 12,
+      "media": [
+        {
+          "id": "37a6241d-f88f-3191-9a94-dfea5f462c16",
+          "format": "Cassette",
+          "disc-count": 0,
+          "track-count": 12
+        }
+      ]
+    },
+    {
+      "id": "cd72b528-cae9-3881-9d7d-699820f75a97",
+      "score": 100,
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+      "artist-credit-id": "35c131d1-8262-38eb-af3f-3c1e8ccdcf4d",
+      "count": 1,
+      "title": ".hack//SIGN Original Soundtrack 2",
+      "status": "Official",
+      "packaging": "Jewel Case",
+      "text-representation": {
+        "language": "eng",
+        "script": "Latn"
+      },
+      "artist-credit": [
+        {
+          "name": "Yuki Kajiura",
+          "artist": {
+            "id": "67e344da-ec54-4e26-b2a4-8351d744a14c",
+            "name": "梶浦由記",
+            "sort-name": "Kajiura, Yuki"
+          }
+        }
+      ],
+      "release-group": {
+        "id": "ed3d13cf-183e-3300-aab5-f4dce256cc2b",
+        "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+        "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+        "title": ".hack//SIGN Original Sound & Song Track 2",
+        "primary-type": "Album",
+        "secondary-types": [
+          "Soundtrack"
+        ],
+        "secondary-type-ids": [
+          "22a628ad-c082-3c4f-b1b6-d41665107b88"
+        ]
+      },
+      "date": "2003-05-06",
+      "country": "US",
+      "release-events": [
+        {
+          "date": "2003-05-06",
+          "area": {
+            "id": "489ce91b-6658-3307-9877-795b68554c98",
+            "name": "United States",
+            "sort-name": "United States",
+            "iso-3166-1-codes": [
+              "US"
+            ]
+          }
+        }
+      ],
+      "barcode": "",
+      "label-info": [
+        {
+          "catalog-number": "2211-CD",
+          "label": {
+            "id": "ed3c8922-1f57-4c71-ad23-2d3ea928275f",
+            "name": "Bandai Entertainment"
+          }
+        }
+      ],
+      "track-count": 20,
+      "media": [
+        {
+          "id": "6291411b-3a6a-382f-a9db-f8a464566606",
+          "format": "CD",
+          "disc-count": 4,
+          "track-count": 20
+        }
+      ]
+    }
+  ]
+}

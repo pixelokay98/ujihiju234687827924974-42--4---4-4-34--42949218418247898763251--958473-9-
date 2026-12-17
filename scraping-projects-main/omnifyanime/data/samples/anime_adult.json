@@ -1,0 +1,170 @@
+{
+ "request": "GET /anime/adult?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "78",
+  "x-ratelimit-reset": "1796823800"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "a-kite-sub-indo",
+    "title": "A KITE",
+    "alt_titles": [
+     "Kite",
+     "Kite Remastered",
+     "Kite Remastered: Special Edition",
+     "A Kite Special Edition",
+     "A Kite: International Version",
+     "A カイト",
+     "ア カイト",
+     "カイト"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ByG_otnctpJ_YHmOaESEcBx7OM-3VWjF3OYYJ9s92z5sE9x_oK8Z1H-vRg7gROQoMQfU8KxnMZP4nYvJ3HVCmsJjEm4TzXgz_IjuRkiefeREVThDE5XR13JzCzrA5vEDh-vKaqYOJTF3c1WIfBnGEYO9ksCCfC0BXuXuU0TTPOmuIrTGSljIMk8gL4fBdekvQ912RoItR4Goi24vaqb_lwaIlEr0Xy_CDtYDOUMUvqAAPVI.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/6lkb0GoX_EiCIsWv9EACzATjKDUj5tEElN47Tg00Va_pSVSOtlmgiIwor9Z0JkUU5keFmGCxK54PLSfZXpcgDwgxur6-mytvEtXQJPufwotmqZaYMfLuX5h6mKLodLa7KYdeFxKfo7cIV3mfz4txwJsfUr5HikcWOEdcpB_dS7k-QrpqaxCZN1cZab_en1alSJgCMzOWKyHaYZmIRNa9i3o1pwq2b6BxyHtcGw.png",
+    "rating": "10.0",
+    "type": "OVA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Hentai"
+    ],
+    "is_adult": true,
+    "views": 22581,
+    "favorites": 403,
+    "current_episode": 1,
+    "available_qualities": []
+   },
+   {
+    "id": "araiya-san-ore-to-aitsu-ga-onnayu-de-sub-indo",
+    "title": "Araiya-san!: Ore to Aitsu ga Onnayu de!?",
+    "alt_titles": [
+     "Backwasher! -Her and I, in the Women's Bath!?-",
+     "洗い屋さん! ~俺とアイツが女湯で!?~",
+     "Miss Washer!: Her and I in Female Bath!?",
+     "Ella y Yo en el Baño de Mujeres",
+     "Backwasher! -Her and I",
+     "in the Women's Bath!?-"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ibLTFUWw2aFnmwhJnEs0J8YYwq_6eYnuGUVHGLzDBXipUsL-nxBPYjdddinWIAciHSH3jaFleMIHBqp7b7c4z3q4GQUsB_5pUGC_YJdUxuK21X1aoe5l02w2Q3aqYamOK8_pa0_foxrr4-9IwILW1fRH_RXLJN9K9JcirSWSGpwcM-tZcjhAOcdiK8n60XIOO0MRDRjWeW5j8Paz9IzzXhFiJ-aJhrEs_GjSgvU4HqS89Sid5po.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/dsyAYFKYdGAszZ3Bubgn-JN2FpsjL9WoDmod2-1in68y91eOsnzIptVkEAVnrt-u9LfBddW4CAD7TRJYe23sRO4ZiN5-M-q9kkk4UtSSnwijVJH1aStBD83CxO5X2Cxod8fgPhqW68mg8yqdohiy6PsrDiknR5a3SQCd8mPeBlnYrF-dXopKAWtq766JG_810r0_mPvPq-Vjujd-jfZDpz5eNrUX3NhCEOyOpSEjUw.png",
+    "rating": "7.7",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Comedy",
+     "Hentai",
+     "Romance"
+    ],
+    "is_adult": true,
+    "views": 12500,
+    "favorites": 254,
+    "current_episode": 8,
+    "available_qualities": []
+   },
+   {
+    "id": "skirt-no-naka-wa-kedamono-deshita-sub-indo",
+    "title": "Skirt no Naka wa Kedamono Deshita.",
+    "alt_titles": [
+     "A Predator in a Skirt",
+     "スカートの中はケダモノでした。",
+     "There Was a Beast Inside the Skirt.",
+     "A Wolf in Women's Clothing",
+     "Um Lobo de Saias"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/y4-SADJBO6sr3JwJHH19yaim7QXeg37fdbSZIrlHjxWtdJSwtyQIX46WCGU4X2KTap04Ufmm70BpsdubFmu37LUcdQrJ_aPpk7j5t4HUlyVoLOuTCItetI2wn6Je__hX9A71qzbjfAFTW4a1LV2kcxe-nrEnsx3Jgae47x2f-PBPCOhxPw32uoer-4NMg3_vsT0cd8jruoca-SEUtt7gC0qX41Y8A2cv9FlfSDXqROK61c4C4g.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/dN7FKFUOfRDG6PXqIkaRtUW_S-VTY48SYYRoz0SuyZqj_nJa1OSqqIkf8tvIPK2pHjqaArtGSqnLLin-zx3shkiV0FyRUQ-8NIwJKSTdybunyrSbqyGkuWsDN_Dvx3MrqRKtg-_HjhU5aluJJjqaYYCz7zSKkdVeL-DK5FgFYAx8BeQtNAjGMKaDf_4ImX6OQvAljGGsoog3FP1sn4Nsu98VeC8513bbMTryF757.png",
+    "rating": "8.0",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Ecchi",
+     "Hentai",
+     "Romance",
+     "Crossdressing"
+    ],
+    "is_adult": true,
+    "views": 11182,
+    "favorites": 97,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "souryo-to-majiwaru-shikiyoku-no-yoru-ni-sub-indo",
+    "title": "Souryo to Majiwaru Shikiyoku no Yoru ni...",
+    "alt_titles": [
+     "On a Lustful Night Mingling with a Priest",
+     "僧侶と交わる色欲の夜に...",
+     "Perdóname que he Pecado",
+     "Uma Noite Pecaminosa"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/lfYzPOSKAZN36_PpWtTlZCGrRi8Yzew2p7hnDatdPigDFlnSZxaMn5NO3a-W_PFHkU35iojw4bNGjgKjPaJ_aYBVnQbn0ire3CgYLthHvJGgg9tuKsb3VYKrrSnYQ5nZBADOJJyB-wzj5z7g2TwzzXSHA4wGG4QUjJLGeg7mqN4Pm61j51UD2u6BCXm_xeKJfAkvYPKdiwKtncjVgNRw9K-Vbw4hqx6seyNdrSvIht9Aq6u_gg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/vY4-Hi4gjRCEtItHIAA3EjJSpX3Z61ijPgmdfqfhFUsHldo8Z2_PeJ5uW73J1BH1j4GLuLVrSmb_xcDZZyRZ6A6LYsrgeogqr-Q2CbBIG_LqIr3qQ24ilrZcMn7JukFxY4AFai796_hazus-AJaiBvLx1jcuWHk1qWjMEQPpApSt8Dhj512gf6FN1JlnKuYepuiUcSWnubmPFg1g86NAJKi1gU3dgEtQP5Fy9cMF.png",
+    "rating": "10.0",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Ecchi",
+     "Hentai",
+     "Romance",
+     "Adult Cast"
+    ],
+    "is_adult": true,
+    "views": 8686,
+    "favorites": 43,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "triangle-heart-sazanami-joshi-ryo-sub-indo",
+    "title": "Triangle Heart: Sazanami Joshi Ryo",
+    "alt_titles": [
+     "Triangle Heart",
+     "とらいあんぐるハート ～さざなみ女子寮～",
+     "Triangle Heart: Sazanami Joshiryou"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/Gmo1ihKdSpjpPftaYx1Zz5JeuFbhMXDW7uaZa20sywHo6TTCnHauCDEiAJwFAFBYmEsEHwTXgC_KnDoDaMpKCQVDn9iWf_NyW2yA1Go0hy2Jeihjgd-PbJSgo9qbPopvf8LSkmDaYAH_vTy1QPXnmIT08pWgNO-cwQZzdnJ2suRjoYT3EMkVoG01zKJX6kOmhqmwr_q4lYETJtMu0MesM1678o2RAg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/Gmo1ihKdSpjpPftaYx1Zz5JeuFbhMXDW7uaZa20sywHo6TTCnHauCDEiAJwFAFBYmEsEHwTXgC_KnDoDaMpKCQVDn9iWf_NyW2yA1Go0hy2Jeihjgd-PbJSgo9qbPopvf8LSkmDaYAH_vTy1QPXnmIT08pWgNO-cwQZzdnJ2suRjoYT3EMkVoG01zKJX6kOmhqmwr_q4lYETJtMu0MesM1678o2RAg.png",
+    "rating": "10.0",
+    "type": "OVA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Hentai",
+     "Adult Cast"
+    ],
+    "is_adult": true,
+    "views": 1044,
+    "favorites": 5,
+    "current_episode": 5,
+    "available_qualities": []
+   }
+  ]
+ }
+}

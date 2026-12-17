@@ -1,0 +1,6 @@
+{
+  "method": "GET",
+  "path": "clan-catalog/colors",
+  "http": 200,
+  "body": "{\"status\":\"failed\",\"error\":\"Invalid Auth credential.\"}"
+}

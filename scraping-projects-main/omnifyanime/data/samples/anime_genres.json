@@ -1,0 +1,39 @@
+{
+  "request": "GET /anime/genres",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "79",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "data": [
+      {
+        "name": "2d",
+        "slug": "2d"
+      },
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Adult Cast",
+        "slug": "adult-cast"
+      },
+      {
+        "name": "Adventure",
+        "slug": "adventure"
+      },
+      {
+        "name": "Ai Generated",
+        "slug": "ai-generated"
+      }
+    ]
+  }
+}

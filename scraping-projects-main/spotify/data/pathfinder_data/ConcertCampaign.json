@@ -1,0 +1,75 @@
+{
+ "data": {
+  "concertCampaigns": {},
+  "lookupEntities": [
+   {
+    "visualIdentityTrait": {
+     "squareCoverImage": {
+      "extractedColorSet": {
+       "encoreBaseSetTextColor": {
+        "alpha": 255,
+        "blue": 128,
+        "green": 184,
+        "red": 216
+       },
+       "higherContrast": {
+        "backgroundBase": {
+         "alpha": 255,
+         "blue": 0,
+         "green": 47,
+         "red": 74
+        },
+        "textSubdued": {
+         "alpha": 255,
+         "blue": 144,
+         "green": 201,
+         "red": 233
+        }
+       }
+      },
+      "image": {
+       "data": {
+        "sources": [
+         {
+          "maxHeight": 640,
+          "maxWidth": 640,
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000075a0877ea8fa223c26f19aaef92d"
+         },
+         {
+          "maxHeight": 64,
+          "maxWidth": 64,
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000090d5877ea8fa223c26f19aaef92d"
+         },
+         {
+          "maxHeight": 300,
+          "maxWidth": 300,
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000ab87877ea8fa223c26f19aaef92d"
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  ],
+  "me": null
+ },
+ "errors": [
+  {
+   "message": "Exception while fetching data (/me) : User is not authorized",
+   "locations": [
+    {
+     "line": 1,
+     "column": 41
+    }
+   ],
+   "path": [
+    "me"
+   ],
+   "extensions": {
+    "classification": "DataFetchingException",
+    "service": "pathfinder"
+   }
+  }
+ ]
+}

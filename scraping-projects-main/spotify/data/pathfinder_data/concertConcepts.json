@@ -1,0 +1,155 @@
+{
+ "data": {
+  "concertConcepts": {
+   "items": [
+    {
+     "data": {
+      "name": "hip hop",
+      "uri": "spotify:concept:08Q9hhtRafUxsXWyH2Bo9V"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "soundtrack",
+      "uri": "spotify:concept:7MjEU7Eftk8cM2C9ZfRm4C"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "soul",
+      "uri": "spotify:concept:2buwwwd8eI6ig2PV1xa5QI"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "r&b",
+      "uri": "spotify:concept:2y6WRMEU4etZJDlqsxtPuW"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "metal",
+      "uri": "spotify:concept:59iaDYjiLlXK4pqorW3Ism"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "pop",
+      "uri": "spotify:concept:24pGOSaKeoU6bobuwqnMbJ"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "electronic",
+      "uri": "spotify:concept:0OBG1pylaHZZ2myejxJZ4c"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "latin",
+      "uri": "spotify:concept:5eYB5SFcX2lkafDGw6JAyu"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "edm",
+      "uri": "spotify:concept:0d5BcmOXdnNbXcgd7KiZrl"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "indie",
+      "uri": "spotify:concept:38nFUJJul7hsppaIVSfX00"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "punk",
+      "uri": "spotify:concept:4qLw1AlBkCb3VXnQTQ90bU"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "folk",
+      "uri": "spotify:concept:5AhQ6y6T4QFBaPKzHMhFMc"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "blues",
+      "uri": "spotify:concept:4wTaVLbBTZqzVNpt09ajRV"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "classical",
+      "uri": "spotify:concept:3VOLFsNo43xfpYkORaqDu2"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "jazz",
+      "uri": "spotify:concept:20I2RY3lC8SSF6jAuyrjSB"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "christian",
+      "uri": "spotify:concept:4S6nB8Cct2EXjljlyXHow4"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "spoken word",
+      "uri": "spotify:concept:1HSGlnwFcnWMBk1FlA5yCG"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "country",
+      "uri": "spotify:concept:585bj8LTwIfjpEXeOubeFw"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "rock",
+      "uri": "spotify:concept:3LiuRrANWrpeGfMuENUG04"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "reggae",
+      "uri": "spotify:concept:20DvwcEFQVPhXsnaDez4oD"
+     },
+     "weight": 0.0
+    },
+    {
+     "data": {
+      "name": "comedy",
+      "uri": "spotify:concept:6EKaLTkaiCpdgF82P1khdU"
+     },
+     "weight": 0.0
+    }
+   ]
+  }
+ }
+}

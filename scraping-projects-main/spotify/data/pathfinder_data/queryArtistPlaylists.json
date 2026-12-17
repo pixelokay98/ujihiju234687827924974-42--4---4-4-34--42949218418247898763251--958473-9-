@@ -1,0 +1,125 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift",
+    "playlistsV2": {
+     "items": [
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cdcef9bbc0ba7be550664fe13",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "And, baby, that\u2019s sh0w business f0r y0u \u2764\ufe0f\u200d\ud83d\udd25",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Taylor Swift"
+         }
+        },
+        "uri": "spotify:playlist:65uAjFTt4N8sEJeonhNOBL"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Everything <a href=\"https://www.taylorswift.com/\">Taylor Swift</a> Right Here",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c50c3581c282b1b2871248e85",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Taylor Swift Complete Collection",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Taylor Swift"
+         }
+        },
+        "uri": "spotify:playlist:4GtQVhGjAwcHFz82UKy3Ca"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "Songs From Lover Performed Live In Paris ",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c8810d6b470de5a439b491000",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "Live From Paris",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Taylor Swift"
+         }
+        },
+        "uri": "spotify:playlist:1Ew1IbrHjmNedkANLw1jdr"
+       }
+      },
+      {
+       "data": {
+        "__typename": "Playlist",
+        "description": "The complete setlist from the Taylor Swift reputation Stadium Tour including special guests",
+        "images": {
+         "items": [
+          {
+           "sources": [
+            {
+             "height": null,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cd17e192d4a08b8d87b6baa18",
+             "width": null
+            }
+           ]
+          }
+         ]
+        },
+        "name": "rep Tour and Friends",
+        "ownerV2": {
+         "data": {
+          "__typename": "User",
+          "name": "Taylor Swift"
+         }
+        },
+        "uri": "spotify:playlist:074AoVXFnnlKmSpz28uqe0"
+       }
+      }
+     ],
+     "totalCount": 4
+    }
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

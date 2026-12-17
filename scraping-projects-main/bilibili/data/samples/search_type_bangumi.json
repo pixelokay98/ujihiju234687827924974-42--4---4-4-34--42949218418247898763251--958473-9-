@@ -1,0 +1,7 @@
+{
+ "_request": "GET https://api.bilibili.com/x/web-interface/search/type params={'keyword': 'naruto', 'page': '1', 'search_type': 'media_bangumi', 'wts': '1796454980', 'w_rid': '72bba0dfd6ec416b122df1cfeecd5ef6'}",
+ "_http": 412,
+ "code": -412,
+ "message": "request was banned",
+ "ttl": 1
+}

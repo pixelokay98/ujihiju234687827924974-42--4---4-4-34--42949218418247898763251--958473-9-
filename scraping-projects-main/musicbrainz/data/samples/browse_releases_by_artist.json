@@ -1,0 +1,211 @@
+{
+  "release-count": 100,
+  "releases": [
+    {
+      "barcode": null,
+      "quality": "normal",
+      "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+      "packaging": "Cassette Case",
+      "status": "Official",
+      "date": "1992",
+      "cover-art-archive": {
+        "darkened": false,
+        "front": true,
+        "count": 1,
+        "artwork": true,
+        "back": false
+      },
+      "asin": null,
+      "release-events": [
+        {
+          "date": "1992",
+          "area": {
+            "iso-3166-1-codes": [
+              "ID"
+            ],
+            "type": null,
+            "type-id": null,
+            "name": "Indonesia",
+            "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089",
+            "sort-name": "Indonesia",
+            "disambiguation": ""
+          }
+        }
+      ],
+      "disambiguation": "",
+      "title": "Dewa 19",
+      "country": "ID",
+      "text-representation": {
+        "language": "ind",
+        "script": null
+      },
+      "id": "0c38fa76-1bd8-4784-b13c-2eba98097561",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+    },
+    {
+      "disambiguation": "",
+      "release-events": [
+        {
+          "area": {
+            "type": null,
+            "iso-3166-1-codes": [
+              "ID"
+            ],
+            "type-id": null,
+            "name": "Indonesia",
+            "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089",
+            "sort-name": "Indonesia",
+            "disambiguation": ""
+          },
+          "date": "1994"
+        }
+      ],
+      "id": "5bfd91e2-7511-4a67-9e76-1fb6b1210416",
+      "text-representation": {
+        "language": "ind",
+        "script": null
+      },
+      "country": "ID",
+      "title": "Format Masa Depan",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "quality": "normal",
+      "barcode": null,
+      "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+      "cover-art-archive": {
+        "darkened": false,
+        "front": false,
+        "count": 0,
+        "artwork": false,
+        "back": false
+      },
+      "date": "1994",
+      "status": "Official",
+      "packaging": "Cassette Case",
+      "asin": null
+    },
+    {
+      "id": "a35af229-5d4a-4ee0-8ef5-bf316503ed94",
+      "text-representation": {
+        "script": "Latn",
+        "language": "ind"
+      },
+      "country": "ID",
+      "title": "Pandawa Lima",
+      "release-events": [
+        {
+          "area": {
+            "type-id": null,
+            "type": null,
+            "iso-3166-1-codes": [
+              "ID"
+            ],
+            "disambiguation": "",
+            "sort-name": "Indonesia",
+            "name": "Indonesia",
+            "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089"
+          },
+          "date": "1997-01-25"
+        }
+      ],
+      "disambiguation": "",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "packaging-id": null,
+      "quality": "normal",
+      "barcode": null,
+      "asin": null,
+      "date": "1997-01-25",
+      "cover-art-archive": {
+        "count": 1,
+        "artwork": true,
+        "back": false,
+        "darkened": false,
+        "front": true
+      },
+      "status": "Official",
+      "packaging": null
+    },
+    {
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "country": "ID",
+      "text-representation": {
+        "language": "ind",
+        "script": "Latn"
+      },
+      "id": "cd329431-3ce7-471f-83e8-b8fc4bfabca2",
+      "title": "Terbaik Terbaik",
+      "disambiguation": "",
+      "release-events": [
+        {
+          "date": "1995-08-02",
+          "area": {
+            "disambiguation": "",
+            "sort-name": "Indonesia",
+            "name": "Indonesia",
+            "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089",
+            "type-id": null,
+            "iso-3166-1-codes": [
+              "ID"
+            ],
+            "type": null
+          }
+        }
+      ],
+      "asin": null,
+      "cover-art-archive": {
+        "front": true,
+        "darkened": false,
+        "back": false,
+        "count": 1,
+        "artwork": true
+      },
+      "date": "1995-08-02",
+      "packaging": "Jewel Case",
+      "status": "Official",
+      "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+      "barcode": null,
+      "quality": "normal"
+    },
+    {
+      "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+      "quality": "normal",
+      "barcode": null,
+      "asin": null,
+      "cover-art-archive": {
+        "back": false,
+        "artwork": true,
+        "count": 1,
+        "front": true,
+        "darkened": false
+      },
+      "date": "1994",
+      "status": "Official",
+      "packaging": "Jewel Case",
+      "id": "e14289ec-cbda-453c-b29c-b43d313ab16a",
+      "text-representation": {
+        "language": "ind",
+        "script": "Latn"
+      },
+      "country": "ID",
+      "title": "Format Masa Depan",
+      "disambiguation": "",
+      "release-events": [
+        {
+          "area": {
+            "disambiguation": "",
+            "sort-name": "Indonesia",
+            "name": "Indonesia",
+            "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089",
+            "type-id": null,
+            "type": null,
+            "iso-3166-1-codes": [
+              "ID"
+            ]
+          },
+          "date": "1994"
+        }
+      ],
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+    }
+  ],
+  "release-offset": 0
+}

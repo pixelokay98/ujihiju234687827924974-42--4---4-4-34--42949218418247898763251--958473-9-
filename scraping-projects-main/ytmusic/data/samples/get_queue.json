@@ -1,0 +1,175 @@
+{
+ "responseContext": {
+  "visitorData": "CgttbzE5LU84eG5oUSiIlcbYBjIKCgJVUxIEGgAgTA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMIxKHJwMa3mAMVxyQxBh13TgS4"
+ },
+ "queueDatas": [
+  {
+   "content": {
+    "playlistPanelVideoRenderer": {
+     "title": {
+      "runs": [
+       {
+        "text": "The Fate of Ophelia"
+       }
+      ]
+     },
+     "longBylineText": {
+      "runs": [
+       {
+        "text": "Taylor Swift",
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "browseEndpoint": "..."
+        }
+       },
+       {
+        "text": " • "
+       },
+       {
+        "text": "The Life of a Showgirl",
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "browseEndpoint": "..."
+        }
+       },
+       "... (5 items total)"
+      ]
+     },
+     "thumbnail": {
+      "thumbnails": [
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w60-h60-l90-rj",
+        "width": 60,
+        "height": 60
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w120-h120-l90-rj",
+        "width": 120,
+        "height": 120
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/ZpWD37EEQE_LVuQ_O03cRmz5mZA7jG0gKGLt-49uHNDX6DycysijGGSOX9woU-OfQR5jyahz3aEdmBmm3A=w180-h180-l90-rj",
+        "width": 180,
+        "height": 180
+       },
+       "... (6 items total)"
+      ]
+     },
+     "lengthText": {
+      "runs": [
+       {
+        "text": "3:47"
+       }
+      ],
+      "accessibility": {
+       "accessibilityData": {
+        "label": "3 minutes, 47 seconds"
+       }
+      }
+     },
+     "selected": false,
+     "navigationEndpoint": {
+      "clickTrackingParams": "CAEQyCAiEwjEocnAxreYAxXHJDEGHXdOBLgyA0JGYUjFnteg75bXuu4BmgEFCAwQ-B3KAQT3VFHq",
+      "watchEndpoint": {
+       "videoId": "7nVctvQVz0U",
+       "params": "OAHyAQIIAQ%3D%3D",
+       "watchEndpointMusicSupportedConfigs": {
+        "watchEndpointMusicConfig": {
+         "hasPersistentPlaylistPanel": "...",
+         "musicVideoType": "..."
+        }
+       }
+      }
+     },
+     "videoId": "7nVctvQVz0U",
+     "shortBylineText": {
+      "runs": [
+       {
+        "text": "Taylor Swift"
+       }
+      ]
+     },
+     "trackingParams": "CAEQyCAiEwjEocnAxreYAxXHJDEGHXdOBLg=",
+     "menu": {
+      "menuRenderer": {
+       "items": [
+        {
+         "menuNavigationItemRenderer": "..."
+        },
+        {
+         "menuServiceItemRenderer": "..."
+        },
+        {
+         "menuServiceItemRenderer": "..."
+        },
+        "... (11 items total)"
+       ],
+       "trackingParams": "CAEQyCAiEwjEocnAxreYAxXHJDEGHXdOBLg=",
+       "accessibility": {
+        "accessibilityData": {
+         "label": "..."
+        }
+       }
+      }
+     },
+     "canReorder": true,
+     "queueNavigationEndpoint": {
+      "clickTrackingParams": "CAEQyCAiEwjEocnAxreYAxXHJDEGHXdOBLjKAQT3VFHq",
+      "queueAddEndpoint": {
+       "queueTarget": {
+        "videoId": "7nVctvQVz0U"
+       },
+       "queueInsertPosition": "INSERT_AT_END",
+       "params": "Q0FJJTNE"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "trackingParams": "CAAQp9wCIhMIxKHJwMa3mAMVxyQxBh13TgS4ygEE91RR6g==",
+ "queueContextParams": "WgIgAXgB"
+}

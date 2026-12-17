@@ -1,0 +1,3210 @@
+{
+ "_http": 200,
+ "code": 0,
+ "message": "success",
+ "result": {
+  "list": [
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/38e2a273f528fd01c34f1fc4df0f69c64487efad.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "22.4亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/82db71cc4d22f9762791df37682b405c6d41c2f9.png",
+     "index_show": "更新至第1281话"
+    },
+    "rank": 1,
+    "rating": "8.8分",
+    "season_id": 33415,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/6c108526eade13d04882b803f1d1e0dfe2a1886e.png",
+    "stat": {
+     "danmaku": 23357054,
+     "follow": 3009257,
+     "series_follow": 9425730,
+     "view": 2240087170
+    },
+    "title": "名侦探柯南（中配）",
+    "url": "https://www.bilibili.com/bangumi/play/ss33415"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/6d8bd12e0e1ab2d4d5e8567bdba18240e75d7a1b.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "11.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i1.hdslb.com/bfs/archive/6510bd5442b5428a28a674d6bb075c9b9e655009.jpg",
+     "index_show": "全873话"
+    },
+    "rank": 2,
+    "rating": "9.8分",
+    "season_id": 6262,
+    "ss_horizontal_cover": "http://i1.hdslb.com/bfs/archive/6510bd5442b5428a28a674d6bb075c9b9e655009.jpg",
+    "stat": {
+     "danmaku": 3633011,
+     "follow": 1290816,
+     "series_follow": 4326266,
+     "view": 1171304782
+    },
+    "title": "蜡笔小新 第二季（中文）",
+    "url": "https://www.bilibili.com/bangumi/play/ss6262"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/087b862b772ee4e644478a36c757a26db476193d.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8.4亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/3b1040b733cb099150ea3ef99f5853af83969fdc.jpg",
+     "index_show": "全200话"
+    },
+    "rank": 3,
+    "rating": "9.9分",
+    "season_id": 38157,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/3b1040b733cb099150ea3ef99f5853af83969fdc.jpg",
+    "stat": {
+     "danmaku": 3468037,
+     "follow": 5188403,
+     "series_follow": 5676981,
+     "view": 835357125
+    },
+    "title": "银魂",
+    "url": "https://www.bilibili.com/bangumi/play/ss38157"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/aecbaaf4e3e36a2796684c2eff8ceb9b0f247c6d.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/aea10540dfc8dd6262a39cf405696e50e5b51972.jpg",
+     "index_show": "全171话"
+    },
+    "rank": 4,
+    "rating": "9.5分",
+    "season_id": 6422,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/aea10540dfc8dd6262a39cf405696e50e5b51972.jpg",
+    "stat": {
+     "danmaku": 3477185,
+     "follow": 3634999,
+     "series_follow": 3702859,
+     "view": 512915773
+    },
+    "title": "黑色四叶草",
+    "url": "https://www.bilibili.com/bangumi/play/ss6422"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/03cd3e02df47b9200cf566c1d4048baf26f504c8.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/954e4a5f4fc49b8fea4561373aed2263cc089fc0.png",
+     "index_show": "全26话"
+    },
+    "rank": 5,
+    "rating": "9.7分",
+    "season_id": 1635,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/954e4a5f4fc49b8fea4561373aed2263cc089fc0.png",
+    "stat": {
+     "danmaku": 3690190,
+     "follow": 5026404,
+     "series_follow": 5836195,
+     "view": 298037426
+    },
+    "title": "EVA 新世纪福音战士",
+    "url": "https://www.bilibili.com/bangumi/play/ss1635"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/91e9534cc55aa1a6dc959e7d6d33bde970208232.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "10.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/3dc584653544d580b95dc4e99c95595eda0348a8.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 6,
+    "rating": "9.7分",
+    "season_id": 34430,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/3dc584653544d580b95dc4e99c95595eda0348a8.jpg",
+    "stat": {
+     "danmaku": 5666162,
+     "follow": 13526991,
+     "series_follow": 14937340,
+     "view": 1027724774
+    },
+    "title": "咒术回战",
+    "url": "https://www.bilibili.com/bangumi/play/ss34430"
+   },
+   {
+    "badge": "限时免费",
+    "badge_info": {
+     "bg_color": "#FF7F24",
+     "bg_color_night": "#D66011",
+     "text": "限时免费"
+    },
+    "badge_type": 3,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/0c39256b7c701547a0ce7082740dc082a50c9e68.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/e92dacbae90a738ff2d8ee8dca5e009e81fa7d1d.png",
+     "index_show": "全167话"
+    },
+    "rank": 7,
+    "rating": "9.8分",
+    "season_id": 28324,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/e92dacbae90a738ff2d8ee8dca5e009e81fa7d1d.png",
+    "stat": {
+     "danmaku": 10912226,
+     "follow": 3539612,
+     "series_follow": 4717232,
+     "view": 577330053
+    },
+    "title": "犬夜叉",
+    "url": "https://www.bilibili.com/bangumi/play/ss28324"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/6a04c87e990ab74cd8d555ef45a863de0993b161.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "4.6亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/5c2332120fffc4fad6958d8554ce88b0f9becfa0.jpg",
+     "index_show": "全39话"
+    },
+    "rank": 8,
+    "rating": "9.8分",
+    "season_id": 5398,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/5c2332120fffc4fad6958d8554ce88b0f9becfa0.jpg",
+    "stat": {
+     "danmaku": 9564218,
+     "follow": 4055032,
+     "series_follow": 11081487,
+     "view": 463234927
+    },
+    "title": "JOJO的奇妙冒险 不灭钻石",
+    "url": "https://www.bilibili.com/bangumi/play/ss5398"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/f3ebb500b701a387f5abde67516c5c96bbd2faff.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "4.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/16ea11f27f397bc06a27b6d6729e94ad443fe62b.jpg",
+     "index_show": "全28话"
+    },
+    "rank": 9,
+    "rating": "9.9分",
+    "season_id": 46089,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/4ff39cafdb098aa3848a8dda72810b84e1fdd446.png",
+    "stat": {
+     "danmaku": 1383797,
+     "follow": 5633528,
+     "series_follow": 5745668,
+     "view": 446866150
+    },
+    "title": "葬送的芙莉莲",
+    "url": "https://www.bilibili.com/bangumi/play/ss46089"
+   },
+   {
+    "badge": "限时免费",
+    "badge_info": {
+     "bg_color": "#FF7F24",
+     "bg_color_night": "#D66011",
+     "text": "限时免费"
+    },
+    "badge_type": 3,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/e46cc26d95a6b09541a8bda484f041eebb474c1a.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/a3803614e182184d4255f574fd5e7eef7827b3d3.jpg",
+     "index_show": "全203话"
+    },
+    "rank": 10,
+    "rating": "9.9分",
+    "season_id": 1376,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/a3803614e182184d4255f574fd5e7eef7827b3d3.jpg",
+    "stat": {
+     "danmaku": 4981147,
+     "follow": 2646183,
+     "series_follow": 2647117,
+     "view": 323175607
+    },
+    "title": "家庭教师HITMAN REBORN!",
+    "url": "https://www.bilibili.com/bangumi/play/ss1376"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/6fda8e95e61db0157008fc293360117d904239e4.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/bf3016382df86d56021d699d481407aa5430b445.jpg",
+     "index_show": "全70话"
+    },
+    "rank": 11,
+    "rating": "9.8分",
+    "season_id": 3756,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/bf3016382df86d56021d699d481407aa5430b445.jpg",
+    "stat": {
+     "danmaku": 9539226,
+     "follow": 3302081,
+     "series_follow": 5457837,
+     "view": 274101380
+    },
+    "title": "百变小樱",
+    "url": "https://www.bilibili.com/bangumi/play/ss3756"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/88406f07db1dad1f2663b93f6035eeb222bde0b5.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/6fc5394b28b06f3fe9c367c4c1e38a25333a797b.png",
+     "index_show": "全50话"
+    },
+    "rank": 12,
+    "rating": "9.6分",
+    "season_id": 109700,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/87b018c72a1d9a7a0093db6c960ca1abf3be6284.jpg",
+    "stat": {
+     "danmaku": 680671,
+     "follow": 1538742,
+     "series_follow": 1722388,
+     "view": 196357794
+    },
+    "title": "假面骑士ZZZ",
+    "url": "https://www.bilibili.com/bangumi/play/ss109700"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d01e12f973bf6470491e2939d116878211837d.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1068.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/820fb3db41a260fe3f4192edfce673726d824725.png",
+     "index_show": "更新至第8话"
+    },
+    "rank": 13,
+    "rating": "8.8分",
+    "season_id": 113506,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/2c4be6939f008444a8c01230c4c28c32c2199b86.png",
+    "stat": {
+     "danmaku": 28981,
+     "follow": 5172045,
+     "series_follow": 5348902,
+     "view": 10685631
+    },
+    "title": "致不灭的你 第三季",
+    "url": "https://www.bilibili.com/bangumi/play/ss113506"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/d432ca132f5b8e8d72257704817f270595f92148.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/c0fa966ef05e15a52625a764b8c829b9a204c984.jpg",
+     "index_show": "全52话"
+    },
+    "rank": 14,
+    "rating": "9.9分",
+    "season_id": 38385,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/c0fa966ef05e15a52625a764b8c829b9a204c984.jpg",
+    "stat": {
+     "danmaku": 1607604,
+     "follow": 2025236,
+     "series_follow": 3433048,
+     "view": 280609332
+    },
+    "title": "迪迦奥特曼（中配）",
+    "url": "https://www.bilibili.com/bangumi/play/ss38385"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/8cf02211c3fefa4eccc7307ca4fab404707d0cf7.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/3e07d9404c39180cc3c184b1a4b4057cd59f33d6.png",
+     "index_show": "全24话"
+    },
+    "rank": 15,
+    "rating": "9.8分",
+    "season_id": 47083,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/47372c3fa648d32a6e47836560cffacd3ef03657.png",
+    "stat": {
+     "danmaku": 943553,
+     "follow": 3339445,
+     "series_follow": 3339391,
+     "view": 297074476
+    },
+    "title": "迷宫饭",
+    "url": "https://www.bilibili.com/bangumi/play/ss47083"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "ugc",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/1d74140b95a2d431d957cfd84d8e4303e8e2f416.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/017dde4e0d191529c994b0de38bc2b95082a1bc0.png",
+     "index_show": "全13话"
+    },
+    "rank": 16,
+    "rating": "9.7分",
+    "season_id": 5872,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/017dde4e0d191529c994b0de38bc2b95082a1bc0.png",
+    "stat": {
+     "danmaku": 103798,
+     "follow": 147213,
+     "series_follow": 577147,
+     "view": 101833805
+    },
+    "title": "越狱兔 第5季",
+    "url": "https://www.bilibili.com/bangumi/play/ss5872"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/41a63442ba47c07f3edeb8169b4d0cc217812e7f.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/52826e1c75fa86362ee767d6ee19848fd2de9bb0.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 17,
+    "rating": "9.7分",
+    "season_id": 80763,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/69d20636ac23c2df27932e99f28b7e879c066fbf.png",
+    "stat": {
+     "danmaku": 348255,
+     "follow": 3088753,
+     "series_follow": 3546382,
+     "view": 178181391
+    },
+    "title": "我独自升级 第二季 -起于暗影-",
+    "url": "https://www.bilibili.com/bangumi/play/ss80763"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/4179b4398bad6f92e876e352cae21be7b8ceb8bf.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "12.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/d84fb0c9b4e5fa163f10ce6819becfaefa4f02c9.jpg",
+     "index_show": "全26话"
+    },
+    "rank": 18,
+    "rating": "9.7分",
+    "season_id": 26801,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/8a98a9c685766f5f2dd1cfc8912d26af6c6ba470.png",
+    "stat": {
+     "danmaku": 11232896,
+     "follow": 14643086,
+     "series_follow": 20218813,
+     "view": 1266886164
+    },
+    "title": "鬼灭之刃",
+    "url": "https://www.bilibili.com/bangumi/play/ss26801"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/eb4f17335f48951945fb9da47e6ee0bc65fa2fbb.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "4.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/5957e30ec615935e50fd88ab8dec15d4d24a1aa9.jpg",
+     "index_show": "全120话"
+    },
+    "rank": 19,
+    "rating": "9.6分",
+    "season_id": 5070,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/5957e30ec615935e50fd88ab8dec15d4d24a1aa9.jpg",
+    "stat": {
+     "danmaku": 1352548,
+     "follow": 2368979,
+     "series_follow": 6220015,
+     "view": 409616864
+    },
+    "title": "齐木楠雄的灾难（日播&精选版）",
+    "url": "https://www.bilibili.com/bangumi/play/ss5070"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/1e506c6fd985c85a4f72f865d581d2875a0f318a.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "https://i0.hdslb.com/bfs/bangumi/image/635209ec9078e9d624393645e15427af50e80b25.png",
+     "index_show": "全22话"
+    },
+    "rank": 20,
+    "rating": "9.0分",
+    "season_id": 76122,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/9259eb61c3f30e7d61bc2fc15e7f2b93bb21b302.png",
+    "stat": {
+     "danmaku": 250677,
+     "follow": 1715322,
+     "series_follow": 1715271,
+     "view": 131746767
+    },
+    "title": "坂本日常",
+    "url": "https://www.bilibili.com/bangumi/play/ss76122"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/7c9002f893f1a9debde1c38b860d64ef31c20d03.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.6亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/4a698f1c6c5d609aa68fcc8f9b1c9432277fdd4f.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 21,
+    "rating": "9.9分",
+    "season_id": 24581,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/4a698f1c6c5d609aa68fcc8f9b1c9432277fdd4f.jpg",
+    "stat": {
+     "danmaku": 1192521,
+     "follow": 5743620,
+     "series_follow": 6047275,
+     "view": 259255485
+    },
+    "title": "碧蓝之海",
+    "url": "https://www.bilibili.com/bangumi/play/ss24581"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/767c2e58f5fe2622cfae15597c91d66b9b19b77e.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3612.9万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/b3fe08096e5a3508c7f78d90d7a223185ecaecb1.png",
+     "index_show": "全45话"
+    },
+    "rank": 22,
+    "rating": "9.8分",
+    "season_id": 88050,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/1ceadfe2978720cca268c0a6dde670adcea129b2.png",
+    "stat": {
+     "danmaku": 224035,
+     "follow": 777737,
+     "series_follow": 1136304,
+     "view": 36128893
+    },
+    "title": "假面骑士艾克赛德",
+    "url": "https://www.bilibili.com/bangumi/play/ss88050"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/d9d6284e0919ecfda41981c1f9119f993db62935.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/0704d6d6a19675f35bdcbe77b8c161e7d793fb33.png",
+     "index_show": "全12话"
+    },
+    "rank": 23,
+    "rating": "9.9分",
+    "season_id": 43164,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/3d50e0771eb82155549e29ddd41dd2d19e2fc377.png",
+    "stat": {
+     "danmaku": 1040862,
+     "follow": 4967893,
+     "series_follow": 4984489,
+     "view": 224762566
+    },
+    "title": "孤独摇滚！",
+    "url": "https://www.bilibili.com/bangumi/play/ss43164"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/f50a08cc1562f2c1e933b656c00db3fcafd110e9.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8.9亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/9dad909d42cc0fa9240fa65e90199f8b95ff5f19.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 24,
+    "rating": "9.7分",
+    "season_id": 41410,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/9f4c54037441f5c011b0ff36756bcafba437dc70.png",
+    "stat": {
+     "danmaku": 3472900,
+     "follow": 12980627,
+     "series_follow": 14156138,
+     "view": 893308724
+    },
+    "title": "间谍过家家",
+    "url": "https://www.bilibili.com/bangumi/play/ss41410"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/2401194206102b658feafd0d7d92a6abfd7bccd1.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "74.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/68fba26ccdd4f7cddb8f266bea3cd1c9bfe0d5b3.jpg",
+     "index_show": "全19话"
+    },
+    "rank": 25,
+    "rating": "",
+    "season_id": 332588,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/3d97a70d8824ed395995ae09c7d0274db055ea11.jpg",
+    "stat": {
+     "danmaku": 233,
+     "follow": 138617,
+     "series_follow": 157636,
+     "view": 742503
+    },
+    "title": "功夫熊猫：神龙骑士 第二季 中文配音",
+    "url": "https://www.bilibili.com/bangumi/play/ss332588"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/7edad1244ad72416dd576866e0513665f2fc9f40.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/d96ed39701cf941f3301fc7ea2adf2954bb4db44.png",
+     "index_show": "全13话"
+    },
+    "rank": 26,
+    "rating": "9.8分",
+    "season_id": 42105,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/2719084adaed21fd49d9fd9ecd2fc7b304a06b3a.png",
+    "stat": {
+     "danmaku": 337927,
+     "follow": 2466925,
+     "series_follow": 2466911,
+     "view": 152649055
+    },
+    "title": "奇幻世界舅舅",
+    "url": "https://www.bilibili.com/bangumi/play/ss42105"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/96f9aeb74c9646c318f25bba798462061bd800d7.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/17f82e01fb421d8f5c79ad1cd2353ad35a0af917.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 27,
+    "rating": "7.9分",
+    "season_id": 48011,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/aa87c14bdec6153ca829018c9b082dd1a4b8c62a.png",
+    "stat": {
+     "danmaku": 953100,
+     "follow": 2526584,
+     "series_follow": 2526568,
+     "view": 174619657
+    },
+    "title": "不时用俄语小声说真心话的邻桌艾莉同学",
+    "url": "https://www.bilibili.com/bangumi/play/ss48011"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/c897c607f6d2e40a18cb9656aed48ea26c252721.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/3084d386201bfc7b9403bdf76b74e150c77c43cc.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 28,
+    "rating": "9.3分",
+    "season_id": 6311,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/3084d386201bfc7b9403bdf76b74e150c77c43cc.jpg",
+    "stat": {
+     "danmaku": 2237354,
+     "follow": 4204625,
+     "series_follow": 4204614,
+     "view": 195094066
+    },
+    "title": "笨女孩",
+    "url": "https://www.bilibili.com/bangumi/play/ss6311"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/85c6e348a00a54d0b86d538efb186e006a027e21.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/7f0224475479de0225ff4547d297516a54c83299.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 29,
+    "rating": "9.8分",
+    "season_id": 29325,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/7f0224475479de0225ff4547d297516a54c83299.jpg",
+    "stat": {
+     "danmaku": 2909405,
+     "follow": 6835888,
+     "series_follow": 9288484,
+     "view": 279260201
+    },
+    "title": "某科学的超电磁炮T",
+    "url": "https://www.bilibili.com/bangumi/play/ss29325"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/9ae207910892d1fdf9924c73b15df2e42e256f87.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/24062e83c2e1daae2de676434a1ab04b5a8c428a.jpg",
+     "index_show": "全224话"
+    },
+    "rank": 30,
+    "rating": "9.8分",
+    "season_id": 3054,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/24062e83c2e1daae2de676434a1ab04b5a8c428a.jpg",
+    "stat": {
+     "danmaku": 3059076,
+     "follow": 1028490,
+     "series_follow": 1044047,
+     "view": 181792852
+    },
+    "title": "游戏王 怪兽之决斗",
+    "url": "https://www.bilibili.com/bangumi/play/ss3054"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/23fabc7d3b53912eb53672ffb6b5379d77b97980.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/9df30c677f5fe88aefac385430bd169cfee59a3f.png",
+     "index_show": "全13话"
+    },
+    "rank": 31,
+    "rating": "7.2分",
+    "season_id": 73081,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/b427d9aa7b19fbdecb616fca407bb1256a2a13c2.png",
+    "stat": {
+     "danmaku": 1313443,
+     "follow": 1951027,
+     "series_follow": 2605902,
+     "view": 132078708
+    },
+    "title": "颂乐人偶",
+    "url": "https://www.bilibili.com/bangumi/play/ss73081"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/b5a2aa72eefbd6a9d14c637debc4369322ba2ad0.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5162.4万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/image/8d2a213ecaf2db4797763bd824201a79cf2fe4d9.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 32,
+    "rating": "9.8分",
+    "season_id": 419,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/8d2a213ecaf2db4797763bd824201a79cf2fe4d9.jpg",
+    "stat": {
+     "danmaku": 740651,
+     "follow": 2126516,
+     "series_follow": 2140517,
+     "view": 51623537
+    },
+    "title": "斩服少女",
+    "url": "https://www.bilibili.com/bangumi/play/ss419"
+   },
+   {
+    "badge": "限时免费",
+    "badge_info": {
+     "bg_color": "#FF7F24",
+     "bg_color_night": "#D66011",
+     "text": "限时免费"
+    },
+    "badge_type": 3,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/02b276cba94619481b5664965b5492ad8d52479c.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/3be5cd23503e77256226307a387e37067c3c7bd5.jpg",
+     "index_show": "全9话"
+    },
+    "rank": 33,
+    "rating": "9.7分",
+    "season_id": 241806,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/a302a2abcc1275466a8b4220eb7e200b9c6ad4c1.png",
+    "stat": {
+     "danmaku": 1016469,
+     "follow": 285975,
+     "series_follow": 586360,
+     "view": 107276269
+    },
+    "title": "神奇数字马戏团 中文配音",
+    "url": "https://www.bilibili.com/bangumi/play/ss241806"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/4b2547ffdd6f40f997454b37c0ad48624a1730d9.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.9亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/abd73454a14c099d9ea5b6cad497b1b4611790ed.png",
+     "index_show": "全25话"
+    },
+    "rank": 34,
+    "rating": "9.8分",
+    "season_id": 41417,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/c989d496e3a075e8bc134b0d4d53d6ca5c2ae634.jpg",
+    "stat": {
+     "danmaku": 1527790,
+     "follow": 5448420,
+     "series_follow": 5448368,
+     "view": 285239068
+    },
+    "title": "夏日重现",
+    "url": "https://www.bilibili.com/bangumi/play/ss41417"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/0ede47280762947ab83ce1a8269ce05f2b0a87e6.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/7418649a0e8c1ab4396a130343f788b95430d1f9.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 35,
+    "rating": "9.7分",
+    "season_id": 28625,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/7418649a0e8c1ab4396a130343f788b95430d1f9.jpg",
+    "stat": {
+     "danmaku": 1594146,
+     "follow": 5311303,
+     "series_follow": 5311289,
+     "view": 206963212
+    },
+    "title": "这个勇者明明超强却过分慎重",
+    "url": "https://www.bilibili.com/bangumi/play/ss28625"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/a2339a1ed03b162a049864c9075b70b2b8b3fc9d.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5869.2万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/cb88f590f1c405269b14642308284cbd4de920c9.png",
+     "index_show": "全12话"
+    },
+    "rank": 36,
+    "rating": "9.8分",
+    "season_id": 129142,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/a233e9cc64fff04dc779268a4e52a2f829bb60cf.png",
+    "stat": {
+     "danmaku": 236792,
+     "follow": 1370678,
+     "series_follow": 1370678,
+     "view": 58692318
+    },
+    "title": "正相反的你与我",
+    "url": "https://www.bilibili.com/bangumi/play/ss129142"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/92d815e4dce3818bb96d8c41ac02dea3da528d04.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/9a21c7de597fe535e3c898e8202a8ae07415157b.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 37,
+    "rating": "9.9分",
+    "season_id": 2727,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/9a21c7de597fe535e3c898e8202a8ae07415157b.jpg",
+    "stat": {
+     "danmaku": 2028497,
+     "follow": 2979968,
+     "series_follow": 3202809,
+     "view": 183723207
+    },
+    "title": "排球少年！！",
+    "url": "https://www.bilibili.com/bangumi/play/ss2727"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/d15c7b1a5b6e90abeea78844ff97f9443fc2588c.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8119.8万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/e1e4cb64bd080ff240cdce4304f561d9a1b95adb.jpg",
+     "index_show": "全14话"
+    },
+    "rank": 38,
+    "rating": "9.7分",
+    "season_id": 281,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/e1e4cb64bd080ff240cdce4304f561d9a1b95adb.jpg",
+    "stat": {
+     "danmaku": 1654177,
+     "follow": 3464012,
+     "series_follow": 3488578,
+     "view": 81198101
+    },
+    "title": "甘城光辉游乐园",
+    "url": "https://www.bilibili.com/bangumi/play/ss281"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/af25584f07966355271139cd8ea8d1a83be14a6b.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1414.2万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/9a6a852bd01cbf2d6f8445fe3aa9bbc7601452a5.gif",
+     "index_show": "全26话"
+    },
+    "rank": 39,
+    "rating": "9.7分",
+    "season_id": 1446,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/9a6a852bd01cbf2d6f8445fe3aa9bbc7601452a5.gif",
+    "stat": {
+     "danmaku": 223610,
+     "follow": 470709,
+     "series_follow": 493953,
+     "view": 14141932
+    },
+    "title": "校园迷糊大王",
+    "url": "https://www.bilibili.com/bangumi/play/ss1446"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/9477f8b8f2e9fefa328f8f9e3f6f6cc1e00d5aa9.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/57b7b1e4d21794cc8c69dde2864d858a674ae7a8.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 40,
+    "rating": "9.4分",
+    "season_id": 33800,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/57b7b1e4d21794cc8c69dde2864d858a674ae7a8.jpg",
+    "stat": {
+     "danmaku": 1101122,
+     "follow": 2784288,
+     "series_follow": 2784283,
+     "view": 123470680
+    },
+    "title": "宇崎学妹想要玩！",
+    "url": "https://www.bilibili.com/bangumi/play/ss33800"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/fffe7786ff143105dd859196181815bbb2dd5ade.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/81f068f4e04cc4c994bd3d22ee6191a2b2a8b9c8.jpg",
+     "index_show": "全26话"
+    },
+    "rank": 41,
+    "rating": "9.9分",
+    "season_id": 844,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/8fcd40fddd94fc6effb05941d79af02ad229f1e1.png",
+    "stat": {
+     "danmaku": 1454397,
+     "follow": 4484136,
+     "series_follow": 4484090,
+     "view": 123723371
+    },
+    "title": "日常",
+    "url": "https://www.bilibili.com/bangumi/play/ss844"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/fcdb9db0cc3f5c0c3aaa4ca1a9ddea6c121db471.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.6亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/2e7bfe82a1263ceda22140a4a245158ce73d534d.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 42,
+    "rating": "9.7分",
+    "season_id": 4452,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/2e7bfe82a1263ceda22140a4a245158ce73d534d.jpg",
+    "stat": {
+     "danmaku": 8646750,
+     "follow": 4483037,
+     "series_follow": 8932105,
+     "view": 256122848
+    },
+    "title": "刀剑神域",
+    "url": "https://www.bilibili.com/bangumi/play/ss4452"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/5f2c8dacce35a1e9b2046864b94cdb6057539b1c.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i1.hdslb.com/bfs/archive/d6669e485ff4155f12db2cb98c1c3799cc83d245.jpg",
+     "index_show": "全178话"
+    },
+    "rank": 43,
+    "rating": "9.7分",
+    "season_id": 5281,
+    "ss_horizontal_cover": "http://i1.hdslb.com/bfs/archive/d6669e485ff4155f12db2cb98c1c3799cc83d245.jpg",
+    "stat": {
+     "danmaku": 1834168,
+     "follow": 732810,
+     "series_follow": 1172957,
+     "view": 109205450
+    },
+    "title": "网球王子",
+    "url": "https://www.bilibili.com/bangumi/play/ss5281"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/039c4e0b14e27c7a9e5cce2f20a6efd3c8909401.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/d69084e93b9cc482f996540bfa686b4d4febdfb3.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 44,
+    "rating": "9.8分",
+    "season_id": 36198,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/d69084e93b9cc482f996540bfa686b4d4febdfb3.jpg",
+    "stat": {
+     "danmaku": 2874419,
+     "follow": 8984718,
+     "series_follow": 9392252,
+     "view": 346488065
+    },
+    "title": "堀与宫村",
+    "url": "https://www.bilibili.com/bangumi/play/ss36198"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/3ca7e8ee8571ba659f7b519b6ebae777a2efde88.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "7486.8万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/ad7de922cff960771b8852ae2fffc4b01d44dbb4.png",
+     "index_show": "全24话"
+    },
+    "rank": 45,
+    "rating": "9.2分",
+    "season_id": 102255,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/9168e8d45c8cd5702d7fa455405626b0bd0be42f.png",
+    "stat": {
+     "danmaku": 242763,
+     "follow": 1251927,
+     "series_follow": 1251927,
+     "view": 74868119
+    },
+    "title": "咔嗒咔嗒",
+    "url": "https://www.bilibili.com/bangumi/play/ss102255"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/433fceda3574bb232ab7091cf9aacc049678e96a.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "7620.9万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/f58f7c2f160d4cedb4979274efe0a3f891575783.png",
+     "index_show": "全13话"
+    },
+    "rank": 46,
+    "rating": "9.6分",
+    "season_id": 102173,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/273b6996ab5a9f760758df6691f50ef2d67f2f5e.png",
+    "stat": {
+     "danmaku": 450680,
+     "follow": 2322979,
+     "series_follow": 2322961,
+     "view": 76209199
+    },
+    "title": "薰香花朵凛然绽放",
+    "url": "https://www.bilibili.com/bangumi/play/ss102173"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/c3c68d569810a1eec76d878ae39f62e8c0096d3e.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/ddd20fd3b2fcfe9e613ff0cc95dff6f674125251.jpg",
+     "index_show": "全27话"
+    },
+    "rank": 47,
+    "rating": "9.9分",
+    "season_id": 1173,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/ddd20fd3b2fcfe9e613ff0cc95dff6f674125251.jpg",
+    "stat": {
+     "danmaku": 2401072,
+     "follow": 2176883,
+     "series_follow": 4453657,
+     "view": 116308993
+    },
+    "title": "轻音少女 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss1173"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/7bb44950773cc46fc4eeb7373f95e9dc87f56e8b.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2946万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/031c3a0d9e72d1d780e5b1126a15a7ecd1c51057.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 48,
+    "rating": "8.9分",
+    "season_id": 113353,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/85759b27a1414004908109f83fe1047d1d907641.png",
+    "stat": {
+     "danmaku": 84748,
+     "follow": 719594,
+     "series_follow": 719594,
+     "view": 29460316
+    },
+    "title": "最后可以再拜托您一件事吗？",
+    "url": "https://www.bilibili.com/bangumi/play/ss113353"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/834bdb5d36c401179b9e91fdc1de520a6664c2a7.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8888.9万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/394e92f51c731f8b5989eebe91b9cc96cc98b68d.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 49,
+    "rating": "9.9分",
+    "season_id": 80512,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/aa9f5e2525df94bc21f780d18b118ea9afc34f25.png",
+    "stat": {
+     "danmaku": 307061,
+     "follow": 5036264,
+     "series_follow": 5482360,
+     "view": 88889275
+    },
+    "title": "Ｄｒ．ＳＴＯＮＥ 石纪元 (第四季)",
+    "url": "https://www.bilibili.com/bangumi/play/ss80512"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/eaf98014ea79749630d88247a09818aaaff85a4e.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2681.4万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/3fd50393be659f1e98cf7fde6391a6d04dd3dc7a.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 50,
+    "rating": "9.8分",
+    "season_id": 631,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/3fd50393be659f1e98cf7fde6391a6d04dd3dc7a.jpg",
+    "stat": {
+     "danmaku": 272802,
+     "follow": 1234798,
+     "series_follow": 1349056,
+     "view": 26814153
+    },
+    "title": "学生会的一己之见",
+    "url": "https://www.bilibili.com/bangumi/play/ss631"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/7fcaa0e98b561611538ae4deba7949cec4ca39a8.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/1c28cda75a3ac5b1b3995c933295dc09a8b9ca1a.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 51,
+    "rating": "9.8分",
+    "season_id": 2539,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/1c28cda75a3ac5b1b3995c933295dc09a8b9ca1a.jpg",
+    "stat": {
+     "danmaku": 3021323,
+     "follow": 4102093,
+     "series_follow": 4972500,
+     "view": 146405746
+    },
+    "title": "魔法少女小圆",
+    "url": "https://www.bilibili.com/bangumi/play/ss2539"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/09533e0b510630235326a818adabb6c64c1abce2.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/7c4ff0e9cececfc11c4fa82bac6e0fcc919cf9fe.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 52,
+    "rating": "9.7分",
+    "season_id": 34412,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/7c4ff0e9cececfc11c4fa82bac6e0fcc919cf9fe.jpg",
+    "stat": {
+     "danmaku": 1454883,
+     "follow": 4928175,
+     "series_follow": 4928144,
+     "view": 149620383
+    },
+    "title": "魔女之旅",
+    "url": "https://www.bilibili.com/bangumi/play/ss34412"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/a4c0e0ccc44fe3949a734f546cf5bb07da925bad.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/88211e0d1618b8aa5b48267e77d91c1f25279d4c.jpg",
+     "index_show": "全28话"
+    },
+    "rank": 53,
+    "rating": "9.4分",
+    "season_id": 25739,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/88211e0d1618b8aa5b48267e77d91c1f25279d4c.jpg",
+    "stat": {
+     "danmaku": 5194214,
+     "follow": 8029184,
+     "series_follow": 11007639,
+     "view": 532716482
+    },
+    "title": "关于我转生变成史莱姆这档事",
+    "url": "https://www.bilibili.com/bangumi/play/ss25739"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/451037aabcdce0379752e087720673609894161a.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/d804b8c3837f7d4b720fb23dfcc89fe77f9c7e8b.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 54,
+    "rating": "9.8分",
+    "season_id": 26274,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/d804b8c3837f7d4b720fb23dfcc89fe77f9c7e8b.jpg",
+    "stat": {
+     "danmaku": 4975144,
+     "follow": 8576199,
+     "series_follow": 10830787,
+     "view": 320905193
+    },
+    "title": "辉夜大小姐想让我告白～天才们的恋爱头脑战～",
+    "url": "https://www.bilibili.com/bangumi/play/ss26274"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/ef60e620eb507d48c1e8e6002728fae4553f9161.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/c9cfd7e666b41f46554ba9f2e62684fb5b902158.jpg",
+     "index_show": "全22话"
+    },
+    "rank": 55,
+    "rating": "9.5分",
+    "season_id": 28320,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/c9cfd7e666b41f46554ba9f2e62684fb5b902158.jpg",
+    "stat": {
+     "danmaku": 1786136,
+     "follow": 5139634,
+     "series_follow": 6111470,
+     "view": 205764327
+    },
+    "title": "命运-冠位指定 绝对魔兽战线 巴比伦尼亚",
+    "url": "https://www.bilibili.com/bangumi/play/ss28320"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/70f18db49c45e7d338f95602f4c12d97e26479f9.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5302.8万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/f1f6815df4148e015c2dff01af73149891bf8ac3.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 56,
+    "rating": "9.9分",
+    "season_id": 1293,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/f1f6815df4148e015c2dff01af73149891bf8ac3.jpg",
+    "stat": {
+     "danmaku": 723091,
+     "follow": 1967658,
+     "series_follow": 1976459,
+     "view": 53028329
+    },
+    "title": "幸运星",
+    "url": "https://www.bilibili.com/bangumi/play/ss1293"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/ffcbbb5536dee729d14413a840556a8a4fbcdd6c.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8283万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/2982faf11e087c4bdd7b3a13d3faa688badc23bc.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 57,
+    "rating": "9.8分",
+    "season_id": 75,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/2982faf11e087c4bdd7b3a13d3faa688badc23bc.jpg",
+    "stat": {
+     "danmaku": 2730150,
+     "follow": 2809773,
+     "series_follow": 3217821,
+     "view": 82830316
+    },
+    "title": "黑执事",
+    "url": "https://www.bilibili.com/bangumi/play/ss75"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/f33f5f6c337e595e4bb9d71c0c67c1994a44f975.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "4078万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/bcf07f620a2acc206d6890b5821140f45cc4f38a.png",
+     "index_show": "全12话"
+    },
+    "rank": 58,
+    "rating": "9.7分",
+    "season_id": 102181,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/9ccc2c0e31aa53dbcb5c214f6594ac205371fbff.png",
+    "stat": {
+     "danmaku": 156154,
+     "follow": 1215502,
+     "series_follow": 1215484,
+     "view": 40779838
+    },
+    "title": "光死去的夏天",
+    "url": "https://www.bilibili.com/bangumi/play/ss102181"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/e8fbca40bea8756466768a7702fbab05516f8e07.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/d241aa038b119d4cbc0da85ee08da3aa3a635d79.jpg",
+     "index_show": "全28话"
+    },
+    "rank": 59,
+    "rating": "9.8分",
+    "season_id": 38397,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/d241aa038b119d4cbc0da85ee08da3aa3a635d79.jpg",
+    "stat": {
+     "danmaku": 538955,
+     "follow": 1161157,
+     "series_follow": 3310740,
+     "view": 131272157
+    },
+    "title": "泽塔奥特曼",
+    "url": "https://www.bilibili.com/bangumi/play/ss38397"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/8ea97c7f910a8c62f5c075576037ebb088472d0d.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2717.2万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/ac253e49039497271bedbf4f8c1213140587a6b7.jpg",
+     "index_show": "全127话"
+    },
+    "rank": 60,
+    "rating": "9.8分",
+    "season_id": 2416,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/ac253e49039497271bedbf4f8c1213140587a6b7.jpg",
+    "stat": {
+     "danmaku": 94497,
+     "follow": 351790,
+     "series_follow": 412755,
+     "view": 27171760
+    },
+    "title": "城市猎人 TV版",
+    "url": "https://www.bilibili.com/bangumi/play/ss2416"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/d2c1d3d379d385b2c6abcffd48a55a93deb6889d.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3866.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/10502154b694d5bb329f30144773b6675b59f130.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 61,
+    "rating": "9.9分",
+    "season_id": 76133,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/e882d14b73ce6208c5dc41ce4c53108ea6b6ccee.png",
+    "stat": {
+     "danmaku": 172675,
+     "follow": 1068721,
+     "series_follow": 1068689,
+     "view": 38666036
+    },
+    "title": "金牌得主",
+    "url": "https://www.bilibili.com/bangumi/play/ss76133"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/e2b46584e29f2349748b48c5fb26ce02fcbca4e8.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i1.hdslb.com/bfs/archive/10c4878da895099da0435d62c5211fe6e770a2bd.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 62,
+    "rating": "9.8分",
+    "season_id": 5058,
+    "ss_horizontal_cover": "http://i1.hdslb.com/bfs/archive/10c4878da895099da0435d62c5211fe6e770a2bd.jpg",
+    "stat": {
+     "danmaku": 1539647,
+     "follow": 4474400,
+     "series_follow": 6406742,
+     "view": 169543360
+    },
+    "title": "路人超能100(灵能百分百)",
+    "url": "https://www.bilibili.com/bangumi/play/ss5058"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/46a9b18f6f7b08e30a781cf1b44594f1fb2c9e64.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.9亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/9016328a6722c908ee7670890003701fc9f9100b.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 63,
+    "rating": "9.6分",
+    "season_id": 1650,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/9016328a6722c908ee7670890003701fc9f9100b.jpg",
+    "stat": {
+     "danmaku": 5857554,
+     "follow": 5233931,
+     "series_follow": 5598144,
+     "view": 194290983
+    },
+    "title": "Fate/Zero 第一季",
+    "url": "https://www.bilibili.com/bangumi/play/ss1650"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/b69a9fc2ce1c50915b3158c2f6ac51ed64101b23.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "9770.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/dfab49831b457d2008f70826dc84f982c3bccb06.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 64,
+    "rating": "9.6分",
+    "season_id": 4349,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/dfab49831b457d2008f70826dc84f982c3bccb06.jpg",
+    "stat": {
+     "danmaku": 1174918,
+     "follow": 3807042,
+     "series_follow": 8181554,
+     "view": 97706107
+    },
+    "title": "中二病也要谈恋爱！恋",
+    "url": "https://www.bilibili.com/bangumi/play/ss4349"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/dd7a9d0a0bee32b1f43c2656398d8463d12b3069.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "4.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/09ef607ef9700453d00785a5217faca74b155016.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 65,
+    "rating": "9.4分",
+    "season_id": 24596,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/09ef607ef9700453d00785a5217faca74b155016.jpg",
+    "stat": {
+     "danmaku": 4173584,
+     "follow": 5825327,
+     "series_follow": 10654946,
+     "view": 480113162
+    },
+    "title": "OVERLORD Ⅲ",
+    "url": "https://www.bilibili.com/bangumi/play/ss24596"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/c2eba075e21ef065706137c68462465622a084c5.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "9650.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/23b5b122191c1fdbd351872df596fd7fbb093c45.jpg",
+     "index_show": "全23话"
+    },
+    "rank": 66,
+    "rating": "9.9分",
+    "season_id": 1177,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/23b5b122191c1fdbd351872df596fd7fbb093c45.jpg",
+    "stat": {
+     "danmaku": 2071960,
+     "follow": 4782677,
+     "series_follow": 5202760,
+     "view": 96502928
+    },
+    "title": "CLANNAD",
+    "url": "https://www.bilibili.com/bangumi/play/ss1177"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/2466a126362937da57729a58bf5b815ffe236dd7.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5522.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/6fd2c7e77525f71587907a0d282e1b23a0983aa5.jpg",
+     "index_show": "全28话"
+    },
+    "rank": 67,
+    "rating": "9.3分",
+    "season_id": 1057,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/6fd2c7e77525f71587907a0d282e1b23a0983aa5.jpg",
+    "stat": {
+     "danmaku": 831302,
+     "follow": 1603678,
+     "series_follow": 2110558,
+     "view": 55225897
+    },
+    "title": "凉宫春日的忧郁 2009",
+    "url": "https://www.bilibili.com/bangumi/play/ss1057"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/dcf71901090b00760010d33bee4627d600867bb9.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/1e9f58af9cf3ba74a1b85f09e2f26b02ff38dfb3.jpg",
+     "index_show": "全26话"
+    },
+    "rank": 68,
+    "rating": "9.9分",
+    "season_id": 1407,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/1e9f58af9cf3ba74a1b85f09e2f26b02ff38dfb3.jpg",
+    "stat": {
+     "danmaku": 1853854,
+     "follow": 2701740,
+     "series_follow": 2701711,
+     "view": 133712030
+    },
+    "title": "欢迎光临樱兰高校",
+    "url": "https://www.bilibili.com/bangumi/play/ss1407"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/144910805f172d16c5f544f43939a05d8ca20576.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/44ae0ee089aa7af9e6e870fc67f1551cfa37ff25.png",
+     "index_show": "全26话"
+    },
+    "rank": 69,
+    "rating": "9.7分",
+    "season_id": 1672,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/44ae0ee089aa7af9e6e870fc67f1551cfa37ff25.png",
+    "stat": {
+     "danmaku": 6003651,
+     "follow": 4499058,
+     "series_follow": 4499032,
+     "view": 131788958
+    },
+    "title": "龙与虎",
+    "url": "https://www.bilibili.com/bangumi/play/ss1672"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/346ab926ef5ad03da6269448d913aea26d417d5a.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3336.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/c22d896fe88d55e1eb3c488808115b84c7a25c4e.png",
+     "index_show": "全112话"
+    },
+    "rank": 70,
+    "rating": "9.8分",
+    "season_id": 2338,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/c22d896fe88d55e1eb3c488808115b84c7a25c4e.png",
+    "stat": {
+     "danmaku": 167361,
+     "follow": 574025,
+     "series_follow": 574024,
+     "view": 33363351
+    },
+    "title": "幽游白书",
+    "url": "https://www.bilibili.com/bangumi/play/ss2338"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/0310ac2b537fb8aed2eccd95a2762cf48bab0904.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/35806e2686972841124dabb21db62b2bc0fa6441.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 71,
+    "rating": "9.2分",
+    "season_id": 29366,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/35806e2686972841124dabb21db62b2bc0fa6441.jpg",
+    "stat": {
+     "danmaku": 1497850,
+     "follow": 5689573,
+     "series_follow": 6173581,
+     "view": 133929763
+    },
+    "title": "虚构推理",
+    "url": "https://www.bilibili.com/bangumi/play/ss29366"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/5fd72c80bd48a1e9eb0d27445b4266cfc08b3ab8.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "359.9万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/dd2509447d8ebe13a279e99b17a64cdb35387d1c.jpg",
+     "index_show": "全47话"
+    },
+    "rank": 72,
+    "rating": "9.8分",
+    "season_id": 38378,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/dd2509447d8ebe13a279e99b17a64cdb35387d1c.jpg",
+    "stat": {
+     "danmaku": 16145,
+     "follow": 76073,
+     "series_follow": 240236,
+     "view": 3599102
+    },
+    "title": "明日之丈 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss38378"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/f82fbfe369b689bf2f1847a6e2d77af017c988a0.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "892.2万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/8a27606a69f1ff766a1dcf97bbd3f4ee4662981d.jpg",
+     "index_show": "全25话"
+    },
+    "rank": 73,
+    "rating": "9.8分",
+    "season_id": 2684,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/8a27606a69f1ff766a1dcf97bbd3f4ee4662981d.jpg",
+    "stat": {
+     "danmaku": 590894,
+     "follow": 423897,
+     "series_follow": 446034,
+     "view": 8921817
+    },
+    "title": "偶像大师",
+    "url": "https://www.bilibili.com/bangumi/play/ss2684"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/916f3440ecfbe449bb3f66d7fd9bd5ea8b36956e.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "7677.7万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/4a1672d8fb63b7d9cd1f632603afb7400afb11b1.png",
+     "index_show": "全12话"
+    },
+    "rank": 74,
+    "rating": "9.6分",
+    "season_id": 101758,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/800a164421f14895108825b15447e96e9db31031.png",
+    "stat": {
+     "danmaku": 299613,
+     "follow": 2576562,
+     "series_follow": 2830397,
+     "view": 76777392
+    },
+    "title": "胆大党 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss101758"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/fd9befa36466ffd6d6580a8a904f212c73af932a.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "9426.9万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/3f4da5e1c59132466d082296c4eeacbd3117a31b.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 75,
+    "rating": "9.2分",
+    "season_id": 964,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/3f4da5e1c59132466d082296c4eeacbd3117a31b.jpg",
+    "stat": {
+     "danmaku": 5179075,
+     "follow": 2030532,
+     "series_follow": 5851245,
+     "view": 94268595
+    },
+    "title": "魔法禁书目录 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss964"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/fe356b227e0005454ab2c267c9d7de902eebe837.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.2亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/17ce85102544f488b2e8018535b7a54aa992ddbd.jpg",
+     "index_show": "全23话"
+    },
+    "rank": 76,
+    "rating": "9.9分",
+    "season_id": 25742,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/17ce85102544f488b2e8018535b7a54aa992ddbd.jpg",
+    "stat": {
+     "danmaku": 906615,
+     "follow": 3282592,
+     "series_follow": 3282578,
+     "view": 124281539
+    },
+    "title": "强风吹拂",
+    "url": "https://www.bilibili.com/bangumi/play/ss25742"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/dda7ab354eef4e9fedc299af313faccbfd1276e3.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3942.8万"
+    },
+    "new_ep": {
+     "cover": "http://i1.hdslb.com/bfs/archive/3ab404943a229bb06b1cca1da19e50b09905875b.jpg",
+     "index_show": "全24话"
+    },
+    "rank": 77,
+    "rating": "9.3分",
+    "season_id": 2740,
+    "ss_horizontal_cover": "http://i1.hdslb.com/bfs/archive/3ab404943a229bb06b1cca1da19e50b09905875b.jpg",
+    "stat": {
+     "danmaku": 724196,
+     "follow": 958322,
+     "series_follow": 958322,
+     "view": 39427735
+    },
+    "title": "重装武器",
+    "url": "https://www.bilibili.com/bangumi/play/ss2740"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/23191952597141aaff1c8c564f137f2957ce0125.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5905.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/cfdda838ef42759ef990a86220e77ee74fc8ad81.png",
+     "index_show": "全24话"
+    },
+    "rank": 78,
+    "rating": "9.8分",
+    "season_id": 76110,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/436d3e7cb581d0de4000ce61276e1c91720f1830.png",
+    "stat": {
+     "danmaku": 348971,
+     "follow": 4563099,
+     "series_follow": 4887618,
+     "view": 59056040
+    },
+    "title": "地缚少年花子君 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss76110"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/5a13f3082327bf0d92c36b1400433bb3648d9298.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/b08b2551ddcd3267c548c2613f762657d214fa76.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 79,
+    "rating": "6.4分",
+    "season_id": 102246,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/209857f59f896389a6c06936d709ef0d0ffa1ff9.png",
+    "stat": {
+     "danmaku": 182775,
+     "follow": 2745549,
+     "series_follow": 2978497,
+     "view": 104071090
+    },
+    "title": "怪兽8号 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss102246"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/e0b1959433cc60eeee7ae8f985c65e748a4b8cf4.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/0fa4ee9216306c49085cad48d311aba784e4cde1.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 80,
+    "rating": "9.3分",
+    "season_id": 4400,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/0fa4ee9216306c49085cad48d311aba784e4cde1.jpg",
+    "stat": {
+     "danmaku": 3065479,
+     "follow": 3285976,
+     "series_follow": 3285952,
+     "view": 146776163
+    },
+    "title": "弹丸论破",
+    "url": "https://www.bilibili.com/bangumi/play/ss4400"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/c72a95c3cae82f58f8fa25facd40960aa2003d26.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3.8亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/478a2306abf44c2bdd1b0c2a79d4fee2cf133025.jpg",
+     "index_show": "全14话"
+    },
+    "rank": 81,
+    "rating": "9.7分",
+    "season_id": 5800,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/478a2306abf44c2bdd1b0c2a79d4fee2cf133025.jpg",
+    "stat": {
+     "danmaku": 5900347,
+     "follow": 8687817,
+     "series_follow": 10549100,
+     "view": 382390709
+    },
+    "title": "小林家的龙女仆",
+    "url": "https://www.bilibili.com/bangumi/play/ss5800"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/35870999aed7ba25eb31575ade143f39c888c1aa.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "3079.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/bde921846795462b129098519b2f63838c9cb9f8.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 82,
+    "rating": "9.7分",
+    "season_id": 413,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/bde921846795462b129098519b2f63838c9cb9f8.jpg",
+    "stat": {
+     "danmaku": 221392,
+     "follow": 1948286,
+     "series_follow": 1948275,
+     "view": 30793416
+    },
+    "title": "变态王子与不笑猫",
+    "url": "https://www.bilibili.com/bangumi/play/ss413"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/791df1549dd8d8de082e5deb047aef8da8cb2e7e.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1370.4万"
+    },
+    "new_ep": {
+     "cover": "https://i0.hdslb.com/bfs/bangumi/image/4a3625737bbcae56119c99f908ce65d477552977.jpg",
+     "index_show": "全52话"
+    },
+    "rank": 83,
+    "rating": "9.8分",
+    "season_id": 45012,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/ac4ce2447388fb3d891609b57ed7d2f1b95a5a4d.jpg",
+    "stat": {
+     "danmaku": 17916,
+     "follow": 47384,
+     "series_follow": 384639,
+     "view": 13704070
+    },
+    "title": "布鲁伊 第二季",
+    "url": "https://www.bilibili.com/bangumi/play/ss45012"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/1cc333ff578e5ea9fded7e454953a4e2291440c2.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.7亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/fcf3a850964bea760f80945d89c800a1cf9557e8.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 84,
+    "rating": "9.8分",
+    "season_id": 25733,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/fcf3a850964bea760f80945d89c800a1cf9557e8.jpg",
+    "stat": {
+     "danmaku": 4433614,
+     "follow": 8630212,
+     "series_follow": 9035818,
+     "view": 274427392
+    },
+    "title": "青春猪头少年不会梦到兔女郎学姐",
+    "url": "https://www.bilibili.com/bangumi/play/ss25733"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/20ee5a611f71b848d2136aa93ad8fbf5d1b2b23a.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.9亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/59cb3dc51577b05289d44e595736a2657fbbb12f.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 85,
+    "rating": "9.4分",
+    "season_id": 1512,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/59cb3dc51577b05289d44e595736a2657fbbb12f.jpg",
+    "stat": {
+     "danmaku": 3266091,
+     "follow": 5059538,
+     "series_follow": 5892384,
+     "view": 185579952
+    },
+    "title": "路人女主的养成方法",
+    "url": "https://www.bilibili.com/bangumi/play/ss1512"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/8d1200b8c8b795dd3a7baae33afcec42fbd1947c.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.6亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/9ed8b598f17861093c5526e9494c507d8033ad69.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 86,
+    "rating": "9.7分",
+    "season_id": 1539,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/9ed8b598f17861093c5526e9494c507d8033ad69.jpg",
+    "stat": {
+     "danmaku": 5879077,
+     "follow": 5603900,
+     "series_follow": 8016955,
+     "view": 156391939
+    },
+    "title": "我的青春恋爱物语果然有问题。",
+    "url": "https://www.bilibili.com/bangumi/play/ss1539"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/3c125e1aad08643e3eff2fb7d45e740c1a052725.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/469c23e1f352030fafd4ecccbc87bd686724640f.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 87,
+    "rating": "9.6分",
+    "season_id": 29590,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/469c23e1f352030fafd4ecccbc87bd686724640f.jpg",
+    "stat": {
+     "danmaku": 2126579,
+     "follow": 7099828,
+     "series_follow": 10543191,
+     "view": 131744672
+    },
+    "title": "Re：从零开始的异世界生活 新编集版",
+    "url": "https://www.bilibili.com/bangumi/play/ss29590"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/e67e09c9e48a32371a81100e0f65a61b18aabb24.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.5亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/25e9da6dd71e4aaa23a7dc04b6f97a94ea1ddd9d.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 88,
+    "rating": "9.5分",
+    "season_id": 1586,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/25e9da6dd71e4aaa23a7dc04b6f97a94ea1ddd9d.jpg",
+    "stat": {
+     "danmaku": 5492342,
+     "follow": 5464560,
+     "series_follow": 7356408,
+     "view": 246705214
+    },
+    "title": "Fate/stay night [Unlimited Blade Works] 第一季",
+    "url": "https://www.bilibili.com/bangumi/play/ss1586"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/3b97bfc609e08417eb391ef975a8648c28c55e04.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/4753bc704a53ad7b4c9b6a4e4897948ead6bca08.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 89,
+    "rating": "9.5分",
+    "season_id": 34230,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/a717327ee8c0536002040c8bcf022b1be8919118.png",
+    "stat": {
+     "danmaku": 3067327,
+     "follow": 6102279,
+     "series_follow": 6371978,
+     "view": 228940628
+    },
+    "title": "总之就是非常可爱",
+    "url": "https://www.bilibili.com/bangumi/play/ss34230"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/cc03ef3de386314f71dbb8a3d2ab385331655914.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "5782.7万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/6f55c944d5ab51580b740b53e4f8b7a1a9033064.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 90,
+    "rating": "9.4分",
+    "season_id": 34416,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/6f55c944d5ab51580b740b53e4f8b7a1a9033064.jpg",
+    "stat": {
+     "danmaku": 374623,
+     "follow": 2196028,
+     "series_follow": 2196023,
+     "view": 57827021
+    },
+    "title": "无能力者娜娜",
+    "url": "https://www.bilibili.com/bangumi/play/ss34416"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/0edbd3549e3afa87726dd46147153d82460dc10f.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8403.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/f2f637f06f10be9eaac40bd4c48d64dcbfce8759.png",
+     "index_show": "全12话"
+    },
+    "rank": 91,
+    "rating": "9.7分",
+    "season_id": 238087,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/cfc8503fe1f7fc6042f9ffcd3cd6be86ee95ea65.jpg",
+    "stat": {
+     "danmaku": 294959,
+     "follow": 51707,
+     "series_follow": 2147843,
+     "view": 84033174
+    },
+    "title": "小马国女孩系列 中文配音",
+    "url": "https://www.bilibili.com/bangumi/play/ss238087"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/dcd8941a27562cc340c64eae53b3bea96792e057.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/7c6e444791a07faf66b829d127301e97273d6b18.jpg",
+     "index_show": "全11话"
+    },
+    "rank": 92,
+    "rating": "9.6分",
+    "season_id": 23856,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/7c6e444791a07faf66b829d127301e97273d6b18.jpg",
+    "stat": {
+     "danmaku": 1301298,
+     "follow": 4241462,
+     "series_follow": 4241441,
+     "view": 108202270
+    },
+    "title": "阿宅的恋爱真难",
+    "url": "https://www.bilibili.com/bangumi/play/ss23856"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/9c3e77244687a81e4b75e88ec22eeb8dbaa26380.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/69250a9eda1851434369c1937af21f336f0c8a7e.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 93,
+    "rating": "9.5分",
+    "season_id": 2572,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/69250a9eda1851434369c1937af21f336f0c8a7e.jpg",
+    "stat": {
+     "danmaku": 2831282,
+     "follow": 6570218,
+     "series_follow": 6667847,
+     "view": 228047782
+    },
+    "title": "Charlotte",
+    "url": "https://www.bilibili.com/bangumi/play/ss2572"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/3004faf93cb5a78aa4d2122e25d914ec8640a273.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "9805.5万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/cc52796e597ee0d2f8c4eeae3629a934d393b6bc.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 94,
+    "rating": "9.8分",
+    "season_id": 2680,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/cc52796e597ee0d2f8c4eeae3629a934d393b6bc.jpg",
+    "stat": {
+     "danmaku": 3277561,
+     "follow": 3725612,
+     "series_follow": 3777822,
+     "view": 98054544
+    },
+    "title": "男子高中生的日常",
+    "url": "https://www.bilibili.com/bangumi/play/ss2680"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/9585f07662bfc460d157fa431543aa98f6f3a9be.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/a952b9174d8a958c431a9d0c40786b5c4f670bdd.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 95,
+    "rating": "9.7分",
+    "season_id": 28542,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/a952b9174d8a958c431a9d0c40786b5c4f670bdd.jpg",
+    "stat": {
+     "danmaku": 1196573,
+     "follow": 3700776,
+     "series_follow": 4406195,
+     "view": 104586297
+    },
+    "title": "动物狂想曲 / BEASTARS",
+    "url": "https://www.bilibili.com/bangumi/play/ss28542"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/ebe97efd07ede23132f79057ac09bac9aafb9c96.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "2462.3万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/e709ff2137cd827b1bc8b1f047de325b10d470ea.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 96,
+    "rating": "9.6分",
+    "season_id": 5065,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/archive/e709ff2137cd827b1bc8b1f047de325b10d470ea.jpg",
+    "stat": {
+     "danmaku": 389738,
+     "follow": 1097402,
+     "series_follow": 2591143,
+     "view": 24622509
+    },
+    "title": "魔法少女☆伊莉雅 3REI!!",
+    "url": "https://www.bilibili.com/bangumi/play/ss5065"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/8237a3583efc1aeddd0fe87950364f04108ce8c3.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.3亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/8555bf49d2167e2bcbe75105649c3e1eb9e8db2d.png",
+     "index_show": "全12话"
+    },
+    "rank": 97,
+    "rating": "8.6分",
+    "season_id": 44861,
+    "ss_horizontal_cover": "https://i0.hdslb.com/bfs/bangumi/image/ac0fb512216e7cb3db79e1462c5ff94b2f050a10.png",
+    "stat": {
+     "danmaku": 379203,
+     "follow": 1944363,
+     "series_follow": 2199995,
+     "view": 133194417
+    },
+    "title": "物理魔法使-马修-",
+    "url": "https://www.bilibili.com/bangumi/play/ss44861"
+   },
+   {
+    "badge": "独家",
+    "badge_info": {
+     "bg_color": "#00C0FF",
+     "bg_color_night": "#0B91BE",
+     "text": "独家"
+    },
+    "badge_type": 1,
+    "copyright": "dujia",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/53e6a08505b5a889feb14d2f5ee8a7f22b961847.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "8745万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/archive/27620fd88f7ee715a9b778a51f9d50532f9db5f8.png",
+     "index_show": "全13话"
+    },
+    "rank": 98,
+    "rating": "9.2分",
+    "season_id": 42176,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/image/eb5f9108a4312804ed7ecdd62fe8b87bd4f1a386.png",
+    "stat": {
+     "danmaku": 349855,
+     "follow": 2738107,
+     "series_follow": 2738070,
+     "view": 87450446
+    },
+    "title": "莉可丽丝",
+    "url": "https://www.bilibili.com/bangumi/play/ss42176"
+   },
+   {
+    "badge": "",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": ""
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/1db37b59aedbb8335402cdec7d77cfb20954d4b6.jpg",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "505.6万"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/85619e88ef998e09f82063c0ce0fa667194bf2bb.jpg",
+     "index_show": "全13话"
+    },
+    "rank": 99,
+    "rating": "9.5分",
+    "season_id": 519,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/85619e88ef998e09f82063c0ce0fa667194bf2bb.jpg",
+    "stat": {
+     "danmaku": 149791,
+     "follow": 270380,
+     "series_follow": 392668,
+     "view": 5056289
+    },
+    "title": "现视研 二代目",
+    "url": "https://www.bilibili.com/bangumi/play/ss519"
+   },
+   {
+    "badge": "大会员",
+    "badge_info": {
+     "bg_color": "#FB7299",
+     "bg_color_night": "#D44E7D",
+     "text": "大会员"
+    },
+    "badge_type": 0,
+    "copyright": "bilibili",
+    "cover": "http://i0.hdslb.com/bfs/bangumi/image/63292e22da25c09619f09a47d4a7efd514b936d8.png",
+    "enable_vt": false,
+    "icon_font": {
+     "name": "playdata-square-line@500",
+     "text": "1.4亿"
+    },
+    "new_ep": {
+     "cover": "http://i0.hdslb.com/bfs/bangumi/45af6bf9e6624e758130615d49c6d0a7fbe8ae8f.jpg",
+     "index_show": "全12话"
+    },
+    "rank": 100,
+    "rating": "8.9分",
+    "season_id": 5987,
+    "ss_horizontal_cover": "http://i0.hdslb.com/bfs/bangumi/45af6bf9e6624e758130615d49c6d0a7fbe8ae8f.jpg",
+    "stat": {
+     "danmaku": 335719,
+     "follow": 2505568,
+     "series_follow": 2505556,
+     "view": 140899275
+    },
+    "title": "不正经的魔术讲师与禁忌教典",
+    "url": "https://www.bilibili.com/bangumi/play/ss5987"
+   }
+  ],
+  "note": ""
+ }
+}

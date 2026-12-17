@@ -1,0 +1,129 @@
+{
+ "data": {
+  "lists": [
+   {
+    "__typename": "List",
+    "approximateLength": 50,
+    "availableFilters": [],
+    "capabilities": {
+     "attributeKindCapabilities": [
+      {
+       "attributeKind": "KIND_NAME",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_DESCRIPTION",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_UNRECOGNIZED",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_UNRECOGNIZED",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_PICTURE_FILE_ID",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_UNRECOGNIZED",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_UNRECOGNIZED",
+       "capabilities": {
+        "canEdit": false
+       }
+      },
+      {
+       "attributeKind": "KIND_UNRECOGNIZED",
+       "capabilities": {
+        "canEdit": false
+       }
+      }
+     ],
+     "canMixPlaylist": false
+    },
+    "description": "The hottest 50. Cover: Jamie Miller",
+    "formatListAttributes": [
+     {
+      "key": "image_url",
+      "value": "https://i.scdn.co/image/ab67686d00003ae0642378840a62c19b857e4052"
+     },
+     {
+      "key": "correlation-id",
+      "value": "ssp~0661bae0f3e2cc3642b03b81e2dc36f13ef8"
+     },
+     {
+      "key": "moveFollowersJobId",
+      "value": "f4e857d1-a699-47fe-b5ea-d3d036ebc357"
+     },
+     {
+      "key": "primary_color",
+      "value": "#FFFFFF"
+     },
+     {
+      "key": "is_video_first",
+      "value": "false"
+     },
+     {
+      "key": "clips_header_entrypoint",
+      "value": "enabled"
+     },
+     {
+      "key": "uri",
+      "value": "spotify:user:spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+     },
+     {
+      "key": "header_image_url_desktop",
+      "value": "https://i.scdn.co/image/ab6768640000fe89e2b11dfc3ed63e350a40024a"
+     },
+     {
+      "key": "autoplay",
+      "value": "spotify:playlist:37i9dQZF1DX0kbJZpiYdZl"
+     },
+     {
+      "key": "episode_description",
+      "value": "The hottest 50. Cover: Jamie Miller"
+     },
+     {
+      "key": "decorationUri",
+      "value": "spotify:track:1o9mAOmNm3wT2NdyGV1Ard"
+     },
+     {
+      "key": "isAlgotorial",
+      "value": "false"
+     },
+     {
+      "key": "editorial_profile",
+      "value": "true"
+     },
+     {
+      "key": "recs.hasArtists",
+      "value": "spotify:artist:2LkkwxA19J8C52wPQl5bG6,spotify:artist:790FomKkXshlbRYZFtlgla,spotify:artist:1gR0gsQYfi6joyO1dlp76N,spotify:artist:2qanRMyA5bNuTvz1dK45OP,spotify:artist:45dkTj5sMRSjrmBSBeiHym"
+     },
+     {
+      "key": "status",
+      "value": "PUBLISHED"
+     }
+    ],
+    "name": "Today\u2019s Top Hits",
+    "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+   }
+  ]
+ }
+}

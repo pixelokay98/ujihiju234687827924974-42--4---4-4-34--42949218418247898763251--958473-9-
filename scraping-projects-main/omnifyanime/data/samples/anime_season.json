@@ -1,0 +1,153 @@
+{
+ "request": "GET /anime/season?season=fall&year=2026&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823855"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 5000,
+   "total_pages": 1000,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "cyberpunk-edgerunners-2",
+    "title": "Cyberpunk: Edgerunners 2",
+    "alt_titles": [
+     "サイバーパンク: エッジランナーズ2",
+     "サイバーパンク: エッジランナーズ II",
+     "Cyberpunk: Edgerunners II",
+     "CYBERPUNK: อาชญากรแดนเถื่อน 2",
+     "Cyberpunk: Mercenários 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/CO-msOlthtsKaLdGLfgPDXgdPm9qIvKnXJ4z4rUj3EtGJIK9wE11xBBD6lzivT49-Injt7ERkdHSAX1hpMScf3f59-_q9u5NU81-7ynZNasQugbKEtiBWlUV5omWyoLwNasg-ZTKEBWYYBVu0W_BpXgx1qFIbIFuSe7WSGqyssmmFV5Bb3ntrGhctViLkH5mnTSHNgDwh5xeF5on2nU0m-kK50ROb6GaPvqySvCVJHTQeWcxX_M.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/8Pq52o3HTa4FOMQpPgMh3oe6B-oaO6d9LsLQ9-Fu22v6kx3Kx7RFS1tXt4ZcMD0QqDlTmIbphIxMjV72ejXqQlEfYWrGEYQxHZxjXBEr1z-gJaxwLbRzVT4Vb0-Ahz2hxpGIX8Ilbfn_siK0Xl7HBqnHxLLUbo60YPD5LXztPdOgjfEAesEBGsXHB2-QafxUsdVGyCul5Pu0DZ6tZo5aNC2tNYZzECpyNhDj3ctW2A.png",
+    "rating": "8.3",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Sci-Fi"
+    ],
+    "views": 134010,
+    "favorites": 5015,
+    "current_episode": 10
+   },
+   {
+    "id": "kusuriya-no-hitorigoto-3rd-season",
+    "title": "Kusuriya no Hitorigoto 3rd Season",
+    "alt_titles": [
+     "The Apothecary Diaries Season 3",
+     "薬屋のひとりごと 第3期",
+     "Les Carnets de l'Apothicaire Saison 3",
+     "Die Tagebücher der Apothekerin Season 3",
+     "Diários de uma Apotecária 3ª Temporada",
+     "Монолог фармацевта 3",
+     "Los diarios de la boticaria temporada 3",
+     "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/rgnRTsC3JwFdge2ZLeHoCfadZwuYmjgG8THb-wGD3YZVK862dhU5_Ang0dOHsvYwClWPUjTSmJuWpdOFgDHluZZBhH473-Z7rCkT9tjq_zDnA-3cba6xNQCn4sIxqfaGmPTNrVKskebiVKBkdWkuJeb-2CGyJBYH9yb0B87X4uzH12N5QxO-qXUbgCgP3p0Yoa0EqMH3h6iMbcfV2EdvrZRYwG9lKKFxno_HnH7QElzHSN0Ggik.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/HqTzf4DAG4eMJyripoilk_nRBi8Edp9KC9rsz7ImCAXAt-Bq7gAGrEy1rmAh7MtiXrmKpRz8caoQgmt8AZoRigVLbGsM13T0EXMqIBiHfk3EFPDWgVAhoHONsPcSEh1mirouN7rhEmSGB3p14fohSsDk5_hzZ2izgTHlZ6O9inIE0g2pnA71aFCYHhose_cPzQ8zFt-PqdzxVFlUfSed02aoP3Q4una7W4MohWY2fA.png",
+    "rating": "8.5",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Drama",
+     "Mystery"
+    ],
+    "views": 121892,
+    "favorites": 3405,
+    "current_episode": 10
+   },
+   {
+    "id": "black-clover-2nd-season",
+    "title": "Black Clover 2nd Season",
+    "alt_titles": [
+     "Black Clover Season 2",
+     "ブラッククローバー 第2期"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/1GqoSnoQabkDa9nAT3F0doifJMLRWl13BdPXmBhhqo9hbA9yysujpbYHKdsW3nnQE4wdgesiuEBy3UUlInmAQTx86QGpj0HCQVmJFa4wVjo-utmfJdOD4nhwM2eD2lSgIqpNrVumIT5vLZ33rKgfOajEg2ZnBV45OnvmY-YrcfhPEEt1Xs8zmR1WWLYxfy30Ih8xJZkwi5hPVl5zk8gldQQ4GzYk057hV3e8Zy67MfN-_O-w338.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/FBHlCdZiUzUqDYyA3xQCpq60AogJPd6ugH_H814BZ92Djtmhb59jC7hDn4UCXH99K8fUjansRYMuSMqSE1594eTJfOMcxFU-TY_rHe_16CiGwq9PTiXBb0bSAKhyrvD0pSRCDk_QI0VVLl4d4GnO4Wda3c4W_SLldq0Tz6zBtZdhSvNhbPPKPE8Ojhe0DCDY1zuK8n_wSJyUg6at1l4zpIKVwIHnZush1cH05DHljA.png",
+    "rating": "8.8",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 118692,
+    "favorites": 4260,
+    "current_episode": 10
+   },
+   {
+    "id": "tempal-item-no-chikara",
+    "title": "Tempal: Item no Chikara",
+    "alt_titles": [
+     "Overgeared",
+     "テムパル～アイテムの力～",
+     "템빨",
+     "Temppal",
+     "Tempal - Item no Chikara",
+     "โอเวอร์เกียร์"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/sumYFXyicWIIs-fqiwrsExOXCv4QfGClZHK0K70NStWs4CPDJpqwJo6SylOWZwUJ7lHTzPdRJSY0vzfkdQEJ5MrXkoovExJcpWUYdhRibtWt6BSwQz_I4cH7beI7sZjRBSbzhjOnfzG9f9fVe5zu8Lrwx0_CJibL8OteeFWOh2WhG7ATT1GW4DaGu43uBw8rRfTfuYrXmyuWEJ-ZTUPt2FdhmdsLNxbalW_uhG8o-3ZmC9oHg3s.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/nNBq-cufpNxG_7yNAbkYLKB4yPG6Gfsgp2mm0Pp87FfpBFg4771cWX-bxPzezQsSs7CFBs1k3R4p_85Lz-zVrc5TCfRC8ode2BE9HpSJOXzgDi7f1ED9wf3DlrOXyupf-l2K_fDDNP-XTn-BacMbd021B1xzLNXYjTFsUIvsihyvdmA929IXKH6uNHi6fxsbeIFbXa-C_BZmlFScnJhN3KFei50-1u8NZ7yw8e-zBA.png",
+    "rating": "7.9",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 84671,
+    "favorites": 1881,
+    "current_episode": 11
+   },
+   {
+    "id": "hotaru-no-yomeiri",
+    "title": "Hotaru no Yomeiri",
+    "alt_titles": [
+     "Firefly Wedding",
+     "ホタルの嫁入り",
+     "Les Noces des Lucioles",
+     "วิวาห์แห่งหิ่งห้อย"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/BHN-63U-nAlHTu_CxonuO1Y2gTiVen2eGkQ4YEOSRC8sa9O8KWOtqBbI_18ppxsx2rsZJ2OEEX30vkGMqkzLE6NpPW7fPijGqObD2Lc_kpfKM3PnqNVHnzLmF_ykLnf8OtMRz0OvsuvB0-HmRIVda_DUhjjJYRqZfGxOMpbJb8xyRI0GAeNmXVkg1-n_ZynoeWSrARH5NhXOvthu7SCK1Zy5bp7PuhFHy_54UPxFHXya_F8FXBU.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/VLoUK18t7bjBtNkKISxzGJtzjKkI2uNutJQPkQ87EFU_7qAyoGwnuqbTFz9c01KALZRd2-Daeehr2dxkNLAYY11c6iDuhT17S4Aog577CThCXMkxrRaMiME4igPw0Ne5b879S4BYal1V6TR-lA8mvig8uuUpVPuxjFszGpdPg81ofPQGUxa_wD4tVepNOY2seqCcUGWmP-MaIEbzE0KVSilmkw5UHKCAq4VCMB3v9A.png",
+    "rating": "7.6",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "views": 66053,
+    "favorites": 1497,
+    "current_episode": 9
+   }
+  ]
+ }
+}

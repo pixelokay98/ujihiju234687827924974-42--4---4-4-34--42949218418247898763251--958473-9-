@@ -1,0 +1,30 @@
+{
+ "data": {
+  "albumUnion": {
+   "coverArt": {
+    "extractedColors": {
+     "colorDark": {
+      "hex": "#E12D34"
+     }
+    },
+    "sources": [
+     {
+      "height": 300,
+      "url": "https://i.scdn.co/image/ab67616d00001e029ff39b31a327e5440076a9f9",
+      "width": 300
+     },
+     {
+      "height": 64,
+      "url": "https://i.scdn.co/image/ab67616d000048519ff39b31a327e5440076a9f9",
+      "width": 64
+     },
+     {
+      "height": 640,
+      "url": "https://i.scdn.co/image/ab67616d0000b2739ff39b31a327e5440076a9f9",
+      "width": 640
+     }
+    ]
+   }
+  }
+ }
+}

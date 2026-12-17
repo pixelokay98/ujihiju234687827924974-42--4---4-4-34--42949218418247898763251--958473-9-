@@ -1,0 +1,56 @@
+[
+ {
+  "taxonomy_id": 3326,
+  "slug": "adaptation-2",
+  "name": "Adaptation",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3388,
+  "slug": "award-winning",
+  "name": "Award Winning",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3357,
+  "slug": "black-white",
+  "name": "Black & White",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3327,
+  "slug": "full-color",
+  "name": "Full Color",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3324,
+  "slug": "long-strip",
+  "name": "Long Strip",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 4783,
+  "slug": "official-colored",
+  "name": "Official Colored",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3541,
+  "slug": "oneshot",
+  "name": "Oneshot",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3356,
+  "slug": "paged",
+  "name": "Paged",
+  "type": "Subformat"
+ },
+ {
+  "taxonomy_id": 3325,
+  "slug": "web-comic",
+  "name": "Web Comic",
+  "type": "Subformat"
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "method": "GET",
+  "path": "/docs",
+  "http_status": 404,
+  "response": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": false,
+    "error": {
+      "code": "NOT_FOUND",
+      "message": "Route GET /docs not found"
+    }
+  }
+}

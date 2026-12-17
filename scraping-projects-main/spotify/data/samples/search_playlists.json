@@ -1,0 +1,92 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:7vixQCmfTSzpKfBLJfEPWW",
+     "spotify_url": "https://open.spotify.com/playlist/7vixQCmfTSzpKfBLJfEPWW?si=KBESeDZQRFWqpXH0HtfCAA",
+     "subtitle": "",
+     "title": "butterfly era english mode💢",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:37i9dQZF1EIeSQj5uvW1La",
+     "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1EIeSQj5uvW1La?si=8wVjPKBuR3yDAY0Sq8zKOg",
+     "subtitle": "Hopeless Romantic Love music for you. Also try pop, indie, bollywood, indonesian jazz, latin alternative",
+     "title": "Hopeless Romantic Love Mix",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:3C7riAhjnwljwBNe8MSGrI",
+     "spotify_url": "https://open.spotify.com/playlist/3C7riAhjnwljwBNe8MSGrI?si=FmGrhIiZSUOLdRKCqkw8VA",
+     "subtitle": "lagu inggris tiktok 2026 - sad & love songs - lagi viral - best tiktok sad songs - lagu galau inggris viral - viral hits 🎵",
+     "title": "lagu inggris tiktok viral 2026",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:0dNg1tuQZ7sR9B4MuMmcZf",
+     "spotify_url": "https://open.spotify.com/playlist/0dNg1tuQZ7sR9B4MuMmcZf?si=V57EYN5jQfqv66F4s2A9hg",
+     "subtitle": "An essential collection of timeless ballads and romantic hits curated to pull at every heartstring.",
+     "title": "100 Greatest Love Songs",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:2iBKOO1MsLQuke5dqw9QbV",
+     "spotify_url": "https://open.spotify.com/playlist/2iBKOO1MsLQuke5dqw9QbV?si=3X5Wy2k6QUyl9nBuO2OfzA",
+     "subtitle": "love me not, olivia dean, edit, inst:mxn1ikk",
+     "title": "love me not olivia dean",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:4TaZDRINJ2lgsFLHQ8Vplx",
+     "spotify_url": "https://open.spotify.com/playlist/4TaZDRINJ2lgsFLHQ8Vplx?si=sA2KB6ZcSOWMgpex8UC_xA",
+     "subtitle": "CODE KUNST [Love is Blind (feat. Jung Kook of BTS)] out now | BTS X JUNGKOOK STREAM 💜",
+     "title": "LOVE IS BLIND - JUNGKOOK | BTS",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:37i9dQZEVXgvuLLK4005a0",
+     "spotify_url": "https://open.spotify.com/playlist/37i9dQZEVXgvuLLK4005a0?si=565lop22RPmclh5yNXmfIA",
+     "subtitle": "The songs you played most this year.",
+     "title": "Your Top Songs 2026",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:7vPaeJirYdq20ayvih4SgQ",
+     "spotify_url": "https://open.spotify.com/playlist/7vPaeJirYdq20ayvih4SgQ?si=3mu6TADyRyC_d_DL-bbO9g",
+     "subtitle": "",
+     "title": "Love Nwantiti - Slowed 2.0",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:37i9dQZF1E8ND1kFluOsAm",
+     "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1E8ND1kFluOsAm?si=JECZeNTFROOKybR00M_wTg",
+     "subtitle": "With Adele, Billie Eilish, Bruno Mars and more",
+     "title": "Love In The Dark Radio",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Playlists",
+   "total_items": 60
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

@@ -1,0 +1,232 @@
+{
+ "request": "GET /wp-json/wp/v2/tags?per_page=5&orderby=count&order=desc",
+ "status": 200,
+ "headers": {
+  "x-wp-total": "342",
+  "x-wp-totalpages": "69",
+  "content-type": "application/json; charset=UTF-8",
+  "link": "<https://cosplaytele.com/wp-json/wp/v2/tags?per_page=5&orderby=count&order=desc&page=2>; rel=\"next\""
+ },
+ "body": [
+  {
+   "id": 25,
+   "count": 518,
+   "description": "",
+   "link": "https://cosplaytele.com/tag/genshin-impact/",
+   "name": "Genshin Impact",
+   "slug": "genshin-impact",
+   "taxonomy": "post_tag",
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags/25",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/post_tag"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?tags=25"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "count": 234,
+   "description": "",
+   "link": "https://cosplaytele.com/tag/azur-lane/",
+   "name": "Azur Lane",
+   "slug": "azur-lane",
+   "taxonomy": "post_tag",
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags/44",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/post_tag"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?tags=44"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 779,
+   "count": 186,
+   "description": "",
+   "link": "https://cosplaytele.com/tag/honkai-star-rail/",
+   "name": "Honkai:Star Rail",
+   "slug": "honkai-star-rail",
+   "taxonomy": "post_tag",
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags/779",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/post_tag"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?tags=779"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "count": 185,
+   "description": "",
+   "link": "https://cosplaytele.com/tag/fate-grand-order/",
+   "name": "Fate/Grand Order",
+   "slug": "fate-grand-order",
+   "taxonomy": "post_tag",
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags/27",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/post_tag"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?tags=27"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 416,
+   "count": 170,
+   "description": "",
+   "link": "https://cosplaytele.com/tag/nikke/",
+   "name": "NIKKE",
+   "slug": "nikke",
+   "taxonomy": "post_tag",
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags/416",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/tags"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/post_tag"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?tags=416"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  }
+ ]
+}

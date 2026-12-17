@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/account",
+  "status": 401,
+  "seconds": 1.36,
+  "note": "tanpa login, penetapan batas; diambil ulang 9 Desember 2026: respons disimpan apa adanya (utuh, tanpa disamarkan, tanpa potongan) sesuai aturan sampel baru 2026-12-09",
+  "sample": {
+    "error": "Not Authorized"
+  }
+}

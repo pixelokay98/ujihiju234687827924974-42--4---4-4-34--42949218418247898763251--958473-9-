@@ -1,0 +1,9 @@
+{
+ "data": {
+  "trackUnion": {
+   "__typename": "Track",
+   "canvas": null,
+   "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "_request": "GET /api/v2/gts/new-tags?limit=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "tag": {
+     "id": 171185,
+     "type": "tag",
+     "name": "succubus",
+     "slug": "succubus",
+     "url": "/tag/succubus/",
+     "count": 13,
+     "description": "A kind of female sex demon with magical powers that she may use to arouse and seduce men.",
+     "is_community": true
+    },
+    "created_at": 1796005103,
+    "pending_gts_count": 63
+   },
+   {
+    "tag": {
+     "id": 171184,
+     "type": "tag",
+     "name": "incubus",
+     "slug": "incubus",
+     "url": "/tag/incubus/",
+     "count": 11,
+     "description": "A kind of male sex demon with magical powers that he may use to arouse and seduce women.",
+     "is_community": true
+    },
+    "created_at": 1796003401,
+    "pending_gts_count": 17
+   },
+   {
+    "tag": {
+     "id": 170710,
+     "type": "tag",
+     "name": "ikemen",
+     "slug": "ikemen",
+     "url": "/tag/ikemen/",
+     "count": 16,
+     "description": "Ikemen is a slang term used to describe good-looking men in Japanese pop culture.",
+     "is_community": true
+    },
+    "created_at": 1795222878,
+    "pending_gts_count": 92
+   },
+   {
+    "tag": {
+     "id": 170699,
+     "type": "tag",
+     "name": "penis smelling",
+     "slug": "penis-smelling",
+     "url": "/tag/penis-smelling/",
+     "count": 5,
+     "description": "A character becomes lecherous after smelling another character's cock and/or balls.",
+     "is_community": true
+    },
+    "created_at": 1795193664,
+    "pending_gts_count": 58
+   },
+   {
+    "tag": {
+     "id": 170214,
+     "type": "tag",
+     "name": "naive",
+     "slug": "naive",
+     "url": "/tag/naive/",
+     "count": 13,
+     "description": "A character that is inexperienced or doesn't have much knowledge about biology or lewd activities.",
+     "is_community": true
+    },
+    "created_at": 1794316718,
+    "pending_gts_count": 164
+   }
+  ]
+ }
+}

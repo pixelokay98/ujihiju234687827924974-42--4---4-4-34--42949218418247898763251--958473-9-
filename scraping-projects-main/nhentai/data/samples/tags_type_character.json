@@ -1,0 +1,972 @@
+{
+ "_request": "GET /api/v2/tags/character?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 29922,
+    "type": "character",
+    "name": "teitoku",
+    "slug": "teitoku",
+    "url": "/character/teitoku/",
+    "count": 10803
+   },
+   {
+    "id": 143975,
+    "type": "character",
+    "name": "sensei",
+    "slug": "sensei",
+    "url": "/character/sensei/",
+    "count": 9767
+   },
+   {
+    "id": 51810,
+    "type": "character",
+    "name": "gudao",
+    "slug": "gudao",
+    "url": "/character/gudao/",
+    "count": 7723
+   },
+   {
+    "id": 16643,
+    "type": "character",
+    "name": "producer",
+    "slug": "producer",
+    "url": "/character/producer/",
+    "count": 5413
+   },
+   {
+    "id": 13848,
+    "type": "character",
+    "name": "reimu hakurei",
+    "slug": "reimu-hakurei",
+    "url": "/character/reimu-hakurei/",
+    "count": 2209
+   },
+   {
+    "id": 37739,
+    "type": "character",
+    "name": "shielder",
+    "slug": "shielder",
+    "url": "/character/shielder/",
+    "count": 1819
+   },
+   {
+    "id": 25125,
+    "type": "character",
+    "name": "asuka langley soryu",
+    "slug": "asuka-langley-soryu",
+    "url": "/character/asuka-langley-soryu/",
+    "count": 1791
+   },
+   {
+    "id": 17279,
+    "type": "character",
+    "name": "sakuya izayoi",
+    "slug": "sakuya-izayoi",
+    "url": "/character/sakuya-izayoi/",
+    "count": 1759
+   },
+   {
+    "id": 38068,
+    "type": "character",
+    "name": "gran",
+    "slug": "gran",
+    "url": "/character/gran/",
+    "count": 1742
+   },
+   {
+    "id": 10496,
+    "type": "character",
+    "name": "patchouli knowledge",
+    "slug": "patchouli-knowledge",
+    "url": "/character/patchouli-knowledge/",
+    "count": 1718
+   },
+   {
+    "id": 3206,
+    "type": "character",
+    "name": "shinji ikari",
+    "slug": "shinji-ikari",
+    "url": "/character/shinji-ikari/",
+    "count": 1529
+   },
+   {
+    "id": 4675,
+    "type": "character",
+    "name": "sanae kochiya",
+    "slug": "sanae-kochiya",
+    "url": "/character/sanae-kochiya/",
+    "count": 1527
+   },
+   {
+    "id": 3870,
+    "type": "character",
+    "name": "flandre scarlet",
+    "slug": "flandre-scarlet",
+    "url": "/character/flandre-scarlet/",
+    "count": 1510
+   },
+   {
+    "id": 21779,
+    "type": "character",
+    "name": "rei ayanami",
+    "slug": "rei-ayanami",
+    "url": "/character/rei-ayanami/",
+    "count": 1452
+   },
+   {
+    "id": 14040,
+    "type": "character",
+    "name": "fate testarossa",
+    "slug": "fate-testarossa",
+    "url": "/character/fate-testarossa/",
+    "count": 1426
+   },
+   {
+    "id": 11373,
+    "type": "character",
+    "name": "marisa kirisame",
+    "slug": "marisa-kirisame",
+    "url": "/character/marisa-kirisame/",
+    "count": 1389
+   },
+   {
+    "id": 5337,
+    "type": "character",
+    "name": "nami",
+    "slug": "nami",
+    "url": "/character/nami/",
+    "count": 1388
+   },
+   {
+    "id": 92923,
+    "type": "character",
+    "name": "shikikan",
+    "slug": "shikikan",
+    "url": "/character/shikikan/",
+    "count": 1380
+   },
+   {
+    "id": 23902,
+    "type": "character",
+    "name": "remilia scarlet",
+    "slug": "remilia-scarlet",
+    "url": "/character/remilia-scarlet/",
+    "count": 1370
+   },
+   {
+    "id": 21688,
+    "type": "character",
+    "name": "atago",
+    "slug": "atago",
+    "url": "/character/atago/",
+    "count": 1272
+   },
+   {
+    "id": 18896,
+    "type": "character",
+    "name": "shirou emiya",
+    "slug": "shirou-emiya",
+    "url": "/character/shirou-emiya/",
+    "count": 1204
+   },
+   {
+    "id": 31462,
+    "type": "character",
+    "name": "satori komeiji",
+    "slug": "satori-komeiji",
+    "url": "/character/satori-komeiji/",
+    "count": 1186
+   },
+   {
+    "id": 17502,
+    "type": "character",
+    "name": "illyasviel von einzbern",
+    "slug": "illyasviel-von-einzbern",
+    "url": "/character/illyasviel-von-einzbern/",
+    "count": 1182
+   },
+   {
+    "id": 35128,
+    "type": "character",
+    "name": "kashima",
+    "slug": "kashima",
+    "url": "/character/kashima/",
+    "count": 1174
+   },
+   {
+    "id": 10802,
+    "type": "character",
+    "name": "alice margatroid",
+    "slug": "alice-margatroid",
+    "url": "/character/alice-margatroid/",
+    "count": 1174
+   },
+   {
+    "id": 17862,
+    "type": "character",
+    "name": "yukari yakumo",
+    "slug": "yukari-yakumo",
+    "url": "/character/yukari-yakumo/",
+    "count": 1145
+   },
+   {
+    "id": 16555,
+    "type": "character",
+    "name": "rin tosaka",
+    "slug": "rin-tosaka",
+    "url": "/character/rin-tosaka/",
+    "count": 1144
+   },
+   {
+    "id": 17017,
+    "type": "character",
+    "name": "aya shameimaru",
+    "slug": "aya-shameimaru",
+    "url": "/character/aya-shameimaru/",
+    "count": 1141
+   },
+   {
+    "id": 17154,
+    "type": "character",
+    "name": "sakura kinomoto",
+    "slug": "sakura-kinomoto",
+    "url": "/character/sakura-kinomoto/",
+    "count": 1130
+   },
+   {
+    "id": 30080,
+    "type": "character",
+    "name": "kaga",
+    "slug": "kaga",
+    "url": "/character/kaga/",
+    "count": 1128
+   },
+   {
+    "id": 5340,
+    "type": "character",
+    "name": "shimakaze",
+    "slug": "shimakaze",
+    "url": "/character/shimakaze/",
+    "count": 1109
+   },
+   {
+    "id": 7718,
+    "type": "character",
+    "name": "naruto uzumaki",
+    "slug": "naruto-uzumaki",
+    "url": "/character/naruto-uzumaki/",
+    "count": 1103
+   },
+   {
+    "id": 18935,
+    "type": "character",
+    "name": "nanoha takamachi",
+    "slug": "nanoha-takamachi",
+    "url": "/character/nanoha-takamachi/",
+    "count": 1091
+   },
+   {
+    "id": 1843,
+    "type": "character",
+    "name": "asuna yuuki",
+    "slug": "asuna-yuuki",
+    "url": "/character/asuna-yuuki/",
+    "count": 1082
+   },
+   {
+    "id": 18026,
+    "type": "character",
+    "name": "kazuto kirigaya",
+    "slug": "kazuto-kirigaya",
+    "url": "/character/kazuto-kirigaya/",
+    "count": 1073
+   },
+   {
+    "id": 78989,
+    "type": "character",
+    "name": "jeanne alter",
+    "slug": "jeanne-alter",
+    "url": "/character/jeanne-alter/",
+    "count": 1064
+   },
+   {
+    "id": 20111,
+    "type": "character",
+    "name": "tifa lockhart",
+    "slug": "tifa-lockhart",
+    "url": "/character/tifa-lockhart/",
+    "count": 1061
+   },
+   {
+    "id": 71442,
+    "type": "character",
+    "name": "minamoto no raikou",
+    "slug": "minamoto-no-raikou",
+    "url": "/character/minamoto-no-raikou/",
+    "count": 1060
+   },
+   {
+    "id": 16130,
+    "type": "character",
+    "name": "rito yuuki",
+    "slug": "rito-yuuki",
+    "url": "/character/rito-yuuki/",
+    "count": 1054
+   },
+   {
+    "id": 15890,
+    "type": "character",
+    "name": "reisen udongein inaba",
+    "slug": "reisen-udongein-inaba",
+    "url": "/character/reisen-udongein-inaba/",
+    "count": 1051
+   },
+   {
+    "id": 51419,
+    "type": "character",
+    "name": "gudako",
+    "slug": "gudako",
+    "url": "/character/gudako/",
+    "count": 1033
+   },
+   {
+    "id": 134366,
+    "type": "character",
+    "name": "yuuka hayase",
+    "slug": "yuuka-hayase",
+    "url": "/character/yuuka-hayase/",
+    "count": 1031
+   },
+   {
+    "id": 21131,
+    "type": "character",
+    "name": "youmu konpaku",
+    "slug": "youmu-konpaku",
+    "url": "/character/youmu-konpaku/",
+    "count": 1026
+   },
+   {
+    "id": 29856,
+    "type": "character",
+    "name": "saber",
+    "slug": "saber",
+    "url": "/character/saber/",
+    "count": 1021
+   },
+   {
+    "id": 26906,
+    "type": "character",
+    "name": "izuku midoriya",
+    "slug": "izuku-midoriya",
+    "url": "/character/izuku-midoriya/",
+    "count": 1013
+   },
+   {
+    "id": 22975,
+    "type": "character",
+    "name": "chun-li",
+    "slug": "chun-li",
+    "url": "/character/chun-li/",
+    "count": 1004
+   },
+   {
+    "id": 27060,
+    "type": "character",
+    "name": "jeanne darc",
+    "slug": "jeanne-darc",
+    "url": "/character/jeanne-darc/",
+    "count": 1000
+   },
+   {
+    "id": 7724,
+    "type": "character",
+    "name": "takao",
+    "slug": "takao",
+    "url": "/character/takao/",
+    "count": 977
+   },
+   {
+    "id": 38039,
+    "type": "character",
+    "name": "astolfo",
+    "slug": "astolfo",
+    "url": "/character/astolfo/",
+    "count": 949
+   },
+   {
+    "id": 34860,
+    "type": "character",
+    "name": "katsuki bakugou",
+    "slug": "katsuki-bakugou",
+    "url": "/character/katsuki-bakugou/",
+    "count": 941
+   },
+   {
+    "id": 9835,
+    "type": "character",
+    "name": "koishi komeiji",
+    "slug": "koishi-komeiji",
+    "url": "/character/koishi-komeiji/",
+    "count": 932
+   },
+   {
+    "id": 7488,
+    "type": "character",
+    "name": "mai shiranui",
+    "slug": "mai-shiranui",
+    "url": "/character/mai-shiranui/",
+    "count": 923
+   },
+   {
+    "id": 126586,
+    "type": "character",
+    "name": "aether",
+    "slug": "aether",
+    "url": "/character/aether/",
+    "count": 917
+   },
+   {
+    "id": 78285,
+    "type": "character",
+    "name": "artoria pendragon",
+    "slug": "artoria-pendragon",
+    "url": "/character/artoria-pendragon/",
+    "count": 877
+   },
+   {
+    "id": 37275,
+    "type": "character",
+    "name": "scathach",
+    "slug": "scathach",
+    "url": "/character/scathach/",
+    "count": 871
+   },
+   {
+    "id": 16916,
+    "type": "character",
+    "name": "kasumi",
+    "slug": "kasumi",
+    "url": "/character/kasumi/",
+    "count": 836
+   },
+   {
+    "id": 129546,
+    "type": "character",
+    "name": "asuna ichinose",
+    "slug": "asuna-ichinose",
+    "url": "/character/asuna-ichinose/",
+    "count": 829
+   },
+   {
+    "id": 30026,
+    "type": "character",
+    "name": "maki nishikino",
+    "slug": "maki-nishikino",
+    "url": "/character/maki-nishikino/",
+    "count": 825
+   },
+   {
+    "id": 7696,
+    "type": "character",
+    "name": "momiji inubashiri",
+    "slug": "momiji-inubashiri",
+    "url": "/character/momiji-inubashiri/",
+    "count": 815
+   },
+   {
+    "id": 27794,
+    "type": "character",
+    "name": "mikoto misaka",
+    "slug": "mikoto-misaka",
+    "url": "/character/mikoto-misaka/",
+    "count": 812
+   },
+   {
+    "id": 6311,
+    "type": "character",
+    "name": "arisu tachibana",
+    "slug": "arisu-tachibana",
+    "url": "/character/arisu-tachibana/",
+    "count": 793
+   },
+   {
+    "id": 32200,
+    "type": "character",
+    "name": "suzuya",
+    "slug": "suzuya",
+    "url": "/character/suzuya/",
+    "count": 788
+   },
+   {
+    "id": 3328,
+    "type": "character",
+    "name": "homura akemi",
+    "slug": "homura-akemi",
+    "url": "/character/homura-akemi/",
+    "count": 787
+   },
+   {
+    "id": 11920,
+    "type": "character",
+    "name": "sakura haruno",
+    "slug": "sakura-haruno",
+    "url": "/character/sakura-haruno/",
+    "count": 778
+   },
+   {
+    "id": 25439,
+    "type": "character",
+    "name": "hinata hyuga",
+    "slug": "hinata-hyuga",
+    "url": "/character/hinata-hyuga/",
+    "count": 771
+   },
+   {
+    "id": 37687,
+    "type": "character",
+    "name": "djeeta",
+    "slug": "djeeta",
+    "url": "/character/djeeta/",
+    "count": 747
+   },
+   {
+    "id": 20062,
+    "type": "character",
+    "name": "hamakaze",
+    "slug": "hamakaze",
+    "url": "/character/hamakaze/",
+    "count": 743
+   },
+   {
+    "id": 140596,
+    "type": "character",
+    "name": "mika misono",
+    "slug": "mika-misono",
+    "url": "/character/mika-misono/",
+    "count": 739
+   },
+   {
+    "id": 12748,
+    "type": "character",
+    "name": "nico robin",
+    "slug": "nico-robin",
+    "url": "/character/nico-robin/",
+    "count": 733
+   },
+   {
+    "id": 17811,
+    "type": "character",
+    "name": "ran yakumo",
+    "slug": "ran-yakumo",
+    "url": "/character/ran-yakumo/",
+    "count": 732
+   },
+   {
+    "id": 20427,
+    "type": "character",
+    "name": "sailor mercury",
+    "slug": "sailor-mercury",
+    "url": "/character/sailor-mercury/",
+    "count": 729
+   },
+   {
+    "id": 21108,
+    "type": "character",
+    "name": "rin shibuya",
+    "slug": "rin-shibuya",
+    "url": "/character/rin-shibuya/",
+    "count": 715
+   },
+   {
+    "id": 80311,
+    "type": "character",
+    "name": "bb",
+    "slug": "bb",
+    "url": "/character/bb/",
+    "count": 714
+   },
+   {
+    "id": 31456,
+    "type": "character",
+    "name": "mikan yuuki",
+    "slug": "mikan-yuuki",
+    "url": "/character/mikan-yuuki/",
+    "count": 702
+   },
+   {
+    "id": 27494,
+    "type": "character",
+    "name": "levi ackerman",
+    "slug": "levi-ackerman",
+    "url": "/character/levi-ackerman/",
+    "count": 695
+   },
+   {
+    "id": 609,
+    "type": "character",
+    "name": "eren jaeger",
+    "slug": "eren-jaeger",
+    "url": "/character/eren-jaeger/",
+    "count": 692
+   },
+   {
+    "id": 35964,
+    "type": "character",
+    "name": "nico yazawa",
+    "slug": "nico-yazawa",
+    "url": "/character/nico-yazawa/",
+    "count": 683
+   },
+   {
+    "id": 24714,
+    "type": "character",
+    "name": "chino kafuu",
+    "slug": "chino-kafuu",
+    "url": "/character/chino-kafuu/",
+    "count": 681
+   },
+   {
+    "id": 32364,
+    "type": "character",
+    "name": "rider",
+    "slug": "rider",
+    "url": "/character/rider/",
+    "count": 667
+   },
+   {
+    "id": 15641,
+    "type": "character",
+    "name": "madoka kaname",
+    "slug": "madoka-kaname",
+    "url": "/character/madoka-kaname/",
+    "count": 662
+   },
+   {
+    "id": 2613,
+    "type": "character",
+    "name": "hong meiling",
+    "slug": "hong-meiling",
+    "url": "/character/hong-meiling/",
+    "count": 653
+   },
+   {
+    "id": 20702,
+    "type": "character",
+    "name": "koakuma",
+    "slug": "koakuma",
+    "url": "/character/koakuma/",
+    "count": 649
+   },
+   {
+    "id": 37706,
+    "type": "character",
+    "name": "kazuma satou",
+    "slug": "kazuma-satou",
+    "url": "/character/kazuma-satou/",
+    "count": 645
+   },
+   {
+    "id": 866,
+    "type": "character",
+    "name": "koyomi araragi",
+    "slug": "koyomi-araragi",
+    "url": "/character/koyomi-araragi/",
+    "count": 644
+   },
+   {
+    "id": 26427,
+    "type": "character",
+    "name": "mio akiyama",
+    "slug": "mio-akiyama",
+    "url": "/character/mio-akiyama/",
+    "count": 639
+   },
+   {
+    "id": 10730,
+    "type": "character",
+    "name": "shigure",
+    "slug": "shigure",
+    "url": "/character/shigure/",
+    "count": 639
+   },
+   {
+    "id": 277,
+    "type": "character",
+    "name": "haruka nanase",
+    "slug": "haruka-nanase",
+    "url": "/character/haruka-nanase/",
+    "count": 632
+   },
+   {
+    "id": 19926,
+    "type": "character",
+    "name": "haruna",
+    "slug": "haruna",
+    "url": "/character/haruna/",
+    "count": 629
+   },
+   {
+    "id": 14265,
+    "type": "character",
+    "name": "touma kamijou",
+    "slug": "touma-kamijou",
+    "url": "/character/touma-kamijou/",
+    "count": 624
+   },
+   {
+    "id": 3763,
+    "type": "character",
+    "name": "haruhi suzumiya",
+    "slug": "haruhi-suzumiya",
+    "url": "/character/haruhi-suzumiya/",
+    "count": 621
+   },
+   {
+    "id": 12149,
+    "type": "character",
+    "name": "kyousuke kousaka",
+    "slug": "kyousuke-kousaka",
+    "url": "/character/kyousuke-kousaka/",
+    "count": 619
+   },
+   {
+    "id": 16564,
+    "type": "character",
+    "name": "miku hatsune",
+    "slug": "miku-hatsune",
+    "url": "/character/miku-hatsune/",
+    "count": 618
+   },
+   {
+    "id": 14857,
+    "type": "character",
+    "name": "kongou",
+    "slug": "kongou",
+    "url": "/character/kongou/",
+    "count": 614
+   },
+   {
+    "id": 143610,
+    "type": "character",
+    "name": "noa ushio",
+    "slug": "noa-ushio",
+    "url": "/character/noa-ushio/",
+    "count": 608
+   },
+   {
+    "id": 27172,
+    "type": "character",
+    "name": "yuyuko saigyouji",
+    "slug": "yuyuko-saigyouji",
+    "url": "/character/yuyuko-saigyouji/",
+    "count": 606
+   },
+   {
+    "id": 14499,
+    "type": "character",
+    "name": "tsunade",
+    "slug": "tsunade",
+    "url": "/character/tsunade/",
+    "count": 606
+   },
+   {
+    "id": 4203,
+    "type": "character",
+    "name": "mami tomoe",
+    "slug": "mami-tomoe",
+    "url": "/character/mami-tomoe/",
+    "count": 605
+   },
+   {
+    "id": 491,
+    "type": "character",
+    "name": "makoto tachibana",
+    "slug": "makoto-tachibana",
+    "url": "/character/makoto-tachibana/",
+    "count": 605
+   },
+   {
+    "id": 50929,
+    "type": "character",
+    "name": "shuten douji",
+    "slug": "shuten-douji",
+    "url": "/character/shuten-douji/",
+    "count": 600
+   },
+   {
+    "id": 135004,
+    "type": "character",
+    "name": "hoshino takanashi",
+    "slug": "hoshino-takanashi",
+    "url": "/character/hoshino-takanashi/",
+    "count": 595
+   },
+   {
+    "id": 9274,
+    "type": "character",
+    "name": "maya",
+    "slug": "maya",
+    "url": "/character/maya/",
+    "count": 595
+   },
+   {
+    "id": 15315,
+    "type": "character",
+    "name": "tomoyo daidouji",
+    "slug": "tomoyo-daidouji",
+    "url": "/character/tomoyo-daidouji/",
+    "count": 592
+   },
+   {
+    "id": 147212,
+    "type": "character",
+    "name": "rio tsukatsuki",
+    "slug": "rio-tsukatsuki",
+    "url": "/character/rio-tsukatsuki/",
+    "count": 591
+   },
+   {
+    "id": 15125,
+    "type": "character",
+    "name": "golden darkness",
+    "slug": "golden-darkness",
+    "url": "/character/golden-darkness/",
+    "count": 574
+   },
+   {
+    "id": 6555,
+    "type": "character",
+    "name": "sailor jupiter",
+    "slug": "sailor-jupiter",
+    "url": "/character/sailor-jupiter/",
+    "count": 573
+   },
+   {
+    "id": 121710,
+    "type": "character",
+    "name": "doctor",
+    "slug": "doctor",
+    "url": "/character/doctor/",
+    "count": 572
+   },
+   {
+    "id": 3353,
+    "type": "character",
+    "name": "yuuka kazami",
+    "slug": "yuuka-kazami",
+    "url": "/character/yuuka-kazami/",
+    "count": 572
+   },
+   {
+    "id": 33070,
+    "type": "character",
+    "name": "umi sonoda",
+    "slug": "umi-sonoda",
+    "url": "/character/umi-sonoda/",
+    "count": 570
+   },
+   {
+    "id": 128409,
+    "type": "character",
+    "name": "hina sorasaki",
+    "slug": "hina-sorasaki",
+    "url": "/character/hina-sorasaki/",
+    "count": 567
+   },
+   {
+    "id": 25695,
+    "type": "character",
+    "name": "mika jougasaki",
+    "slug": "mika-jougasaki",
+    "url": "/character/mika-jougasaki/",
+    "count": 560
+   },
+   {
+    "id": 25220,
+    "type": "character",
+    "name": "sakura matou",
+    "slug": "sakura-matou",
+    "url": "/character/sakura-matou/",
+    "count": 560
+   },
+   {
+    "id": 18548,
+    "type": "character",
+    "name": "kotori minami",
+    "slug": "kotori-minami",
+    "url": "/character/kotori-minami/",
+    "count": 560
+   },
+   {
+    "id": 8293,
+    "type": "character",
+    "name": "minami nitta",
+    "slug": "minami-nitta",
+    "url": "/character/minami-nitta/",
+    "count": 560
+   },
+   {
+    "id": 37108,
+    "type": "character",
+    "name": "megumin",
+    "slug": "megumin",
+    "url": "/character/megumin/",
+    "count": 559
+   },
+   {
+    "id": 2078,
+    "type": "character",
+    "name": "nagato",
+    "slug": "nagato",
+    "url": "/character/nagato/",
+    "count": 559
+   },
+   {
+    "id": 26261,
+    "type": "character",
+    "name": "ranma saotome",
+    "slug": "ranma-saotome",
+    "url": "/character/ranma-saotome/",
+    "count": 553
+   },
+   {
+    "id": 29190,
+    "type": "character",
+    "name": "kallen stadtfeld",
+    "slug": "kallen-stadtfeld",
+    "url": "/character/kallen-stadtfeld/",
+    "count": 550
+   },
+   {
+    "id": 23216,
+    "type": "character",
+    "name": "android 18",
+    "slug": "android-18",
+    "url": "/character/android-18/",
+    "count": 547
+   },
+   {
+    "id": 33077,
+    "type": "character",
+    "name": "sailor mars",
+    "slug": "sailor-mars",
+    "url": "/character/sailor-mars/",
+    "count": 540
+   },
+   {
+    "id": 22469,
+    "type": "character",
+    "name": "prinz eugen",
+    "slug": "prinz-eugen",
+    "url": "/character/prinz-eugen/",
+    "count": 538
+   }
+  ],
+  "num_pages": 151,
+  "per_page": 120,
+  "total": 18099
+ }
+}

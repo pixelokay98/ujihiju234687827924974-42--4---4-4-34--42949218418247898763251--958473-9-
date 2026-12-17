@@ -1,0 +1,423 @@
+{
+ "data": {
+  "searchV2": {
+   "query": "Taylor Swift",
+   "topResultsV2": {
+    "itemsV2": [
+     {
+      "item": {
+       "__typename": "AudiobookResponseWrapper",
+       "data": {
+        "__typename": "Audiobook",
+        "accessInfo": {
+         "accessExplanation": {
+          "__typename": "EngagementAccessExplanation"
+         },
+         "isUserMemberOfAtLeastOneGroup": false,
+         "signifier": {
+          "icon": null,
+          "text": ""
+         },
+         "unlockedBy": []
+        },
+        "authorsV2": [
+         {
+          "name": "Josie Macantire",
+          "uri": "spotify:author:7KmESwOOTakj0hYBUdNpZQ"
+         }
+        ],
+        "contentRatingV2": null,
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703bdbb451633d8e44c2a24f2b7b",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5bdbb451633d8e44c2a24f2b7b",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a8dbb451633d8e44c2a24f2b7b",
+           "width": 640
+          }
+         ]
+        },
+        "duration": {
+         "totalMilliseconds": 8125671
+        },
+        "genres": [
+         {
+          "contextualName": "Kids & Family",
+          "destinationUri": "",
+          "shortName": "Kids & Family"
+         },
+         {
+          "contextualName": "Teen & Young Adult",
+          "destinationUri": "",
+          "shortName": "Teen & Young Adult"
+         }
+        ],
+        "htmlDescriptionPlain": "<p>Are you ready for it?</p>\n<p><br /></p>\n<p>Look, if you&#39;re a Swiftie, you already know what it feels like to have her lyrics soundtrack your entire life. You&#39;ve stayed up until midnight for album drops. You&#39;ve analyzed music videos frame by frame. You&#39;ve screamed the &#34;Cruel Summer&#34; bridge with thousands of strangers who instantly felt like family.</p>\n<p><br /></p>\n<p>This audiobook is for you.</p>\n<p><br /></p>\n<p>We&#39;re going deep into Taylor Swift&#39;s world with 101 facts that go way beyond the basics. We&#39;re talking about the red scarf, the cardigan, the significance of the number thirteen. From her earliest days writing songs to becoming the Mastermind behind the biggest tour in history, you&#39;ll hear stories that paint the full picture of the artist we love, all too well.</p>\n<p><br /></p>\n<p>Then comes the real challenge: 101 trivia questions designed to test even the most dedicated superfan. Think you know everything about the teen popstar who became a global icon? We&#39;ll see about that. These questions cover her music, her acting, her friendships, and all those Easter eggs she loves hiding everywhere.</p>\n<p><br /></p>\n<p>Perfect for road trips, Swiftie hangouts, or just proving you&#39;re the ultimate fan. Whether you&#39;ve been here since the teardrops on her guitar or you joined during the Midnights era, this is your ultimate Taylor Swift quiz and trivia guide.</p>\n<p><br /></p>\n<p>Turn the lights down low. Get comfortable. This is our place, we make the rules.</p>\n<p><br /></p>\n<p>Let the games begin.</p>",
+        "name": "101 Facts About Taylor Swift: The Swiftie 101 Kid and Teen Friendly Facts and Trivia to Test Your Knowledge of Taylor Swift",
+        "rating": {
+         "averageRating": {
+          "average": 4.7941176470588225,
+          "showAverage": true
+         }
+        },
+        "sharingInfo": {
+         "shareId": "zu80jEVwRw-4Lm_HS1V9Dg",
+         "shareUrl": "https://open.spotify.com/show/092aV9AjtJIwz6tC6J1P9e?si=zu80jEVwRw-4Lm_HS1V9Dg"
+        },
+        "uri": "spotify:show:092aV9AjtJIwz6tC6J1P9e"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AudiobookResponseWrapper",
+       "data": {
+        "__typename": "Audiobook",
+        "accessInfo": {
+         "accessExplanation": {
+          "__typename": "EngagementAccessExplanation"
+         },
+         "isUserMemberOfAtLeastOneGroup": false,
+         "signifier": {
+          "icon": null,
+          "text": ""
+         },
+         "unlockedBy": []
+        },
+        "authorsV2": [
+         {
+          "name": "Emily Yahr",
+          "uri": "spotify:author:1uP9YX3yPwyNQZshRE89sB"
+         }
+        ],
+        "contentRatingV2": null,
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703bd6b9cb40f99114f061209ee5",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5bd6b9cb40f99114f061209ee5",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a8d6b9cb40f99114f061209ee5",
+           "width": 640
+          }
+         ]
+        },
+        "duration": {
+         "totalMilliseconds": 39770409
+        },
+        "genres": [
+         {
+          "contextualName": "Arts & Entertainment",
+          "destinationUri": "",
+          "shortName": "Arts & Entertainment"
+         },
+         {
+          "contextualName": "Entertainment Biography",
+          "destinationUri": "",
+          "shortName": "Entertainment Biography"
+         },
+         {
+          "contextualName": "Biography & Memoir",
+          "destinationUri": "",
+          "shortName": "Biography & Memoir"
+         },
+         {
+          "contextualName": "Nonfiction",
+          "destinationUri": "",
+          "shortName": "Nonfiction"
+         }
+        ],
+        "htmlDescriptionPlain": "<p> \u201cIt was so obvious she had something. You know, she was 13, and she had that sparkle. So much sparkle dust around her.\u201d \u2014Renee Bell, head of A&amp;R at RCA Records<br /><br />Meet Taylor, 2003. She&#39;s a teen who came to Nashville with blisters on her fingers from learning to play a 12-string guitar. In every room she enters, she\u2019s the youngest person (by decades) and often the only woman. And if anyone asked if she could see herself becoming the biggest superstar on the planet, her answer probably would have been yes.<br /><br />Writing alongside industry veterans after school, Taylor Swift\u2019s songwriting ability set her apart. But her origins are more complex than a teen tapping into a new generation of country music fans. It\u2019s a story of taking risks, like walking away from powerhouse label RCA to strike out with an unknown, unfunded new label, and of trusting her instincts when no one else did.<br /><br />Washington Post reporter Emily Yahr pulls back the curtain on the country music industry\u2014from executives who said yes to Taylor (and those who regret saying no), to collaborators like Scott Borchetta, Nathan Chapman, and Liz Rose, to Nashville itself. Intimate and immersive, Yahr takes us to iconic locations like Music Row and The Bluebird Cafe, as well as to Hendersonville High and the Swifts\u2019 own lakefront house.<br /><br />Taylor Swift: The Debut Years tells the definitive origin story of today\u2019s biggest star, with never-before-published interviews. Taylor\u2019s decade in Nashville shaped her as a musician, and ultimately changed country music itself long after she left the genre.<br /><br />A Macmillan Audio production from St. Martin\u2019s Press</p>",
+        "name": "Taylor Swift: The Debut Years",
+        "rating": {
+         "averageRating": {
+          "average": 4.5,
+          "showAverage": true
+         }
+        },
+        "sharingInfo": {
+         "shareId": "LUNAhNSyQkmPZ7yyeBf3wA",
+         "shareUrl": "https://open.spotify.com/show/25VIzgEOCUA1SLSaQ6rSfo?si=LUNAhNSyQkmPZ7yyeBf3wA"
+        },
+        "uri": "spotify:show:25VIzgEOCUA1SLSaQ6rSfo"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AudiobookResponseWrapper",
+       "data": {
+        "__typename": "Audiobook",
+        "accessInfo": {
+         "accessExplanation": {
+          "__typename": "EngagementAccessExplanation"
+         },
+         "isUserMemberOfAtLeastOneGroup": false,
+         "signifier": {
+          "icon": null,
+          "text": ""
+         },
+         "unlockedBy": []
+        },
+        "authorsV2": [
+         {
+          "name": "Kirsten Anderson",
+          "uri": "spotify:author:7f8SBXpYD7XUw4f5rYbdPz"
+         },
+         {
+          "name": "Who HQ",
+          "uri": "spotify:author:2Y163dTucMueXDLaGHJHiU"
+         }
+        ],
+        "contentRatingV2": {
+         "labels": [
+          "UNKNOWN"
+         ]
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b4710c9cb022bee593c14045f",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b4710c9cb022bee593c14045f",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a84710c9cb022bee593c14045f",
+           "width": 640
+          }
+         ]
+        },
+        "duration": {
+         "totalMilliseconds": 3438939
+        },
+        "genres": [
+         {
+          "contextualName": "Kids & Family",
+          "destinationUri": "",
+          "shortName": "Kids & Family"
+         }
+        ],
+        "htmlDescriptionPlain": " Learn how a young girl who lived on a Christmas tree farm grew up to become one of the most celebrated musical artists of the twenty-first century\u00a0in this addition to the\u00a0#1 New York Times bestselling series.<br /><br />Taylor Swift always knew she wanted to be a country music artist, so at age thirteen, she convinced her parents to move their family out of Pennsylvania to Nashville.<br /><br />As a singer, songwriter, and guitarist, Taylor wrote songs about teenage heartbreak and fitting in with her peers, and she performed these and other tunes at open mic nights and karaoke events. Breaking into the music industry took longer than she expected because record executives thought there was no place in country music for her songs. But Taylor was fearless and proved them wrong.<br /><br />Since the release of her self-titled debut album in 2006, Taylor Swift has dominated the music charts, reinvented her sound, won numerous awards, shaken off public criticism, and spoken up for herself and others.\u00a0<br /><br />Whether you&#39;re a lifelong Swiftie or someone who just loves learning about musicians, this\u00a0enchanting book will teach you all about the experiences that helped Taylor Swift become the successful superstar many kids and adults looks up to.",
+        "name": "Who Is Taylor Swift?",
+        "rating": {
+         "averageRating": {
+          "average": 4.8,
+          "showAverage": true
+         }
+        },
+        "sharingInfo": {
+         "shareId": "CH1NAeZ8TRKa9eWdrO2tTA",
+         "shareUrl": "https://open.spotify.com/show/6H3opZHdk3pptYTHZ6PfeZ?si=CH1NAeZ8TRKa9eWdrO2tTA"
+        },
+        "uri": "spotify:show:6H3opZHdk3pptYTHZ6PfeZ"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AudiobookResponseWrapper",
+       "data": {
+        "__typename": "Audiobook",
+        "accessInfo": {
+         "accessExplanation": {
+          "__typename": "EngagementAccessExplanation"
+         },
+         "isUserMemberOfAtLeastOneGroup": false,
+         "signifier": {
+          "icon": null,
+          "text": ""
+         },
+         "unlockedBy": []
+        },
+        "authorsV2": [
+         {
+          "name": "Olivia Levin",
+          "uri": "spotify:author:29ecp6wyoe8sHn3Ozo9tpq"
+         }
+        ],
+        "contentRatingV2": null,
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703b4c18c13a9ad43b86f03251b7",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5b4c18c13a9ad43b86f03251b7",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a84c18c13a9ad43b86f03251b7",
+           "width": 640
+          }
+         ]
+        },
+        "duration": {
+         "totalMilliseconds": 20127418
+        },
+        "genres": [
+         {
+          "contextualName": "Arts & Entertainment",
+          "destinationUri": "",
+          "shortName": "Arts & Entertainment"
+         },
+         {
+          "contextualName": "Social Sciences",
+          "destinationUri": "",
+          "shortName": "Social Sciences"
+         },
+         {
+          "contextualName": "Nonfiction",
+          "destinationUri": "",
+          "shortName": "Nonfiction"
+         }
+        ],
+        "htmlDescriptionPlain": "NEW YORK TIMES AND USA TODAY BESTSELLER<br /> <br /> We&#39;ve had the time of our lives as Swifties, and now that story\u2014full of boundless joy, unexpected friendships, cherished memories, and wild theories\u2014lives in this celebration of our fandom and the reason were all here: Taylor Swift.<br /><br />We all know how it started: A teenage girl from Pennsylvania moved to Nashville and rose to the top of the country music charts. In 2006, Taylor Swift\u2019s story began\u2014and with it, so did ours as Swifties.<br /> <br />The Story of Us is a heartfelt journey through Swiftie history, capturing the evolution of a fandom that has stood the test of time. Told through the lens of personal experiences, this book chronicles the rise of a fandom that has remained fiercely loyal through every era. From calling radio stations to request \u201cTim McGraw,\u201d to those unforgettable moments on Tumblr when Taylor and fans felt like friends, to surviving the Ticketmaster war\u2014we\u2019ve been there. We\u2019ve learned life lessons, traded friendship bracelets, mastered time zone math to tune in to livestreams, and created a language only another Swiftie\u2014or Taylor herself\u2014could understand. But beyond all of these shared moments, what truly binds us is how Taylor\u2019s lyrics feel like they were written just for us\u2014like reflections of our own stories.<br /> <br />This passionate and unique fandom has won awards and been intensely studied, but for the first time, fans can reminisce and celebrate what it means to be part of this life-changing community. A love letter written by a Swiftie for Swifties, The Story of Us ensures that our story will never be forgotten.",
+        "name": "The Story of Us: How the Taylor Swift Fandom Changed Our Lives",
+        "rating": {
+         "averageRating": {
+          "average": 4.230769230769231,
+          "showAverage": true
+         }
+        },
+        "sharingInfo": {
+         "shareId": "b-HBqYmZR72BIbAJMDp07Q",
+         "shareUrl": "https://open.spotify.com/show/03Ihai9GogOqGpkBkyQG80?si=b-HBqYmZR72BIbAJMDp07Q"
+        },
+        "uri": "spotify:show:03Ihai9GogOqGpkBkyQG80"
+       }
+      }
+     },
+     {
+      "item": {
+       "__typename": "AudiobookResponseWrapper",
+       "data": {
+        "__typename": "Audiobook",
+        "accessInfo": {
+         "accessExplanation": {
+          "__typename": "EngagementAccessExplanation"
+         },
+         "isUserMemberOfAtLeastOneGroup": false,
+         "signifier": {
+          "icon": null,
+          "text": ""
+         },
+         "unlockedBy": []
+        },
+        "authorsV2": [
+         {
+          "name": "Molly Black",
+          "uri": "spotify:author:0ZNcSCqCWT5BRQMFJFuViB"
+         }
+        ],
+        "contentRatingV2": {
+         "labels": [
+          "NOT_FOR_CHILDREN"
+         ]
+        },
+        "coverArt": {
+         "sources": [
+          {
+           "height": 64,
+           "url": "https://i.scdn.co/image/ab6766630000703bf43e171df48908ece121f734",
+           "width": 64
+          },
+          {
+           "height": 300,
+           "url": "https://i.scdn.co/image/ab6766630000db5bf43e171df48908ece121f734",
+           "width": 300
+          },
+          {
+           "height": 640,
+           "url": "https://i.scdn.co/image/ab676663000022a8f43e171df48908ece121f734",
+           "width": 640
+          }
+         ]
+        },
+        "duration": {
+         "totalMilliseconds": 26632249
+        },
+        "genres": [
+         {
+          "contextualName": "All Mystery",
+          "destinationUri": "",
+          "shortName": "All Mystery"
+         },
+         {
+          "contextualName": "All Thriller",
+          "destinationUri": "",
+          "shortName": "All Thriller"
+         },
+         {
+          "contextualName": "Psychological Thriller",
+          "destinationUri": "",
+          "shortName": "Psychological Thriller"
+         },
+         {
+          "contextualName": "Suspense Thriller",
+          "destinationUri": "",
+          "shortName": "Suspense Thriller"
+         },
+         {
+          "contextualName": "Mystery & Thriller",
+          "destinationUri": "",
+          "shortName": "Mystery & Thriller"
+         }
+        ],
+        "htmlDescriptionPlain": "Bodies of young men are turning up, dressed unusually in gowns and posed like dolls. When a tarot reader offers FBI Special Agent Taylor Sage a clue to finding the diabolical serial killer, Taylor has no choice but to open her mind and follow the trail. What she encounters, though, is far more harrowing than anything she expected\u2014and may just change everything she thought she knew.<br/>DON\u2019T LOOK is the debut novel in a new series by critically acclaimed and #1 bestselling mystery and suspense author Molly Black.<br/>FBI Special Agent Taylor Sage has crossed the country and transferred to her dream job with the BAU at Quantico. With a new job, a new house, and her husband by her side, Taylor is ready to put the darkness of her past behind her: a sister who vanished when she was a teenager.<br/>Taylor is ready for a fresh start. But when a tarot reader on the boardwalk offers an uncannily specific prediction about her next case, Taylor, ready to brush it off, is haunted by it\u2014and can\u2019t help noticing that it was accurate.<br/>The BAU is stumped by this new serial killer, by the posed bodies, and it seems only Taylor can decode the riddle. But time is running out, and Taylor will have to use every tool at her disposal to save the next victim, whether she believes in it or not. <br/>Might the tarot reader hold the key?<br/>Or is she leading Taylor down a fatal dead end?<br/>A complex psychological crime thriller full of twists and turns and packed with heart-pounding suspense, the TAYLOR SAGE mystery series will make you fall in love with a brilliant new female protagonist and keep you turning pages late into the night.<br/>Books #2 and #3 in the series\u2014DON\u2019T BREATHE and DON\u2019T RUN\u2014are now also available.",
+        "name": "Don\u2019t Look (A Taylor Sage FBI Suspense Thriller\u2014Book 1)",
+        "rating": {
+         "averageRating": {
+          "average": 4.705882352941177,
+          "showAverage": true
+         }
+        },
+        "sharingInfo": {
+         "shareId": "6wgfMZvmQZC_s8jIWuNpZg",
+         "shareUrl": "https://open.spotify.com/show/5IyyWdhrUjDFP1atd6yfEw?si=6wgfMZvmQZC_s8jIWuNpZg"
+        },
+        "uri": "spotify:show:5IyyWdhrUjDFP1atd6yfEw"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "aadb0d65-8092-d4f6-2c8e-c10ced543203/pIbM"
+   },
+   "/searchV2/topResultsV2": {
+    "search-api": "aadb0d65-8092-d4f6-2c8e-c10ced543203/0Mx7"
+   }
+  }
+ }
+}

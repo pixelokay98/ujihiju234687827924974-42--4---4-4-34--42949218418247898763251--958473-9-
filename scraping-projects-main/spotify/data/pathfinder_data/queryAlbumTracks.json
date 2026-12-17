@@ -1,0 +1,421 @@
+{
+ "data": {
+  "albumUnion": {
+   "__typename": "Album",
+   "playability": {
+    "playable": true
+   },
+   "tracksV2": {
+    "items": [
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 1
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 202395
+       },
+       "mediaType": "AUDIO",
+       "name": "Lavender Haze",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "920499379",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 1,
+       "uri": "spotify:track:5jQI2r1RdgtuT8S3iG8zFC"
+      },
+      "uid": "6a22a05d1c8523acd991"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 218270
+       },
+       "mediaType": "AUDIO",
+       "name": "Maroon",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "649050497",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 2,
+       "uri": "spotify:track:3eX0NZfLtGzoLUxPNvRfqm"
+      },
+      "uid": "4d18ed2757f41d69acc6"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 1
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 200690
+       },
+       "mediaType": "AUDIO",
+       "name": "Anti-Hero",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "2081320671",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 3,
+       "uri": "spotify:track:0V3wPSX9ygBnCm8psDIegu"
+      },
+      "uid": "fb9907aeb6559b46486e"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         },
+         {
+          "profile": {
+           "name": "Lana Del Rey"
+          },
+          "uri": "spotify:artist:00FQb4jTyendYWaN8pK0wa"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 256124
+       },
+       "mediaType": "AUDIO",
+       "name": "Snow On The Beach (feat. Lana Del Rey)",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "540883110",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 4,
+       "uri": "spotify:track:1wtOxkiel43cVs0Yux5Q4h"
+      },
+      "uid": "2186e26aaa80374ec5a3"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 194206
+       },
+       "mediaType": "AUDIO",
+       "name": "You're On Your Own, Kid",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "922039602",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 5,
+       "uri": "spotify:track:4D7BCuvgdJlYvlX5WlN54t"
+      },
+      "uid": "ebacc7602bc855a71357"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 174782
+       },
+       "mediaType": "AUDIO",
+       "name": "Midnight Rain",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "895575180",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 6,
+       "uri": "spotify:track:3rWDp9tBPQR9z6U5YyRSK4"
+      },
+      "uid": "3e91e4e1d2f6b21982c9"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 210556
+       },
+       "mediaType": "AUDIO",
+       "name": "Question...?",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "377311680",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 7,
+       "uri": "spotify:track:0heeNYlwOGuUSe7TgUD27B"
+      },
+      "uid": "3728ae12687667fee89d"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "EXPLICIT"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 164801
+       },
+       "mediaType": "AUDIO",
+       "name": "Vigilante Shit",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "531451553",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 8,
+       "uri": "spotify:track:1xwAWUI6Dj0WGC3KiUPN0O"
+      },
+      "uid": "4280afa40ecd2cb15a85"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 1
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 194165
+       },
+       "mediaType": "AUDIO",
+       "name": "Bejeweled",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "747327685",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 9,
+       "uri": "spotify:track:3qoftcUZaUOncvIYjFSPdE"
+      },
+      "uid": "107330b1dfa4ab95f6fa"
+     },
+     {
+      "track": {
+       "artists": {
+        "items": [
+         {
+          "profile": {
+           "name": "Taylor Swift"
+          },
+          "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+         }
+        ]
+       },
+       "associationsV3": {
+        "audioAssociations": {
+         "totalCount": 0
+        },
+        "videoAssociations": {
+         "totalCount": 0
+        }
+       },
+       "contentRating": {
+        "label": "NONE"
+       },
+       "discNumber": 1,
+       "duration": {
+        "totalMilliseconds": 247962
+       },
+       "mediaType": "AUDIO",
+       "name": "Labyrinth",
+       "playability": {
+        "playable": true
+       },
+       "playcount": "435519357",
+       "relinkingInformation": null,
+       "saved": false,
+       "trackNumber": 10,
+       "uri": "spotify:track:0A1JLUlkZkp2EFrosoNQi0"
+      },
+      "uid": "e9e98f0093e8601f0cef"
+     }
+    ],
+    "totalCount": 13
+   }
+  }
+ }
+}

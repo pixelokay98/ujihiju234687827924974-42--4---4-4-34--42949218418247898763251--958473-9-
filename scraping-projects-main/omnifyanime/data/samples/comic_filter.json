@@ -1,0 +1,211 @@
+{
+ "request": "GET /comic/filter?types=manhwa,manhua&genre=action&status=ongoing&sort=popularity&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796823874"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 33,
+   "total_pages": 7,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+    "title": "Demonic Emperor",
+    "alt_titles": [
+     "Magic Emperor",
+     "魔皇大管家",
+     "The Servant Is the Demon King?!",
+     "The Devil Butler",
+     "Demon Emperor Butler",
+     "Demon Emperor Great Butler",
+     "Demon Emperor Housekeeper",
+     "Devil Butler",
+     "Housekeeper is the Magic Emperor",
+     "Mo Huang Da Guan Jia",
+     "The Steward Demonic Emperor",
+     "The Steward Demonic King",
+     "Best Devil Housekeeper",
+     "Demon King Steward",
+     "Đại Quản Gia Là Ma Hoàng",
+     "Emperador Mágico",
+     "Demon Magic Emperor",
+     "Der Diener des Dämonenkönigs",
+     "Emperador Demoniaco",
+     "How the Demon Emperor became a Butler",
+     "Imperador Demoníaco",
+     "Imperador Mágico",
+     "Mo Huang Da Guanjia",
+     "従者は大魔皇",
+     "마황의 귀환"
+    ],
+    "type": "manhua",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.6,
+    "follows_total": 90050,
+    "rank": 2,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/oOs3up78_O2um2J4sNWp46GNyiINSS5ZzylkHNsS4-Mwz3pmhVw4HZbfuAcphL3RC0DR3aMyIk_1WNfR1ytbnBRRxkNmvMFM-FshaDJtImdHRfF_fc64psyLPWzN34nMtymcr_cwr8EhLosUBrR8XwYhfE6ioZBcWy7sos98NMhhMDgIUwvHTePz.png",
+    "synopsis": "Karena dia memiliki warisan Ancient Demonic emperor Demonic Emperor Zhuo Yifan menemui nasib sial karena dikhianati dan dibunuh oleh murid kepercayaannya Setelah terlahir kembali kultivasinya kembali ke nol dan dia terjebak oleh heart demon tidak diberi pilihan selain menjadi pengurus rumah tangga dari satusatunya nona tertua Keluarga Luo Dari menjadi Demonic Emperor menjadi pengurus rumah tangga yang tidak penting bagaimana dia bisa bergaul dengan eart demon eldest miss dan kekuatan apa yang akan dia peroleh untuk memimpin dirinya sendiri dan keluarga yang menurun untuk bangkit kembali ke puncak benuaaa",
+    "latest_chapter": 945,
+    "chapter_updated_at": "3d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+    "title": "Nano Machine",
+    "alt_titles": [
+     "나노마신",
+     "某天成为魔神",
+     "奈米魔神",
+     "喇勞 魔神",
+     "Nano Mashin",
+     "ナノ魔神",
+     "Nanoroboty",
+     "Maluska Maszynka",
+     "Ngã Lão Ma Thần",
+     "Ma Thần Nano",
+     "El despiadado Demonio Celestial",
+     "Nano máquinas",
+     "Nanotecnologia Marcial",
+     "喇勞魔神"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.4,
+    "follows_total": 129221,
+    "rank": 5,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/gyXlx28QJZg4_qWDtLzyqo3wVvcMcS76mm-JgaSURCI3rbhYYzn4o8FVlomCew9VID_cV187No2PRWaDhF8apgS7f9j7xw4Nesf8OAK4WVyrHuU1D5Z6IrZqn3TNdHCDtM4mVdvfm-EOmtkkZuL6VckgHo9t_TrXb9Necl3fXp-BTo_MN36bRevE.png",
+    "synopsis": "Setelah direndahkan dan menghabiskan hidupnya dalam bahaya seorang yatim piatu dari pemuja iblis YeoWoon mendapatkan kunjungan tak terduga dari keturunannya dari masa depan yang memasukkan sebuah mesin nano ke dalam tubuh CheonWoon yang mengubah hidup Cheon Yeo Woon setelah aktivasi Ikuti Cerita tentang perjalanan Cheon YeoWoon di reaperscansid melewati pemujaan setan dan naik menjadi yang ahli beladiri terbaik baru saja dimulai",
+    "latest_chapter": 341,
+    "chapter_updated_at": "6d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-05bbcbc4-56a6-47e6-ac36-1d482339a322",
+    "title": "Eleceed",
+    "alt_titles": [
+     "일렉시드",
+     "Eleceed: Velocidad eléctrica",
+     "Electricidad veloz",
+     "觉醒吧",
+     "铲屎官!",
+     "覺醒吧!貓奴",
+     "エレキシード",
+     "Velocidad eléctrica"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.7,
+    "follows_total": 105442,
+    "rank": 4,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/QRBtnD2qNkY69JwaACKtQf2IFZmvrQn6V3qNAah1DRGv22WF_83saEN5P6rwXD-0qmtr5uZefVwO9OEV8JTZUinQ4YOkjJHnD9MJqamPZiOhmzApC0WgX_bAvnioBmJXyKzbOWmP82c1vmUHkyk6zuqBobbKTKv5DMfFk6JXq_p0ej_h-5qHNePA.png",
+    "synopsis": "Kaiden Pengguna kemampuan misterius yang bersembunyi di dalam tubuh kucing jalanan Dia kemudian dijemput oleh Jiwoo setelah terluka setelah berkelahi dengan pengguna kemampuan lain Ia memiliki kepribadian yang keras kepala dan suka memerintah Jiwoo anak SMA yang energik dan banyak bicara yang suka kucing Ia sangat baik dan juga tampaknya memiliki kemampuan khusus",
+    "latest_chapter": 430,
+    "chapter_updated_at": "21h ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
+    "title": "Revenge Of The Iron-Blooded Sword Hound",
+    "alt_titles": [
+     "철혈검가 사냥개의 회귀",
+     "Cheolhyeolgeomga Sanyanggaeui Hoegwi",
+     "Revenge of the Baskerville Bloodhound",
+     "Regression of the Ironblade Hound",
+     "Return of the Iron-Blooded Hound",
+     "Return of the Iron-Blooded Sword Hound",
+     "The Return of the Iron-Blood Sword Hound",
+     "La revanche du limier des Baskerville",
+     "O retorno do cão de caça dos Baskerville",
+     "A vingança do cão de caça de sangue de ferro Baskerville",
+     "El perro de metal",
+     "La venganza del sabueso de la espada sangrienta",
+     "La venganza del sabueso de sangre de hierro",
+     "回帰した鉄血の猟犬",
+     "铁血剑家猎犬的回归",
+     "Demir kanlı kılıç tazısının i̇ntikamı",
+     "Revenge of the Sword Clan's Hound",
+     "Cheolhyeol Geomga Sanyanggae-ui Hoegwi",
+     "Cheolhyeol Geomga Sanyanggaeui Hoegwi",
+     "Cheolhyeolgeomga Sanyanggae ui Hoegwi",
+     "Die Rückkehr des Jagdhundes aus Eisen und Blut",
+     "Kuduz Hançerin İntikamı",
+     "Thiết Huyết Kiếm Sĩ Hồi Quy",
+     "鐵血家族獵犬的重生"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.7,
+    "follows_total": 149544,
+    "rank": 69,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/KvYbmiVdqMUKymJRxx4SDUpCyNJsZQnOW3VgCjbR-OyXvIHtpR8tz_5Xfy_UHBicPRJuoI9LKuoNCs2FrZIAZPEFdOyWL_CK-r3IbJnUPg-HgixToHo9Bc1Bn-19GftRv020LJHYfC6v-fi02GJlJXknytM6zQpneMZyyOEBCc-GXOpo5fBYBXjV.png",
+    "synopsis": "Anjing pemburu dari keluarga Baskerville Dia dicap sebagai seorang pengkhianat dan dieksekusi lau dia ditinggalkan di saat terakhirnya Sekarang dia sudah kembali ke 40 tahun yang lalu Sekarang mereka akan menjadi mangsaku dan aku akan menggigit mereka semua sampai mati",
+    "latest_chapter": 190,
+    "chapter_updated_at": "16d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f96af365-8bf3-4b23-ab53-7bb6994a375d",
+    "title": "Pick Me Up",
+    "alt_titles": [
+     "Infinite Gacha",
+     "픽 미 업!",
+     "PICK ME UP~低レア★英雄の成り上がり~",
+     "ピックミーアップ!低レア英雄の成り上がり",
+     "Pick Me up!! Tei Rea Eiyuu no Nariagari",
+     "Gacha infinito",
+     "Me Escolhe!",
+     "Me Escolhe! Gacha Infinito",
+     "PICK ME UP~低レア英雄の成り上がり~",
+     "¡Escógeme! Gacha Infinito",
+     "レア度★1の英雄として生き残る方法~PICK ME UP~",
+     "ピックミーアップ〜低レア★英雄の成り上がり〜",
+     "Pikku Mī Appu〜Tei Rea Eiyuu no Nariagari",
+     "拿起我!",
+     "Pick Me up!! Tei Rea Eiyū No Nariagari"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.2,
+    "follows_total": 145192,
+    "rank": 10,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/e6t19w2bzb3ONP2M4YdvI4rT0TbpfxIZnrQhUueCKxogVYxEtsutFXZBmPNppHsWUPUf8WQ-p_0zwwxu2bVbjo0BKPSYW54W4m4zLPp2lPBbYCpL9ROGH77sHy0VIW9B08Mgxi5okZ6LlJ3KZaxQErdtbHeq93xSoJvmI9dmHIuCvOxNGPCa2CH0.png",
+    "synopsis": "Dalam game gacha yang terkenal dengan kesulitannya yang mengerikan Master peringkat ke5 di dunia Loki kehilangan kesadaran saat menyerbu Dungeon Apa Aku karakter game sekarang Setelah bangun Loki menyadari bahwa dia telah berubah menjadi Pahlawan Level 1 Bintang 1Han Yslat Untuk kembali ke Bumi dia harus memimpin para master dan hero pemula dan membersihkan lantai 100 Dungeon Kau macammacam dengan orang yang salah Ini adalah kisah perjuangan keras Master Loki yang belum pernah mengalami satu kekalahan pun",
+    "latest_chapter": 230,
+    "chapter_updated_at": "6d ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

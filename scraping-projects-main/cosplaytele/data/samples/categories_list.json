@@ -1,0 +1,237 @@
+{
+ "request": "GET /wp-json/wp/v2/categories?per_page=5&orderby=count&order=desc",
+ "status": 200,
+ "headers": {
+  "x-wp-total": "656",
+  "x-wp-totalpages": "132",
+  "content-type": "application/json; charset=UTF-8",
+  "link": "<https://cosplaytele.com/wp-json/wp/v2/categories?per_page=5&orderby=count&order=desc&page=2>; rel=\"next\""
+ },
+ "body": [
+  {
+   "id": 193,
+   "count": 2952,
+   "description": "",
+   "link": "https://cosplaytele.com/category/cosplay-nudee/",
+   "name": "Cosplay Nude",
+   "slug": "cosplay-nudee",
+   "taxonomy": "category",
+   "parent": 0,
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories/193",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/category"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?categories=193"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 194,
+   "count": 2714,
+   "description": "",
+   "link": "https://cosplaytele.com/category/cosplay-ero/",
+   "name": "Cosplay Ero",
+   "slug": "cosplay-ero",
+   "taxonomy": "category",
+   "parent": 0,
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories/194",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/category"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?categories=194"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 400,
+   "count": 2714,
+   "description": "",
+   "link": "https://cosplaytele.com/category/free-style/",
+   "name": "Cosplay Free Style",
+   "slug": "free-style",
+   "taxonomy": "category",
+   "parent": 0,
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories/400",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/category"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?categories=400"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 398,
+   "count": 2012,
+   "description": "",
+   "link": "https://cosplaytele.com/category/game/",
+   "name": "Cosplay Game",
+   "slug": "game",
+   "taxonomy": "category",
+   "parent": 0,
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories/398",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/category"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?categories=398"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 850,
+   "count": 1393,
+   "description": "",
+   "link": "https://cosplaytele.com/category/video-cosplayyy/",
+   "name": "Video Cosplay",
+   "slug": "video-cosplayyy",
+   "taxonomy": "category",
+   "parent": 0,
+   "meta": [],
+   "_links": {
+    "self": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories/850",
+      "targetHints": {
+       "allow": [
+        "GET"
+       ]
+      }
+     }
+    ],
+    "collection": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/categories"
+     }
+    ],
+    "about": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/taxonomies/category"
+     }
+    ],
+    "wp:post_type": [
+     {
+      "href": "https://cosplaytele.com/wp-json/wp/v2/posts?categories=850"
+     }
+    ],
+    "curies": [
+     {
+      "name": "wp",
+      "href": "https://api.w.org/{rel}",
+      "templated": true
+     }
+    ]
+   }
+  }
+ ]
+}

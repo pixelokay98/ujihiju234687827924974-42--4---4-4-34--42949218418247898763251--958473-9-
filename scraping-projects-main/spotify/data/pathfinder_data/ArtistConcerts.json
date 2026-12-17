@@ -1,0 +1,51 @@
+{
+ "data": {
+  "artistUnion": {
+   "headerImage": {
+    "data": {
+     "sources": [
+      {
+       "url": "https://image-cdn-fa.spotifycdn.com/image/ab676186000001943b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "url": "https://i2o.scdn.co/image/ab676186000016673b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "url": "https://i2o.scdn.co/image/ab676186000016673b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "url": "https://image-cdn-fa.spotifycdn.com/image/ab67618600009d803b4424dc244fb1e1f454ca2b"
+      },
+      {
+       "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761860000eab13b4424dc244fb1e1f454ca2b"
+      }
+     ]
+    }
+   },
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+   "visuals": {
+    "avatarImage": {
+     "extractedColors": {
+      "colorDark": {
+       "hex": "#383030"
+      }
+     }
+    }
+   }
+  },
+  "nearby": {
+   "concerts": {
+    "items": []
+   },
+   "locationName": "Chicago"
+  },
+  "concerts": {
+   "concerts": {
+    "items": []
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "request": "GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "62",
+  "x-ratelimit-reset": "1796823905"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "episode_id": "gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1",
+   "anime_id": "gintama-movie-3-yoshiwara-daienjou-sub-indo",
+   "episode_number": 1,
+   "has_next_episode": false,
+   "has_prev_episode": false,
+   "streams": [
+    {
+     "server": "Server 1 (Primary)",
+     "quality": "1080p",
+     "stream_url": "https://anime.omnifylabs.sbs/proxy/stream/DSCy5j78lG1_DNb9pCmwfh9DnFtZ6VCUblh2vAeo2yy0gOzbnpRtclcdkpgauFo4QPo2uDr8td6CewFTahh5XwyiJl8NAoYRK67GNjHhKCqVh4W-vC3TIHJNk-Ln1W8DSUN4Y9kXGsLtMV-VtOvCswrHAHem7WpyLIDW4mROyVK1adIbmqPT_Lahus432NfAQ_cIGaf-OZ7XfJiofGfx1MM_pbLh2jzE810lvOI8z2j0PGO8NZQa6xMRFKl7ghzvNR_dhpRSCyEIxckGDbGpxhv1UnVDWDkCGiguaS1-gNajXDjbvXk0d1Ik54-nBmLWzLiHfIMLLRKFoqDQ9CNOkTqR_3DZCKNugwuggZysCZIAjBGNH5AyBKtlspgfn4UUp_AigUUN0F-vFFjGgMwsTDM48qbWwkCgdSAMf-ZubLVRDA-9Ol94BeABWSiM7fLxKNkyDJ3QbwSwsWNcinrSNU_vf2zB7BfQumEEYbk5aRYZnes75my8P1xmZnpNBXsbH4lfqn9sivDYI4KxKGRVkAKYom4BZUERDHgwphX2YqTv2Sv8grjTi2ELXEgzAC9CPxoERNUB1QQ7NNtE9tOVVhdh1oHPPig71JYwSFfF8nTVqPNdcc1vvh2XqGAz_UCwL8gYgfyRmwUi9BRwOcyxX85cIsGY6HEgivILgWOFGLozntGStyqDUv9az5NIWrMvkkPy9GnPddIov1UHnQQj-O_uVh5L-eshqnuzFe2C5LlvhO7lg_0H2DoVR76TaL6WdD3wBrdpuRlNu25IZYdgDyZnUIOOXeWMlRmIBlgaI7g",
+     "format": "mp4"
+    },
+    {
+     "server": "Server 1 (Primary)",
+     "quality": "720p",
+     "stream_url": "https://anime.omnifylabs.sbs/proxy/stream/ADVqDxWbQKbpf8ryc8s8aS9uAkgMxW6dUHFLCfCCtWIrAf2X8toZtkJisNvb3RFre4-Wi-lE6ThKVOlE0l8xX38J-fqbbYSUg5qHk0XNMAMMPtEfUe1SOGLsRn3CCDmU75k7QMnfiGeuTgQZyqwj5F6bL0XL7p8C5eKlBUl9xynmdYI-fKHk6gZzxEmVE9Gw8s_1RoR8FSeniIZx4TJxqMnYclv_U15R_-jsy7aRINvbRJzNYUjwQAz5b6Nq-6o3x8b5J7NcgVgIfddlk2kWQQJL1C8CglsrYxkh342_d2_sZlQmFXvetv1MiVkbirfuXm0gnoHIrjHouGsYstO7j5lzupQAwOfmf9r-hi9-E3dTNY3KOIbNeHZMQjWMA5xCk_RjOQACPUS_jYWgmr8O5GzyZTrsGmWtz_6yD5S2DsCzhZi0W0Bbs01Q-wsh58QFutHXvKtV5e76GBlL5iLUZs1XIp7a0Ve64ENP7ejHa2s7DjTjODkxGQK6fTjakd5DyxViST3TyUGiKEaucszjDbXuekjyVI-ze2jtzSEJ11cH-o4q3LAG90ATG8biibwDT6mlyJHVm0iLzU6IBW4J_3m5_TciG7CmgbzN8bMgcd9m_EiWqckqSKVbfKiMgeayZwbsrMPWJmScIRlUByt67DDGa6yHV7PC3F-3cMPvv1Q1rlsqZTxj50_WtNIYJ_vVr9TtL4kFvjuS1K50mQBxtidHvCsjCrzIHri10C9eSU24r5K7W5q3d8cslIXYIVBsFZQRhcYe1xpt7a2SBTbs2lLF33CUJn7r7bOQw4WtOQ",
+     "format": "mp4"
+    },
+    {
+     "server": "Server 1 (Primary)",
+     "quality": "480p",
+     "stream_url": "https://anime.omnifylabs.sbs/proxy/stream/9rb5_GHQLvFQ_9PlwrrIHaRFwp6CEba9uZIDbF7NbURM7Vi7Vrahicv0A1V3PwAG-uoyElg6dvJhz9TSsNQA0eZfNByTOOhZl9YjVxj41s7YPbg2ZiXAJjGJUJI-n7Y3i944NnY06tor3H5CFf68fbw7bBCf59KTdu-E-guTar-3HyEJj2nyaRNkUfGrPKSDBbrPfhCFa6Bhp4z6f4Fwlyv4wr98tAQRDSerQdTMIlRunhHNYkE8qJmzPlYlssEsTSzV01Lw36ITV4V0JGcfOTyI1vr46joZSCJF50gN0QURXB_Q7zoB5HJpUeB9NAwmO4gF_7agLONgaB_wZNd0GHXsG38jWhC-YvSGHavP_YtPYiFv0l0MxNx8_GAfkusXtOgJTrKEtv7v_IsZzpzXkzEyC-R9URrRhsPrwkwZQ6BgZ_vY-VT0mgCHWFnRF2bQ8ztSE-Vvap8uEJwmXpGABP0IMn-G4WoGvFAhs4NDzzE5w7JwdKpUw0dhFCGvf1zE36nBpnVvBfTfcMehm8n6kf-cpQJh3JNR0s_l_AGScznhmeK2YRLu8DKXFwAOyPKLpRPcnjWRgqcsF0mHs4iRC89dTHOUldE_BJmpsAQSdKve5elaZ47x8pZ-RczhRpNGqcKtButCWFlKTvuwj7OZKWYZrlPiAWuJE1jbAPh6zMmtBQzCpTkSwnS93PAgERF_4D7fqaK_um3kl37zaN7H62__rkaBLETkZc5xb_2B3YDlSgVdG9NQJmvfMNvECwTOwA8_3V0OPl8eKWdAuswepK9KpB8lnenEaifKAFvd1A",
+     "format": "mp4"
+    },
+    {
+     "server": "Server 1 (Primary)",
+     "quality": "360p",
+     "stream_url": "https://anime.omnifylabs.sbs/proxy/stream/_JGh_2u3apLHgSRvlJCoN9bNkGcxo39Olc14bSS4TZM9d7Q6TSJgse8rbDWjnQXYnqRIorlF5zGX4-qapn0BWaCJzbWtEg7xp2HcXCgngm1ZCnJUEQurS85EKM8fbuPFTr9Ajy698L5z05BMqKUDSFJt5ezPn-agcPwV_9FfZHwFU0CokRkaqLCrO2IcfivgnsGGrpZj-eUki9dDlynIcO77wZwdd5QXcKFc-jfJWCWgm2ID3jGjcaoamtP2Hp6Cd8ubJTjZ4ms6GsYCLLcKFg9LF_MUJdB5a9H3horz2gNqI1rZjJJSH3TjAFRsBHU-R-DYA4kY4C7QLXpKngVJhC8ohjnU57eMmvKVGCV5B5YTCP_E9xyRA3soue_kG1EV1FW_0sCcX-M89qb-7OPz8SYNHh2j61GBgC-t1bC8Xswu83OrA_fQy4Q2_BrS4qSKY9lI1CpXJU41dL8KLC6XNuCJ70xDfJKQUkEwzDVGFYeHjkeDYBES7V2GKqMMRsbNQgnxnsDDYe39Bv61uuNYLzWV_NTwErILQuhgmadVtcqyZxpL5S1RVGw80aHtl_cEwbrLnrZq15qZwvhrsCUYvIblo-QMrVPzS6wsr378Fp-XmomaIgENQRKvRE7OTC3TO3v4WmNmbnM3HTZBJdrgvo6US0WY0YqX0n1WwmNRof_GB0TcPS7gA_CFuBeR2tzfKLfDw0Tm3hOdWKvpLnzwthDw3kHAAEOhoHiXOi880RfIN-WL3AWCj3aPU-y9YlL4_jOMkePCv1fgkNKVzA8Ns_Z2kroJz-I3teSDlrjSmA",
+     "format": "mp4"
+    }
+   ]
+  }
+ }
+}

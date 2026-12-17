@@ -1,0 +1,814 @@
+{
+ "http": 200,
+ "fetched": 31,
+ "pages": 1,
+ "truncated": false,
+ "data": [
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468729,
+   "name": "5 Kills at Sword Fight on the Heights",
+   "description": "Score 5 kills at Sword Fight on the Heights to win this badge. If you can't do this, maybe you would rather play \"Tea Party on the Heights\" or \"Sword Dancing at Fat Camp With Starwars Kid\".",
+   "displayName": "5 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Raih 5 kill di Sword Fight on the Heights untuk memenangkan lencana ini. Jika Anda tidak dapat melakukan ini, mungkin Anda lebih suka bermain \"Tea Party on the Heights\" atau \"Sword Dancing at Fat Camp With Starwars Kid.\"",
+   "enabled": true,
+   "iconImageId": 14468617,
+   "displayIconImageId": 14468617,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 60,
+    "awardedCount": 4180472,
+    "winRatePercentage": 0.083
+   },
+   "created": "2009-08-14T01:27:38.913Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14469303,
+   "name": "Blademaster",
+   "description": "Masters in the art of swordplay win this badge by achieving a score of 20:0. Anyone who has this badge is very dangerous.",
+   "displayName": "Pemimpin Pisau",
+   "displayDescription": "Guru dalam seni permainan pedang memenangkan lencana ini dengan mencapai skor 20: 0. Siapa pun yang memiliki lencana ini sangat berbahaya.",
+   "enabled": true,
+   "iconImageId": 14469172,
+   "displayIconImageId": 14469172,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4,
+    "awardedCount": 74881,
+    "winRatePercentage": 0.006
+   },
+   "created": "2009-08-14T01:38:21.333Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468788,
+   "name": "20 Kills at Sword Fight on the Heights  ",
+   "description": "Score 20 kills at Sword Fight on the Heights to win this badge. If you can do this you probably know enough about sword fighting to not stick yourself.",
+   "displayName": "20 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Raih 20 kill di Sword Fight on the Heights untuk memenangkan lencana ini. Jika Anda bisa melakukan ini, Anda mungkin cukup tahu tentang pertempuran pedang agar tidak menempel pada diri sendiri.",
+   "enabled": true,
+   "iconImageId": 14468743,
+   "displayIconImageId": 14468743,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 7,
+    "awardedCount": 593910,
+    "winRatePercentage": 0.01
+   },
+   "created": "2009-08-14T01:29:01.753Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 261,
+    "name": "Shedletsky",
+    "type": "User"
+   },
+   "id": 14468882,
+   "name": "97 Kills at Sword Fight on the Heights ",
+   "description": "I know what you're thinking. \"Why 97?! What is Telamon's deal? That makes no sense.\" To these people, I say: \"YOU MAKE NO SENSE\". 97 is an elite number of kills. If you get that many, you rock.",
+   "displayName": "97 Pembunuhan di Pertempuran Pedang di Ketinggian",
+   "displayDescription": "Saya tahu apa yang Anda pikirkan. \"Mengapa 97?! Apa kesepakatan Telamon? Itu tidak masuk akal. \"Kepada orang-orang ini, saya berkata: \" ANDA TIDAK MEMBUAT SENYAM.\" 97 adalah angka pembunuhan elit. Jika Anda mendapatkan sebanyak itu, Anda batu.",
+   "enabled": true,
+   "iconImageId": 14468802,
+   "displayIconImageId": 14468802,
+   "awarder": {
+    "id": 47324,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 1,
+    "awardedCount": 75554,
+    "winRatePercentage": 0.001
+   },
+   "created": "2009-08-14T01:30:49.803Z",
+   "updated": "2010-07-01T17:47:35.577Z"
+  },
+  {
+   "creator": {
+    "id": 21557,
+    "name": "Games",
+    "type": "User"
+   },
+   "id": 76680134,
+   "name": "The Last Egg",
+   "description": "This the last one. It is only collectible when you have all the others. Frustrating, isn't it? I blame Sorcus.",
+   "displayName": "The Last Egg",
+   "displayDescription": "This the last one. It is only collectible when you have all the others. Frustrating, isn't it? I blame Sorcus.",
+   "enabled": true,
+   "iconImageId": 76680089,
+   "displayIconImageId": 76680089,
+   "awarder": {
+    "id": 76530952,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 469866,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-04-05T21:27:33.733Z",
+   "updated": "2012-11-02T00:08:50.313Z"
+  },
+  {
+   "creator": {
+    "id": 8849253,
+    "name": "flamingiceriver",
+    "type": "User"
+   },
+   "id": 87970555,
+   "name": "Alpha Tester",
+   "description": "You played Ro-Halo during it alpha stage. Long before we finish the game.",
+   "displayName": "Alpha Tester",
+   "displayDescription": "You played Ro-Halo during it alpha stage. Long before we finish the game.",
+   "enabled": false,
+   "iconImageId": 87970348,
+   "displayIconImageId": 87970348,
+   "awarder": {
+    "id": 29894806,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 115,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-07-26T14:57:45.127Z",
+   "updated": "2016-09-22T21:11:21.11Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 52331578,
+   "name": "You Killed the Creator. ",
+   "description": "o.o\r\n\r\nMeanie D:",
+   "displayName": "Anda Membunuh Sang Pencipta.",
+   "displayDescription": "o.o\n\r\nKerudung D:",
+   "enabled": false,
+   "iconImageId": 52331523,
+   "displayIconImageId": 52331523,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 130,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-05-22T19:31:53.303Z",
+   "updated": "2013-06-12T23:29:20.347Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54505119,
+   "name": "The Concrete Egg of Rooftop Murder",
+   "description": "Likely on a roof. Who knows.",
+   "displayName": "Telur Beton Pembunuhan di Atap",
+   "displayDescription": "Kemungkinan di atap. Siapa yang tahu.",
+   "enabled": false,
+   "iconImageId": 54505088,
+   "displayIconImageId": 54505088,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 6095,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T18:09:49.8Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54505744,
+   "name": "Cracked Egg of The Red Moon.",
+   "description": "Is it true that KOOL KILLER went to the moon? No one will know because if you ask him he will kill you before you finish asking >:)",
+   "displayName": "Telur Retak Bulan Merah.",
+   "displayDescription": "Apakah benar bahwa KOOL KILLER pergi ke bulan? Tidak ada yang akan tahu karena jika Anda bertanya padanya dia akan membunuh Anda sebelum Anda selesai bertanya >:)",
+   "enabled": false,
+   "iconImageId": 54505651,
+   "displayIconImageId": 54505651,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 1548,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T18:16:14.47Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54485571,
+   "name": "The Evil egg of Epicness",
+   "description": "The grin of his face.... It looks so.... Familiar.",
+   "displayName": "Telur Jahat dari Epicness",
+   "displayDescription": "Senyum di wajahnya.... Sepertinya begitu.... Familiar.",
+   "enabled": false,
+   "iconImageId": 54485555,
+   "displayIconImageId": 54485555,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 9181,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T13:36:14.44Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 78341161,
+   "name": "The Sniper.",
+   "description": "Purchase the extremely expensive sniper in the shop.",
+   "displayName": "Penembak Jitu.",
+   "displayDescription": "Beli sniper yang sangat mahal di toko.",
+   "enabled": false,
+   "iconImageId": 78341109,
+   "displayIconImageId": 78341109,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 449,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-04-23T21:21:33.54Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 44218865,
+   "name": "HAX!!!!!!",
+   "description": "That just happened.",
+   "displayName": "HAX!!!!!!",
+   "displayDescription": "Itu baru saja terjadi.",
+   "enabled": false,
+   "iconImageId": 44218818,
+   "displayIconImageId": 44218818,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 2419,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-01-16T03:32:43.053Z",
+   "updated": "2013-06-12T23:29:20.347Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 54505018,
+   "name": "The Spaggled Egg of Bloody Thread",
+   "description": "This egg is made out of string. But what is the string made out of....",
+   "displayName": "Telur Berkilau dari Benang Berdarah",
+   "displayDescription": "Telur ini terbuat dari string. Tapi apa itu string yang terbuat dari....",
+   "enabled": false,
+   "iconImageId": 54504913,
+   "displayIconImageId": 54504913,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 3893,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-06-22T18:08:42.467Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 66103718,
+   "name": "WallSmasher",
+   "description": "Smash a Wall as KOOL KILLER\r\n\r\n(Only certain walls can be smashed. They usually have cracks in them)",
+   "displayName": "Penghancur Dinding",
+   "displayDescription": "Hancurkan Tembok sebagai KOOL KILLER\n\r\n(Hanya dinding tertentu yang bisa dihancurkan. Mereka biasanya memiliki celah di dalamnya)",
+   "enabled": false,
+   "iconImageId": 66103699,
+   "displayIconImageId": 66103699,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 1772,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-11-20T17:09:13.18Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 50544229,
+   "name": "The Faberge Egg of KOOL KILLERS Million Ghosts",
+   "description": "KOOL KILLER may get shot at the end of the game but he will never die out thanks to this egg. (Rarest egg)\r\nOnly Available in April",
+   "displayName": "Telur Faberge dari KOOL KILLERS Juta Hantu",
+   "displayDescription": "KOOL KILLER mungkin tertembak di akhir permainan tetapi dia tidak akan pernah mati berkat telur ini. (telur langka)\nHanya Tersedia pada bulan April",
+   "enabled": false,
+   "iconImageId": 50544026,
+   "displayIconImageId": 50544026,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 2507,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-04-23T20:52:03.107Z",
+   "updated": "2013-06-12T23:29:20.347Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 75280449,
+   "name": "THAT TEDDY BEAR IS A SPY.",
+   "description": "Get killed by a Teddy Bear.",
+   "displayName": "BONEKA BERUANG ITU ADALAH MATA-MATA.",
+   "displayDescription": "Terbunuh oleh Teddy Bear.",
+   "enabled": false,
+   "iconImageId": 75280394,
+   "displayIconImageId": 75280394,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 3597,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-19T23:18:45.02Z",
+   "updated": "2013-06-12T23:29:20.36Z"
+  },
+  {
+   "creator": {
+    "id": 912348,
+    "name": "mygame43",
+    "type": "User"
+   },
+   "id": 74386665,
+   "name": "Half way there!",
+   "description": "Make it half way to winners in Temple Run",
+   "displayName": "Half way there!",
+   "displayDescription": "Make it half way to winners in Temple Run",
+   "enabled": true,
+   "iconImageId": 74386598,
+   "displayIconImageId": 74386598,
+   "awarder": {
+    "id": 6068535,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 392182,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-10T02:05:56.427Z",
+   "updated": "2016-09-02T16:25:21.943Z"
+  },
+  {
+   "creator": {
+    "id": 912348,
+    "name": "mygame43",
+    "type": "User"
+   },
+   "id": 74622344,
+   "name": "The Tree With No Leaves",
+   "description": "Find me.",
+   "displayName": "The Tree With No Leaves",
+   "displayDescription": "Find me.",
+   "enabled": true,
+   "iconImageId": 74622322,
+   "displayIconImageId": 74622322,
+   "awarder": {
+    "id": 6068535,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 15298,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-12T02:36:09.077Z",
+   "updated": "2016-09-02T16:25:22.02Z"
+  },
+  {
+   "creator": {
+    "id": 912348,
+    "name": "mygame43",
+    "type": "User"
+   },
+   "id": 74386865,
+   "name": "TEMPLE RUN WINNER!!!",
+   "description": "Good job! You beat roblox Temple Run!",
+   "displayName": "TEMPLE RUN WINNER!!!",
+   "displayDescription": "Good job! You beat roblox Temple Run!",
+   "enabled": true,
+   "iconImageId": 74386800,
+   "displayIconImageId": 74386800,
+   "awarder": {
+    "id": 6068535,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 52232,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-10T02:07:36.283Z",
+   "updated": "2016-09-02T16:25:21.943Z"
+  },
+  {
+   "creator": {
+    "id": 912348,
+    "name": "mygame43",
+    "type": "User"
+   },
+   "id": 74386997,
+   "name": "Temple run VIP",
+   "description": "My favorite players! :D",
+   "displayName": "Temple run VIP",
+   "displayDescription": "My favorite players! :D",
+   "enabled": true,
+   "iconImageId": 74386912,
+   "displayIconImageId": 74386912,
+   "awarder": {
+    "id": 6068535,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 11654,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-10T02:08:45.187Z",
+   "updated": "2016-09-02T16:25:21.973Z"
+  },
+  {
+   "creator": {
+    "id": 912348,
+    "name": "mygame43",
+    "type": "User"
+   },
+   "id": 74402011,
+   "name": "Temple Run Visitor",
+   "description": "Thanks for coming! :D",
+   "displayName": "Temple Run Visitor",
+   "displayDescription": "Thanks for coming! :D",
+   "enabled": true,
+   "iconImageId": 74401815,
+   "displayIconImageId": 74401815,
+   "awarder": {
+    "id": 6068535,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 1269074,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-03-10T04:58:12.243Z",
+   "updated": "2016-09-02T16:25:22.003Z"
+  },
+  {
+   "creator": {
+    "id": 5377304,
+    "name": "Kenetec",
+    "type": "User"
+   },
+   "id": 88693822,
+   "name": "The Mark of Coolbob44",
+   "description": "All the cool Roblox mods have this badge.",
+   "displayName": "The Mark of Coolbob44",
+   "displayDescription": "All the cool Roblox mods have this badge.",
+   "enabled": true,
+   "iconImageId": 88693807,
+   "displayIconImageId": 88693807,
+   "awarder": {
+    "id": 21936257,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 27,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-08-02T04:32:47.17Z",
+   "updated": "2015-12-08T18:33:45.407Z"
+  },
+  {
+   "creator": {
+    "id": 7259154,
+    "name": "Resyncable",
+    "type": "User"
+   },
+   "id": 88668858,
+   "name": "Find the magic ",
+   "description": "A very hard badge to get",
+   "displayName": "Temukan sihir",
+   "displayDescription": "Sebuah lencana yang sangat sulit didapatkan",
+   "enabled": true,
+   "iconImageId": 88668790,
+   "displayIconImageId": 88668790,
+   "awarder": {
+    "id": 46686996,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 8,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-08-01T23:21:51.403Z",
+   "updated": "2016-05-16T17:34:51.947Z"
+  },
+  {
+   "creator": {
+    "id": 7259154,
+    "name": "Resyncable",
+    "type": "User"
+   },
+   "id": 86027793,
+   "name": "Silver Tester",
+   "description": "This is a legacy badge and is no longer obtainable.",
+   "displayName": "Penguji Perak",
+   "displayDescription": "Ini adalah lencana warisan dan tidak lagi dapat diperoleh.",
+   "enabled": true,
+   "iconImageId": 86027718,
+   "displayIconImageId": 86027718,
+   "awarder": {
+    "id": 46686996,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 4143,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-07-08T12:13:37.087Z",
+   "updated": "2016-05-16T17:34:51.933Z"
+  },
+  {
+   "creator": {
+    "id": 2467279,
+    "name": "Xysanth",
+    "type": "User"
+   },
+   "id": 83516904,
+   "name": "You found 5 coins",
+   "description": "Reward for finding 5 coins",
+   "displayName": "Anda menemukan 5 koin",
+   "displayDescription": "Hadiah untuk menemukan 5 koin",
+   "enabled": true,
+   "iconImageId": 4617007756,
+   "displayIconImageId": 4617007756,
+   "awarder": {
+    "id": 14769582,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 165798,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-06-13T23:57:50.47Z",
+   "updated": "2020-01-20T21:42:03.603Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 52331725,
+   "name": "lol",
+   "description": "",
+   "displayName": "Terima kasih",
+   "displayDescription": "",
+   "enabled": false,
+   "iconImageId": 52331688,
+   "displayIconImageId": 52331688,
+   "awarder": {
+    "id": 7227335,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 213625,
+    "winRatePercentage": 0.0
+   },
+   "created": "2011-05-22T19:33:15.677Z",
+   "updated": "2013-06-12T23:29:20.347Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 76285879,
+   "name": "Winner!",
+   "description": "Be the last one standing after a round.",
+   "displayName": "Pemenang!",
+   "displayDescription": "Jadilah yang terakhir bertahan setelah putaran.",
+   "enabled": true,
+   "iconImageId": 76285858,
+   "displayIconImageId": 76285858,
+   "awarder": {
+    "id": 70399968,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2,
+    "awardedCount": 243252,
+    "winRatePercentage": 0.364
+   },
+   "created": "2012-04-01T01:45:29.007Z",
+   "updated": "2013-06-12T23:29:20.22Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 82012770,
+   "name": "Diploma of Unstupidity.",
+   "description": "Congratulations! Youre smarter than the average rock :D (Read the \"How to Play\" document in the game to the 5th page to recieve this badge)",
+   "displayName": "Diploma Ketidakmampuan.",
+   "displayDescription": "Selamat! Anda lebih pintar dari batu rata-rata :D (Baca dokumen \"Cara Bermain\" dalam permainan ke halaman 5 untuk menerima lencana ini)",
+   "enabled": true,
+   "iconImageId": 797342085,
+   "displayIconImageId": 797342085,
+   "awarder": {
+    "id": 70399968,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 341148,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-05-28T20:27:28.06Z",
+   "updated": "2017-05-13T17:33:56.043Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 76286206,
+   "name": "House Tipper",
+   "description": "Be alive in the map \"Apparently 2 houses sitting in the middle of the grass\" to see a house fall in the lava.",
+   "displayName": "Rumah Tipper",
+   "displayDescription": "Jadilah hidup dalam peta \"Tampaknya 2 rumah duduk di tengah rumput\" untuk melihat sebuah rumah jatuh ke dalam lava.",
+   "enabled": true,
+   "iconImageId": 797331020,
+   "displayIconImageId": 797331020,
+   "awarder": {
+    "id": 70399968,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 36649,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-04-01T01:49:04.02Z",
+   "updated": "2017-05-13T17:30:56.103Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 76286530,
+   "name": "OMG ITS CLONETROOPER1019! (You Met the Creator!)",
+   "description": "Why am I holding a hammer? Meet me to find out :D",
+   "displayName": "OMG ITS CLONETROOPER1019! (Anda Bertemu Sang Pencipta!)",
+   "displayDescription": "Mengapa saya memegang palu? Temui saya untuk mencari tahu :D",
+   "enabled": true,
+   "iconImageId": 797336393,
+   "displayIconImageId": 797336393,
+   "awarder": {
+    "id": 70399968,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 0,
+    "awardedCount": 4882,
+    "winRatePercentage": 0.0
+   },
+   "created": "2012-04-01T01:52:45.447Z",
+   "updated": "2017-05-13T17:32:23.79Z"
+  },
+  {
+   "creator": {
+    "id": 2032622,
+    "name": "Maximum_ADHD",
+    "type": "User"
+   },
+   "id": 76285821,
+   "name": "Welcome to Spleef!",
+   "description": "This badge is awarded to people who visit Spleef!",
+   "displayName": "Selamat datang di Spleef!",
+   "displayDescription": "Lencana ini diberikan kepada orang-orang yang mengunjungi Spleef!",
+   "enabled": true,
+   "iconImageId": 797317099,
+   "displayIconImageId": 797317099,
+   "awarder": {
+    "id": 70399968,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 16,
+    "awardedCount": 737496,
+    "winRatePercentage": 1.0
+   },
+   "created": "2012-04-01T01:44:51.32Z",
+   "updated": "2017-05-13T17:26:57.573Z"
+  }
+ ]
+}

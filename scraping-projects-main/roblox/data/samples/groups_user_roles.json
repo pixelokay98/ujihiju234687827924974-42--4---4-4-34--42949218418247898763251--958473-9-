@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "group": {
+    "id": 127081,
+    "name": "Roblox Wiki",
+    "description": "[ Content Deleted ]",
+    "owner": {
+     "hasVerifiedBadge": false,
+     "userId": 6783205,
+     "username": "UristMcSparks",
+     "displayName": "UristMcSparks"
+    },
+    "shout": null,
+    "memberCount": 3774921,
+    "isBuildersClubOnly": false,
+    "publicEntryAllowed": true,
+    "hasVerifiedBadge": false,
+    "hasSocialModules": true
+   },
+   "role": {
+    "id": 676373,
+    "name": "Wiki System Operator",
+    "rank": 254,
+    "color": 0
+   }
+  },
+  {
+   "group": {
+    "id": 4111519,
+    "name": "Roblox Presents",
+    "description": "",
+    "owner": {
+     "hasVerifiedBadge": true,
+     "userId": 1432457397,
+     "username": "koaffle",
+     "displayName": "koaffle"
+    },
+    "shout": null,
+    "memberCount": 147,
+    "isBuildersClubOnly": false,
+    "publicEntryAllowed": false,
+    "hasVerifiedBadge": true,
+    "hasSocialModules": true
+   },
+   "role": {
+    "id": 106072807,
+    "name": "Roblox",
+    "rank": 100,
+    "color": 0
+   }
+  },
+  {
+   "group": {
+    "id": 7384468,
+    "name": "Roblox Arena Events",
+    "description": "",
+    "owner": {
+     "hasVerifiedBadge": false,
+     "userId": 1861517257,
+     "username": "RobloxArenaEvents",
+     "displayName": "RobloxArenaEvents"
+    },
+    "shout": null,
+    "memberCount": 997,
+    "isBuildersClubOnly": false,
+    "publicEntryAllowed": false,
+    "hasVerifiedBadge": false,
+    "hasSocialModules": true
+   },
+   "role": {
+    "id": 46417776,
+    "name": "Member",
+    "rank": 1,
+    "color": 0
+   }
+  }
+ ]
+}

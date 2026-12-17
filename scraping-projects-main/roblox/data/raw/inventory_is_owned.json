@@ -1,0 +1,8 @@
+{
+ "errors": [
+  {
+   "code": 11,
+   "message": "You don't have permissions to view the specified user's inventory."
+  }
+ ]
+}

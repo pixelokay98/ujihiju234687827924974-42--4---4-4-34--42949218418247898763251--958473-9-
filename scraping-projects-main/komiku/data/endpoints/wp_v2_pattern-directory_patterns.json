@@ -1,0 +1,7 @@
+{
+ "code": "rest_pattern_directory_cannot_view",
+ "message": "Maaf, Anda tidak diizinkan untuk menjelajahi direktori pola blok.",
+ "data": {
+  "status": 401
+ }
+}

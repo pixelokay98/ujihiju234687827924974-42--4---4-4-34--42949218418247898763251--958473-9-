@@ -1,0 +1,1078 @@
+{
+ "data": {
+  "searchV2": {
+   "episodes": {
+    "items": [
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#A9626D",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68dc4ff3545c0b49a61521cba17",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fc4ff3545c0b49a61521cba17",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ac4ff3545c0b49a61521cba17",
+          "width": 640
+         }
+        ]
+       },
+       "description": "1. Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time (AP) (18:46) 2. Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96 (PEOPLE) (31:29) 3. Michael Caine, Two-Time Oscar Winner and Beloved Star of The Dark Knight Trilogy, Dies at 93 (PEOPLE) (35:54) 4. Gwyneth Paltrow Opens Up About 3 Decades of Fame, Launching a New Podcast and Why She Doesn\u2019t Correct \u2018Misperceptions\u2019: \u2018I Know My Principles\u2019 (PEOPLE) (41:57) 5. Taylor Swift Gets Personal With Julia Roberts: \u201cI\u2019ll Live or Die by Being in Control\u201d (The Hollywood Reporter) (48:38)  The Toast with Jackie (@JackieOshry) and Claudia Oshry (@girlwithnojob)  \u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060\u00a0 \u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060The Camper & The Counselor\u2060\u2060\u2060\u2060 Learn more about your ad choices. Visit megaphone.fm/adchoices",
+       "duration": {
+        "totalMilliseconds": 3622869
+       },
+       "gatedEntityRelations": [],
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "Wrapping It Up: Wednesday, December 2nd, 2026",
+       "playability": {
+        "reason": "PLAYABLE"
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68d6ddd650486751d34288ba8d5",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1f6ddd650486751d34288ba8d5",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8a6ddd650486751d34288ba8d5",
+            "width": 640
+           }
+          ]
+         },
+         "mediaType": "MIXED",
+         "name": "The Toast",
+         "publisher": {
+          "name": "Dear Media"
+         },
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-12-02T16:15:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC",
+       "videoPreviewThumbnail": {
+        "__typename": "VideoThumbnailImage",
+        "imagePreview": {
+         "data": {
+          "__typename": "ImageV2",
+          "sources": [
+           {
+            "maxHeight": 720,
+            "maxWidth": 1280,
+            "url": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000030ae9716fcca1e7b4676002035f0"
+           },
+           {
+            "maxHeight": 360,
+            "maxWidth": 640,
+            "url": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab0000e0e79716fcca1e7b4676002035f0"
+           }
+          ]
+         }
+        }
+       },
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 175,
+           "green": 159,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 69,
+            "green": 48,
+            "red": 141
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 33,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 36,
+            "green": 3,
+            "red": 100
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 71,
+            "green": 52,
+            "red": 145
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 122,
+            "red": 223
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 114,
+            "green": 97,
+            "red": 195
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#7F6FA1",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d664ccc944f8a17f30fa71e34",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f664ccc944f8a17f30fa71e34",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a664ccc944f8a17f30fa71e34",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Have you ever wondered how a little girl growing up on a Christmas tree farm became the biggest music star in the entire world? Meet Taylor Swift! Long before she was flying across massive stadium stages in sparkling outfits on her record-breaking Eras Tour, Taylor was just a kid in Pennsylvania checking pine trees for bugs. She loved country music so much that she spent hours practicing her guitar until she literally got tough calluses on her fingers! When she was only 11 years old, she bravely knocked on the doors of big record labels in Nashville, Tennessee. They all said no! But Taylor did not give up. She realized the absolute best way to stand out was to write her very own songs. By age 15, she finally signed a record deal, and she hasn't stopped making history since! Discover how her incredible songwriting helped her become the first artist ever to win the Grammy for Album of the Year four times. Get ready to trade some colorful bracelets and sing along, because this amazing story will show you how writing down your true feelings can change the world!",
+       "duration": {
+        "totalMilliseconds": 663562
+       },
+       "gatedEntityRelations": [],
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Who is Taylor Swift?",
+       "playability": {
+        "reason": "PLAYABLE"
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68de38924d58011c9a1b114c40d",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fe38924d58011c9a1b114c40d",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8ae38924d58011c9a1b114c40d",
+            "width": 640
+           }
+          ]
+         },
+         "mediaType": "AUDIO",
+         "name": "Famous People for Kids / People Are Not Boring: The Kids Biographies Podcast",
+         "publisher": {
+          "name": "Kidopoly"
+         },
+         "uri": "spotify:show:5SlwOYEeceSD2pCUDjRmET"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-11-16T09:16:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "uri": "spotify:episode:0CI3ldneloXSeoKV59CMgH",
+       "videoPreviewThumbnail": null,
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 248,
+           "green": 175,
+           "red": 199
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 135,
+            "green": 71,
+            "red": 94
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 98,
+            "green": 37,
+            "red": 61
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 195,
+            "red": 218
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 100,
+            "green": 39,
+            "red": 64
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 73,
+            "red": 97
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 195,
+            "red": 218
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 211,
+            "green": 141,
+            "red": 165
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 185,
+            "green": 116,
+            "red": 140
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#203040",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+          "width": 640
+         }
+        ]
+       },
+       "description": "It's official: Taylor Swift has been in our lives for 20 years. To celebrate the 20-year anniversary of the release of Swift's first album, 'Taylor Swift,' Nora ranked every single song from the pop star\u2014and Nathan had some thoughts. They talk about their own respective top 10s (1:00), whether or not \"Christmas Tree Farm\" was ranked high enough (16:44), and why you should never trust a Swift song with a single exclamation point in the title (34:09). Read the full ranking here. And drop your top ten favorite Swift songs in the comments below!Hosts: Nora Princiotti and Nathan HubbardProducer: Kaya McMullen Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+       "duration": {
+        "totalMilliseconds": 4996800
+       },
+       "gatedEntityRelations": [],
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Ranking Every Single Taylor Swift Song",
+       "playability": {
+        "reason": "PLAYABLE"
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+            "width": 640
+           }
+          ]
+         },
+         "mediaType": "MIXED",
+         "name": "Every Single Album",
+         "publisher": {
+          "name": "The Ringer"
+         },
+         "uri": "spotify:show:7yOItp0P3MZIVLYyFB2SnH"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-10-22T18:32:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "uri": "spotify:episode:5amfacm5diBhs0zVz0zFhl",
+       "videoPreviewThumbnail": null,
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 209,
+           "green": 189,
+           "red": 169
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 228,
+            "green": 208,
+            "red": 188
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 228,
+            "green": 208,
+            "red": 188
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#A9626D",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68da4bf78ce86cf951fcab34fba",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fa4bf78ce86cf951fcab34fba",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8aa4bf78ce86cf951fcab34fba",
+          "width": 640
+         }
+        ]
+       },
+       "description": "1. The Mastermind: Once upon a time, a country girl became the biggest star on the planet. But after speaking to over 100 sources, May Jeong finds there\u2019s more than one version of this fairy tale. (Vanity Fair) (19:59) 2. Taylor Swift, a Brenda Lee Superfan, Presents the Star With 10x Platinum Plaque for \u2018Rockin\u2019 Around the Christmas Tree\u2019 (Variety) (33:22) 3. Truth behind Alix Earle\u2019s hook-up with hot young DJ at Vegas F1 weekend (Page Six) (35:55) 4. The Fate of Secret Lives of Mormon Wives: Orange County Revealed After Season One (E! Online) (50:17) 5. Super Bowl 2027 and Jay-Z Halftime Show to Screen in Imax Theaters (Variety) (1:00:04)  The Toast with Jackie (@JackieOshry) and Claudia Oshry (@girlwithnojob)  \u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060\u00a0 \u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060The Camper & The Counselor\u2060\u2060\u2060\u2060 Learn more about your ad choices. Visit megaphone.fm/adchoices",
+       "duration": {
+        "totalMilliseconds": 3811029
+       },
+       "gatedEntityRelations": [],
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "The Year Of The Jensen: Tuesday, November 24th, 2026",
+       "playability": {
+        "reason": "PLAYABLE"
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68d6ddd650486751d34288ba8d5",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1f6ddd650486751d34288ba8d5",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8a6ddd650486751d34288ba8d5",
+            "width": 640
+           }
+          ]
+         },
+         "mediaType": "MIXED",
+         "name": "The Toast",
+         "publisher": {
+          "name": "Dear Media"
+         },
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-11-24T16:29:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "uri": "spotify:episode:4OcQ2RA8Qt4iASaScsgBTk",
+       "videoPreviewThumbnail": {
+        "__typename": "VideoThumbnailImage",
+        "imagePreview": {
+         "data": {
+          "__typename": "ImageV2",
+          "sources": [
+           {
+            "maxHeight": 720,
+            "maxWidth": 1280,
+            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030aedaab5334ae7b8422dbefb388"
+           },
+           {
+            "maxHeight": 360,
+            "maxWidth": 640,
+            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e7daab5334ae7b8422dbefb388"
+           }
+          ]
+         }
+        }
+       },
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 175,
+           "green": 159,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 69,
+            "green": 48,
+            "red": 141
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 33,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 36,
+            "green": 3,
+            "red": 100
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 71,
+            "green": 52,
+            "red": 145
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 122,
+            "red": 223
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 114,
+            "green": 97,
+            "red": 195
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "contentRating": {
+        "label": "NONE"
+       },
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#284858",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68ddb31bb71cfa975a268c3c82c",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fdb31bb71cfa975a268c3c82c",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8adb31bb71cfa975a268c3c82c",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Support the D.A.W.G.Z. @\u00a0patreon.com/MSsecretpod  Go See Matt Live ATL | Chattanooga | New Jersey @\u00a0mattmccusker.com/dates Go See Shane Live @\u00a0shanemgillis.com Go See Lemaire Lee Live @ https://lemairelee.fun/  good morning :) The D.A.W.G.Z. are back together in the big kahuna's crib. Hawt cast. Fambly affair. Nuff said. Please enjoy. God Bless.   Visit https://prizepicks.onelink.me/LME0/DRENCHED and use code DRENCHED and get $150 if you win your first $5 lineup!  Use code DRENCHED at https://BlueChew.com  to get 10% OFF + Free Overnight Shipping on your first order Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+       "duration": {
+        "totalMilliseconds": 4541226
+       },
+       "gatedEntityRelations": [],
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "Ep 642 - Popstar Halftime (feat. SWIM)",
+       "playability": {
+        "reason": "PLAYABLE"
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68ddb31bb71cfa975a268c3c82c",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fdb31bb71cfa975a268c3c82c",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8adb31bb71cfa975a268c3c82c",
+            "width": 640
+           }
+          ]
+         },
+         "mediaType": "MIXED",
+         "name": "Matt and Shane's Secret Podcast",
+         "publisher": {
+          "name": "Matt McCusker & Shane Gillis"
+         },
+         "uri": "spotify:show:32p08HngccrVVyugc45Ljp"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-10-21T12:00:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "uri": "spotify:episode:53bd5Ox66g8qRuUyfiR36l",
+       "videoPreviewThumbnail": {
+        "__typename": "VideoThumbnailImage",
+        "imagePreview": {
+         "data": {
+          "__typename": "ImageV2",
+          "sources": [
+           {
+            "maxHeight": 720,
+            "maxWidth": 1280,
+            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae86c348c7c3f704526c72c350"
+           },
+           {
+            "maxHeight": 360,
+            "maxWidth": 640,
+            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e786c348c7c3f704526c72c350"
+           }
+          ]
+         }
+        }
+       },
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 211,
+           "green": 192,
+           "red": 157
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 88,
+            "green": 72,
+            "red": 40
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 25,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 230,
+            "green": 211,
+            "red": 175
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 72,
+            "green": 56,
+            "red": 24
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 107,
+            "green": 90,
+            "red": 58
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 230,
+            "green": 211,
+            "red": 175
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 88,
+            "green": 72,
+            "red": 40
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 25,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 1000
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "9c0b15a4-a8d5-ab09-aaf0-88058676e207/tamL"
+   }
+  }
+ }
+}

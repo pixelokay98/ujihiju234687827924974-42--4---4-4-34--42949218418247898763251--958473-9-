@@ -1,0 +1,301 @@
+{
+ "request": "GET /comic/recommendations?slug=home",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": {
+   "list": {
+    "slug": "home",
+    "name": "Home Recommendations",
+    "description": "Legacy is_recommended migration",
+    "item_count": 11
+   },
+   "items": [
+    {
+     "id": "c2-8b92ac83-0002-4b61-841b-b2c037c70cc4",
+     "title": "The Northern Grand Duke’s Crazy Son-In-Law",
+     "alt_titles": [
+      "북부 대공의 미친 데릴사위"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 18191,
+     "rank": 19,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/8FLKMb1WEEwVMEwmyu1OOauzSd16FVKo1aRffJSQFmJgTaOHM70h7PL93Mf2mdqhMo62710LwO6D6LGlF2MwTqdy3RjtnLs4TJuMInjEndo0iGvaMuezRGi9gd61dZdzC31HiByKXnIXg4nK9rxeBUYQzQPmXMvOJ0Jy_XmIxt8G9g0d.png",
+     "synopsis": "Dari studio yang mengerjakan Ode Of The Brave, Pick Me Up, The World After The Fall dan masih banyak lagi.\n\nGalahad, seorang penyihir sekaligus agen elite dari badan intelijen, mendapati dirinya \"dijual\" untuk menjadi menantu dari sang Grand Duke wilayah Utara demi kepentingan politik.\n\nSang Grand Duchess wanita yang dikenal dingin dan tak berperasaan itu, kenyataannya, merupakan \"kunci untuk mengalahkan Raja Iblis dan menyelamatkan dunia.\"\n\nDemi memenangkan hatinya, Galahad mendekatinya dengan gaya khasnya yang gila, melampaui logika, dan penuh kegigihan tanpa henti.\n\nNamun, ada satu kendala: wanita itu adalah seorang \\*Sword Master\\* dengan kemampuan \"membakar mana\". Yang berarti bagi seorang penyihir, tindakan sederhana seperti menggenggam tangannya saja akan menimbulkan rasa sakit yang luar biasa, seolah-olah tubuhnya sedang ditusuk-tusuk...\n\n\"Aku ingin menyentuhnya lagi. Kali ini, untuk waktu yang sedikit lebih lama—.\"",
+     "latest_chapter": 15,
+     "chapter_updated_at": "2d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-4f4db2f2-4e93-4c96-a992-86565da2cf0c",
+     "title": "I Became The Youngest Martial God",
+     "alt_titles": [
+      "무신급 막내가 되었다",
+      "Aku Menjadi Dewa Bela Diri Termuda",
+      "I Became the Martial God's Youngest Disciple",
+      "I Became the Youngest Martial God-Class Disciple",
+      "I Became the Youngest Member of the God-Ranking Class",
+      "Ta Là Võ Thần Trẻ Tuổi Nhất"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 18033,
+     "rank": 60,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/aZbNKx0zD2hxlOk-JdPXjRTIn_zEO7M1kGvmOl4ikku1_VfP_nlJ6D9KYkGETwxnbv_kWfPDP7NiCAmRu9NuASycBTXBojqshyz42lyZFHveYxNogUK6bol6tiukIYOvbTVdMqbkoP9MA_f6e6RCrcNsCl-m8WJUh_ZUbHNX6kmT.png",
+     "synopsis": "1. Apa yang akan dilakukan oleh kedua masterku? 2. “Jangan banyak tanya. Jangan pedulikan alasannya. Hancurkan saja kepala mereka.” 3. 4. “Ksatria sejati terletak pada pemberian belas kasih, walau hanya sedikit.” 5. 6. Cheon Woo-jin, murid bersama yang dibesarkan oleh dua sosok eksentrik tiada tara—masing-masing mewakili Faksi Hitam dan Putih mengambil senjata Wol-a-bong dan Hak-u-seon, lalu melangkah untuk menaklukkan dunia persilatan Dataran Tengah dengan kekuatan yang luar biasa dahsyat. 7. 8. Inilah kisah tentang sang naga tersembunyi, Cheon Woo-jin, saat ia menjelajahi dunia persilatan demi mencegah bangkitnya kembali kejahatan besar yang dikenal sebagai Dark Heavenly Lord.&#x20; 9.",
+     "latest_chapter": 18,
+     "chapter_updated_at": "2d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-17ae038f-8876-4d1e-a679-0235fc4ae80b",
+     "title": "Sword Of The Undying",
+     "alt_titles": [
+      "검술명가의 네크로맨서",
+      "Necromancer of a Prestigious Swordsmanship Family",
+      "The Necromancer of a Renowned Sword Family",
+      "The Necromancer of a Swordsmanship Family",
+      "Tử Linh Sư Của Danh Môn Kiếm Thuật",
+      "剑术世家的死灵法师",
+      "劍術名門的死靈法師",
+      "Geomsulmyeonggaui Necromancer",
+      "The Necromancer of the Renowned Swordmaster Family"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 38458,
+     "rank": 85,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/0P4BF_mbbeDHJijAY1W41JirKPNhzu7bt7H5uH-Bv-s9z9DONBze7asAVahsxzln03kyqOt-uZFQC0V55fcZuDSr0MYB4sGIEzJUjGGFJwTczAtU07mFqk_Acmvdieqfqra1fkXtoiw92-bgJd1lhig0ACvZ9Oi_rIWn-BTGm5GB.png",
+     "synopsis": "**Dari Artist yang mengerjakan *Noblesse!*** Archimond, Sang Necromancer Terkuat yang Pernah Menebar Teror di Seluruh Benua. Nyawanya melayang di ujung pedang sang pahlawan, Berkel Reinland. Dan 200 tahun kemudian... ia terlahir kembali sebagai bayi dari sebuah keluarga bangsawan. Kata-kata pertama yang terucap dari bibirnya: **\"Wahai para penjaga kegelapan, para kaki tangan, dan seluruh pasukanku... taatilah perintahku!\"**",
+     "latest_chapter": 37,
+     "chapter_updated_at": "5d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+     "title": "Talent Swallowing Magician",
+     "alt_titles": [
+      "The Mage Who Absorbs Abilities",
+      "Demon Devourer",
+      "재능 삼킨 마법사",
+      "Mago Traga-Talentos",
+      "Talent-Swallowing Magician",
+      "El Mago Devorador de Talentos",
+      "Jaeneung Samkin Mabeopsa",
+      "Le Dévoreur de démons",
+      "才能を喰らった魔法使い",
+      "有才能的魔法师"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 76026,
+     "rank": 36,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/ezzP3NSJNHXlNWm65GDFdKjE55iuLIZyuLVUAbqqt4yoD5l9D5UvzHgVZpwX3oGo7jsItfV7gr22nf0pGXRBtTYjKLz5Cg6Mpdc4Kgw388S5V8X04YtoCYr6JPONNsELPJjyvaAGRgG0dVmipRCwwh2s8ocMgKY7-Wp-G_Qo5qoMeTHh_JeWabiT.png",
+     "synopsis": "Elric Melvinger Pewaris kekuasan dari keluarga sihir terkemuka Dia tidak memiliki Talent dari lahir sebagai akibatnya dia tidak bisa mempelajari ilmu sihir namun dia mendapatkan Blessing dari leluhurnya. Makan Demon Telan Demon Akan aku Kumpulkan Sebanyakbanyaknya demon dalam diriku dan dapatkan Sihir baru. Aku akan bertambah kuat. Sangat kuat sampai tidak ada yang mampu mengalahkanku.",
+     "latest_chapter": 154,
+     "chapter_updated_at": "20h ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+     "title": "The Academy’s Weapon Replicator",
+     "alt_titles": [
+      "아카데미의 무기복제자",
+      "O Imitador de Armas da Academia",
+      "The Academy’s Weapon Copycat"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 33406,
+     "rank": 109,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/p92I4lpsghDpdw7qY8y8Orp1JOwb6mF7hS7cqqgDvmBoi1d991Sz3zETTV8AeJPVbYi9_V9RHLvr9B1llIoyuC51sP2ySd1F6uoAp9hVXMfr2Y9bME7AiQEfKbJ0v8Xi9BWsn-J-5Haqk34mBc8SzkDl35raTsMcfPyAJ27WiCbL.png",
+     "synopsis": "Dari studio yang mengerjakan The Novel’s Extra dan A Villain's Will to Survive. Sebuah game yang tak seorang pun pernah berhasil menaklukkannya: Etius. \\[GAME OVER] Saat segala strategi yang mungkin dilakukan telah gagal... “Siswa Frondier?” Aku menjadi Frondier, sekadar karakter figuran dalam gim tersebut! \\[Fabrikasi] Menyimpan dan mereplikasi wujud suatu objek. Namun, replika itu hanyalah ilusi. Satu-satunya kemampuanku hanyalah mereplikasi objek menjadi ilusi! \\[Misi Utama: Mengubah Takdir] Kau tahu nasib yang menanti umat manusia... hari di mana kehancuran akan tiba. Selamatkan umat manusia dan ubahlah takdirnya. “Aku harus mengubah takdir dengan kemampuan ini?!” Replikasi segalanya. Ciptakan takdir yang baru!",
+     "latest_chapter": 29,
+     "chapter_updated_at": "6d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-dbc0c89d-060e-47ca-ac80-a2fe32567009",
+     "title": "The Crimson Dragon Martial Emperor",
+     "alt_titles": [
+      "적룡무제",
+      "赤龍武帝"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "follows_total": 18921,
+     "rank": 153,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/mnwTyb66KpjqT7aMdoviaLlXA5hohkR1_GtFvl-WVpgDcru678kUMw9BtRPIs0YuKwYsmLH8jDZyvODMkgbDzBIGO1qV3c_hlbUbeZS-6i5gwojVdgt0xomzKoNBQv0lNJHY-QyHzPO17nLtFuJEzDbB3pNtcOf4vVYbaLGlJ_ci.png",
+     "synopsis": "Lee Hwan, Sang Kaisar Bela Diri Naga Merah (Crimson Dragon Martial Emperor), penguasa mutlak dunia murim. Berbekal kemampuan bela diri yang luar biasa, ia menyatukan seluruh dunia murim di bawah kekuasaannya.&#x20; Dan bahkan menetapkan prinsip legendaris mengenai tidak adanya campur tangan antara istana kekaisaran dan dunia murim. Setelah mencapai segalanya, ia akhirnya menutup mata dan beristirahat untuk selamanya...&#x20; \"Reinkarnasi...?\" Lee Hwan terbangun dalam tubuh seorang pangeran kekaisaran yang terbuang, hanya untuk mengetahui bahwa segala jejak dari eranya telah lenyap sepenuhnya. Benteng Daeya, yang dulunya merupakan segalanya baginya, telah tiada. Begitu pula dengan jejak Tiga Raja, para bawahannya yang setia. Ia terbangun di zaman di mana segala hal yang pernah ia kenal telah menghilang. \"Kalau begitu, aku akan memulihkan semuanya.\" Ia akan merebut kembali apa pun yang telah hilang. Maka dimulailah kembali era Sang Kaisar Bela Diri, yang akan berkuasa mutlak atas segalanya di bawah langit!",
+     "latest_chapter": 30,
+     "chapter_updated_at": "7d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-a6dfca2a-2fde-414a-b28e-a8bc7492e69d",
+     "title": "The Genius Professor Wants To Take It Easy",
+     "alt_titles": [
+      "꿀 빨고 싶은 천재 교수님"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 35641,
+     "rank": 91,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/x2-IXYp1HfZiI11fcqRhmvwby9BazVW2z0rHuw1W-5pAX3VWucicA3__d7r79m3P38s7qC6Sw8gG78FEYZLUGzWoOF4zIVe_BnTF0DBwwBu9WdlpwxtebK7ilzHPQmY1s2yyJis_ltnDqj3zi16XF7PddLAohPs6iUYITwpV2EQH.png",
+     "synopsis": "\\[Dari Author \\] Lahir dalam kemiskinan, sang protagonis telah melalui berbagai kesulitan hidup hingga menjadi ahli penjualan ulung dan dijuluki \"King Of Groveling\". Impiannya? Pensiun dini dan menikmati hidup yang nyaman. Namun, saat sedang memainkan game milik perusahaan klien untuk keperluan pekerjaan, entah bagaimana ia justru terbawa masuk ke dalam dunia game tersebut. Dan dari sekian banyak karakter, ia malah menjadi Van Ecclesia. Sosok yang sama sekali tidak kompeten, terkenal sebagai orang tak berguna yang payah dalam segala hal... tapi hei, itu justru sempurna! Dia adalah sosok yang hidup bergelimang harta sejak lahir. Berparas rupawan, berstatus tinggi, dan kaya raya. Karena dia tidak bisa melakukan apa pun, satu-satunya hal yang perlu dia lakukan hanyalah menghabiskan sisa hidupnya dengan makan, bermain, dan bersenang-senang! Namun kemudian… “Anda telah membangkitkan trait Archmage!” “Anda telah membangkitkan trait Myriad Talents!” “Anda telah membangkitkan Black Flame Dragon's Charisma...” Ah, aku tidak butuh kemampuan apa pun!!",
+     "latest_chapter": 30,
+     "chapter_updated_at": "4d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-1e83a04f-8cad-4f1d-afaa-720d58e5df5b",
+     "title": "The Heavenly Demon Wants A Quiet Life",
+     "alt_titles": [
+      "천마는 조용히 살고싶다",
+      "Cheonma-neun Joyonghi Salgosipda",
+      "Cheonma Wants to Live Quietly",
+      "Demônio Celestial Quer Viver em Paz",
+      "El demonio celestial quiere una vida tranquila",
+      "The Heavenly Demon Wants to Live Quietly",
+      "Thiên Ma Muốn Sống Cuộc Đời Bình Thường",
+      "やり直し天魔は静かに暮らしたい",
+      "天魔只想苟着",
+      "天魔想低調過日子"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.7,
+     "follows_total": 56519,
+     "rank": 74,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/yy0l0yzRbegujhpsP0mjyIolrt-9lY-0yIce70w6a5BZpxpfpDG3-12zK6gRvZjsUNSpVdoFvvl9RO6rmZ5TdNi3egQ1pifj_tLwMgPcMZzOYCG0WFxurw9rwarV6o1DyIwnFD16Yoz6hWIL5Ae3q5Mhvlta3MxdgCa_idRATO0j1v7fYh9yA3ZO.png",
+     "synopsis": "Dari Studio yang membawakan The Return Of the Crazy Demon Absolute Regression dan masih banyak lagi Di kehidupanku yang selanjutnya aku ingin menyusuri jalan yang benarbenar berdeda dari ini Sang Heavenly Demon yang semasa hidupnya ditakuti dan dihormati mendapatkan petunjuk penting untuk bisa menguasai teknik SoulAugmenting Demonic Art pada saat momen kematiannya Teknik SoulAugmenting Demonic Art bukan hanya tentang memakan jiwa orang lain Sang Heavenly Demon kemudian terbangun pada tubuh Byeok Taesan seorang bangsawan muda yang lemah dan bisa mati kapan saja Untuk bertahan hidup dia harus pergi ke rumah bordil Sang Heavenly Demon yang kini menjelma menjadi Raja Malammemulai perjalanan hidupnya yang penuh ambisi",
+     "latest_chapter": 108,
+     "chapter_updated_at": "5d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-d0591c59-b418-409a-98f9-e6193c87baa0",
+     "title": "The Hero Cannot Rest",
+     "alt_titles": [
+      "Menyusul",
+      "El héroe no puede descansar",
+      "Heroes Never Rest",
+      "The Hero Can't Rest",
+      "용사는 쉴 수 없다"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 26145,
+     "rank": 124,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/eIobGi0n40-LYuovEXCIqSvcyfUVYlpa9zU2DvOmjEGniBYuDmwGrKmbgonx2rK0BITwdcRNhpz5LguxOrM3xMXJP3obAMl_Od_brzogr-zalh35cIK6XHdzL3qEgR0sBCsavedNfWys2yCnF42gPQA9EzX3ICBA9QY7z93-8Ngj.png",
+     "synopsis": "Seorang pahlawan bernama Raon berhasil membunuh Raja Iblis, namun tetap tidak bisa kembali ke dunia asalnya. Ini adalah kisah tentang perjalanan kedua seorang pahlawan yang hanya ingin beristirahat... namun harus menyelamatkan dunia lain sebelum akhirnya bisa pulang.",
+     "latest_chapter": 19,
+     "chapter_updated_at": "4d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-476ddad8-17b1-45de-bd80-2ff491e96e3e",
+     "title": "The Lord Who Levels Up By Devouring",
+     "alt_titles": [
+      "능력 먹고 레벨업하는 영주님",
+      "Limitless Predation",
+      "The Lord Who Levels Up by Absorbing Powers",
+      "The Lord Who Levels up by Devouring Abilities"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "follows_total": 36362,
+     "rank": 93,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/n1QeEauRrNme9Q_GNhDOGWR4F1QPHTOo-lpeWLdVPsw1_VpZUgWlbQ7mK9ADBmc62GK7aI_QOD1f05AKxTWCpUyU8jFMlhUJHieUjO4zZihaENv-W39G8hP79ntTOQyzALc6WY1wAtHYRXZ6GCcRtSBkw9V0MJAIP8UCWwEdq3X9.png",
+     "synopsis": "Disaat keputusasaan : benua itu telah dihancurkan oleh sang Kaisar, bahkan Pasukan Sekutu sebagai harapan terakhir telah menderita kekalahan telak. \"Ad, ini perintah. Serap jantungku.\" \\[Predation] sebuah kemampuan yang melahap bakat dan kekuatan orang lain sepenuhnya. Adrian menyerap jantung Ian, sahabatnya yang sedang sekarat. Kembali ke masa lalu, tepatnya lima belas tahun ke belakang, ke masa saat ia hanyalah seorang pemuda ceroboh yang tak berguna. \"Ian... Kau ingin aku menyelamatkan dunia? Maaf saja, tapi aku sama sekali tidak peduli soal itu.\" Berbekal pengalaman tempur yang mengerikan dari kehidupan sebelumnya, \"Sistem Pemain\" yang diwariskan oleh Ian, serta potensi pertumbuhan tak terbatas dari \\[Predation], ia mulai berkembang dengan kecepatan yang luar biasa... \"Tapi aku berjanji satu hal padamu. Aku akan memburu bajingan-bajingan itu sampai ke ujung dunia... dan mencabik jantung mereka dengan gigiku sendiri!\"",
+     "latest_chapter": 35,
+     "chapter_updated_at": "1d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
+     "title": "The Martial God Who Regressed To Level 2",
+     "alt_titles": [
+      "2레벨로 회귀한 무신",
+      "The Martial God Who Regressed Back to Level 2",
+      "The God of War Who Regressed to Level 2",
+      "El dios marcial que regresó al nivel 2",
+      "レベル2から始まるやり直し",
+      "เทพนักรบผู้หวนคืนสู่เลเวล 2",
+      "Warlord Who Returned to Level 2",
+      "The Warlord Returned to Level 2",
+      "Martial God Regressed to Level 2",
+      "2 Level Hoegwihan Musin",
+      "2等武神",
+      "Deus Marcial Regressou Para o Nível 2",
+      "Deus marcial retorna ao nível 2",
+      "El Dios marcial que retrocedió al nivel 2",
+      "回归到level 2的武神",
+      "武神重生:从2级开始逆袭"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 75722,
+     "rank": 22,
+     "poster": "https://anime.omnifylabs.sbs/proxy/image/yDr7R_BT_LANy2edAz1F_C4VgR9NZANbcr9DRsSgIlXJUq-LfupTzQkpJ_LSFy-zsUOGOGuxsmU3iHvmvm74By57yRvzRJxOYATrMXUjC1qg9ZshTHsX1LouW61NlCk9HS-8Wrad5VQcf5JenNprMIyu52dQCMhVH_2R1Yz4XLi4feRE6WuNNKuq.png",
+     "synopsis": "Pemusnahan umat manusia yang tidak berharga akan dimulai Battle Net yang dianggap sebagai suatu game telah menjadi bencana bagi umat manusia Setelah dilangsungkannya Space League Dimana makhluk dari seluruh alam semesta bersaing untuk hidup mereka masingmasing Perwakilan dari Bumi telah mengalami kekalahan yang berulang Kecuali satu orang dia adalah sang Martial Saint Seong JiHan Dengan skillnya Nameless Divine Arts menolak penghapusan sistem yang ada Manusia yang sudah dianggap sebagai spesies yang tidak berharga mendapatkan Kesempatan lain Kesempatan itu diberikan kepada Seong JiHan Kali ini pasti akan berbeda Karena dia kembali ke awal setelah melihat akhir dari game itu",
+     "latest_chapter": 138,
+     "chapter_updated_at": "1d ago",
+     "languages": [
+      "id"
+     ]
+    }
+   ]
+  }
+ }
+}

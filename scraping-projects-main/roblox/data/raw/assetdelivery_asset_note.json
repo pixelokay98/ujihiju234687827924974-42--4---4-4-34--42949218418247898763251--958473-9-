@@ -1,0 +1,18 @@
+{
+ "endpoint": "GET https://assetdelivery.roblox.com/v1/asset?id={assetId}",
+ "observed_public_asset_301811432": {
+  "httpStatus": 302,
+  "behavior": "Redirect ke URL CDN bertanda tangan (fts.rbxcdn.com); isi aset tidak diunduh proyek ini"
+ },
+ "observed_restricted_asset_1818": {
+  "httpStatus": 409,
+  "body": {
+   "errors": [
+    {
+     "code": 1,
+     "message": "User is not authorized to access Asset."
+    }
+   ]
+  }
+ }
+}

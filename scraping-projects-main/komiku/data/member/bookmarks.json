@@ -1,0 +1,810 @@
+{
+ "code": "OK",
+ "message": "Data berhasil dimuat",
+ "data": [
+  {
+   "series_id": "354659",
+   "series_title": "Negatte mo Nai Tsuihou Go kara no Slow Life Intai Shita Hazu ga Nariyuki de Bishoujo Gal no Shishou ni Nattara Naze ka Mechakucha Natsukareta",
+   "series_cover_image": "https://update.komikid.org/img/upload/negatte_mo_nai_tsuihou_go_kara_no_slow_life/img_682c2003ae3d86.39082551.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-10-01 08:19:47",
+   "updated_at": "2026-10-01 08:19:47"
+  },
+  {
+   "series_id": "571153",
+   "series_title": "Shibou Endo wo Kaihi shita Gyaruge no Hirointachi ga Ore no Nikkichou wo Yonde Himitsu wo Shittarashii",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/09/17/20260917141515_1e5d826b5c652842_898a043a.webp?w=500",
+   "use_notify": 1,
+   "created_at": "2026-09-18 04:41:03",
+   "updated_at": "2026-09-18 04:41:03"
+  },
+  {
+   "series_id": "506878",
+   "series_title": "Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/05/28/20260528181519_d49aa8e02cc4470d_4a4a898c.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-09-17 15:22:55",
+   "updated_at": "2026-09-17 15:22:55"
+  },
+  {
+   "series_id": "3019",
+   "series_title": "Ossan Teihen Chiyushi to Mana Musume no Henkyou Raifu",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/ossan-teihen-chiyushi-to-mana-musume-no-henkyou-raifu/manga_thumbnail-Ossan-Teihen-Chiyushi-Cover.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-08-03 07:33:25",
+   "updated_at": "2026-08-03 07:33:25"
+  },
+  {
+   "series_id": "3494",
+   "series_title": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/tsuihou-sareta-tenshou-juu-kishi-wa-game-chishiki-de-musou-suru/manga_thumbnail-tsuihoucover.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-07-26 22:57:03",
+   "updated_at": "2026-07-26 22:57:03"
+  },
+  {
+   "series_id": "5685",
+   "series_title": "Rakudai Kenja Gakuin no Msou  Nidome no Tensei S Rank Cheat Majutsushi Boukenroku",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/rakudai-kenja-gakuin-no-msou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku/manga_thumbnail-Komik-Rakudai-Kenja-Gakuin-no-Msou--Nidome-no-Tensei-S-Rank-Cheat-Majutsushi-Boukenroku.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-07-26 22:55:37",
+   "updated_at": "2026-07-26 22:55:37"
+  },
+  {
+   "series_id": "1771",
+   "series_title": "The Amazing Village Creator Slow Living with the Village Building Cheat Skill",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/the-amazing-village-creator-slow-living-with-the-village-building-cheat-skill/manga_thumbnail-The-Amazing-Village-Creator-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-07-02 21:34:09",
+   "updated_at": "2026-07-02 21:34:09"
+  },
+  {
+   "series_id": "4413",
+   "series_title": "Tsue to Tsurugi no Wistoria",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/tsue-to-tsurugi-no-wistoria/manga_thumbnail-Manga-Tsue-to-Tsurugi-no-Wistoria.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-29 09:35:13",
+   "updated_at": "2026-06-29 09:35:13"
+  },
+  {
+   "series_id": "479057",
+   "series_title": "Kurokami Seiso No Reikoku Bishojo Wo Tasuketara Ore to Ni Nin Kiri No Toki Dake De Reru Yo Ni Natta Ken",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/04/01/20260401053011_1605dbd6ab00c06d_26b98485.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-28 14:50:49",
+   "updated_at": "2026-06-28 14:50:49"
+  },
+  {
+   "series_id": "406563",
+   "series_title": "Mob Shisai Dakedo Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu",
+   "series_cover_image": "https://update.komikid.org/img/upload/mob_shisai_dakedo__kono_sekai_ga_otome_game_dato_kizuita_node_heroine_wo_ikusei_shimasu/img_68bffb00083b65.21964466.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-24 08:55:54",
+   "updated_at": "2026-06-24 08:55:54"
+  },
+  {
+   "series_id": "512952",
+   "series_title": "Sanagi no Heart",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/06/13/20260613150009_44c7e3ebfc338c14_27bce6cc.webp?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-24 08:31:56",
+   "updated_at": "2026-06-24 08:31:56"
+  },
+  {
+   "series_id": "512341",
+   "series_title": "Neechan no Tomodachi ga Uzai Hanashi",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/06/05/20260605111513_da41c9a228c5de1c_75e1ca1c.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-22 15:52:39",
+   "updated_at": "2026-06-22 15:52:39"
+  },
+  {
+   "series_id": "1256",
+   "series_title": "Ane no Tomodachi",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/ane-no-tomodachi/manga_thumbnail-Head-Ane-no-Tomodachi.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-17 18:32:02",
+   "updated_at": "2026-06-17 18:32:02"
+  },
+  {
+   "series_id": "492782",
+   "series_title": "Jibun Wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/05/04/20260504221508_c16c0843d39fc3de_b16d51a2.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-16 12:12:11",
+   "updated_at": "2026-06-16 12:12:11"
+  },
+  {
+   "series_id": "364095",
+   "series_title": "Tsuihou Sarenakatta Otoko Nidome no Jinsei wa Dogeza kara Hajimarimashita",
+   "series_cover_image": "https://update.komikid.org/img/upload/tsuihou_sarenakatta_otoko/img_683971c9473104.19230720.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-10 05:45:34",
+   "updated_at": "2026-06-10 06:12:39"
+  },
+  {
+   "series_id": "4344",
+   "series_title": "Henkyou Gurashi no Maou Tensei shite Saikyou no Majutsushi ni naru Aisarenagara Nariagaru Moto Ma wa Ningen o Shiritai",
+   "series_cover_image": "https://update.komikid.org/img/upload/henkyou_gurashi_no_maou__tensei_shite_saikyou_no_majutsushi_ni_naru/img_696db5b373e023.15201939.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-06 19:25:53",
+   "updated_at": "2026-06-06 19:25:53"
+  },
+  {
+   "series_id": "483306",
+   "series_title": "SClass Boukensha ga Ayumu Michi Tsuihou Sareta Shounen wa Shin no Nouryoku Buki Master de Sekai Saikyou ni Itaru",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/04/15/20260415170018_47e666d8c58c7e10_23ec2c10.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-04 09:57:39",
+   "updated_at": "2026-06-04 09:57:39"
+  },
+  {
+   "series_id": "354608",
+   "series_title": "Dorei kara no Kitai to Hyouka no sei de Sakushu dekinai no daga",
+   "series_cover_image": "https://update.komikid.org/img/upload/dorei_kara_no_kitai_to_hyouka_no_sei_de_sakushu/img_68333bc34cd623.88381782.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-02 11:15:38",
+   "updated_at": "2026-06-02 11:15:38"
+  },
+  {
+   "series_id": "471792",
+   "series_title": "Oshi no Teki ni Natta node",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/03/19/20260319234529_611485527e980d28_be4af301.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-02 10:51:19",
+   "updated_at": "2026-06-02 10:51:19"
+  },
+  {
+   "series_id": "5180",
+   "series_title": "Isekai Apocalypse MYNOGHRA The conquest of the world starts with the civilization of ruin",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/isekai-apocalypse-mynoghra-the-conquest-of-the-world-starts-with-the-civilization-of-ruin/manga_thumbnail-Manga-Isekai-Apocalypse-MYNOGHRA-The-conquest-of-the-world-starts-with-the-civilization-of-ruin.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-06-02 09:31:18",
+   "updated_at": "2026-06-02 09:31:18"
+  },
+  {
+   "series_id": "361375",
+   "series_title": "Tonari no Seki no Yankee Shimizusan ga Kami o Kuroku Sometekita",
+   "series_cover_image": "https://update.komikid.org/img/upload/tonari_no_seki_no_yankee_shimizu-san_ga/img_6836b662928694.60380449.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-31 22:18:42",
+   "updated_at": "2026-05-31 22:18:42"
+  },
+  {
+   "series_id": "2143",
+   "series_title": "Class no Bocchi Gal wo Omochikaeri Shite Seisokei Bijin ni Shite Yatta Hanashi",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/class-no-bocchi-gal-wo-omochikaeri-shite-seisokei-bijin-ni-shite-yatta-hanashi/manga_thumbnail-Manga-Class-no-Bocchi-Gal-wo-Omochikaeri-Shite-Seisokei-Bijin-ni-Shite-Yatta-Hanashi.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-31 07:35:31",
+   "updated_at": "2026-05-31 07:35:31"
+  },
+  {
+   "series_id": "419543",
+   "series_title": "Chanto Suki tte Ieru Ko Musou",
+   "series_cover_image": "https://update.komikid.org/img/upload/chanto_suki_tte_ieru_ko_musou/img_6909e0ebb465c3.74850349.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-31 00:25:40",
+   "updated_at": "2026-05-31 00:25:40"
+  },
+  {
+   "series_id": "4983",
+   "series_title": "Inaka no Home Center Otoko no Jiyuu na Isekai Seikatsu",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu/manga_thumbnail-Manga-Inaka-no-Home-Center-Otoko-no-Jiyuu-na-Isekai-Seikatsu.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-29 17:01:43",
+   "updated_at": "2026-05-29 17:01:43"
+  },
+  {
+   "series_id": "3008",
+   "series_title": "Otomege no Mobu de Sura Nain da ga",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/otomege-no-mobu-de-sura-nain-da-ga/manga_thumbnail-Otomege-no-Mobu-de-Sura-Nain-da-ga-Cover.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-29 04:33:43",
+   "updated_at": "2026-05-29 05:22:22"
+  },
+  {
+   "series_id": "471756",
+   "series_title": "Ryuuzakisan ga Ore no Mae dake de Dereru Riyuu",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/03/19/20260319234614_b86f50ab5c621fff_c4bd9616.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-28 18:25:00",
+   "updated_at": "2026-05-28 18:25:00"
+  },
+  {
+   "series_id": "5208",
+   "series_title": "Ichiokunen Button O Renda Shita Ore Wa Kizuitara Saikyou Ni Natteita",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/ichioku-nen-button-o-renda-shita-ore-wa-kizuitara-saikyou-ni-natteita/manga_thumbnail-Manga-Ichioku-nen-Button-O-Renda-Shita-Ore-Wa-Kizuitara-Saikyou-Ni-Natteita.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-28 17:33:23",
+   "updated_at": "2026-05-28 17:33:23"
+  },
+  {
+   "series_id": "493074",
+   "series_title": "Gimai nin Iru",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/05/04/20260504221556_dbdd8bfb16fb1ed2_da95e077.webp?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-28 16:48:27",
+   "updated_at": "2026-05-28 16:48:27"
+  },
+  {
+   "series_id": "5271",
+   "series_title": "Isekai wa Smartphone to Tomo ni",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/isekai-wa-smartphone-to-tomo-ni/manga_thumbnail-Manga-Isekai-wa-Smartphone-to-Tomo-ni..jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-27 17:19:31",
+   "updated_at": "2026-05-27 17:19:31"
+  },
+  {
+   "series_id": "6398",
+   "series_title": "Hachinan tte Sore wa Nai Deshou",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/hachinan-tte-sore-wa-nai-deshou/manga_thumbnail-Komik-Hachinan-tte-Sore-wa-Nai-Deshou.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-24 18:18:07",
+   "updated_at": "2026-05-24 18:18:07"
+  },
+  {
+   "series_id": "5982",
+   "series_title": "Maseki Gurume Mamono no Chikara o Tabeta Ore wa Saikyou",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/maseki-gurume-mamono-no-chikara-o-tabeta-ore-wa-saikyou/manga_thumbnail-Komik-Maseki-Gurume-Mamono-no-Chikara-o-Tabeta-Ore-wa-Saikyou.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-21 20:38:36",
+   "updated_at": "2026-05-21 20:38:36"
+  },
+  {
+   "series_id": "367365",
+   "series_title": "Taida na Akujo Kizoku ni Tensei Shita Ore Shinario o Bukko wa Shitara Kikakugai no Maryoku de Saikyou ni Natta",
+   "series_cover_image": "https://update.komikid.org/img/upload/taida_na_akujo_kizoku_ni_tensei_shita_ore/img_68492db7ba1ce9.66364302.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-10 16:40:52",
+   "updated_at": "2026-05-10 16:40:52"
+  },
+  {
+   "series_id": "483572",
+   "series_title": "Osananajimitachi ga Ninki Idol ni Natta Amama na Kanojotachi wa Ore ni Mitsuide Kureteiru",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/04/14/20260414144512_c0e1f4f2554191f2_58e0039b.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-06 06:45:23",
+   "updated_at": "2026-05-06 06:45:23"
+  },
+  {
+   "series_id": "467893",
+   "series_title": "Hyougakei Idol no Manager o Shite Imasu ga Mou Genkai desu",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/03/13/20260313035956_28e10fb05255cc4b_8ea77083.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-05-06 06:37:47",
+   "updated_at": "2026-05-06 06:37:47"
+  },
+  {
+   "series_id": "489206",
+   "series_title": "Tatakai shika Shiranai Onna Kishi o Amayakashi Tsuzuketa",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/04/24/20260424010112_072e34ec79e63c35_8a2f1246.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-27 07:05:32",
+   "updated_at": "2026-04-27 07:05:32"
+  },
+  {
+   "series_id": "1481",
+   "series_title": "Nin no Nemuri Hime",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/7-nin-no-nemuri-hime/manga_thumbnail-Head-7-Nin-no-Nemuri-Hime.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-25 11:21:08",
+   "updated_at": "2026-04-25 11:21:08"
+  },
+  {
+   "series_id": "5643",
+   "series_title": "Moto Saikyou no Kenshi wa Isekai Mahou ni Akogareru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/moto-saikyou-no-kenshi-wa-isekai-mahou-ni-akogareru/manga_thumbnail-Komik-Moto-Saikyou-no-Kenshi-wa-Isekai-Mahou-ni-Akogareru.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-15 14:59:32",
+   "updated_at": "2026-04-15 14:59:32"
+  },
+  {
+   "series_id": "1331",
+   "series_title": "The strongest assassin gets transferred to another world with his whole class",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/the-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class/manga_thumbnail-Head-The-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-14 10:47:01",
+   "updated_at": "2026-04-14 10:47:01"
+  },
+  {
+   "series_id": "4859",
+   "series_title": "Netoge no Yome wa Onnanoko ja Nai to Omotta",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/netoge-no-yome-wa-onnanoko-ja-nai-to-omotta/manga_thumbnail-Manga-Netoge-no-Yome-wa-Onnanoko-ja-Nai-to-Omotta.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-12 06:48:12",
+   "updated_at": "2026-04-12 06:48:12"
+  },
+  {
+   "series_id": "5883",
+   "series_title": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii/manga_thumbnail-Komik-Maou-no-Ore-ga-Dorei-Elf-wo-Yome-ni-Shitanda-ga-Dou-Medereba-Ii.jpeg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-11 21:21:53",
+   "updated_at": "2026-04-11 21:21:53"
+  },
+  {
+   "series_id": "470960",
+   "series_title": "Isekai de Yakuza Hajimemashita Yume no Henkyou Slow Life wa Oazukechuu",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/03/16/20260316030048_73045659da002ca1_6fd53a9f.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-11 14:36:58",
+   "updated_at": "2026-04-11 14:36:58"
+  },
+  {
+   "series_id": "3126",
+   "series_title": "Kanansama wa Akumade Choroi",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/kanan-sama-wa-akumade-choroi/manga_thumbnail-Kanan-sama-wa-Akumade-Choroi-Cover.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-10 12:04:35",
+   "updated_at": "2026-04-10 12:04:35"
+  },
+  {
+   "series_id": "732",
+   "series_title": "Yopparai Touzoku Dorei no Shoujo wo Kau",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/yopparai-touzoku-dorei-no-shoujo-wo-kau/manga_thumbnail-A2-Yopparai-Touzoku-Dorei-no-Shoujo-wo-Kau.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-08 16:25:03",
+   "updated_at": "2026-04-08 16:25:03"
+  },
+  {
+   "series_id": "426232",
+   "series_title": "A Story Where All the Characters Are Super Yandere Mutual Love",
+   "series_cover_image": "https://update.komikid.org/img/upload/a_story_where_all_the_characters_are_super_yandere__mutual_love_/img_692180b381c668.78103608.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-08 07:43:59",
+   "updated_at": "2026-04-08 07:43:59"
+  },
+  {
+   "series_id": "351741",
+   "series_title": "Urakata de Support Shiteta Geinou Ikka wo Tsuihousareta Boku wa Futsuu no Seishun wo Ouka Shitai",
+   "series_cover_image": "https://update.komikid.org/img/upload/urakata_de_support_shiteta_geinou_ikka_wo_tsuihousareta_boku_wa__futsuu_no_seishun_wo_ouka_shitai_/img_682ae0fdbed399.16651102.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-07 15:33:48",
+   "updated_at": "2026-04-07 15:33:48"
+  },
+  {
+   "series_id": "466145",
+   "series_title": "The Princess Goes to School",
+   "series_cover_image": "https://update.komikid.org/new/img/images/2026/03/13/20260313211537_66f20eb55b6b314f_6267da38.webp?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-07 12:17:25",
+   "updated_at": "2026-04-07 12:17:25"
+  },
+  {
+   "series_id": "391219",
+   "series_title": "The Return of the Corpse King Shikabane Ou no Kikan",
+   "series_cover_image": "https://update.komikid.org/img/upload/the_return_of_the_corpse_king/img_6864c460b574f7.88096505.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-07 12:16:04",
+   "updated_at": "2026-04-07 12:16:04"
+  },
+  {
+   "series_id": "458907",
+   "series_title": "Megami to Kekkon Shite Isekai de Shinkon Seikatsu",
+   "series_cover_image": "https://update.komikid.org/img/upload/megami_to_kekkon_shite_isekai_de_shinkon_seikatsu/img_698eda4e4d0dc1.81306318.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-07 10:05:24",
+   "updated_at": "2026-04-07 10:05:24"
+  },
+  {
+   "series_id": "824",
+   "series_title": "Kasanegasane no Hatsukoi Desuga",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/kasanegasane-no-hatsukoi-desuga/manga_thumbnail-A2-Kasanegasane-no-Hatsukoi-Desuga.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-06 03:23:49",
+   "updated_at": "2026-04-06 03:23:49"
+  },
+  {
+   "series_id": "408490",
+   "series_title": "Yamiochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo Mou Yamiochi yandereka Shitemasen Ka",
+   "series_cover_image": "https://update.komikid.org/img/upload/yami-ochi_rasu_bosu_reijou_no_osananajimi_ni_tensei_shita/img_68bff6b8c0a751.11811734.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-05 11:39:52",
+   "updated_at": "2026-04-05 11:39:52"
+  },
+  {
+   "series_id": "423885",
+   "series_title": "Isekai Kara Kita Elf to Tomo ni Sugosu Nichijou",
+   "series_cover_image": "https://update.komikid.org/img/upload/isekai_kara_kita_elf_to_tomo_ni_sugosu_nichijou/img_69369456764cd7.48960188.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-04-01 04:19:10",
+   "updated_at": "2026-04-01 04:19:10"
+  },
+  {
+   "series_id": "5444",
+   "series_title": "Shin no Nakama janai to Yuusha no Party wo Oidasareta node Henkyou de Slow Life suru Koto ni shimashita",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/shin-no-nakama-janai-to-yuusha-no-party-wo-oidasareta-node-henkyou-de-slow-life-suru-koto-ni-shimashita/manga_thumbnail-Manga-Shin-no-Nakama-janai-to-Yuusha-no-Party-wo-Oidasareta-node-Henkyou-de-Slow-Life-suru-Koto-ni-shimashita.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-31 20:07:32",
+   "updated_at": "2026-03-31 20:07:32"
+  },
+  {
+   "series_id": "4051",
+   "series_title": "Dekisokonai to Yobareta Moto Eiyuu wa Jikka kara Tsuihou sa Retanode Suki Katte ni Ikiru Koto ni Shita",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/dekisokonai-to-yobareta-moto-eiyuu-wa-jikka-kara-tsuihou-sa-retanode-suki-katte-ni-ikiru-koto-ni-shita/manga_thumbnail-Manga-Dekisokonai-to-Yobareta-Moto-Eiyuu-wa-Jikka-kara-Tsuihou-sa-Retanode-Suki-Katte-ni-Ikiru-Koto-ni-Shita.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-31 19:49:38",
+   "updated_at": "2026-03-31 19:49:38"
+  },
+  {
+   "series_id": "4892",
+   "series_title": "Party Kara Tsuihou Sareta Sono Chiyushi Jitsuha Saikyou Nitsuki",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/party-kara-tsuihou-sareta-sono-chiyushi-jitsuha-saikyou-nitsuki/manga_thumbnail-Manga-Party-Kara-Tsuihou-Sareta-Sono-Chiyushi-Jitsuha-Saikyou-Nitsuki.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-31 19:47:44",
+   "updated_at": "2026-04-02 13:12:28"
+  },
+  {
+   "series_id": "383750",
+   "series_title": "Yuusha Party kara Oidasareta Fuguushoku Wanashi Yunikku Sukiru Yajirushi de Saikyou ni Naru",
+   "series_cover_image": "https://update.komikid.org/img/upload/yuusha_party_kara_oidasareta/img_6853dae93bfca4.25979599.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-31 13:24:12",
+   "updated_at": "2026-03-31 13:24:12"
+  },
+  {
+   "series_id": "388052",
+   "series_title": "Danshi Kinsei Game Sekai de Ore ga Yarubeki Yuiitsu no Koto  Yuri no Ma ni Hasamaru Otoko to Shite Tensei shite shimaimashita",
+   "series_cover_image": "https://update.komikid.org/img/upload/danshi_kinsei_game_sekai_de_ore_ga_yarubeki_yuiitsu_no_koto/img_685f833c5fbbf9.79896498.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-31 11:58:17",
+   "updated_at": "2026-03-31 11:58:17"
+  },
+  {
+   "series_id": "6345",
+   "series_title": "Fuufu Ijou Koibito Miman",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/fuufu-ijou-koibito-miman/manga_thumbnail-Manga-Fuufu-Ijou-Koibito-Miman..jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-29 20:08:33",
+   "updated_at": "2026-03-29 20:08:33"
+  },
+  {
+   "series_id": "359192",
+   "series_title": "Class de Ichiban Kawaii Gal wo Ezuke Shiteiru Hanashi",
+   "series_cover_image": "https://update.komikid.org/img/upload/class_de_ichiban_kawaii_gal_wo_ezuke/img_683412db2350e5.46315088.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-29 07:12:57",
+   "updated_at": "2026-03-29 07:12:57"
+  },
+  {
+   "series_id": "4888",
+   "series_title": "Tensei Shitara dai Nana Ouji dattanode Kimamani Majutsu o Kiwamemasu",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/tensei-shitara-dai-nana-ouji-dattanode-kimamani-majutsu-o-kiwamemasu/manga_thumbnail-Manga-Tensei-Shitara-dai-Nana-Ouji-dattanode-Kimamani-Majutsu-o-Kiwamemasu.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-28 19:31:58",
+   "updated_at": "2026-03-28 19:31:58"
+  },
+  {
+   "series_id": "365684",
+   "series_title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
+   "series_cover_image": "https://update.komikid.org/img/upload/kajidaikou_no_arbeit_wo_hajimetara_gakuen_ichi/img_683fee96d1f879.24661209.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-28 11:56:14",
+   "updated_at": "2026-03-28 11:56:14"
+  },
+  {
+   "series_id": "437448",
+   "series_title": "Kidnapped Dragons",
+   "series_cover_image": "https://update.komikid.org/img/upload/kidnapped_dragons/img_693d229aa7b428.37751037.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-27 07:17:18",
+   "updated_at": "2026-03-27 07:17:18"
+  },
+  {
+   "series_id": "366498",
+   "series_title": "Kusunokisan wa Koukou Debut ni Shippai shite Iru",
+   "series_cover_image": "https://update.komikid.org/img/upload/kusunoki-san_wa_koukou_debut_ni_shippai_shite_iru/img_6846a332217990.43714303.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-26 22:37:04",
+   "updated_at": "2026-03-26 22:37:04"
+  },
+  {
+   "series_id": "433261",
+   "series_title": "Mugen no Majutsu Shi Maryoku Nashi de Heimin no Ko to Hakugai Sareta Ore Jitsuha Mugen no Maryoku Mochi",
+   "series_cover_image": "https://update.komikid.org/img/upload/mugen_no_majutsu_shi_maryoku_nashi_de_heimin/img_69314d7d2ebf33.96660127.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-26 21:42:40",
+   "updated_at": "2026-03-26 21:42:40"
+  },
+  {
+   "series_id": "3984",
+   "series_title": "Mainichi Shine Shine Itte Kuru Gimai ga Ore ga Nete Iru Suki ni Saiminjutsu de Hore Saseyou to Shite Kurundakedo",
+   "series_cover_image": "https://komiku.org/wp-content/uploads/2021/09/Manga-Mainichi-Shine-Shine-Itte-Kuru-Gimai-ga-Ore-ga-Nete-Iru-Suki-ni-Saimin-jutsu-de-Hore-Saseyou-to-Shite-Kurundakedo….jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-26 11:41:43",
+   "updated_at": "2026-03-26 11:41:43"
+  },
+  {
+   "series_id": "6343",
+   "series_title": "Maousama Retry",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/maou-sama-retry/manga_thumbnail-Komik-Maou-sama-Retry.jpeg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-22 21:22:36",
+   "updated_at": "2026-03-22 21:22:36"
+  },
+  {
+   "series_id": "463122",
+   "series_title": "Please Dont Die",
+   "series_cover_image": "https://update.komikid.org/img/upload/please_don___t_die_/img_699c047bdc73d0.42056607.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-22 13:30:20",
+   "updated_at": "2026-03-22 13:30:20"
+  },
+  {
+   "series_id": "5389",
+   "series_title": "Isekai Cheat Kaitakuki",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/isekai-cheat-kaitakuki/manga_thumbnail-Manga-Isekai-Cheat-Kaitakuki.jpeg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-19 20:16:39",
+   "updated_at": "2026-03-19 20:16:39"
+  },
+  {
+   "series_id": "391072",
+   "series_title": "Kougekiryoku Zero Kara Hajimeru Kenseitan",
+   "series_cover_image": "https://update.komikid.org/img/upload/kougekiryoku_zero_kara_hajimeru_kenseitan/img_68663200980cc5.11361327.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-19 08:15:43",
+   "updated_at": "2026-03-19 08:15:43"
+  },
+  {
+   "series_id": "6414",
+   "series_title": "The New Gate",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/the-new-gate/manga_thumbnail-Komik-The-New-Gate.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 20:34:58",
+   "updated_at": "2026-03-18 20:34:58"
+  },
+  {
+   "series_id": "3992",
+   "series_title": "A Court Magician Who Was Focused On Supportive Magic Because His Allies Were Too Weak Aims To Become The Strongest After Being Banished",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/a-court-magician-who-was-focused-on-supportive-magic-because-his-allies-were-too-weak-aims-to-become-the-strongest-after-being-banished/manga_thumbnail-Manga-A-Court-Magician-Who-Was-Focused-On-Supportive-Magic-Because-His-Allies-Were-Too-Weak-Aims-To-Become-The-Strongest-After-Being-Banished.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 19:40:51",
+   "updated_at": "2026-03-18 19:40:51"
+  },
+  {
+   "series_id": "2804",
+   "series_title": "The Woman Who Messes With My Emotions",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/the-woman-who-messes-with-my-emotions/manga_thumbnail-Manga-The-Woman-Who-Messes-With-My-Emotions.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 11:57:43",
+   "updated_at": "2026-03-18 11:57:43"
+  },
+  {
+   "series_id": "1444",
+   "series_title": "Gachi Koi Maousama",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/gachi-koi-maou-sama/manga_thumbnail-Head-Gachi-Koi-Maou-sama.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 11:56:36",
+   "updated_at": "2026-03-18 11:56:36"
+  },
+  {
+   "series_id": "351740",
+   "series_title": "Danjohi  no Sekai demo Futsu ni Ikirareru to Omotta  Geki Juu Kanjou na Kanojotachi ga Mujikaku Danshi ni Honrousaretara",
+   "series_cover_image": "https://update.komikid.org/img/upload/danjohi_1_5_no_sekai_demo_futsu_ni_ikirareru_to_omotta/img_682d59714127a8.14956291.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 11:56:02",
+   "updated_at": "2026-03-18 11:56:02"
+  },
+  {
+   "series_id": "2179",
+   "series_title": "Konsei wa Goen ga Arimasu you ni",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/konsei-wa-goen-ga-arimasu-you-ni/manga_thumbnail-Manga-Konsei-wa-Goen-ga-Arimasu-you-ni.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 11:55:05",
+   "updated_at": "2026-03-18 11:55:05"
+  },
+  {
+   "series_id": "3981",
+   "series_title": "A Rank Party wo Ridatsu Shita Ore wa Moto Oshiego Tachi to Meikyuu Shinbu wo Mezasu",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu/manga_thumbnail-Manga-A-Rank-Party-wo-Ridatsu-Shita-Ore-wa-Moto-Oshiego-Tachi-to-Meikyuu-Shinbu-wo-Mezasu.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-18 08:58:11",
+   "updated_at": "2026-03-18 08:58:11"
+  },
+  {
+   "series_id": "5096",
+   "series_title": "Hanazono Twins",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/hanazono-twins/manga_thumbnail-Manga-Hanazono-Twins.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-16 06:27:25",
+   "updated_at": "2026-03-16 06:27:25"
+  },
+  {
+   "series_id": "5861",
+   "series_title": "Next Life",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/next-life/manga_thumbnail-Komik-Next-Life.jpeg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-15 22:04:14",
+   "updated_at": "2026-03-15 22:04:14"
+  },
+  {
+   "series_id": "5660",
+   "series_title": "Kyoukai Meikyuu to Ikai no Majutsushi",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/kyoukai-meikyuu-to-ikai-no-majutsushi/manga_thumbnail-Komik-Kyoukai-Meikyuu-to-Ikai-no-Majutsushi.jpeg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-15 22:04:06",
+   "updated_at": "2026-03-15 22:04:06"
+  },
+  {
+   "series_id": "739",
+   "series_title": "Sono Akuyaku Kizoku Mama Heroine ga Suki Sugiru Shinshi na Doryoku de Saikyou to Nari Fuguu na Oshi Chara Tasukemakuru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/sono-akuyaku-kizoku-mama-heroine-ga-suki-sugiru-shinshi-na-doryoku-de-saikyou-to-nari-fuguu-na-oshi-chara-tasukemakuru/manga_thumbnail-A2-Sono-Akuyaku-Kizoku-Mama-Heroine-ga-Suki-Sugiru.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-15 22:00:19",
+   "updated_at": "2026-03-15 22:00:19"
+  },
+  {
+   "series_id": "4580",
+   "series_title": "My Disciples Are All Immortals",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/my-disciples-are-all-immortals/manga_thumbnail-Manhua-My-Disciples-Are-All-Immortals.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-15 21:58:52",
+   "updated_at": "2026-03-15 21:58:52"
+  },
+  {
+   "series_id": "3163",
+   "series_title": "Drawing Saikyou Mangaka wa Oekaki Skill de Isekai Musou Suru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru/manga_thumbnail-Drawing-Saikyou-Mangaka-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-15 21:51:06",
+   "updated_at": "2026-03-15 21:51:06"
+  },
+  {
+   "series_id": "2139",
+   "series_title": "Gedou Tenisha no Harem Dungeon Seisakuki",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/gedou-tenisha-no-harem-dungeon-seisakuki/manga_thumbnail-Gedou-Tenisha-no-Harem-Dungeon-Seisakuki-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 21:00:44",
+   "updated_at": "2026-03-13 21:00:44"
+  },
+  {
+   "series_id": "1039",
+   "series_title": "Isekai Saikouhou no Guild Leader",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/isekai-saikouhou-no-guild-leader/manga_thumbnail-A2-Isekai-Saikouhou-no-Guild-Leader.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 21:00:20",
+   "updated_at": "2026-03-13 21:00:20"
+  },
+  {
+   "series_id": "3434",
+   "series_title": "Dorei wo Choukyoushite Harem Tsukuru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/dorei-wo-choukyoushite-harem-tsukuru/manga_thumbnail-Manga-Dorei-wo-Choukyoushite-Harem-Tsukuru.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 20:56:17",
+   "updated_at": "2026-03-13 20:56:17"
+  },
+  {
+   "series_id": "3808",
+   "series_title": "At That Time The Battle Began",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/at-that-time-the-battle-began/manga_thumbnail-Manga-At-That-Time-The-Battle-Began.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 20:33:56",
+   "updated_at": "2026-03-13 20:33:56"
+  },
+  {
+   "series_id": "3811",
+   "series_title": "S Rank Boukensha de aru Ore no Musumetachi wa Juudo no Father Con deshita",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/s-rank-boukensha-de-aru-ore-no-musume-tachi-wa-juudo-no-father-con-deshita/manga_thumbnail-Manga-S-Rank-Boukensha-de-aru-Ore-no-Musume-tachi-wa-Juudo-no-Father-Con-deshita.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 19:26:54",
+   "updated_at": "2026-03-13 19:26:54"
+  },
+  {
+   "series_id": "393179",
+   "series_title": "Boku no kawai musume wa futago no kenja tokugi ga debafu no teihen kuro madoushi sodateta futago no musume ga S rank no dai kenja ni natte shimau",
+   "series_cover_image": "https://update.komikid.org/img/upload/boku_no_kawai_musume_wa_futago_no_kenja__tokugi_ga_debafu_no_teihen_kuro_madoushi__sodateta_futago_no_musume_ga_s_rank_no_dai_kenja_ni_natte_shimau_/img_689300837f8158.97750145.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 19:25:56",
+   "updated_at": "2026-03-13 19:25:56"
+  },
+  {
+   "series_id": "466186",
+   "series_title": "Hirotta Doreitachi ga Tabi datte Haya Juunen Naze ka Ore ga Densetsu ni Natteita",
+   "series_cover_image": "https://update.komikid.org/img/upload/hirotta_dorei-tachi_ga_tabi_datte_haya_juunen__naze_ka_ore_ga_densetsu_ni_natteita/img_69ac58e804d4a0.00619694.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 18:51:16",
+   "updated_at": "2026-03-13 18:51:16"
+  },
+  {
+   "series_id": "364121",
+   "series_title": "Koko Jidai ni Gomandatta Jou sama to no Dousei Seikatsu wa Igaito Igokochi ga Warukunai",
+   "series_cover_image": "https://update.komikid.org/img/upload/koko_jidai_ni_gomandatta_jou_sama_to_no_dousei_seikatsu_wa_igaito_igokochi_ga_warukunai/img_68397331766c09.54694638.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-13 03:00:31",
+   "updated_at": "2026-03-13 03:00:31"
+  },
+  {
+   "series_id": "3078",
+   "series_title": "Ani to Imouto no Shitai Shitai Shitai Koto",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/ani-to-imouto-no-shitai-shitai-shitai-koto/manga_thumbnail-Ani-to-Imouto-Cover-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-07 19:50:08",
+   "updated_at": "2026-03-07 19:50:08"
+  },
+  {
+   "series_id": "366576",
+   "series_title": "Issho Watashi no Joshu de ite",
+   "series_cover_image": "https://update.komikid.org/img/upload/issho_watashi_no_joshu_de_ite_/img_6846a6d7a5a728.53791013.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-07 19:08:24",
+   "updated_at": "2026-03-07 19:08:24"
+  },
+  {
+   "series_id": "370547",
+   "series_title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
+   "series_cover_image": "https://update.komikid.org/img/upload/douyara_ore_wa_imadoki_gal_na_toshiue_osananajimi_kara_gekiomo/img_684fcd260281e8.54238811.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-07 15:24:06",
+   "updated_at": "2026-03-07 15:24:06"
+  },
+  {
+   "series_id": "1775",
+   "series_title": "Tenohira Kaitakumura de Isekai Kenkouki Fueteku Yometachi to Nonbiri Mujintou Raifu",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/tenohira-kaitakumura-de-isekai-kenkouki-fueteku-yome-tachi-to-nonbiri-mujintou-raifu/manga_thumbnail-Tenohira-Kaitaku-Mura-de-Isekai-Kenkokuki-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-06 12:04:18",
+   "updated_at": "2026-03-06 12:04:18"
+  },
+  {
+   "series_id": "1556",
+   "series_title": "When Trying to Get Back at the Hometown Bullies Another Battle Began",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began/manga_thumbnail-Head-When-Trying-to-Get-Back-at-the-Hometown-Bullies-Another-Battle-Began.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-05 22:10:16",
+   "updated_at": "2026-03-05 22:10:16"
+  },
+  {
+   "series_id": "5340",
+   "series_title": "The Strongest Dull Princes Secret Battle for the Throne",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/the-strongest-dull-princes-secret-battle-for-the-throne/manga_thumbnail-Manga-The-Strongest-Dull-Princes-Secret-Battle-for-the-Throne-1.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-05 13:53:17",
+   "updated_at": "2026-03-05 13:53:17"
+  },
+  {
+   "series_id": "2418",
+   "series_title": "Fun Territory Defense Of The Easygoing Lord the Nameless Village Is Made Into The Strongest Fortified City By Production Magic",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/fun-territory-defense-of-the-easy-going-lord-the-nameless-village-is-made-into-the-strongest-fortified-city-by-production-magic/manga_thumbnail-Manga-Fun-Territory-Defense-Of-The-Easy-going-Lord-the-Nameless-Village-Is-Made-Into-The-Strongest-Fortified-City-By-Production-Magic.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-05 13:49:09",
+   "updated_at": "2026-03-05 13:49:09"
+  },
+  {
+   "series_id": "3206",
+   "series_title": "D Rank Adventurer Invited By A Brave Party And The Stalking Princess",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/d-rank-adventurer-invited-by-a-brave-party-and-the-stalking-princess/manga_thumbnail-D-Rank-Cover.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-04 07:33:54",
+   "updated_at": "2026-03-04 07:33:54"
+  },
+  {
+   "series_id": "1219",
+   "series_title": "Kutabire Salarymen no Ore nenburi ni Saikai shita Bishoujo JK to Dosei wo Hajimaru",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/kutabire-salarymen-no-ore-7nenburi-ni-saikai-shita-bishoujo-jk-to-dosei-wo-hajimaru/manga_thumbnail-Head-Kutabire-Salarymen-no-Ore.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-03 19:11:12",
+   "updated_at": "2026-03-03 19:11:12"
+  },
+  {
+   "series_id": "371284",
+   "series_title": "You Werent My Sister But My Fiancee Omae Imouto Janakute Iinazuke Datta no ka yo",
+   "series_cover_image": "https://update.komikid.org/img/upload/you_weren___t_my_sister__but_my_fiancee_/img_6850ff4f4e2e48.94114137.jpg?w=500",
+   "use_notify": 1,
+   "created_at": "2026-03-03 17:44:46",
+   "updated_at": "2026-03-03 17:44:46"
+  },
+  {
+   "series_id": "3520",
+   "series_title": "Tsuihou no Kenja Sekai wo Shiru Osanajimi Yuusha no Atsuryoku kara Nigete Jiyuu ni Natta Ore",
+   "series_cover_image": "https://update.komikid.org/uploads/manga/tsuihou-no-kenja-sekai-wo-shiru-osanajimi-yuusha-no-atsuryoku-kara-nigete-jiyuu-ni-natta-ore/manga_thumbnail-Manga-Tsuihou-no-kenja.png?w=500",
+   "use_notify": 1,
+   "created_at": "2026-02-27 13:07:03",
+   "updated_at": "2026-02-27 13:07:03"
+  }
+ ],
+ "paging": {
+  "next_page": 2,
+  "prev_page": null
+ }
+}

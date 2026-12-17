@@ -1,0 +1,206 @@
+{
+ "data": {
+  "podcastUnionV2": {
+   "__typename": "Podcast",
+   "accessInfo": null,
+   "consumptionOrderV2": "EPISODIC",
+   "contentRatingV2": {
+    "labels": [
+     "NOT_FOR_CHILDREN"
+    ]
+   },
+   "contentType": "CONTENT_TYPE_PODCAST",
+   "coverArt": {
+    "sources": [
+     {
+      "height": 64,
+      "url": "https://i.scdn.co/image/ab6765630000f68df891b7cd318b074269ca0ed8",
+      "width": 64
+     },
+     {
+      "height": 300,
+      "url": "https://i.scdn.co/image/ab67656300005f1ff891b7cd318b074269ca0ed8",
+      "width": 300
+     },
+     {
+      "height": 640,
+      "url": "https://i.scdn.co/image/ab6765630000ba8af891b7cd318b074269ca0ed8",
+      "width": 640
+     }
+    ]
+   },
+   "description": "Welcome to \"Love Talk\" Podcast! We're glad that you are here. Di podcast ini, Tim & Chels akan diskusi banyak hal tentang relationship. Subscribe for a new podcast every second Friday and follow our IG @lovetalkwithtc for every update!",
+   "episodesV2": {
+    "__typename": "ContextEpisodePage",
+    "items": [
+     {
+      "entity": {
+       "__typename": "EpisodeResponseWrapper",
+       "data": {
+        "__typename": "Episode",
+        "creator": null,
+        "uri": "spotify:episode:3nt6U8If4XRSze8gGhpF2P"
+       }
+      }
+     }
+    ]
+   },
+   "gatedEntityRelations": [],
+   "htmlDescription": "Welcome to &#34;Love Talk&#34; Podcast! We&#39;re glad that you are here. Di podcast ini, Tim &amp; Chels akan diskusi banyak hal tentang relationship. Subscribe for a new podcast every second Friday and follow our IG &#64;lovetalkwithtc for every update!",
+   "id": "26DYQBOVR0qSUQAAPLq2MJ",
+   "mediaType": "MIXED",
+   "name": "Love Talk",
+   "playability": {
+    "playable": true,
+    "reason": "PLAYABLE",
+    "unplayabilityReasons": []
+   },
+   "publisher": {
+    "name": "Tim and Chels"
+   },
+   "rating": {
+    "averageRating": {
+     "average": 4.928571428571429,
+     "showAverage": true,
+     "totalRatings": 112
+    },
+    "canRate": true,
+    "rating": {
+     "rating": 0
+    }
+   },
+   "saved": false,
+   "sharingInfo": {
+    "shareId": "WrnHLdjcTZuJraJaS9fqUA",
+    "shareUrl": "https://open.spotify.com/show/26DYQBOVR0qSUQAAPLq2MJ?si=WrnHLdjcTZuJraJaS9fqUA"
+   },
+   "showTypes": [],
+   "topics": {
+    "items": [
+     {
+      "__typename": "PodcastTopic",
+      "title": "Personal stories",
+      "uri": "spotify:genre:0JQ5DAqbMKFIHya0xgnxbE"
+     },
+     {
+      "__typename": "PodcastTopic",
+      "title": "Society",
+      "uri": "spotify:genre:0JQ5DAqbMKFLFBJyefzcxG"
+     }
+    ]
+   },
+   "trailerV2": null,
+   "uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+   "visualIdentity": {
+    "sixteenByNineCoverImage": null,
+    "squareCoverImage": {
+     "__typename": "VisualIdentityImage",
+     "extractedColorSet": {
+      "encoreBaseSetTextColor": {
+       "alpha": 255,
+       "blue": 187,
+       "green": 187,
+       "red": 187
+      },
+      "highContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 83,
+        "green": 83,
+        "red": 83
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 51,
+        "green": 51,
+        "red": 51
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 205,
+        "green": 205,
+        "red": 205
+       }
+      },
+      "higherContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 53,
+        "green": 53,
+        "red": 53
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 86,
+        "green": 86,
+        "red": 86
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 96,
+        "green": 215,
+        "red": 30
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 205,
+        "green": 205,
+        "red": 205
+       }
+      },
+      "minContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 83,
+        "green": 83,
+        "red": 83
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 51,
+        "green": 51,
+        "red": 51
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

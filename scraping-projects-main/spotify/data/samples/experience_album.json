@@ -1,0 +1,327 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 164631,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:2VRNkdYbYUAOAcw71IqPBx",
+     "spotify_url": "https://open.spotify.com/track/2VRNkdYbYUAOAcw71IqPBx?si=-xnDJGm6Sgerd_dCn4WfzQ",
+     "subtitle": "The Beatles",
+     "title": "Because",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 125340,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7vubCYwMND42wTDf2ULHeZ",
+     "spotify_url": "https://open.spotify.com/track/7vubCYwMND42wTDf2ULHeZ?si=0aOX4PRXS6qrNhfoudfQ2A",
+     "subtitle": "The Beatles",
+     "title": "Get Back",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 80618,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5Zlm8F6P7spQVplh2EERqP",
+     "spotify_url": "https://open.spotify.com/track/5Zlm8F6P7spQVplh2EERqP?si=bc38DeIPSZymk1WS-fNyTA",
+     "subtitle": "The Beatles",
+     "title": "Glass Onion",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 185940,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:41a5geUkthuhkKG4eQrmwk",
+     "spotify_url": "https://open.spotify.com/track/41a5geUkthuhkKG4eQrmwk?si=f_XHftIARsGg_VD3KBk31A",
+     "subtitle": "The Beatles",
+     "title": "Eleanor Rigby / Julia",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 268245,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7qUPlJTYxDRnpw3FKoWhm1",
+     "spotify_url": "https://open.spotify.com/track/7qUPlJTYxDRnpw3FKoWhm1?si=uSJoXeiTQR6y6yPGpNLfJQ",
+     "subtitle": "The Beatles",
+     "title": "I Am The Walrus",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 82397,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5J3Mf6dyqeGy67yuQ7ql9B",
+     "spotify_url": "https://open.spotify.com/track/5J3Mf6dyqeGy67yuQ7ql9B?si=mSAjERzWTVaNdfVDGIGTSA",
+     "subtitle": "The Beatles",
+     "title": "I Want To Hold Your Hand",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 114057,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:62QN8Ib1QZbEF4yDwFSH1A",
+     "spotify_url": "https://open.spotify.com/track/62QN8Ib1QZbEF4yDwFSH1A?si=O8i_zM56S3-wMYCTihrjlw",
+     "subtitle": "The Beatles",
+     "title": "Drive My Car / The Word / What You're Doing",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 55434,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:2KGVVXu3ikPXBVL8Fi9ym4",
+     "spotify_url": "https://open.spotify.com/track/2KGVVXu3ikPXBVL8Fi9ym4?si=do0s9RzUTSWDq5SjAOw6nw",
+     "subtitle": "The Beatles",
+     "title": "Gnik Nus",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 209700,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0LnvAT4La0KdNk9oQScNTG",
+     "spotify_url": "https://open.spotify.com/track/0LnvAT4La0KdNk9oQScNTG?si=k9oR_T0rQ1ivbzZIb3_57A",
+     "subtitle": "The Beatles",
+     "title": "Something / Blue Jay Way",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 202208,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:2MAU8kcMbo0lHXWzZ19SNo",
+     "spotify_url": "https://open.spotify.com/track/2MAU8kcMbo0lHXWzZ19SNo?si=DTdLtTJtQYe2kI89zDaVfA",
+     "subtitle": "The Beatles",
+     "title": "Being For The Benefit Of Mr Kite! / I Want You (She's So Heavy) / Helter Skelter",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 138285,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:6EdSN1iGtLPhcz43QDRkdK",
+     "spotify_url": "https://open.spotify.com/track/6EdSN1iGtLPhcz43QDRkdK?si=QQiugFErSYuexUY7s2TX8w",
+     "subtitle": "The Beatles",
+     "title": "Help!",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 151991,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:41ETKVJbZDSjATzW2wAqmc",
+     "spotify_url": "https://open.spotify.com/track/41ETKVJbZDSjATzW2wAqmc?si=eNR-c5PDRKS-FG_2JtjFiA",
+     "subtitle": "The Beatles",
+     "title": "Blackbird / Yesterday",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 271973,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1J7wMZrvCtWZlXBdMM25Ce",
+     "spotify_url": "https://open.spotify.com/track/1J7wMZrvCtWZlXBdMM25Ce?si=6TxoD3DUQwSK2srB257mmQ",
+     "subtitle": "The Beatles",
+     "title": "Strawberry Fields Forever",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 187634,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7ABfgkjRNW5LwDzLIKcygW",
+     "spotify_url": "https://open.spotify.com/track/7ABfgkjRNW5LwDzLIKcygW?si=QZ9UAAJTTz-uxKm74tzceQ",
+     "subtitle": "The Beatles",
+     "title": "Within You Without You / Tomorrow Never Knows",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 250434,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:068kw8ocU8Nqgk96slYAUK",
+     "spotify_url": "https://open.spotify.com/track/068kw8ocU8Nqgk96slYAUK?si=1jUbqt0RSimkZuD8WAPGiw",
+     "subtitle": "The Beatles",
+     "title": "Lucy In The Sky With Diamonds",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 198635,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:4wKLjpjrCejAXF8vebREmm",
+     "spotify_url": "https://open.spotify.com/track/4wKLjpjrCejAXF8vebREmm?si=JLH98dbbR-ugJqgPv9Zr0Q",
+     "subtitle": "The Beatles",
+     "title": "Octopus's Garden",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 176707,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5l1eg7A2S6PtlIbo3Ms4dl",
+     "spotify_url": "https://open.spotify.com/track/5l1eg7A2S6PtlIbo3Ms4dl?si=JhVc2ZyiR1-ltSi9ScZjng",
+     "subtitle": "The Beatles",
+     "title": "Lady Madonna",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 258125,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:31f9rGz7b2rjAv7tg10iSp",
+     "spotify_url": "https://open.spotify.com/track/31f9rGz7b2rjAv7tg10iSp?si=jXapZ3aSTFud9VU7aGuCfA",
+     "subtitle": "The Beatles",
+     "title": "Here Comes The Sun / The Inner Light",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 285321,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7hLRwxAazwahxdilR2vp3K",
+     "spotify_url": "https://open.spotify.com/track/7hLRwxAazwahxdilR2vp3K?si=HkhK8SiSRsGkR8gUSbNvNg",
+     "subtitle": "The Beatles",
+     "title": "Come Together / Dear Prudence / Cry Baby Cry",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 203619,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5KGLcZLBCAqdPP6sa5zLYs",
+     "spotify_url": "https://open.spotify.com/track/5KGLcZLBCAqdPP6sa5zLYs?si=2kvnu_MzS6iAnWhmeE3yfQ",
+     "subtitle": "The Beatles",
+     "title": "Revolution",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 154392,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5rJjib4hv7JD1fpf5TzRcr",
+     "spotify_url": "https://open.spotify.com/track/5rJjib4hv7JD1fpf5TzRcr?si=53bAs6tAQ9GqCzqgwkEpxg",
+     "subtitle": "The Beatles",
+     "title": "Back In The U.S.S.R",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 226756,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0FzGKD3N0jK6nNOyOJBvNG",
+     "spotify_url": "https://open.spotify.com/track/0FzGKD3N0jK6nNOyOJBvNG?si=DfNkncjdRoe86_wfnwkg9w",
+     "subtitle": "The Beatles",
+     "title": "While My Guitar Gently Weeps",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 308191,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:4XiDAxr6alWzxm24i2Rt4K",
+     "spotify_url": "https://open.spotify.com/track/4XiDAxr6alWzxm24i2Rt4K?si=PhhvNdnMT1KdNxbKSdeAAw",
+     "subtitle": "The Beatles",
+     "title": "A Day In The Life",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 238854,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1eT2CjXwFXNx6oY5ydvzKU",
+     "spotify_url": "https://open.spotify.com/track/1eT2CjXwFXNx6oY5ydvzKU?si=1t42i3miQkWCf1EJEhQqUw",
+     "subtitle": "The Beatles",
+     "title": "Hey Jude",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 82084,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7DJOx5DO5MAAuy589sAXCg",
+     "spotify_url": "https://open.spotify.com/track/7DJOx5DO5MAAuy589sAXCg?si=azqq2XqGS6CSdoV1lS14ag",
+     "subtitle": "The Beatles",
+     "title": "Sgt. Pepper's Lonely Hearts Club Band - Reprise",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 220045,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3oGGipilQmZTol8qFTR6u1",
+     "spotify_url": "https://open.spotify.com/track/3oGGipilQmZTol8qFTR6u1?si=VdMpKb6cTXOAb6c3XZ2gSw",
+     "subtitle": "The Beatles",
+     "title": "All You Need Is Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 209713,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:2xnHP0XnnsLmtdaX8POQ4M",
+     "spotify_url": "https://open.spotify.com/track/2xnHP0XnnsLmtdaX8POQ4M?si=bmwKir7BTcuNA9n0dzPQSw",
+     "subtitle": "The Beatles",
+     "title": "The Fool On The Hill",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 162742,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3wviriLUfnj7GkRjoN2wD8",
+     "spotify_url": "https://open.spotify.com/track/3wviriLUfnj7GkRjoN2wD8?si=_7B5uVB1S2mnpeYaePtmWg",
+     "subtitle": "The Beatles",
+     "title": "Girl",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Love"
+}

@@ -1,0 +1,219 @@
+{
+ "data": {
+  "dynamicColors": [
+   {
+    "__typename": "DynamicColors",
+    "bestFit": "DARK",
+    "dark": {
+     "encoreBaseSetTextColor": {
+      "alpha": 255,
+      "blue": 209,
+      "green": 189,
+      "red": 169
+     },
+     "highContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 64,
+       "green": 48,
+       "red": 32
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 101,
+       "green": 83,
+       "red": 66
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 228,
+       "green": 208,
+       "red": 188
+      }
+     },
+     "higherContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 64,
+       "green": 48,
+       "red": 32
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 101,
+       "green": 83,
+       "red": 66
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 96,
+       "green": 215,
+       "red": 30
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 228,
+       "green": 208,
+       "red": 188
+      }
+     },
+     "minContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 64,
+       "green": 48,
+       "red": 32
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 101,
+       "green": 83,
+       "red": 66
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 255,
+       "red": 255
+      }
+     }
+    },
+    "light": {
+     "encoreBaseSetTextColor": {
+      "alpha": 255,
+      "blue": 64,
+      "green": 48,
+      "red": 32
+     },
+     "highContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 234,
+       "red": 213
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 253,
+       "red": 237
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 133,
+       "green": 114,
+       "red": 96
+      }
+     },
+     "higherContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 234,
+       "red": 213
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 255,
+       "green": 253,
+       "red": 237
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 55,
+       "green": 122,
+       "red": 17
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 133,
+       "green": 114,
+       "red": 96
+      }
+     },
+     "minContrast": {
+      "backgroundBase": {
+       "alpha": 255,
+       "blue": 196,
+       "green": 176,
+       "red": 156
+      },
+      "backgroundTintedBase": {
+       "alpha": 255,
+       "blue": 216,
+       "green": 195,
+       "red": 175
+      },
+      "textBase": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      },
+      "textBrightAccent": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      },
+      "textSubdued": {
+       "alpha": 255,
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      }
+     }
+    },
+    "status": "OK"
+   }
+  ]
+ }
+}

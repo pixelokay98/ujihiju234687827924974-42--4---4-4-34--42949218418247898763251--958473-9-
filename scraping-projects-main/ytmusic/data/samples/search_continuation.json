@@ -1,0 +1,336 @@
+{
+ "responseContext": {
+  "visitorData": "Cgt1RXZpN010c1hOZyiHlcbYBjIKCgJVUxIEGgAgKw%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "maxAgeSeconds": 120,
+  "responseId": "IhMI2PyIwMa3mAMVLslyCR1YVRbx"
+ },
+ "continuationContents": {
+  "musicShelfContinuation": {
+   "contents": [
+    {
+     "musicResponsiveListItemRenderer": {
+      "trackingParams": "CL0CEOFnGAAiEwjY_IjAxreYAxUuyXIJHVhVFvE=",
+      "thumbnail": {
+       "musicThumbnailRenderer": {
+        "thumbnail": {
+         "thumbnails": "..."
+        },
+        "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+        "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FIT",
+        "trackingParams": "CMwCEIS_AiITCNj8iMDGt5gDFS7JcgkdWFUW8Q=="
+       }
+      },
+      "flexColumns": [
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       }
+      ],
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         "...",
+         "...",
+         "...",
+         "... (9 items total)"
+        ],
+        "trackingParams": "CL4CEKc7IhMI2PyIwMa3mAMVLslyCR1YVRbx",
+        "accessibility": {
+         "accessibilityData": "..."
+        }
+       }
+      },
+      "playlistItemData": {
+       "videoId": "A2wlx7ZkkkQ"
+      },
+      "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+      "navigationEndpoint": {
+       "clickTrackingParams": "CL0CEOFnGAAiEwjY_IjAxreYAxUuyXIJHVhVFvEyBnNlYXJjaEjEpJKz-7iJtgNSDFRheWxvciBTd2lmdJoBAxD0JMoBBCNzAgE=",
+       "watchEndpoint": {
+        "videoId": "A2wlx7ZkkkQ",
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": "..."
+        }
+       }
+      },
+      "itemHeight": "MUSIC_RESPONSIVE_LIST_ITEM_HEIGHT_TALL"
+     }
+    },
+    {
+     "musicResponsiveListItemRenderer": {
+      "trackingParams": "CK0CEOFnGAEiEwjY_IjAxreYAxUuyXIJHVhVFvE=",
+      "thumbnail": {
+       "musicThumbnailRenderer": {
+        "thumbnail": {
+         "thumbnails": "..."
+        },
+        "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+        "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FIT",
+        "trackingParams": "CLwCEIS_AiITCNj8iMDGt5gDFS7JcgkdWFUW8Q=="
+       }
+      },
+      "flexColumns": [
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       }
+      ],
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         "...",
+         "...",
+         "...",
+         "... (9 items total)"
+        ],
+        "trackingParams": "CK4CEKc7IhMI2PyIwMa3mAMVLslyCR1YVRbx",
+        "accessibility": {
+         "accessibilityData": "..."
+        }
+       }
+      },
+      "playlistItemData": {
+       "videoId": "_vjfkBSTpyk"
+      },
+      "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+      "navigationEndpoint": {
+       "clickTrackingParams": "CK0CEOFnGAEiEwjY_IjAxreYAxUuyXIJHVhVFvEyBnNlYXJjaEipzs6kgfK3_P4BUgxUYXlsb3IgU3dpZnSaAQMQ9CTKAQQjcwIB",
+       "watchEndpoint": {
+        "videoId": "_vjfkBSTpyk",
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": "..."
+        }
+       }
+      },
+      "itemHeight": "MUSIC_RESPONSIVE_LIST_ITEM_HEIGHT_TALL"
+     }
+    },
+    {
+     "musicResponsiveListItemRenderer": {
+      "trackingParams": "CJ0CEOFnGAIiEwjY_IjAxreYAxUuyXIJHVhVFvE=",
+      "thumbnail": {
+       "musicThumbnailRenderer": {
+        "thumbnail": {
+         "thumbnails": "..."
+        },
+        "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+        "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FIT",
+        "trackingParams": "CKwCEIS_AiITCNj8iMDGt5gDFS7JcgkdWFUW8Q=="
+       }
+      },
+      "flexColumns": [
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       },
+       {
+        "musicResponsiveListItemFlexColumnRenderer": {
+         "text": "...",
+         "displayPriority": "..."
+        }
+       }
+      ],
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         "...",
+         "...",
+         "...",
+         "... (9 items total)"
+        ],
+        "trackingParams": "CJ4CEKc7IhMI2PyIwMa3mAMVLslyCR1YVRbx",
+        "accessibility": {
+         "accessibilityData": "..."
+        }
+       }
+      },
+      "playlistItemData": {
+       "videoId": "j9-feN2hI0o"
+      },
+      "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+      "navigationEndpoint": {
+       "clickTrackingParams": "CJ0CEOFnGAIiEwjY_IjAxreYAxUuyXIJHVhVFvEyBnNlYXJjaEjKxoTtje_n748BUgxUYXlsb3IgU3dpZnSaAQMQ9CTKAQQjcwIB",
+       "watchEndpoint": {
+        "videoId": "j9-feN2hI0o",
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": "..."
+        }
+       }
+      },
+      "itemHeight": "MUSIC_RESPONSIVE_LIST_ITEM_HEIGHT_TALL"
+     }
+    },
+    "... (20 items total)"
+   ],
+   "trackingParams": "CAkQ-V4iEwjY_IjAxreYAxUuyXIJHVhVFvE=",
+   "continuations": [
+    {
+     "nextContinuationData": {
+      "continuation": "EqkDEgxUYXlsb3IgU3dpZnQamANFZ1dLQVFJSUFVZ29hZ29RQ2hBREVBUVFCUkFLZ2dFTFFUSjNiSGczV210cmExR0NBUXRmZG1wbWEwSlRWSEI1YTRJQkMybzVMV1psVGpKb1NUQnZnZ0VMWWpkUmMyVXlZM1ZJYldlQ0FRc3hTMW8yYkRjemMwb3dRWUlCQzNkNVYwa3hka0U0VjFnMGdnRUxTa3RzWlZScFNIUmphRy1DQVF0V2VtZG5jVVJaWTNWV1o0SUJDM0pMVTNKcVlWRmFUMmRuZ2dFTFRtSnVk...",
+      "clickTrackingParams": "CAoQybcCIhMI2PyIwMa3mAMVLslyCR1YVRbxygEEI3MCAQ=="
+     }
+    }
+   ],
+   "shelfDivider": {
+    "musicShelfDividerRenderer": {
+     "hidden": true
+    }
+   },
+   "autoReloadWhenEmpty": false
+  }
+ },
+ "trackingParams": "CAAQvGkiEwjY_IjAxreYAxUuyXIJHVhVFvHKAQQjcwIB",
+ "header": {
+  "musicHeaderRenderer": {
+   "header": {
+    "chipCloudRenderer": {
+     "chips": [
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "..."
+        },
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "searchEndpoint": "..."
+        },
+        "trackingParams": "CAgQ_V0YACITCNj8iMDGt5gDFS7JcgkdWFUW8Q==",
+        "icon": {
+         "iconType": "..."
+        },
+        "accessibilityData": {
+         "accessibilityData": "..."
+        },
+        "isSelected": false,
+        "uniqueId": "Clear filters"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "..."
+        },
+        "text": {
+         "runs": "..."
+        },
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "searchEndpoint": "..."
+        },
+        "trackingParams": "CAcQ_V0YASITCNj8iMDGt5gDFS7JcgkdWFUW8Q==",
+        "accessibilityData": {
+         "accessibilityData": "..."
+        },
+        "isSelected": false,
+        "uniqueId": "Community playlists"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "..."
+        },
+        "text": {
+         "runs": "..."
+        },
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "searchEndpoint": "..."
+        },
+        "trackingParams": "CAYQ_V0YAiITCNj8iMDGt5gDFS7JcgkdWFUW8Q==",
+        "accessibilityData": {
+         "accessibilityData": "..."
+        },
+        "isSelected": true,
+        "uniqueId": "Songs"
+       }
+      },
+      "... (6 items total)"
+     ],
+     "collapsedRowCount": 1,
+     "trackingParams": "CAIQ_F0iEwjY_IjAxreYAxUuyXIJHVhVFvE=",
+     "horizontalScrollable": true
+    }
+   },
+   "trackingParams": "CAEQ4HIiEwjY_IjAxreYAxUuyXIJHVhVFvE="
+  }
+ }
+}

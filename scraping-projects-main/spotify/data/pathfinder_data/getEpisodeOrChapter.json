@@ -1,0 +1,236 @@
+{
+ "data": {
+  "episodeUnionV2": {
+   "__typename": "Episode",
+   "accessInfo": null,
+   "audio": {
+    "items": [
+     {
+      "url": "https://p.scdn.co/mp3-preview/1bc2a9ffb118a623fd3485f9dafdc1723a4796a9"
+     },
+     {
+      "url": "https://p.scdn.co/mp3-preview/d6c4b5c322afb68ca01402c6eaeccc22e1b729b1"
+     },
+     {
+      "url": "https://p.scdn.co/mp3-preview/ac37c3e24ec10d6c5ab0e73ba7d6e8664568ef1a"
+     },
+     {
+      "url": "https://p.scdn.co/mp3-preview/9ca1b2e987e29ea183fda17bc65d4bfcdbbaadf8"
+     },
+     {
+      "url": "https://p.scdn.co/mp3-preview/5558b53d01c73644d077420967bb8cfeb7591c6e"
+     },
+     {
+      "url": "https://p.scdn.co/mp3-preview/030ec4cd97a6ef9f89920b701e85de5bab8ee68d"
+     }
+    ]
+   },
+   "contentInformation": null,
+   "contentRating": {
+    "label": "NONE"
+   },
+   "contents": [],
+   "coverArt": {
+    "sources": [
+     {
+      "height": 64,
+      "url": "https://i.scdn.co/image/ab6765630000f68d2dc4b86b5c5898d2d20636d0",
+      "width": 64
+     },
+     {
+      "height": 300,
+      "url": "https://i.scdn.co/image/ab67656300005f1f2dc4b86b5c5898d2d20636d0",
+      "width": 300
+     },
+     {
+      "height": 640,
+      "url": "https://i.scdn.co/image/ab6765630000ba8a2dc4b86b5c5898d2d20636d0",
+      "width": 640
+     }
+    ]
+   },
+   "creator": null,
+   "description": "Semua di podcast ini adalah suara burung untuk masteran burung burung anda.          #lovebird #lovebirdindonesia #kicaumania #parblue #personatus #lovebirdenthusiast #lovebirdbreeder #euwing #kicaumaniaindonesia #fisheri #biolaeffect #biola #lovebirdcimahi #lovebirdngekekpanjang #lovebirdlovers #love #lovebirdsurabaya #biolaeuwing ",
+   "duration": {
+    "totalMilliseconds": 1519746
+   },
+   "gatedEntityRelations": [],
+   "htmlDescription": "<p>Semua di podcast ini adalah suara burung untuk masteran burung burung anda.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p>#lovebird #lovebirdindonesia #kicaumania #parblue #personatus #lovebirdenthusiast #lovebirdbreeder #euwing #kicaumaniaindonesia #fisheri #biolaeffect #biola #lovebirdcimahi #lovebirdngekekpanjang #lovebirdlovers #love #lovebirdsurabaya #biolaeuwing</p>\n<p><br /></p>",
+   "id": "2JthPa0KCZfuvKCBlxfCJs",
+   "mediaTypes": [
+    "AUDIO"
+   ],
+   "name": "LOVE BIRD JUARA",
+   "playability": {
+    "playable": true,
+    "reason": "PLAYABLE",
+    "unplayabilityReasons": []
+   },
+   "playedState": {
+    "playPositionMilliseconds": 0,
+    "state": "NOT_STARTED"
+   },
+   "podcastV2": {
+    "data": {
+     "__typename": "Podcast",
+     "coverArt": {
+      "sources": [
+       {
+        "height": 64,
+        "url": "https://i.scdn.co/image/ab6765630000f68dc697c0089b47acc7fc180069",
+        "width": 64
+       },
+       {
+        "height": 300,
+        "url": "https://i.scdn.co/image/ab67656300005f1fc697c0089b47acc7fc180069",
+        "width": 300
+       },
+       {
+        "height": 640,
+        "url": "https://i.scdn.co/image/ab6765630000ba8ac697c0089b47acc7fc180069",
+        "width": 640
+       }
+      ]
+     },
+     "name": "Kicau Mania",
+     "showTypes": [],
+     "trailerV2": null,
+     "uri": "spotify:show:6dmBFZzWCCJvyngJ4pl9CA",
+     "accessInfo": null
+    }
+   },
+   "previewPlayback": {
+    "audioPreview": {
+     "cdnUrl": "https://podz-content.spotifycdn.com/audio/clips/7jfWc4LlE8BPUlvYLHLlx9/clip_405829_465829.mp3"
+    }
+   },
+   "releaseDate": {
+    "isoString": "2020-07-16T14:52:00Z",
+    "precision": "MINUTE"
+   },
+   "restrictions": {
+    "paywallContent": false
+   },
+   "segments": null,
+   "sharingInfo": {
+    "shareId": "irlgKtvdSE2WzwoiKzul_w",
+    "shareUrl": "https://open.spotify.com/episode/2JthPa0KCZfuvKCBlxfCJs?si=irlgKtvdSE2WzwoiKzul_w"
+   },
+   "transcripts": {
+    "items": []
+   },
+   "type": "PODCAST_EPISODE",
+   "uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs",
+   "visualIdentity": {
+    "sixteenByNineCoverImage": null,
+    "squareCoverImage": {
+     "__typename": "VisualIdentityImage",
+     "extractedColorSet": {
+      "encoreBaseSetTextColor": {
+       "alpha": 255,
+       "blue": 143,
+       "green": 163,
+       "red": 255
+      },
+      "highContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 28,
+        "green": 44,
+        "red": 148
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 0,
+        "green": 0,
+        "red": 97
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 175,
+        "green": 190,
+        "red": 255
+       }
+      },
+      "higherContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 0,
+        "green": 0,
+        "red": 101
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 41,
+        "green": 52,
+        "red": 147
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 96,
+        "green": 215,
+        "red": 30
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 175,
+        "green": 190,
+        "red": 255
+       }
+      },
+      "minContrast": {
+       "backgroundBase": {
+        "alpha": 255,
+        "blue": 32,
+        "green": 48,
+        "red": 152
+       },
+       "backgroundTintedBase": {
+        "alpha": 255,
+        "blue": 0,
+        "green": 0,
+        "red": 105
+       },
+       "textBase": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textBrightAccent": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       },
+       "textSubdued": {
+        "alpha": 255,
+        "blue": 255,
+        "green": 255,
+        "red": 255
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

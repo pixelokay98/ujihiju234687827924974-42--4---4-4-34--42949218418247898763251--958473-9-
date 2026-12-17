@@ -1,0 +1,25 @@
+{
+ "_request": "GET https://api.bilibili.com/x/player/pagelist params={'bvid': 'BV1saktzVEHi'}",
+ "_http": 200,
+ "code": 0,
+ "message": "OK",
+ "ttl": 1,
+ "data": [
+  {
+   "cid": 44178014881,
+   "page": 1,
+   "from": "vupload",
+   "part": "直播回顾 | 年度前瞻·破界发布会",
+   "duration": 2055,
+   "vid": "",
+   "weblink": "",
+   "dimension": {
+    "width": 2560,
+    "height": 1440,
+    "rotate": 0
+   },
+   "first_frame": "http://i0.hdslb.com/bfs/storyff/_00002y5hz93iqz2j7276r4kxaw8gv3b_firsti.jpg",
+   "ctime": 1796417510
+  }
+ ]
+}

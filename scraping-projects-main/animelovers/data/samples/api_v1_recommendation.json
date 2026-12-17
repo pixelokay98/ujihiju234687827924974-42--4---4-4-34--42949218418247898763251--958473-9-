@@ -1,0 +1,3511 @@
+{
+ "success": true,
+ "message": "Series recommendations retrieved successfully",
+ "data": [
+  {
+   "id": 1423,
+   "url": "machikado-mazo-sub-indo/",
+   "judul": "Machikado Mazoku",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-1423-anilist-107490-102109-2e57d6eb.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/207c7f3648597dbe.png",
+   "updated": 1733808190,
+   "batch": 1,
+   "studio": "J.C.Staff",
+   "sinopsis": "Suatu pagi, Yuuko Yoshida terbangun dan mendapati dirinya tiba-tiba memiliki tanduk dan ekor. Dari sang ibu, ia akhirnya mengetahui rahasia keluarga yang selama ini disembunyikan: di tengah pertarungan abadi antara terang dan gelap, keluarganya ternyata berada di pihak “jahat”.\n\nKini Yuuko harus mengalahkan seorang gadis penyihir lokal demi merebut kembali kekuatan keluarganya yang hilang, dengan alasan yang kocak sekaligus menyedihkan: agar mereka bisa makan sepuasnya di restoran pancake. Masalahnya, gadis penyihir itu ternyata satu sekolah dengannya. Lebih parah lagi, Momo justru baik hati dan berkali-kali menyelamatkan Yuuko, membuat misinya jadi serba canggung dan perasaannya makin campur aduk. Namun, demi pancake sepuasnya, Yuuko tak bisa mundur begitu saja.",
+   "score": "7.5",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 12, 2019",
+   "genre": [
+    "Comedy",
+    "Magic",
+    "Slice Of Life"
+   ],
+   "titleAlt": {
+    "english": "The Demon Girl Next Door",
+    "native": "まちカドまぞく",
+    "romaji": "Machikado Mazoku"
+   },
+   "titleSynonyms": [
+    "Street Corner Demon",
+    "街角魔族"
+   ],
+   "relations": [
+    {
+     "id": 107462,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 113302,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 123330,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "ESNhhG3QQBQ",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/ESNhhG3QQBQ/hqdefault.jpg"
+   },
+   "color": "#1a5d86",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150604,
+   "url": "fate-grand-order-shuukyoku-tokuiten-kani-jikan-shinden-solomon",
+   "judul": "Fate/Grand Order: Shuukyoku Tokuiten - Kani Jikan Shinden Solomon",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1507/114957.jpg",
+   "image_loading": "N/A",
+   "updated": 1766633992,
+   "batch": 0,
+   "studio": "CloverWorks",
+   "sinopsis": "Setelah berjuang melewati ketujuh Singularitas, Organisasi Keamanan Chaldea akhirnya tiba di titik akhir Orde Agung: Singularitas Terakhir, Kuil Agung Waktu: Solomon. Sekaranglah saatnya untuk mengalahkan akar segala kejahatan, Solomon, Raja Penyihir. Sekaranglah saatnya untuk merebut kembali masa depan. Dengan operasi terakhir yang semakin dekat, Romani Archaman mempertimbangkan pilihan yang akan segera harus ia buat, Mash Kyrielight merenungkan keterbatasan hidup, dan Fujimaru bersiap untuk menerima Kode Mistik baru. Semua pertemuan mereka yang panjang telah mengarah ke momen ini saat Fujimaru dan Mash akhirnya memulai operasi terakhir mereka...",
+   "score": "7.72",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Jul 30, 2021",
+   "genre": [
+    "Action",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 103275,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 100728,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150876,
+   "url": "cestvs-the-roman-fighter",
+   "judul": "Cestvs: The Roman Fighter",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1291/114014l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/7ca6048d6c838053.png",
+   "updated": 1768469799,
+   "batch": 0,
+   "studio": "Bandai Namco Pictures",
+   "sinopsis": "Pada tahun 54 Masehi, Cestvs, seorang budak petarung berusia 15 tahun, menginginkan satu hal—pelarian dari kehidupannya yang penuh kekerasan. Keinginan ini telah dijanjikan oleh pemiliknya, tetapi hanya setelah ia memenangkan 100 pertempuran. Namun, Cestvs dengan cepat menyadari bahwa, sebagai budak, hidupnya dapat dikorbankan. Setelah kematian temannya, kemungkinan kebebasan adalah satu-satunya hal yang membuatnya tetap bertahan. Dengan ambisi yang membara untuk meraihnya, Cestvs memulai perjalanan untuk mendapatkan kembali dirinya, meskipun itu berarti melawan budak lain untuk hiburan publik.",
+   "score": "5.95",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "15 April 2021",
+   "genre": [
+    "Drama",
+    "Sports"
+   ],
+   "relations": [
+    {
+     "id": 47233,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 11,
+   "episodes": null
+  },
+  {
+   "id": 153967,
+   "url": "zombie-loan",
+   "judul": "Zombie-Loan",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1269/153278l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/ca35c4f0120f19e1.png",
+   "updated": 1776576875,
+   "batch": 0,
+   "studio": "XEBEC M2",
+   "sinopsis": "Tahukah kamu kapan kamu akan mati? Michiru Kita melakukannya, karena dia memiliki kemampuan untuk melihat \"cincin kematian\" di leher orang-orang di sekitarnya—dan semakin gelap cincin tersebut, semakin dekat dengan kematian. \r\n\r\nSuatu hari, dia memperhatikan bahwa dua anak laki-laki di kelasnya, Chika Akatsuki dan Shito Tachibana, memiliki cincin hitam seluruhnya.\r\nBerusaha untuk memperingatkan mereka tentang kematian mereka yang akan datang, dia menemukan rahasia mereka: mereka sudah mati, tetapi tetap hidup karena kontrak dengan Zombie-Loan, sebuah kantor pinjaman misterius. Tentu saja, tidak ada sesuatu pun yang tidak ada harganya, karena anak-anak tersebut harus memburu dan membunuh zombie untuk melunasi hutang mereka.\r\nDan begitu mereka mengetahui tentang \"Mata Shinigami\" Michiru, mereka menyeretnya ke dunia gila mereka.",
+   "score": "6.82",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "4 Juli 2007",
+   "genre": [
+    "Action",
+    "Horror",
+    "Supernatural"
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 150463,
+   "url": "koujo-denka-kateikyoushi-sub-indo",
+   "judul": "Koujo Denka no Kateikyoushi",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1445/150685l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/4cd0cb4ab0c7d47e.jpg",
+   "updated": 1779761680,
+   "batch": 0,
+   "studio": "Studio Blanc.",
+   "sinopsis": "Meskipun menjadi salah satu kandidat yang paling menjanjikan, Allen gagal dalam ujian akhir untuk posisi penyihir istana kerajaan, memaksanya untuk meninggalkan ambisinya dan kembali ke rumah. Lebih buruk lagi, ia bahkan tidak memiliki cukup uang untuk ongkos kereta api pulang, sehingga ia terlantar. Dengan bantuan seorang mantan profesor, Allen mendapatkan tawaran pekerjaan yang tidak biasa: menjadi tutor pribadi putri Duke Howard, salah satu bangsawan paling berpengaruh di kerajaan.\r\n\r\nNamun, gadis itu, Tina, memiliki satu kekurangan kritis—ia sama sekali tidak mampu menggunakan sihir. Meskipun kemampuan akademiknya luar biasa, kecerdasan saja tidak cukup untuk ujian masuk ke Akademi Kerajaan yang bergengsi yang akan segera datang. Terlebih lagi, banyak instruktur sihir telah mencoba memecahkan masalahnya dan menyerah dalam prosesnya. Untuk membantu Tina mengatasi keterbatasannya, Allen harus menggali lebih dalam akar ketidakmampuan sihirnya, dan dengan demikian, menemukan lebih banyak hal daripada yang pernah ia bayangkan.",
+   "score": "6.31",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "06 Juli 2025",
+   "genre": [
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150823,
+   "url": "baoh-raihousha",
+   "judul": "Baoh Raihousha",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1274/112464l.jpg",
+   "image_loading": "N/A",
+   "updated": 1768283455,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Seorang pemuda tak bersalah bernama Ikuroo memiliki parasit bernama Baoh yang ditanamkan di otaknya oleh organisasi jahat bernama Doress. Parasit tersebut membuatnya hampir abadi dan memberinya kemampuan untuk berubah menjadi makhluk kuat saat ia dalam bahaya. \r\n\r\nDoress bermaksud menggunakan Ikuroo dalam skema untuk kesuksesan finansial, dominasi dunia, atau sesuatu yang sejenis, tetapi saat mereka sedang mengangkutnya di kereta, seorang gadis psikis muda bernama Sumire (yang ditahan oleh organisasi tersebut karena kemampuannya) membebaskannya, dan keduanya melarikan diri bersama. \r\n\r\nTentu saja, Dr. Kasuminome adalah ilmuwan gila di balik seluruh proyek Baoh, dan dia tidak akan membiarkan subjek percobaannya melarikan diri. Dia memiliki sumber daya yang cukup besar (termasuk beberapa bawahan berkemampuan super, serta pasukan kecil) di bawah kendalinya.",
+   "score": "6.15",
+   "type": "OVA",
+   "status": "Completed",
+   "rilis": "16 September 1989",
+   "genre": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 31515,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 1235,
+   "url": "asobi-the-asobase-subtitle-indonesia/",
+   "judul": "Asobi Asobase",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/05/series-1235-anilist-101001-122219-8af531ff.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/ff9ed75c576a144a.png",
+   "updated": 1733788020,
+   "batch": 1,
+   "studio": "Lerche",
+   "sinopsis": "Olivia, gadis cantik berambut pirang yang lahir dan besar di Jepang, ternyata sama sekali tidak bisa berbahasa Inggris. Kasumi, si berkacamata berambut pendek yang selalu tampil serius dan sok intelektual, juga bernasib sama. Ditambah Hanako, gadis ceria berkuncir dua yang entah kenapa selalu gagal jadi anak “normal”.\n\nDipertemukan di bangku SMP, tiga gadis dengan keanehan masing-masing ini malah membentuk “Players’ Club”. Dari permainan receh sampai kekacauan yang sulit diprediksi, keseharian mereka berubah jadi komedi remaja yang imut, kocak, dan makin lama makin absurd.",
+   "score": "7.9",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 8, 2018",
+   "genre": [
+    "Comedy",
+    "School"
+   ],
+   "titleAlt": {
+    "english": "Asobi Asobase - workshop of fun -",
+    "native": "あそびあそばせ",
+    "romaji": "Asobi Asobase"
+   },
+   "titleSynonyms": [
+    "Asobi Asobase: Workshop of Fun",
+    "游戏3人娘",
+    "来玩游戏吧",
+    "ชมรมสาวรักสนุก"
+   ],
+   "relations": [
+    {
+     "id": 97418,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 104170,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 104368,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "DYDZAvNJQkM",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/DYDZAvNJQkM/hqdefault.jpg"
+   },
+   "color": "#bbe450",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152497,
+   "url": "kidou-keisatsu-patlabor-on-television",
+   "judul": "Kidou Keisatsu Patlabor: On Television",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1739/144310l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/361f614e0ed6416f.png",
+   "updated": 1771402294,
+   "batch": 0,
+   "studio": "Sunrise",
+   "sinopsis": "Di masa depan, robotika canggih telah menciptakan robot berat (“pekerja”) untuk digunakan dalam berbagai fungsi: konstruksi, pemadam kebakaran, militer, dan banyak lagi. Namun, meskipun robot hanyalah mesin, operatornya juga hanyalah manusia—dan terkadang manusia melakukan kejahatan. Karena unit pekerja berat dapat menjadi senjata yang berbahaya,\r\npolisi masa depan bersiap untuk memadamkan api dengan api, menggunakan unit kerja patroli tingkat lanjut, \"patlabors\". Ini adalah kisah Divisi Kendaraan Khusus Kedua, sekelompok polisi dan wanita pekerja keras yang beraneka ragam melakukan yang terbaik untuk memerangi kejahatan dan menjalani kehidupan normal.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "11 Oktober 2989",
+   "genre": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "color": "",
+   "total_episode": 47,
+   "episodes": null
+  },
+  {
+   "id": 149340,
+   "url": "doraemon-movie-03-nobita-no-daimakyou",
+   "judul": "Doraemon Movie 03: Nobita no Daimakyou",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1353/134140.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/aac86919ffab19be.png",
+   "updated": 1734091917,
+   "batch": 0,
+   "studio": "Shin-Ei Animation",
+   "sinopsis": "Nobita menemukan seekor anjing liar dan membawanya pulang, sedikit yang ia ketahui bahwa anjing tersebut sebenarnya adalah seorang pangeran di tanah kelahirannya, sebuah dunia yang jauh di dalam “Hutan Asap” di Afrika dimana anjing-anjing tersebut berevolusi dan memiliki kerajaan mereka sendiri, sehingga ia dan teman-temannya melakukan perjalanan untuk membawa pulang pangeran muda tersebut ke tanah airnya, namun saat mereka tiba di sana, banyak hal yang telah berubah...",
+   "score": "7.13",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Mar 13, 1982",
+   "genre": [
+    "Adventure"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151433,
+   "url": "hoshi-wo-ou-kodomo",
+   "judul": "Hoshi wo Ou Kodomo",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1000/133740l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/55d053055c8547bd.png",
+   "updated": 1769571760,
+   "batch": 0,
+   "studio": "CoMix Wave Films",
+   "sinopsis": "Jika kau bisa mengubah semua kenanganmu menjadi sebuah lagu, seperti apa bentuknya?\r\n\r\nDi antara menjadi siswa yang berprestasi dan mengurus rumah sendirian selama ibunya tidak ada, satu-satunya hiburan Asuna Watase adalah mendengarkan radio kristal tuanya di tempat persembunyiannya di pegunungan. Suatu hari, ia tanpa sengaja menyetel radio ke melodi misterius dan melankolis, berbeda dari apa pun yang pernah ia dengar sebelumnya. Tak lama kemudian, seorang anak laki-laki misterius bernama Shun menyelamatkannya dari makhluk berbahaya, tanpa disadari menyeret Asuna dalam perjalanan panjang ke negeri yang telah lama hilang yang pasti akan melampaui imajinasinya, mengubah kehidupannya yang dulunya merdu menjadi sebuah requiem yang rumit.",
+   "score": "7.5",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "7 Mei 2011",
+   "genre": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 58755,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 74855,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151128,
+   "url": "fire-emblem",
+   "judul": "Fire Emblem",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1586/96256l.jpg",
+   "image_loading": "N/A",
+   "updated": 1769068233,
+   "batch": 0,
+   "studio": "Studio Fantasia",
+   "sinopsis": "Kerajaan Dolhr, Grust, dan Gra bersatu untuk melancarkan perang terhadap seluruh benua Archanea dan mengalahkan Kerajaan Altea. Raja Cornelius tewas dalam pertempuran, tetapi putranya, Pangeran Marth, berhasil lolos dari invasi berkat pengorbanan kakak perempuannya, Elice. Ia dan sekelompok kecil pengikutnya menemukan tempat berlindung di negara kepulauan Talys, tempat mereka menghabiskan tiga tahun berikutnya bersembunyi di bawah perlindungan keluarga kerajaan.\r\n\r\nMarth menjalani kehidupan yang damai di Talys, menikmati keindahan pulau dan persahabatan dengan putri penunggang pegasusnya, Caeda. Namun ia merasa gelisah, karena tahu bahwa sebentar lagi ia harus mengangkat senjata. Hari itu tiba ketika Caeda datang kepada Marth dan para pengikutnya dengan panik, memberitahunya bahwa kota kastil telah diserang. Setelah beberapa kali nyaris celaka, mereka berhasil mengalahkan para penyerang dan menyelamatkan kota.\r\n\r\nMenyadari bahwa kehadirannya dapat membawa bahaya lebih lanjut ke rumah barunya, Marth memutuskan bahwa sekaranglah saatnya untuk berangkat. Dia melakukan perjalanan untuk mengumpulkan pasukan guna merebut kembali kerajaannya.",
+   "score": "5.64",
+   "type": "OVA",
+   "status": "Completed",
+   "rilis": "26 Januari 1996",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 100783,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 31306,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 132920,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 2,
+   "episodes": null
+  },
+  {
+   "id": 352,
+   "url": "tsunlise-sub-indo/",
+   "judul": "Tsunlise",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/15/series-352-anilist-143064-103257-ac2f03e4.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c1cea7ede75e4b12.jpg",
+   "updated": 1733720855,
+   "batch": 1,
+   "studio": "Tezuka Productions",
+   "sinopsis": "Suatu hari, Putra Mahkota Sieg tiba-tiba bisa mendengar suara dua “dewa” yang membisikkan sebuah kebenaran mengejutkan: tunangannya, Liselotte, bukan hanya tsundere tingkat ekstrem, tapi juga berada di ambang kehancuran yang mengerikan. Tingkahnya yang terlihat aneh dan sulit ditebak ternyata hanyalah cara menutupi rasa malu, dan berkat penjelasan para “dewa”, Sieg pun mulai memahami sisi lain Liselotte yang diam-diam membuatnya kewalahan sendiri.\n\nNamun kenyataannya, “dewa” itu adalah dua siswa SMA yang sedang memberi komentar langsung saat memainkan sebuah game. Dengan bantuan narasi dan penjelasan mereka, mampukah Sieg mengubah nasib dan menghindarkan Liselotte dari akhir yang buruk, sambil menghadapi fakta bahwa setiap tindakannya kini terlihat jauh lebih menggemaskan?",
+   "score": "7.0",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 07, 2023",
+   "genre": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Video Game"
+   ],
+   "titleAlt": {
+    "english": "Endo and Kobayashi Live! The Latest on Tsundere Villainess Lieselotte",
+    "native": "ツンデレ悪役令嬢リーゼロッテと実況の遠藤くんと解説の小林さん",
+    "romaji": "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou-kun to Kaisetsu no Kobayashi-san"
+   },
+   "titleSynonyms": [
+    "นางร้ายสุดซึน ลีเซล็อตเต กับขบวนการพลิกลิขิตสู่ชีวิตแฮปปี้เอนด์ ",
+    "Tsunlise",
+    "Lieselotte la perfida tsundere e la cronaca in diretta di Endo e Kobayashi"
+   ],
+   "relations": [
+    {
+     "id": 117229,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 111303,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 162284,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 162285,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "chuB_uA_v70",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/chuB_uA_v70/hqdefault.jpg"
+   },
+   "color": "#ffe4ae",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152052,
+   "url": "player-sultan",
+   "judul": "Player Sultan",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/7d031718e3312db4.webp",
+   "image_loading": "N/A",
+   "updated": 1774764807,
+   "batch": 0,
+   "studio": "2:10 Animatión, Qing Xiang",
+   "sinopsis": "seorang pemuda kaya meramalkan datangnya kiamat, dan perlengkapan permainannya tiba-tiba menerobos batas dan menjadi kenyataan, jadi dia menghabiskan 30 miliar untuk bergabung dalam permainan dan mengubah dirinya menjadi Chu Tiange, pemain kaya dari permainan “The Era”! Peralatan paling mewah, senjata sihir paling kuat, dan profesi terkuat semuanya diperoleh Chu Tiange menggunakan uangnya. Di mata para pemain, Chu Tiange adalah BOSS humanoid berjalan;\r\ndi hadapan BOSS, Chu Tiange adalah Kaisar Naga Kuno yang sangat menekan. Mungkin masa depan semakin dekat, dan tembok realitas akhirnya akan runtuh. Orang kaya Chu Tiange pasti akan menulis ulang babak terakhir kiamat atas nama Kaisar Naga dan menguasai era baru!",
+   "score": "8.00",
+   "type": "Donghua",
+   "status": "Ongoing",
+   "rilis": "Jun 10, 2025",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Sci-fi"
+   ],
+   "color": "",
+   "total_episode": 26,
+   "episodes": null
+  },
+  {
+   "id": 175,
+   "url": "gakuen-babysitters",
+   "judul": "Gakuen Babysitters",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/12/series-175-anilist-98503-141014-e0755cf6.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/690288ae630059b0.png",
+   "updated": 1737790680,
+   "batch": 1,
+   "studio": "Brain's Base",
+   "sinopsis": "Ryuuichi Kashima, seorang siswa SMA, harus mendadak menjadi sandaran bagi adiknya yang masih balita, Kotarou, setelah keduanya kehilangan orang tua dalam kecelakaan pesawat. Tanpa tempat pulang, mereka kemudian diasuh oleh ketua Akademi Morinomiya, yang juga menanggung duka karena kehilangan keluarga dalam tragedi yang sama.\n\nNamun, ada satu syarat agar mereka bisa tinggal bersama sang ketua. Ryuuichi harus membantu di tempat penitipan anak milik akademi sebagai pengasuh. Dari sini, hari-hari barunya pun dimulai, penuh kerepotan, kehangatan, dan momen-momen kecil yang perlahan menyembuhkan.",
+   "score": "7.8",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 7, 2018",
+   "genre": [
+    "Slice of Life"
+   ],
+   "titleAlt": {
+    "english": "School Babysitters",
+    "native": "学園ベビーシッターズ",
+    "romaji": "Gakuen Babysitters"
+   },
+   "titleSynonyms": [
+    "学园奶爸",
+    "นักเรียนพี่เลี้ยงเด็ก"
+   ],
+   "relations": [
+    {
+     "id": 46922,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 102969,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "AYlifZpTsQE",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/AYlifZpTsQE/hqdefault.jpg"
+   },
+   "color": "#f1e4c9",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152654,
+   "url": "nil-admirari-no-tenbin",
+   "judul": "Nil Admirari no Tenbin",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1669/90604l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/864380d218af6eed.jpg",
+   "updated": 1772135815,
+   "batch": 0,
+   "studio": "Zero-G",
+   "sinopsis": "Era Taishou tidak berakhir dalam 15 tahun, tetapi berlanjut selama 25 tahun lagi. Untuk melindungi keluarganya yang semakin lemah, seorang gadis memutuskan untuk menikahi seorang pria yang bahkan tidak ia ketahui namanya. Namun, tepat sebelum pernikahan akan berlangsung, adik laki-laki gadis itu secara misterius bunuh diri dengan membakar diri dan ditemukan memegang sebuah buku tua di tangannya. Muncul di hadapan gadis muda yang kebingungan itu adalah \"Biro Manajemen Aset Intelijen Perpustakaan Kekaisaran,\" yang lebih dikenal sebagai \"Fukurou.\" Menurut orang-orang ini, ada \"Maremono,\" yaitu buku-buku yang sangat memengaruhi pembacanya. Selain itu, sejak kejadian yang melibatkan adik laki-laki gadis itu, ia tanpa sadar memperoleh kemampuan untuk melihat \"Aura\" (perasaan Maremono yang bermanifestasi sebagai cahaya terang dan biasanya tidak terlihat oleh manusia). Seolah-olah takdir mencoba menyeret gadis muda itu ke dalam kobaran apinya. Dan kemudian, meskipun ragu-ragu, gadis itu memilih untuk keluar dari sangkarnya. Kecemburuan, kebencian, penghinaan, belas kasihan, dan cinta. Yang menanti gadis itu adalah kegelapan pengkhianatan yang telah mulai menyelimuti ibu kota kekaisaran dengan pesonanya. Dipermainkan dan terombang-ambing dalam kegelapan itu, akankah gadis muda itu akhirnya menemukan kebenaran setelah perjuangannya, atau...?",
+   "score": "6.68",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "08 April 2014",
+   "genre": [
+    "Romance",
+    "Supernatural"
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150213,
+   "url": "sasami-san-ganbaranai",
+   "judul": "Sasami san Ganbaranai",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/53951.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a20586639194ffe4.png",
+   "updated": 1734744388,
+   "batch": 0,
+   "studio": "Shaft",
+   "sinopsis": "Orang Jepang menyebut mereka hikikomori—orang-orang yang menjadi sangat tertutup secara sosial sehingga mereka menolak untuk meninggalkan rumah mereka selama berminggu-minggu dan bahkan berbulan-bulan. Bagi Sasami Tsukuyomi, yang berusaha untuk lulus tahun pertama sekolah menengahnya meskipun dia penyendiri, kata itu lebih dari sekadar kata. Untungnya, dia tinggal bersama kakak laki-lakinya, Kamiomi, yang kebetulan adalah seorang guru di sekolah tempat Sasami seharusnya bersekolah. Belum lagi, \"Alat Pengawasan Kakak\" miliknya yang memungkinkannya melihat dunia luar melalui komputernya dan, secara teoritis, akan memungkinkannya untuk menyesuaikan diri lagi dalam berinteraksi dengan orang lain. Namun, fungsi utamanya adalah memungkinkannya melihat interaksi kakaknya dengan tiga saudara perempuan Yagami yang sangat aneh, yang entah mengapa tampaknya usia mereka terbalik dan memiliki berbagai jenis \"ketertarikan\" pada Kamiomi. Dan kemudian semuanya mulai menjadi sangat aneh... Kekuatan sihir? Semuanya berubah menjadi cokelat? Apakah kehidupan melalui web merusak otak Sasami, atau apakah alam semesta yang menjadi gila?Orang Jepang menyebut mereka hikikomori—orang-orang yang menjadi sangat tertutup secara sosial sehingga mereka menolak untuk meninggalkan rumah mereka selama berminggu-minggu dan bahkan berbulan-bulan. Bagi Sasami Tsukuyomi, yang berusaha untuk lulus tahun pertama sekolah menengahnya meskipun dia penyendiri, kata itu lebih dari sekadar kata. Untungnya, dia tinggal bersama kakak laki-lakinya, Kamiomi, yang kebetulan adalah seorang guru di sekolah tempat Sasami seharusnya bersekolah. Belum lagi, \"Alat Pengawasan Kakak\" miliknya yang memungkinkannya melihat dunia luar melalui komputernya dan, secara teoritis, akan memungkinkannya untuk menyesuaikan diri lagi dalam berinteraksi dengan orang lain. Namun, fungsi utamanya adalah memungkinkannya melihat interaksi kakaknya dengan tiga saudara perempuan Yagami yang sangat aneh, yang entah mengapa tampaknya usia mereka terbalik dan memiliki berbagai jenis \"ketertarikan\" pada Kamiomi. Dan kemudian semuanya mulai menjadi sangat aneh... Kekuatan sihir? Semuanya berubah menjadi cokelat? Apakah kehidupan melalui web merusak otak Sasami, atau apakah alam semesta yang menjadi gila?",
+   "score": "6.66",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 11, 2013",
+   "genre": [
+    "Comedy",
+    "Romance",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 69349,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 75641,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152206,
+   "url": "the-black-troop-2-the-arrival-of-deities",
+   "judul": "The Black Troop 2: The Arrival of Deities",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/bd74fb6f056a0abf.jpg",
+   "image_loading": "N/A",
+   "updated": 1774337132,
+   "batch": 0,
+   "studio": "Transcendence Picture",
+   "sinopsis": "Musim kedua The Black Troop",
+   "score": "7.12",
+   "type": "Donghua",
+   "status": "Completed",
+   "rilis": "2019",
+   "genre": [
+    "Action",
+    "Military",
+    "Mystery",
+    "Sci-fi",
+    "Space",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 102002,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 129652,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 26,
+   "episodes": null
+  },
+  {
+   "id": 150217,
+   "url": "seishun-buta-yarou-wa-randoseru-girl-no-yume-wo-minaiii",
+   "judul": "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minaii",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1937/138379.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6157d651540d6384.png",
+   "updated": 1734835991,
+   "batch": 0,
+   "studio": "CloverWorks",
+   "sinopsis": "Akhirnya, hari kelulusan SMA Mai pun tiba. Saat Sakuta tak sabar menunggu kekasihnya, seorang anak SD yang mirip sekali dengannya muncul di hadapannya. Mencurigakan, dan untuk semua alasan yang salah... Sementara itu, ayah Sakuta dan Kaede tiba-tiba menelepon, mengatakan bahwa ibu mereka ingin bertemu putrinya. Ia dirawat di rumah sakit karena kondisi Kaede sudah terlalu berat untuk ditanggungnya, jadi apa lagi yang mungkin diinginkannya sekarang?",
+   "score": "8.31",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Dec 1, 2023",
+   "genre": [
+    "Drama",
+    "Romance",
+    "Supernatural"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151651,
+   "url": "crayon-shin-chan-movie-20-arashi-wo-yobu-ora-to-uchuu-no-princess",
+   "judul": "Crayon Shin-chan Movie 20: Arashi wo Yobu! Ora to Uchuu no Princess",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1474/94869l.jpg",
+   "image_loading": "N/A",
+   "updated": 1770207574,
+   "batch": 0,
+   "studio": "Shin-Ei Animation",
+   "sinopsis": "Sebuah komedi aksi berlatar tata surya, tentang pertikaian Himawari, adik perempuan Shinnosuke, antara keluarga Nohara dan alien. Shinnosuke bertengkar dengan Himawari, karena dia memakan krim karamel miliknya. Tiba-tiba, dua pria misterius muncul dan Shinnosuke menandatangani perjanjian untuk meninggalkannya bersama mereka.\r\nMereka menculik keluarga Nohara ke Planet Himawari dengan UFO. Di Planet Himawari, Minggu Goronesky Agung mengatakan Himawari harus menjadi putri planet ini untuk menyelamatkan Bumi dan Planet Himawari dari krisis yang menentukan.",
+   "score": "6.86",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "14 April 2012",
+   "genre": [
+    "Comedy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 149051,
+   "url": "shuumatsu-train-doko-e-iku",
+   "judul": "Shuumatsu Train Doko e Iku?",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/07/series-149051-anilist-155657-171916-908dbe3d.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/194a847de1d2ce78.png",
+   "updated": 1728561912,
+   "batch": 0,
+   "studio": "EMT Squared",
+   "sinopsis": "Di sebuah kota pedesaan yang tampak biasa, para penduduk mulai mengalami kejadian-kejadian aneh yang sulit dijelaskan. Namun bagi Shizuru Chikura, satu hal jauh lebih penting: sahabatnya yang tiba-tiba menghilang tanpa jejak.\n\nBerbekal tekad untuk menemukannya, Shizuru bersama tiga gadis lainnya nekat menaiki kereta tua yang sudah lama ditinggalkan dan melaju menuju dunia luar. Tanpa tahu apakah mereka bisa pulang dengan selamat, perjalanan itu membawa mereka semakin dekat pada hal-hal yang tak terduga, sementara satu pertanyaan terus menghantui: apa yang menanti di pemberhentian terakhir?",
+   "score": "7.2",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 1, 2024",
+   "genre": [
+    "Slice of Life"
+   ],
+   "titleAlt": {
+    "english": "Train to the End of the World",
+    "native": "終末トレインどこへいく？",
+    "romaji": "Shuumatsu Train Doko e Iku?"
+   },
+   "titleSynonyms": [
+    "Where Does the Doomsday Train Go?"
+   ],
+   "relations": [
+    {
+     "id": 177405,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 196391,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "trailer": {
+    "id": "f244r8O8HgY",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/f244r8O8HgY/hqdefault.jpg"
+   },
+   "color": "#e4c95d",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151143,
+   "url": "frame-arms-girl",
+   "judul": "Frame Arms Girl",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/5/86625l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/479269e91948a497.png",
+   "updated": 1769083816,
+   "batch": 0,
+   "studio": "Zexcs",
+   "sinopsis": "Ao Gennai adalah siswi kelas satu SMA yang biasa-biasa saja—sampai suatu hari sebuah paket misterius dikirim ke rumahnya. Di dalamnya ia menemukan Gourai, robot humanoid kecil yang mampu bergerak dan bertarung, dikenal sebagai Frame Arms Girl. Gourai adalah yang pertama dari jenisnya, memiliki AI yang sangat canggih yang memungkinkannya untuk membentuk kepribadian, belajar, dan berkembang, seperti halnya pikiran manusia.\r\n\r\nSetelah aktivasi Gourai, Ao langsung terjun ke dunia Frame Arms Girls karena semakin banyak robot cerdas yang dikirim langsung ke depan pintu rumahnya. Dengan insentif uang yang cukup besar yang mendorongnya, Ao berkomitmen untuk mengumpulkan sebanyak mungkin data tentang Frame Arms Girls dan pertempuran mereka, sambil mereka belajar apa artinya menjadi manusia.",
+   "score": "6.36",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "04 April 2017",
+   "genre": [
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 21254,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 98272,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 105907,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 149057,
+   "url": "lv2-kara-cheat-datta-motoyuusha-kouho-no-mattari-isekai-life",
+   "judul": "Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/07/series-149057-anilist-170130-173246-e68031df.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b8bb6206656ad1a4.png",
+   "updated": 1748587575,
+   "batch": 0,
+   "studio": "J.C.Staff",
+   "sinopsis": "Kerajaan Sihir Klyrode setiap tahun memanggil ratusan pahlawan dari dunia lain untuk berperang melawan Dark One dan pasukan iblisnya. Banaza ikut terseret dalam ritual itu, dipanggil dari Ibu Kota Kerajaan Paluma. Namun ada yang janggal: alih-alih sosok pahlawan perkasa, ia hanyalah pedagang biasa tanpa sihir, tanpa kemampuan bertarung, dan status yang memprihatinkan. Lebih buruk lagi, sebuah kesalahan membuatnya tak bisa kembali ke rumah.\n\nDianggap gagal dan ditolak sebagai pahlawan, Banaza dibuang jauh ke pelosok negeri oleh raja kejam yang ingin menyingkirkannya. Saat hidupnya tampak berakhir di dunia asing, segalanya mulai berubah ketika kandidat pahlawan yang “gagal” ini mencapai level dua dan mendapati dirinya memiliki kekuatan cheat yang luar biasa.",
+   "score": "6.8",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 8, 2024",
+   "genre": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "titleAlt": {
+    "english": "Chillin' in Another World with Level 2 Super Cheat Powers",
+    "native": "Lv2からチートだった元勇者候補のまったり異世界ライフ",
+    "romaji": "Lv2 Kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life"
+   },
+   "titleSynonyms": [
+    "Chillin Different World Life of the Ex-Brave Candidate Was Cheat from Lv2",
+    "Cuộc sống thảnh thơi tại dị giới gian lận của cựu ứng viên dũng giả từ cấp độ hai",
+    "Беззаботная жизнь в ином мире с читерскими способностями со второго уровня"
+   ],
+   "relations": [
+    {
+     "id": 107120,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 107121,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "trailer": {
+    "id": "MUn_fypkCfU",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/MUn_fypkCfU/hqdefault.jpg"
+   },
+   "color": "#50a1e4",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 616,
+   "url": "jahy-sama-kujikenai-sub-indo/",
+   "judul": "Jahy-sama wa Kujikenai!",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/25/series-616-anilist-132456-200715-0ac7bf83.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b52b7fdf534ba879.jpg",
+   "updated": 1734001482,
+   "batch": 1,
+   "studio": "SILVER LINK.",
+   "sinopsis": "Jahy Agung, tangan kanan penguasa Alam Kegelapan, dikenal menakutkan sekaligus dihormati semua orang. Namun sebuah insiden tak terduga dengan gadis penyihir menghancurkan kristal mana yang sangat berharga, membuat Alam Kegelapan runtuh dan melempar Jahy ke dunia manusia dalam wujud kecil yang lemah tanpa kekuatan.\n\nKini, demi membangkitkan kembali kejayaannya, Jahy harus memulai dari nol di sebuah apartemen sempit yang nyaris ambruk. Merancang kebangkitan Alam Kegelapan ternyata jauh lebih sulit saat ia juga harus bertahan hidup, membayar sewa, dan mempertahankan pekerjaan, sambil terus berusaha mengumpulkan kembali apa yang hilang.",
+   "score": "6.8",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Aug 1, 2021",
+   "genre": [
+    "Comedy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "titleAlt": {
+    "english": "The Great Jahy Will Not Be Defeated!",
+    "native": "ジャヒー様はくじけない！",
+    "romaji": "Jahy-sama wa Kujikenai!"
+   },
+   "titleSynonyms": [
+    "ท่านปีศาจจาฮี ชีวิตนี้ไม่มีถอย!",
+    "Niepokonana Jahy"
+   ],
+   "relations": [
+    {
+     "id": 100207,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "trailer": {
+    "id": "_Ze98Hs4wjc",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/_Ze98Hs4wjc/hqdefault.jpg"
+   },
+   "color": "#e4865d",
+   "total_episode": 20,
+   "episodes": null
+  },
+  {
+   "id": 1063,
+   "url": "hamefra-s2-sub-indo/",
+   "judul": "Hamefura Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/03/series-1063-anilist-120209-193442-887cbe4e.jpg",
+   "image_loading": "N/A",
+   "updated": 1733772284,
+   "batch": 1,
+   "studio": "SILVER LINK.",
+   "sinopsis": "Musim kedua Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta… kembali mengikuti Katarina Claes, putri seorang duke yang tiba-tiba mengingat kehidupan lamanya setelah kepalanya terbentur batu. Ia sadar dunia yang ia tinggali adalah Fortune Lover, otome game yang dulu ia gandrungi, dan kini ia justru terlahir sebagai sang villainess yang seharusnya mengacaukan kisah cinta sang heroine.\n\nDalam game, akhir “bahagia” bagi Katarina berarti diasingkan, sementara akhir buruknya adalah kematian. Menolak pasrah, Katarina bertekad menghindari semua bendera kehancuran demi meraih masa depan yang lebih cerah. Namun setelah berhasil melewati takdir yang mengintainya, krisis baru pun mulai mendekat, membuka kembali kisah komedi romantis yang penuh kekacauan manis dan salah paham menggoda.",
+   "score": "7.1",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 3, 2021",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "School",
+    "Shoujo"
+   ],
+   "titleAlt": {
+    "english": "My Next Life as a Villainess: All Routes Lead to Doom! X",
+    "native": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…Ｘ",
+    "romaji": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta… X"
+   },
+   "titleSynonyms": [
+    "Hamefura 2",
+    "Hamehura 2",
+    "เกิดใหม่เป็นนางร้ายจะเลือกทางไหนก็หายนะ X",
+    "เกิดใหม่เป็นนางร้ายจะเลือกทางไหนก็หายนะ ภาค 2"
+   ],
+   "relations": [
+    {
+     "id": 100559,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 104647,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 100560,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 139359,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 136829,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 148002,
+     "relationType": "OTHER"
+    }
+   ],
+   "trailer": {
+    "id": "thB_uxz3rck",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/thB_uxz3rck/hqdefault.jpg"
+   },
+   "color": "#e47850",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152943,
+   "url": "tomica-hyper-rescue-drive-head-kidou-kyuukyuu-keisatsu-ona",
+   "judul": "Tomica Hyper Rescue Drive Head: Kidou Kyuukyuu Keisatsu (ONA)",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1997/90929l.jpg",
+   "image_loading": "N/A",
+   "updated": 1773460274,
+   "batch": 0,
+   "studio": "OLM",
+   "sinopsis": "Beberapa bulan setelah insiden di Menara Babel, dunia berada dalam keadaan damai, tetapi masih dalam proses pemulihan dari kehancuran yang ditimbulkan. Lengkungan pada sumbu bumi telah menggeser kutub sejauh 300 km, menyebabkan beberapa pola cuaca yang tidak biasa. Polisi Penyelamat Bergerak telah memulai rencana Mk-III, untuk meningkatkan Drive Head.",
+   "score": "6",
+   "type": "ONA",
+   "status": "Completed",
+   "rilis": "20 januari 2018",
+   "genre": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "color": "",
+   "total_episode": 8,
+   "episodes": null
+  },
+  {
+   "id": 152334,
+   "url": "xi-xing-ji-movie-3-shadow-demon-city",
+   "judul": "Xi Xing Ji Movie 3 : Shadow Demon City",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/48101bd0f7a199d4.jpg",
+   "image_loading": "N/A",
+   "updated": 1773729227,
+   "batch": 0,
+   "studio": "BYMENT",
+   "sinopsis": "Film ini menceritakan perjalanan Tang Sanzang bersama murid-muridnya yaitu Sun Wukong, Zhu Bajie, Sha Wujing, dan Ao Xue dalam melanjutkan misi mereka mencari kitab suci dan menyelamatkan dunia dari kekuatan jahat.\r\n\r\nDi tengah perjalanan, mereka menghadapi ancaman dari Mo Ying, penguasa Kota Shadow Demon. Mo Ying berencana mengendalikan Tang Sanzang untuk merebut Api Abadi (Eternal Flame), sebuah kekuatan besar yang dapat memenuhi berbagai keinginan dan memperkuat kekuatan kota iblis tersebut.\r\n\r\nDengan kekuatan Kota Shadow Demon, Mo Ying mencoba menggoda dan memanipulasi “iblis dalam hati” Tang Sanzang, agar sang biksu kehilangan kendali dan jatuh ke sisi gelap. Namun Tang Sanzang akhirnya berhasil mengatasi godaan tersebut dan kembali sadar.\r\n\r\nBersama murid-muridnya, ia melawan Mo Ying dalam pertempuran besar. Mereka berhasil mengalahkan sang penguasa iblis dan menghancurkan kekuatan jahat kota tersebut. Setelah kemenangan itu, Tang Sanzang dan kelompoknya melanjutkan perjalanan mereka untuk melindungi manusia dan menegakkan kebaikan di dunia.",
+   "score": "8.83",
+   "type": "Donghua",
+   "status": "Completed",
+   "rilis": "Jan 18, 2023",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Historical",
+    "Martial Arts"
+   ],
+   "color": "",
+   "total_episode": 0,
+   "episodes": null
+  },
+  {
+   "id": 150281,
+   "url": "wakako-zake",
+   "judul": "Wakako zake",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/9/76018.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1023b575f4051b32.png",
+   "updated": 1735091244,
+   "batch": 0,
+   "studio": "Office DCI",
+   "sinopsis": "~",
+   "score": "6.64",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 5, 2015",
+   "genre": [
+    "Gourmet",
+    "Slice of Life"
+   ],
+   "relations": [
+    {
+     "id": 86339,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 1152,
+   "url": "chifuru-season-3-sub-indo/",
+   "judul": "Chihayafuru Season 3",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/05/series-1152-anilist-101215-112924-ff4cbf51.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/794463235431cfb3.png",
+   "updated": 1733780432,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "Meski baru saja menjuarai turnamen karuta yang paling mereka dambakan, perjalanan tim karuta Mizusawa masih jauh dari selesai. Berbekal kemenangan yang mereka raih bersama, setiap anggota semakin berani mengejar mimpi masing masing, karena tujuan itu kini terasa lebih dekat dari sebelumnya.\n\nChihaya Ayase bertekad menantang Wakamiya Shinobu demi merebut gelar Queen, sementara Taichi Mashima bersiap menghadapi Arata Wataya setelah berhasil menembus jajaran pemain karuta paling elit. Namun, sebuah pengungkapan tak terduga segera mengguncang langkah mereka, membagikan kartu baru yang sama sekali tidak mereka perkirakan.",
+   "score": "8.5",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": [],
+   "titleAlt": {
+    "english": "Chihayafuru 3",
+    "native": "ちはやふる 3",
+    "romaji": "Chihayafuru 3"
+   },
+   "relations": [
+    {
+     "id": 14397,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 43245,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "trailer": {
+    "id": "yEflqf1U9lA",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/yEflqf1U9lA/hqdefault.jpg"
+   },
+   "color": "#e4436b",
+   "total_episode": 24,
+   "episodes": null
+  },
+  {
+   "id": 150302,
+   "url": "yami-shibai-8",
+   "judul": "Yami Shibai 8",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1311/110392.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/aa322426c5dd32f7.jpg",
+   "updated": 1735127658,
+   "batch": 0,
+   "studio": "ILCA",
+   "sinopsis": "Sekali lagi, pendongeng misterius itu menarik perhatian siapa pun yang ingin mendengarkan kisah-kisah mengerikan tentang kegilaannya—kisah-kisah yang bisa terjadi pada siapa saja, tidak peduli siapa mereka.\r\n\r\nKisah-kisah mengerikan itu mengupas kasus-kasus remaja yang menguji keberanian mereka di rumah kosong; anak-anak yang menjalani tradisi keluarga yang jahat; penampakan jahat yang menghantui kehidupan orang-orang yang tidak bersalah; individu-individu yang tidak berdaya menyaksikan orang-orang yang mereka cintai perlahan-lahan menjadi gila; seorang wanita yang semakin khawatir ketika perilaku suaminya berubah setelah memakan sesuatu yang aneh; dan satu atau dua manusia salju yang jahat. Kisah-kisah yang mengerikan ini menjanjikan untuk membuat semua orang tidak tersentuh dengan cara yang paling mengganggu.",
+   "score": "5.82",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 11, 2021",
+   "genre": [
+    "Avant Garde",
+    "Horror",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 109603,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 135108,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 154204,
+   "url": "sayonara-lara-sub-indo",
+   "judul": "Sayonara Lara",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1411/156343l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/a33edf2ce5128058.png",
+   "updated": 1789926304,
+   "batch": 0,
+   "studio": "Kinema Citrus",
+   "sinopsis": "Dahulu kala, hiduplah seorang putri duyung bernama Lara. Ia dibesarkan dengan penuh kasih sayang oleh ayahnya—sang raja laut—serta saudara-saudara perempuannya. Suatu hari, Lara jatuh cinta pada seorang pangeran manusia yang tinggal di daratan. Itu adalah cinta terlarang—sesuatu yang tidak diperbolehkan di dunia putri duyung. Meski demikian, Lara pergi ke permukaan. Berkat ramuan yang diberikan oleh penyihir bernama Grace, ia pun berubah menjadi manusia. Namun, ramuan itu menuntut pengorbanan: jika gagal menemukan cinta sejati, ia akan berubah menjadi buih dan lenyap ditelan samudra. Walaupun berstatus sebagai putri laut, Lara memilih cinta. Sayangnya, keinginannya tak terwujud dan ia pun lenyap ke dalam laut. Dua ratus tahun kemudian, Lara bangkit kembali di Danau Biwa untuk akhirnya mencari cinta sejatinya.",
+   "score": "7.71",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "06 Juli 2006",
+   "genre": [
+    "Fantasy",
+    "Romance"
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151051,
+   "url": "dragon-ball-kai-2014",
+   "judul": "Dragon Ball Kai (2014)",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1333/149169l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d133e9dd860b0e82.png",
+   "updated": 1768954006,
+   "batch": 0,
+   "studio": "Toei Animation",
+   "sinopsis": "Versi remaster dari saga Majin Buu yang lebih sesuai dengan cerita manga.",
+   "score": "7.72",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "6 April 2014",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 11359,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 813,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 30042,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21175,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 170083,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 206814,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 61,
+   "episodes": null
+  },
+  {
+   "id": 153188,
+   "url": "seireitsukai-no-blade-dance-specials",
+   "judul": "Seireitsukai no Blade Dance Specials",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/6/64599l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d1a947aad14bc43b.png",
+   "updated": 1775003214,
+   "batch": 0,
+   "studio": "TNK",
+   "sinopsis": "Mini specials bundled with each Blu-ray/DVD volume of Seireitsukai no Blade Dance.\r\n\r\nEach special is tied to the new 32-page short story that original light novel author Shimizu Yuu wrote for the limited first pressing of every Blu-ray/DVD volume.",
+   "score": "6.59",
+   "type": "Special",
+   "status": "Completed",
+   "rilis": "8 Oktober 2014",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Ecchi"
+   ],
+   "color": "",
+   "total_episode": 6,
+   "episodes": null
+  },
+  {
+   "id": 654,
+   "url": "princes-conect-s2-sub-indo/",
+   "judul": "Princess Connect! Re:Dive Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/27/series-654-anilist-122808-105027-eb802fc6.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/fe5ed245f1b17612.png",
+   "updated": 1734056995,
+   "batch": 1,
+   "studio": "CygamesPictures",
+   "sinopsis": "Musim kedua dari Princess Connect! Re:Dive kembali menghadirkan petualangan seru di dunia fantasi yang penuh kejutan. Ikuti kelanjutan kisah para karakter favorit saat mereka menjalani hari-hari yang kocak, hangat, dan penuh aksi, dengan tantangan baru yang menanti di setiap langkah.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 11, 2022",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "titleAlt": {
+    "english": "Princess Connect! Re:Dive Season 2",
+    "native": "プリンセスコネクト！Re:Dive Season 2",
+    "romaji": "Princess Connect! Re:Dive Season 2"
+   },
+   "titleSynonyms": [
+    "Priconne Season 2",
+    "ปรินเซส คอนเนค รี: ไดฟ์ ภาค 2"
+   ],
+   "relations": [
+    {
+     "id": 107871,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 123911,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 187236,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "IVDeuFd018Q",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/IVDeuFd018Q/hqdefault.jpg"
+   },
+   "color": "#5086e4",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151022,
+   "url": "dou-shen-ji",
+   "judul": "Dou Shen Ji",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1186/118588l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/431df6c16f864ed2.jpg",
+   "updated": 1768895217,
+   "batch": 0,
+   "studio": "Seven Stone Entertainment",
+   "sinopsis": "Pada akhir abad ke-21, penemuan sumber energi baru yang disebut \"energi DG\" (singkatan dari \"energi rahmat ilahi\") telah merevolusi ekonomi Bumi dan memungkinkan umat manusia untuk menjajah ruang angkasa. Namun, ketika ekspedisi pertama mencapai Pluto, mereka diserang oleh makhluk hidup raksasa misterius yang dikenal sebagai \"Nergal.\"\r\n\r\nTentara Aliansi Bumi melawan balik dengan menciptakan \"Unit AG\" menggunakan senjata robot kuno yang dikenal sebagai \"Rangka G\" yang digali dari situs arkeologi di seluruh dunia. Gadis-gadis dengan kualitas khusus yang dikenal sebagai \"Gadis Kuno\" dapat mengemudikan robot-robot ini melawan Nergal. Namun, Unit AG pertama menderita banyak korban dalam kampanye Troya Jupiter, dan pilot Unit 04, Minamiya Reiu, dinyatakan hilang...\r\n\r\nBertahun-tahun kemudian, Minamiya Reika, adik perempuan Reiu, bergabung dengan Unit AG untuk mencari saudara perempuannya dan melindungi Bumi dari Nergal. Kisah persahabatan, senjata robot kuno, dan pertempuran sampai mati dengan Nergal pun terjadi.",
+   "score": "5.82",
+   "type": "ONA",
+   "status": "Completed",
+   "rilis": "11 Oktober 2011",
+   "genre": [
+    "Sci-Fi"
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151710,
+   "url": "kami-nomi-zo-shiru-sekai-tenri-hen",
+   "judul": "Kami nomi zo Shiru Sekai: Tenri-hen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/11/43359l.jpg",
+   "image_loading": "N/A",
+   "updated": 1770428139,
+   "batch": 0,
+   "studio": "Manglobe",
+   "sinopsis": "Ini adalah liburan musim panas dan Keima berniat menghabiskan seluruh waktunya bermain video game. Seorang kenalan lama, gadis pemalu Tenri, kembali ke lingkungan itu—dan tampaknya memiliki jiwa yang tersesat di dalam dirinya. Keima dan Elysia harus mengungkap rahasia hatinya.",
+   "score": "7.66",
+   "type": "OVA",
+   "status": "Completed",
+   "rilis": "18 Oktober 2012",
+   "genre": [
+    "Comedy",
+    "Romance",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 10805,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 37519,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 16706,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 2,
+   "episodes": null
+  },
+  {
+   "id": 150753,
+   "url": "ashita-sekai-ga-owaru-toshitemo",
+   "judul": "Ashita Sekai ga Owaru toshitemo",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1683/111390l.jpg",
+   "image_loading": "N/A",
+   "updated": 1768199209,
+   "batch": 0,
+   "studio": "Craftar Studios",
+   "sinopsis": "Menjelang masuk SMP, Karada Iokawa adalah gadis yang ceria dan dapat diandalkan, yang paling benci diperlakukan seperti anak-anak. Setelah kematian orang tuanya, kakak laki-lakinya, Hiro, kembali dari studi di luar negeri untuk merawatnya. Mantan pacarnya, Shouko Nogami, seorang wanita muda yang tenang namun kadang-kadang kekanak-kanakan dan keras kepala, mengikuti Hiro ke Jepang untuk mengetahui alasan dia meninggalkannya. Antara kedua gadis itu, suasana menjadi tegang, yang akhirnya membuat Shouko menyebut Karada kekanak-kanakan.\r\n\r\nKemudian, Karada berdiri di depan sebuah kuil berdoa agar bisa tumbuh dewasa. Tanpa disadarinya, batu permohonan di kuil itu akan mengabulkan keinginannya. Saat Karada tumbuh dewasa, pada saat yang sama, Shouko, yang kebetulan berada di dekatnya, menemukan dirinya kembali menjadi anak-anak. Dengan usia mereka yang kini terbalik, Shouko dan Karada harus menerima satu sama lain dan pada akhirnya menerima diri mereka sendiri.",
+   "score": "6.34",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "25 Januari 2019",
+   "genre": [
+    "Action",
+    "Drama",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 98573,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 152156,
+   "url": "puniru-wa-kawaii-slime-2nd-season",
+   "judul": "Puniru wa Kawaii Slime 2nd Season",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1415/150405l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/88792e46ff0e1baa.jpg",
+   "updated": 1770950670,
+   "batch": 0,
+   "studio": "TOHO animation STUDIO",
+   "sinopsis": "Musim kedua Puniru wa Kawaii Slime.",
+   "score": "7.23",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "06 Juli 2025",
+   "genre": [
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 146783,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 171400,
+     "relationType": "PREQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 417,
+   "url": "aniyel-subtitle-indonesia/",
+   "judul": "Anima Yell!",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/17/series-417-anilist-101013-115438-60ca28b9.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/eeddb1e0f83e31b0.png",
+   "updated": 1733725962,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "Kohane Hatoya adalah siswi tahun pertama SMA yang ceroboh dan takut ketinggian, tetapi selalu ceria, ramah, dan penuh semangat. Meski punya banyak kekurangan, ia ingin memulai lembaran baru di sekolah.\n\nDemi mendapatkan teman dan menantang dirinya sendiri, Kohane memutuskan bergabung dengan klub pemandu sorak. Dari latihan yang tidak selalu mulus hingga momen-momen yang menguji nyalinya, langkah kecilnya di dunia cheerleading menjadi awal perjalanan seru untuk berubah menjadi versi terbaik dari dirinya.",
+   "score": "6.6",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": [],
+   "titleAlt": {
+    "english": null,
+    "native": "アニマエール！",
+    "romaji": "Anima Yell!"
+   },
+   "relations": [
+    {
+     "id": 101023,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 106674,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "QFe8KUjB7qA",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/QFe8KUjB7qA/hqdefault.jpg"
+   },
+   "color": "#e4ae50",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150274,
+   "url": "ultraman-final",
+   "judul": "Ultraman Final",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1671/134694.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/117e6503a4009964.png",
+   "updated": 1735039611,
+   "batch": 0,
+   "studio": "Production I.G",
+   "sinopsis": "Musim Terakhir Ultraman.",
+   "score": "7.25",
+   "type": "ONA",
+   "status": "Completed",
+   "rilis": "May 11, 2023",
+   "genre": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 62913,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 109911,
+     "relationType": "PREQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151781,
+   "url": "mahou-shoujo-lyrical-nanoha-as",
+   "judul": "Mahou Shoujo Lyrical Nanoha A's",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/6767l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/88325d4e5d9ad824.jpg",
+   "updated": 1770623513,
+   "batch": 0,
+   "studio": "Seven Arcs",
+   "sinopsis": "Setelah menyelesaikan insiden Benih Permata yang tersebar, Nanoha Takamachi dengan gembira kembali ke kehidupan sehari-harinya, meskipun sekarang dengan tambahan latihan sihir di pagi hari. Bertukar pesan video dengan Fate Testarossa dan kru Arthra, Nanoha dengan penuh semangat menantikan kesempatan untuk berbicara dengan mereka secara langsung lagi. Tetapi suatu hari saat belajar di kamarnya, Raising Heart tiba-tiba memanggil Nanoha dan memperingatkannya tentang serangan yang akan datang!\r\n\r\nPenyerangnya adalah seorang gadis muda bernama Vita, yang menyebut dirinya Ksatria Belka. Dia membuktikan kekuatannya dengan menggunakan perangkat cerdas dengan sistem kartrid misterius untuk dengan cepat mengalahkan Nanoha. Untungnya, Biro Administrasi Ruang-Waktu dapat turun tangan sebelum dia benar-benar hancur. Vita dan rekan-rekan ksatrianya, Shamal, Signum, dan Zafila, sedang dalam misi untuk mencuri kekuatan sihir dari para penyihir untuk menyelesaikan Kitab Kegelapan, salah satu Logia yang Hilang. Untuk tujuan jahat apa para ksatria ini mengejar Kitab Kegelapan ini?",
+   "score": "7.95",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "20 Oktober 2005",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "relations": [
+    {
+     "id": 76,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 1915,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 10153,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 108729,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 33236,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 151736,
+   "url": "macademi-wasshoi",
+   "judul": "Macademi Wasshoi!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/10/74031l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d667c87bfae4fb3b.png",
+   "updated": 1770593780,
+   "batch": 0,
+   "studio": "Zexcs",
+   "sinopsis": "Akademi Penyihir berputar di sekitar Takuto Hasegawa, yang bersekolah di akademi sihir yang tidak ditandai di peta mana pun. Selama ujian mantra pemanggilan, dia secara tidak sengaja menciptakan seorang gadis bernama Tanarotte, yang kebetulan memiliki kekuatan magis yang cukup untuk menghancurkan negaranya, tapi untungnya Tanarotte menyatakan kesetiaan (dan cinta) abadi kepada \"pencipta\" nya.",
+   "score": "6.89",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "6 Oktober 2008",
+   "genre": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Ecchi"
+   ],
+   "relations": [
+    {
+     "id": 38663,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 91902,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 148921,
+   "url": "battle-of-surabaya",
+   "judul": "Battle of Surabaya",
+   "cover": "https://i0.wp.com/upload.wikimedia.org/wikipedia/id/a/af/Battle_of_Surabaya.jpeg",
+   "image_loading": "N/A",
+   "updated": 1779760536,
+   "batch": 0,
+   "studio": "STMIK Amikom; MSV Pictures",
+   "sinopsis": "Bercerita tentang seorang bocah bernama Musa, yang harus menghidupi ibu nya yang sakit-sakitan  dengan menjadi tukang semir sepatu keliling. Selain menjadi tukang semir, ternyata musa mengemban misi hidup mati, karena dia juga menjadi kurir yang bertugas menyampaikan kode-kode rahasia negara. Tentu ini adalah tugas yang berat, karena banyak peristiwa-peristiwa yang mengancam musa setiap saat. Kehilangan harta, benda atau orang-orang tersayang tentunya sudah menjadi konsekuensi yang akan dihadapi nya.",
+   "score": "8.1",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "2015",
+   "genre": [
+    "Action",
+    "Historicial",
+    "Drama"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151183,
+   "url": "fatestay-night-unlimited-blade-works-2nd-season-sunny-day",
+   "judul": "Fate/stay night: Unlimited Blade Works 2nd Season - Sunny Day",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/75684l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c3cb5cca29c29de3.png",
+   "updated": 1769140763,
+   "batch": 0,
+   "studio": "ufotable",
+   "sinopsis": "Saat Perang Cawan Suci Kelima mencapai puncaknya, Saber mengulangi tugas terakhirnya dari perang sebelumnya untuk mengakhiri siklus kejam itu sekali dan untuk selamanya. Dengan pukulan telak yang menguras cadangan mana yang tersisa, tubuh Saber mulai menghilang. Ia mengucapkan perpisahan yang penuh air mata—tetapi Rin Toosaka mengulurkan tangan kepadanya di saat-saat terakhir.\r\n\r\nMasa depan telah berubah, dan awal yang baru menanti.",
+   "score": "7.47",
+   "type": "Special",
+   "status": "Completed",
+   "rilis": "7 Oktober 2015",
+   "genre": [
+    "Action",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 20792,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 6922,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151326,
+   "url": "girls-bravo-second-season",
+   "judul": "Girls Bravo: Second Season",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1538/133872l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a2196dcfe8003ab2.png",
+   "updated": 1769432442,
+   "batch": 0,
+   "studio": "AIC Spirits",
+   "sinopsis": "Bertubuh kecil untuk usianya, Yukinari telah diintimidasi dan dilecehkan oleh perempuan sepanjang hidupnya. Sekarang di sekolah menengah atas, ia mengembangkan kondisi langka: setiap kali perempuan menyentuhnya, atau bahkan mendekatinya, ia akan mengalami ruam gatal. Bayangkan betapa terkejutnya dia, ketika tiba-tiba ia dipindahkan ke kota Seiren di dunia mistik yang secara tak terlihat mengorbit Bumi, dan dihuni oleh sejumlah besar perempuan dan sangat sedikit laki-laki. Untungnya, ia memiliki teman baru, Miharu-chan, yang sentuhannya secara misterius tidak memengaruhinya.",
+   "score": "6.58",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "27 Januari 2005",
+   "genre": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Ecchi"
+   ],
+   "relations": [
+    {
+     "id": 241,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 30325,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 150584,
+   "url": "sidonia-no-kishi-daikyuu-wakusei-seneki",
+   "judul": "Sidonia no Kishi: Daikyuu Wakusei Seneki",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/11/72712.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1ffa30f7e0788636.png",
+   "updated": 1766453629,
+   "batch": 0,
+   "studio": "Polygon Pictures",
+   "sinopsis": "Setelah nyaris lolos dari tabrakan dengan Gauna raksasa yang menelan banyak korban jiwa, Kobayashi—kapten pesawat ruang angkasa Sidonia—terdorong untuk mengubah paradigma politiknya. Setelah merebut kekuasaan penuh, Kobayashi bertujuan untuk membasmi Gauna dari sistem Lem tempat mantan penduduk Sidonia baru-baru ini mendirikan koloni. Ambisinya dibenarkan oleh dua terobosan: pengembangan senjata anti-Gauna jarak jauh yang sangat efektif, dan penciptaan Tsumugi Shiraui—chimera manusia-Gauna pertama yang memiliki kekuatan penghancur yang besar.\r\n\r\nMenghadapi permusuhan terhadap chimera dan ekspedisi militer skala besar yang tidak pasti, Kobayashi meminta bantuan pilot elit baru, Nagate Tanikaze. Karena pengalaman pribadinya dengan Shizuka Hoshijiro dan plasenta Benisuzume, Tanikaze segera mengembangkan ikatan yang erat dengan Tsumugi. Saat pertempuran terakhir melawan lawan terkuat umat manusia semakin dekat, Tanikaze mencoba menikmati hari-hari terakhir kedamaian bersama temannya, Izana Shinatose—sementara Kobayashi secara diam-diam mengejar pengembangan senjata eksperimental yang bisa saja menyebabkan kehancuran total Sidonia.",
+   "score": "7.71",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 11, 2015",
+   "genre": [
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 19775,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 43723,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 99730,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150616,
+   "url": "fate-stay-night-movie-heaven-s-feel-iii-spring-song",
+   "judul": "Fate/stay night Movie: Heaven's Feel - III. Spring Song",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1142/112957.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6de99a1a08a17ca7.png",
+   "updated": 1766735967,
+   "batch": 0,
+   "studio": "ufotable",
+   "sinopsis": "Perang Cawan Suci Kelima di Kota Fuyuki telah mencapai titik balik di mana nyawa semua peserta terancam ketika musuh tersembunyi akhirnya menampakkan diri. Saat Shirou Emiya, Rin Toosaka, dan Illyasviel von Einzbern menemukan sifat sebenarnya yang korup dari bayangan yang telah mengamuk di seluruh kota, mereka menyadari betapa gentingnya situasi tersebut. Untuk melindungi orang-orang yang mereka cintai, kelompok tersebut harus bertahan melawan kekuatan musuh yang tampaknya tak terkalahkan—bahkan jika beberapa musuh tersebut dulunya adalah sekutu mereka, atau mungkin, sesuatu yang lebih intim.\r\n\r\nSaat babak terakhir dari perang yang kacau ini dimulai, cita-cita yang diyakini Shirou akan segera diuji oleh dilema yang menyakitkan: apakah benar-benar mungkin untuk menyelamatkan dunia di mana semuanya tampak telah salah arah?",
+   "score": "8.64",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Aug 15, 2020",
+   "genre": [
+    "Action",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 148948,
+   "url": "goblin-slayer-season-2",
+   "judul": "Goblin Slayer Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/05/series-148948-anilist-129188-154510-a2eddd00.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d60e460ff50e2005.png",
+   "updated": 1734015873,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Musim kedua dari Goblin Slayer kembali melanjutkan kisah sang pemburu goblin yang tak kenal ampun. Di tengah ancaman yang terus mengintai dari kegelapan, ia dan rekan-rekannya menghadapi rangkaian misi baru yang menguji keberanian, strategi, dan tekad mereka untuk melindungi orang-orang yang tak berdaya.",
+   "score": "7.1",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 7, 2023",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Native Isekai"
+   ],
+   "titleAlt": {
+    "english": "GOBLIN SLAYER II",
+    "native": "ゴブリンスレイヤーⅡ",
+    "romaji": "Goblin Slayer II"
+   },
+   "titleSynonyms": [
+    "ก็อบลิน สเลเยอร์ ภาค 2"
+   ],
+   "relations": [
+    {
+     "id": 87321,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 87320,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 108623,
+     "relationType": "PREQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "gRdlSnN6lww",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/gRdlSnN6lww/hqdefault.jpg"
+   },
+   "color": "#e44335",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152061,
+   "url": "quanzhi-fashi-season-4",
+   "judul": "Quanzhi Fashi Season 4",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/046c9bf83faa1e87.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a3714016b2a257bd.jpg",
+   "updated": 1774764400,
+   "batch": 0,
+   "studio": "Shanghai Foch Film Culture Investment",
+   "sinopsis": "Season ke-4 dari donghua Quanzhi Fashi.",
+   "score": "8.90",
+   "type": "Donghua",
+   "status": "Completed",
+   "rilis": "May 27, 2020",
+   "genre": [
+    "Action",
+    "Fantasy",
+    "Magic",
+    "School"
+   ],
+   "relations": [
+    {
+     "id": 104745,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 122671,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 153858,
+   "url": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+   "judul": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1026/155965l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/48d999d340fe26b1.png",
+   "updated": 1788206182,
+   "batch": 0,
+   "studio": "Soigne",
+   "sinopsis": "Ini adalah kisah tentang Botan Kamiina, seorang mahasiswi tahun pertama berusia 20 tahun, dan kehidupannya di asrama, tempat ia bertemu dengan seniornya dan menjalin persahabatan melalui sesi minum-minum. Anime ini menampilkan banyak minuman beralkohol di kehidupan nyata - sake Jepang, wiski, anggur - dan juga menggambarkan musik, film, dan elemen budaya lainnya yang dapat dinikmati bersama alkohol. Setiap minuman dan kegiatan santai terkait erat dengan kepribadian dan emosi para karakter, menciptakan suasana yang istimewa.",
+   "score": "7.8",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "11 April 2026",
+   "genre": [
+    "Girls Love",
+    "Gourmet",
+    "Slice of Life"
+   ],
+   "relations": [
+    {
+     "id": 110192,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 14355,
+     "relationType": "CHARACTER"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150755,
+   "url": "azumanga-daiou-the-animation",
+   "judul": "Azumanga Daioh",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1066/117358l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/35897454e6aafae8.png",
+   "updated": 1777072195,
+   "batch": 0,
+   "studio": "J.C.Staff",
+   "sinopsis": "Chiyo Mihama memulai karier SMA-nya sebagai salah satu siswa paling aneh di kelasnya—seorang jenius akademis berusia 10 tahun yang gemar bermain boneka berbulu dan memasak makanan buatan sendiri. Namun, guru kelasnya, Yukari Tanizaki, adalah tipe orang yang akan menyita sepeda siswa untuk menghindari keterlambatan, jadi “aneh” adalah kata yang relatif.\r\n\r\nTentu saja, tidak kekurangan gadis-gadis aneh di kelas homeroom Yukari-sensei. Bersama Chiyo ada siswa seperti Tomo Takino, seorang tomboy energik dengan semangat lebih besar daripada otak; Koyomi Mizuhara, sahabat Tomo yang temperamennya lebih pendek dari Chiyo; dan Sakaki, seorang gadis tinggi dan atletis yang penampilannya yang menakutkan menyembunyikan kepribadian lembut dan obsesi menyakitkan terhadap kucing. Selain itu, siswa pindahan Ayumu Kasuga, seorang gadis yang selalu melamun, cocok dengan siswi lainnya—dan dia punya beberapa teori menarik tentang kuncir Chiyo!\r\n\r\nBersama-sama, kelompok gadis yang menggemaskan ini mengalami pasang surut kehidupan sekolah, petualangan mereka dipenuhi dengan tawa konstan, keanehan yang surreal, dan sesekali komentar yang menyentuh tentang sifat pahit manis dan sementara dari masa SMA.",
+   "score": "8.07",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "9 April 2002",
+   "genre": [
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 30085,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 659,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 1593,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "color": "",
+   "total_episode": 26,
+   "episodes": null
+  },
+  {
+   "id": 150446,
+   "url": "monster-2-fix",
+   "judul": "Monsters",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/10/18793.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/cc5362a4db9f7b43.png",
+   "updated": 1748070800,
+   "batch": 0,
+   "studio": "Madhouse",
+   "sinopsis": "Dr. Kenzou Tenma, seorang ahli bedah saraf elit yang baru saja bertunangan dengan putri direktur rumah sakitnya, sedang dalam perjalanan untuk naik pangkat di hierarki rumah sakit. Hingga suatu malam, sebuah kejadian yang tampaknya kecil mengubah hidup Dr. Tenma selamanya. Saat bersiap untuk melakukan operasi pada seseorang, ia mendapat telepon dari direktur rumah sakit yang menyuruhnya untuk mengganti pasien dan melakukan operasi otak untuk menyelamatkan nyawa seorang pemain terkenal. Rekan-rekan dokternya, tunangannya, dan direktur rumah sakit memuji prestasinya; tetapi karena pergantian tersebut, seorang pekerja imigran yang malang meninggal, menyebabkan Dr. Tenma mengalami krisis hati nurani.\r\n\r\nJadi ketika situasi serupa muncul, Dr. Tenma tetap pada pendiriannya dan memilih untuk melakukan operasi pada anak laki-laki muda Johan Liebert alih-alih walikota kota tersebut. Sayangnya, pilihan ini menyebabkan konsekuensi serius bagi Dr. Tenma—kehilangan status sosialnya menjadi salah satunya. Namun, dengan kematian misterius direktur dan dua dokter lainnya, posisi Dr. Tenma dipulihkan. Tanpa bukti yang dapat menghukumnya, ia dibebaskan dan melanjutkan kariernya hingga meraih jabatan direktur rumah sakit.\r\n\r\nSembilan tahun kemudian, ketika Dr. Tenma menyelamatkan nyawa seorang penjahat, masa lalunya kembali menghantuinya—sekali lagi, ia berhadapan langsung dengan monster yang dioperasinya. Sekarang, ia harus memulai pencarian untuk menebus malapetaka yang disebarkan oleh orang yang ia selamatkan.\r\nMonster monster",
+   "score": "8.89",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 7, 2004",
+   "genre": [
+    "Drama",
+    "Mystery",
+    "Suspense"
+   ],
+   "color": "",
+   "total_episode": 74,
+   "episodes": null
+  },
+  {
+   "id": 150593,
+   "url": "gridman-universe-2",
+   "judul": "Gridman Universe",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1897/133657.jpg",
+   "image_loading": "N/A",
+   "updated": 1766499160,
+   "batch": 0,
+   "studio": "Trigger",
+   "sinopsis": "Setahun telah berlalu sejak peristiwa SSSS.Gridman. Dunia dalam keadaan damai dan tidak seorang pun kecuali Rikka dan Utsumi yang mengingat kaiju, Gridman, atau Akane Shinjou. Ini termasuk Yuuta, yang meskipun menjadi inang Gridman, tidak memiliki ingatan tentang momen-momen terpenting dalam hidupnya. Jadi ketika Kaiju baru muncul, dia langsung memanfaatkan kesempatan untuk membuktikan kepada dirinya sendiri bahwa dia juga bisa menjadi pahlawan dengan bergabung dengan Gridman sekali lagi.",
+   "score": "8.04",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Mar 24, 2023",
+   "genre": [
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 113950,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 158991,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 166765,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 298,
+   "url": "majutsushi-orphen-s3-sub-indo/",
+   "judul": "Majutsushi Orphen Hagure Tabi Season 3",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/15/series-298-anilist-155068-095022-12d1475f.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/65e10fd053b16dea.png",
+   "updated": 1733717715,
+   "batch": 1,
+   "studio": "Studio Deen",
+   "sinopsis": "Musim ketiga dari Majutsushi Orphen Hagure Tabi kembali melanjutkan petualangan Orphen, sang penyihir yang selalu terseret ke dalam berbagai masalah berbahaya. Dengan tantangan baru yang menanti di setiap perjalanan, kisahnya kembali dipenuhi aksi, misteri, dan pilihan sulit yang bisa mengubah arah nasib mereka.",
+   "score": "6.0",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 18, 2023",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "titleAlt": {
+    "english": "Sorcerous Stabber Orphen: Chaos in Urbanrama",
+    "native": "魔術士オーフェンはぐれ旅 アーバンラマ編",
+    "romaji": "Majutsushi Orphen Hagure Tabi: Urbanrama-hen"
+   },
+   "titleSynonyms": [
+    "Penusuk Sihir Orphen: KEKACAUAN DI URBANRAMA"
+   ],
+   "relations": [
+    {
+     "id": 117085,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 69745,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 163417,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "v247G6JdEO4",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/v247G6JdEO4/hqdefault.jpg"
+   },
+   "color": "#e4930d",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152386,
+   "url": "phantom-of-the-kill-zero-kara-no-hangyaku",
+   "judul": "Phantom of the Kill: Zero kara no Hangyaku",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1854/112817l.jpg",
+   "image_loading": "N/A",
+   "updated": 1771064272,
+   "batch": 0,
+   "studio": "Production I.G",
+   "sinopsis": "Produser game Jun Imaizumi mengumumkan enam proyek baru yang terkait dengan game ponsel pintar \"Phantom of the Kill\" selama siaran langsung Niconico untuk merayakan ulang tahun satu tahun game tersebut pada hari Jumat. Salah satu proyek barunya adalah film konsep anime berdurasi 15 menit.\r\n\r\nNaoyoshi Shiotani (Psycho-Pass, Darah-\r\nC: The Last Dark) akan mengarahkan film konsepnya di Production I.G \r\n\r\nDrama strategi RPG Fuji & Gumi Games mengikuti gadis misterius yang membawa nama senjata legendaris (seperti \"Masamune\") saat mereka mencari ingatan mereka yang hilang. Permainan ini memungkinkan pemain untuk mengumpulkan karakter dan senjata, dan memasuki ruang bawah tanah untuk terlibat secara bergantian.\r\npertempuran taktis berbasis.",
+   "score": "6.11",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "7 April 2016",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 148979,
+   "url": "mato-seihei-no-slave",
+   "judul": "Mato Seihei no Slave",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/06/series-148979-anilist-141821-102110-b9c4647e.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/3bd87ae330ac4ccd.png",
+   "updated": 1734079701,
+   "batch": 0,
+   "studio": "Seven Arcs",
+   "sinopsis": "Yuuki Wakura menyaksikan Bumi porak-poranda oleh bentrokan kekuatan supranatural. Kemunculan Mato, portal menuju dimensi lain, menjadi jalan keluar bagi monster-monster berbahaya. Di tengah kekacauan itu, hanya para perempuan yang mampu bertarung berkat Peaches, sumber daya misterius yang memberi mereka kemampuan khusus.\n\nSaat Yuuki nyaris tewas, Kyouka Uzen, pemimpin Seventh Unit dari Anti-Demon Corps, datang menyelamatkannya. Namun, Yuuki ternyata menyimpan kemampuan langka yang bisa meningkatkan efektivitas Peaches. Demi melawan ancaman yang terus membesar, ia harus menerima peran tak terduga sebagai “pelayan” Kyouka, bukan hanya di medan tempur, tetapi juga dalam kehidupan sehari-hari.",
+   "score": "6.7",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 4, 2024",
+   "genre": [
+    "Action",
+    "Fantasy",
+    "Ecchi"
+   ],
+   "titleAlt": {
+    "english": "Chained Soldier",
+    "native": "魔都精兵のスレイブ",
+    "romaji": "Mato Seihei no Slave"
+   },
+   "titleSynonyms": [
+    "Slave of the Magic Capital's Elite Troops",
+    "Demon Slave",
+    "Slave of the Hell Soldiers",
+    "ทาสสุดแกร่งแห่งหน่วยป้องกันอสูร",
+    "Mabotai",
+    "Demon Slave: The Chained Soldier"
+   ],
+   "relations": [
+    {
+     "id": 106064,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 176276,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "NdWFitNUsMw",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/NdWFitNUsMw/hqdefault.jpg"
+   },
+   "color": "#e45035",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 150144,
+   "url": "natsume-yuujinchou-roku-specials",
+   "judul": "Natsume Yuujinchou Roku Specials",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/10/87615.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2e7ed4dffc845cc6.png",
+   "updated": 1734493403,
+   "batch": 0,
+   "studio": "Shuka",
+   "sinopsis": "Suzunaru no Kirikabu\r\nPada suatu hari musim panas yang terik, Takashi Natsume dan kucing kesayangannya Madara berjalan-jalan untuk membeli jeli. Tiba-tiba sebuah truk melewati mereka berdua, menabrak seorang pria tua bertopeng yang meminta bantuan Natsume. Orang misterius itu ternyata adalah youkai, roh pohon Suzunaru yang baru saja tersambar petir dan tumbang. Saat pohon itu layu, youkai itu meminta Natsume untuk memenuhi satu permintaan terakhirnya: membawakannya air setiap hari hingga ia menghembuskan napas terakhirnya.\r\n\r\nMugen no Kakera\r\nTamami, seorang siswi sekolah muda, menghitung langkahnya di hutan, mengikuti petunjuk di selembar kertas. Ia berhenti untuk beristirahat dan tertidur tetapi dibangunkan oleh seekor kucing aneh yang bisa berbicara. Melalui pertemuan dengan kucing itu dan rekan manusianya, Natsume, ia mengetahui bahwa hutan itu memiliki dunianya sendiri yang terpisah dari dunia kontemporer, tempat orang dapat melihat hal-hal yang tidak terlihat. Menaruh kepercayaannya pada duo tersebut, Tamami menceritakan kepada mereka tentang kisah bagaimana dia membantu seekor burung hantu putih yang muncul kembali dalam mimpinya untuk membawanya kembali ke dalam hutan aneh.",
+   "score": "8.4",
+   "type": "Special",
+   "status": "Completed",
+   "rilis": "Sep 27, 2017",
+   "genre": [
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 88203,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97983,
+     "relationType": "PARENT"
+    }
+   ],
+   "color": "",
+   "total_episode": 2,
+   "episodes": null
+  },
+  {
+   "id": 152626,
+   "url": "nezha-nao-hai",
+   "judul": "Nezha Nao Hai",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1217/112853l.jpg",
+   "image_loading": "N/A",
+   "updated": 1771897405,
+   "batch": 0,
+   "studio": "Shanghai Animation Film Studio",
+   "sinopsis": "Film ini merupakan adaptasi dari kisah mitologi Tiongkok (khususnya, novel fantasi epik Fengshen Bang) tentang dewa prajurit Nezha. Setelah masa kehamilan 3,5 tahun, Lady Yin, istri Jenderal Li Jing, melahirkan bola daging, yang kemudian menjadi bunga teratai, dari mana Nezha lahir. Nezha lahir mampu berjalan dan berbicara, dan diterima sebagai murid dari dewa abadi Taiyi Zhenren.\r\n\r\nRaja Naga Empat Lautan, yang lelah hidup damai, menjadi kejam dan destruktif, menimpa Tiongkok dengan badai dahsyat dan kekeringan. Rakyat memohon hujan, tetapi Raja Naga Laut Timur Ao Guang mengabaikan mereka, menyuruh yaksha Ye Sha untuk mencari anak-anak untuk dimakannya. Ye Sha menangkap salah satu teman Nezha saat ia sedang mandi di tepi laut, dan Nezha menghadapinya, melukainya dengan parah. Ao Guang kemudian mengirim putra ketiganya, Ao Bing. Ao Bing dibunuh oleh Nezha, yang membuat Ao Guang marah.\r\n\r\nBerbagai konfrontasi terjadi antara Nezha dan Ao Guang. Ao Guang dan Raja Naga lainnya mendatangkan malapetaka bagi rakyat, menyebabkan badai, banjir, dan berbagai bencana alam. Melihat hal ini, Nezha mengambil pedang ayahnya, memberi tahu orang tuanya bahwa ia akan mengembalikan daging dan tulang mereka, dan memanggil tuannya sebelum bunuh diri dengan menggorok lehernya.\r\n\r\nIa terlahir kembali dengan bantuan tuannya, sekali lagi dari bunga teratai, dan diberi senjata serta kemampuan baru. Setelah menerobos masuk ke istana bawah laut Ao Guang, ia kembali menghadapi Ao Guang dan Raja Naga lainnya, dan akhirnya meraih kemenangan.",
+   "score": "6.43",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "19 Mei 1979",
+   "genre": [
+    "kids"
+   ],
+   "relations": [
+    {
+     "id": 102511,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 142553,
+     "relationType": "CHARACTER"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151362,
+   "url": "hangyakusei-million-arthur",
+   "judul": "Hangyakusei Million Arthur",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1679/96158l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/52cba00ec897fa3a.jpg",
+   "updated": 1769484829,
+   "batch": 0,
+   "studio": "J.C.Staff",
+   "sinopsis": "Kisah-kisah kuno menceritakan legenda Excalibur, pedang suci. Pedang ini dipegang oleh mereka yang layak menerima kekuatannya, menganugerahi mereka kekuatan luar biasa dan memberi mereka gelar Arthur. Namun, sebuah keajaiban ilahi menghasilkan terciptanya banyak Excalibur, sehingga mendistorsi tatanan waktu.\r\n\r\nDengan tujuan mengembalikan waktu ke jalur asalnya, sekelompok enam Arthur yang terdiri dari Danchou, Renkin, Kakka, Yamaneko, Tekken, dan Rurou dikirim kembali ke masa lalu ketika Excalibur abnormal tersebut tercipta. Mereka diberi satu tugas utama: menghancurkan Excalibur di masa lalu—yang jumlahnya mencapai satu juta.",
+   "score": "6.01",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "25 Oktober 2018",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 102801,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 104071,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null
+  },
+  {
+   "id": 154215,
+   "url": "bang-dream-yume%e2%88%9emita-sub-indo",
+   "judul": "BanG Dream! Yume∞Mita",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1467/158693l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/d468995da6ed252b.jpg",
+   "updated": 1789056381,
+   "batch": 0,
+   "studio": "Nichicaline",
+   "sinopsis": "\"Pyaaaaaahhhh!!!\"\r\n\r\nDikumpulkan secara tiba-tiba untuk melakukan debut, para anggota ini masing-masing memiliki bakat unik—tetapi mereka sama sekali tidak dalam kondisi yang tepat untuk benar-benar menjadi sebuah band.\r\n\r\nBisakah gadis-gadis ini, dan band mereka, benar-benar bertahan!?\r\n\r\n\"Bahkan ketika suara berhenti, lawanlah.\"",
+   "score": "7.54",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "02 Juli 2006",
+   "genre": [
+    "Music"
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 151738,
+   "url": "macross-7-movie-ginga-ga-ore-wo-yondeiru",
+   "judul": "Macross 7 Movie: Ginga ga Ore wo Yondeiru!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/8/80064l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e6bf9929bff540f3.png",
+   "updated": 1770593952,
+   "batch": 0,
+   "studio": "Ashi Productions",
+   "sinopsis": "Saat menyelidiki anomali suara di galaksi, Basara mendarat di planet bersalju dan menerima sambutan yang tidak ramah dari penduduk setempat. Di planet ini, dia berteman dengan Pedro, bocah lelaki berusia empat tahun yang menonton Galaxy Network dan mengidolakan Fire Bomber. Basara juga menemukan bahwa suara yang dia cari dihasilkan oleh Emilia,\r\nseorang Meltrandi yang berjuang untuk membuat musiknya sendiri.",
+   "score": "6.88",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "30 September 1995",
+   "genre": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 153050,
+   "url": "sayonara-watashi-no-cramer",
+   "judul": "Sayonara Watashi no Cramer",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1155/111437l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b405ea5b9d3f2d92.png",
+   "updated": 1773794275,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Selama bertahun-tahun, reputasi sepak bola wanita di Jepang perlahan-lahan memudar. Terlepas dari skenario yang agak suram ini, masih ada beberapa sekolah yang tim-timnya berusaha untuk menjaga olahraga ini tetap hidup. Dengan itu, secercah harapan mulai terlihat.\r\n\r\nPernah bermain untuk klub sepak bola anak laki-laki ketika dia masih di sekolah menengah,\r\nKeterampilan Nozomi Onda sungguh luar biasa. Oleh karena itu, menurutnya bermain sepak bola dengan sesama perempuan hanya akan membuat dirinya terpuruk. Dia hanya termotivasi untuk menampilkan yang terbaik saat menghadapi lawan yang dianggapnya layak. Sementara itu,\r\nSumire Suou adalah pendatang baru yang menjanjikan dengan bakat luar biasa—bakat yang terhalang oleh tim yang tidak dapat mengimbangi kemampuannya.\r\n\r\nOnda, diyakinkan oleh mantan pelatihnya untuk bergabung dengan klub sepak bola putri, dan Suou, ditemani oleh teman dekat dan saingannya Midori Soshizaki, berpapasan sebagai anggota tim sepak bola putri SMA Warabi Seinan.\r\nDi bidang baru ini, kedua gadis tersebut mulai menunjukkan potensi dan keterampilan mereka secara penuh. Bersama rekan satu timnya, setiap langkah, tendangan, dan gol mereka akan memberi mereka kemenangan—dan mungkin juga memastikan bahwa olahraga ini memulai perjalanannya kembali menjadi sorotan.",
+   "score": "6.11",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "4 April 2021",
+   "genre": [
+    "Drama",
+    "Sports"
+   ],
+   "relations": [
+    {
+     "id": 87440,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 123645,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 132061,
+     "relationType": "OTHER"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 153524,
+   "url": "senyuu-specials",
+   "judul": "Senyuu. Specials",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/51475l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/cfb511d688bf5b4f.png",
+   "updated": 1775448313,
+   "batch": 0,
+   "studio": "Ordet",
+   "sinopsis": "Unaired episodes of Senyuu. released with BD/DVD volumes.\r\n\r\n1. Yuusha, Nagurareru. / Nise Panda no Seitai (Vol. 1)\r\n2. Shitsujichou no Tabi Sono 1 (Vol. 2)\r\n3. Shitsujichou no Tabi Sono 2 (Vol. 3)\r\n4. Gakuen Senyuu.: Seishun Monogatari (Vol. 4)",
+   "score": "6.99",
+   "type": "Special",
+   "status": "Completed",
+   "rilis": "24 April 2013",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 4,
+   "episodes": null
+  },
+  {
+   "id": 150708,
+   "url": "aiura",
+   "judul": "Aiura",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/60699.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/5e5cf90e864ccc39.png",
+   "updated": 1768009422,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Saat liburan musim semi berakhir, semester sekolah baru pun dimulai. Memutuskan untuk memanfaatkan sisa liburan sebaik mungkin, Ayuko Uehara berjalan-jalan di lingkungannya dan mampir ke sebuah kafe kecil. Namun, hari damainya tiba-tiba terganggu ketika seorang gadis dengan ceroboh menabraknya. Bingung dengan kejadian itu, Ayuko semakin terkejut ketika bertemu mereka lagi sebagai siswi baru di SMA yang sama dengannya. Mengenalinya dari toko, gadis-gadis itu memperkenalkan diri sebagai Kanaka Amaya dan Saki Iwasawa, dan ketiganya dengan cepat menjadi teman.\r\n\r\nSaat mereka menjalani kehidupan sehari-hari sebagai siswi SMA, kepribadian trio yang berbeda—sikap Kanaka yang riang, perilaku tomboy Saki, dan sifat Ayuko yang santai—pasti akan membuat setiap hari sekolah yang membosankan dipenuhi dengan interaksi yang konyol dan menyenangkan.",
+   "score": "6.64",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 10, 2013",
+   "genre": [
+    "Slice of Life"
+   ],
+   "relations": [
+    {
+     "id": 75980,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151596,
+   "url": "itsudatte-bokura-no-koi-wa-10-cm-datta",
+   "judul": "Itsudatte Bokura no Koi wa 10 cm Datta.",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1015/123541l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d515bf2036c2e5c4.png",
+   "updated": 1770059237,
+   "batch": 0,
+   "studio": "Lay-duce",
+   "sinopsis": "Miou Aida dan Haruki Serizawa mungkin tampak seperti dua kutub yang berlawanan bagi orang-orang di sekitar mereka, tetapi saat kedua siswa kelas tiga ini bersiap untuk mengakhiri pengalaman sekolah menengah mereka, mereka justru semakin dekat. Miou adalah anggota klub seni sekolah yang pemalu dan pendiam, lebih suka menjauh dari sorotan, sementara Haruki adalah andalan klub film yang berisik dan percaya diri, bahkan telah memenangkan penghargaan atas keahlian penyutradaraannya. Namun, setelah pertemuan tak sengaja sebelumnya selama upacara penerimaan siswa baru, mereka dengan cepat menjadi teman meskipun perbedaan kepribadian mereka sangat mencolok. Meskipun kedekatan mereka semakin tumbuh, mereka tidak pernah menjadi lebih dari sekadar teman, yang membuat teman-teman mereka kebingungan.\r\n\r\nSaat masa sekolah menengah mereka hampir berakhir, Miou dan Haruki, bersama teman-teman mereka di klub seni dan film, hanya memiliki satu tahun tersisa untuk menghadapi perasaan terpendam mereka dan tugas berat untuk memutuskan karier masa depan mereka. Keduanya mungkin selalu berada dalam jangkauan tangan, tetapi saat Haruki mengejar mimpinya menjadi sutradara film profesional dan Miou berjuang memilih jalan hidupnya sendiri, mereka akan belajar betapa sulitnya melewati 10 sentimeter terakhir itu.",
+   "score": "7.44",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "25 November 2017",
+   "genre": [
+    "Drama",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 21296,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 117913,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 87036,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 6,
+   "episodes": null
+  },
+  {
+   "id": 1159,
+   "url": "gakuen-the-basara-subtitle-indonesia/",
+   "judul": "Gakuen Basara",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/05/series-1159-anilist-101470-113522-50446bdf.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6d866847b0a8180e.jpg",
+   "updated": 1734005168,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "Parodi komedi pertarungan berlatar sekolah ini membayangkan ulang para pejuang Era Negara-Negara Berperang dari seri game aksi CAPCOM sebagai murid-murid rival di sebuah SMA modern. Di tengah kekacauan khas kehidupan sekolah, Date Masamune dan Sanada Yukimura saling adu gengsi dan kekuatan demi merebut posisi yang ditinggalkan Toyotomi Hideyoshi, untuk menjadi ketua OSIS berikutnya.",
+   "score": "5.2",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": [],
+   "titleAlt": {
+    "english": "Gakuen Basara: Samurai High School",
+    "native": "学園BASARA",
+    "romaji": "Gakuen BASARA"
+   },
+   "relations": [
+    {
+     "id": 50206,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 5355,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "trailer": {
+    "id": "1E9KkY3j9xA",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/1E9KkY3j9xA/hqdefault.jpg"
+   },
+   "color": "#5093e4",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152663,
+   "url": "nohara-hiroshi-hiru-meshi-no-ryuugi",
+   "judul": "Nohara Hiroshi: Hiru Meshi no Ryuugi",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1614/153337l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2c2c2356c6324e82.jpg",
+   "updated": 1772153632,
+   "batch": 0,
+   "studio": "DLE",
+   "sinopsis": "Serial ini mengikuti filosofi makan siang Hiroshi Nohara, saat ia dengan cermat memilih dan menikmati makanannya di tengah keterbatasan anggaran dan waktu istirahat.\r\n\r\nNamun, ini bukan hanya tentang menikmati makanan—Hiroshi menyelami hal-hal seputar memasak, metode persiapan, dan dilema sehari-hari seorang karyawan. Mulai dari berdebat apakah akan mentraktir juniornya makan siang, mencari makanan cepat saji di antara rapat penjualan, hingga melampiaskan kekesalannya pada bosnya, serial ini penuh dengan momen-momen yang relatable bagi para profesional yang bekerja.",
+   "score": "6.67",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "03 Oktober 2025",
+   "genre": [
+    "Comedy",
+    "Gourmet"
+   ],
+   "relations": [
+    {
+     "id": 133419,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 966,
+     "relationType": "PARENT"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 153021,
+   "url": "umayuru-pretty-gray",
+   "judul": "Umayuru: Pretty Gray",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1622/149562l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/5b1667c9add7785b.png",
+   "updated": 1773721605,
+   "batch": 0,
+   "studio": "Scooter Films",
+   "sinopsis": "Sebuah serial animasi pendek yang merupakan spin-off dari serial lain, yang berfokus pada berbagai Umamusume berambut abu-abu.",
+   "score": "6.62",
+   "type": "ONA",
+   "status": "Completed",
+   "rilis": "30 April 2025",
+   "genre": [
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 148401,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 180516,
+     "relationType": "PARENT"
+    },
+    {
+     "id": 215835,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 4,
+   "episodes": null
+  },
+  {
+   "id": 152617,
+   "url": "nazotokine",
+   "judul": "Nazotokine",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/81048l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/dc95370bedfe449e.jpg",
+   "updated": 1771869175,
+   "batch": 0,
+   "studio": "Tengu Kobo",
+   "sinopsis": "Tokine Amino adalah sekretaris muda dan kewalahan dari CEO di sebuah agensi bakat. Suatu hari, saat sedang membersihkan, dia tiba-tiba dipindahkan ke dimensi alternatif yang aneh yang diperintah oleh makhluk mirip babi yang melayang. Makhluk itu, Hacchin, menjelaskan bahwa dimensi ini disebut \"Quizun,\" dan mengubah pakaiannya sebelum menyatakan bahwa dia tidak dapat pergi kecuali dia memecahkan teka-teki dalam waktu lima menit. Meskipun Tokine berhasil tetap tenang dan memecahkan teka-teki tersebut, Hacchin mengenali bakatnya dan memutuskan bahwa mereka berdua akan bertemu lagi. Sekarang Tokine berisiko tiba-tiba dipindahkan ke Quizun kapan saja, bersama dengan siapa pun yang mungkin berada di sekitarnya.",
+   "score": "4.81",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "05 Oktober 2016",
+   "genre": [
+    "Game"
+   ],
+   "relations": [
+    {
+     "id": 98517,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151278,
+   "url": "haikyuu-karasuno-koukou-vs-shiratorizawa-gakuen-koukou",
+   "judul": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/7/81992.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2f0db2f996da9f0c.png",
+   "updated": 1775556644,
+   "batch": 0,
+   "studio": "Production I.G",
+   "sinopsis": "Setelah kemenangan melawan SMA Aoba Jousai, SMA Karasuno, yang pernah disebut \"kekuatan yang jatuh, gagak yang tak bisa terbang,\" akhirnya mencapai puncak turnamen musim semi yang sengit. Sekarang, untuk melaju ke kejuaraan nasional, tim Karasuno harus mengalahkan Akademi Shiratorizawa yang tangguh. Rintangan terbesar Karasuno adalah pemain andalan lawan, Wakatoshi Ushijima, pemain nomor satu di Prefektur Miyagi, dan salah satu dari tiga pemain andalan terbaik di negara ini.\r\n\r\nHanya tim terkuat yang akan lolos ke turnamen nasional. Karena pertandingan ini adalah kesempatan terakhir para pemain tahun ketiga untuk lolos ke kejuaraan nasional, Karasuno harus menggunakan semua yang telah mereka pelajari selama kamp pelatihan dan pertandingan sebelumnya untuk meraih kemenangan. Dipenuhi dengan kegelisahan dan kegembiraan, kedua tim bertekad untuk menjadi yang terbaik di musim ketiga Haikyuu!!.",
+   "score": "8.77",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "8 Oktober 2016",
+   "genre": [
+    "Sports"
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null
+  },
+  {
+   "id": 1354,
+   "url": "bakumn-sub-indo/",
+   "judul": "Bakuman",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/07/series-1354-anilist-7674-213003-75752f00.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/239265fab0c34bf1.png",
+   "updated": 1700064839,
+   "batch": 1,
+   "studio": "J.C.Staff",
+   "sinopsis": "Moritaka Mashiro dan Akito Takagi adalah dua siswa kelas 9 yang bertolak belakang, namun justru saling melengkapi. Mashiro tampak biasa saja, tetapi punya bakat menggambar yang luar biasa. Sementara Takagi adalah murid berprestasi dengan impian besar sebagai penulis cerita. Dengan bujukan yang tak kenal lelah, Takagi akhirnya berhasil mengajak Mashiro untuk mengejar satu tujuan nekat: menjadi mangaka terbaik yang pernah dimiliki Jepang.\n\nBagi Takagi, ini adalah jalan menuju kesuksesan lewat kekuatan ceritanya. Bagi Mashiro, ini lebih dari sekadar karier, karena ia ingin membuktikan dirinya dan mendekat pada impian pribadinya, menikahi gadis yang ia kagumi, Azuki Miho. Dari langkah pertama yang penuh keraguan, keduanya mulai menapaki dunia manga yang keras, menantang, dan penuh pertaruhan.",
+   "score": "7.9",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 2, 2010",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Shounen"
+   ],
+   "titleAlt": {
+    "english": "Bakuman.",
+    "native": "バクマン。",
+    "romaji": "Bakuman."
+   },
+   "titleSynonyms": [
+    "Бакуман."
+   ],
+   "relations": [
+    {
+     "id": 10030,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 39711,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 15711,
+     "relationType": "SUMMARY"
+    }
+   ],
+   "color": "#e4c935",
+   "total_episode": 25,
+   "episodes": null
+  },
+  {
+   "id": 152182,
+   "url": "swarm",
+   "judul": "SWARM",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/cfa656771d015b22.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a90b74c22ae13ac3.png",
+   "updated": 1774704497,
+   "batch": 0,
+   "studio": "CHOSEN",
+   "sinopsis": "Sebuah kecelakaan lalu lintas yang tampak biasa, melibatkan banyak pihak besar. Saat semuanya sedang berusaha menyelidiki penyebab sesungguhnya, serangkaian kejadian di luar dugaan pun terjadi. Penyebab krisis dalam berbagai kasus yang masih menjadi misteri, sebenarnya jauh melampaui bayangan tiap orang. Manusia yang hanya menyelidiki dengan batas dirinya, masih belum menyadari bahwa diri sendiri telah berada di persimpangan evolusi, titik awal di mana sebuah era luar biasa dimulai.",
+   "score": "8.00",
+   "type": "Donghua",
+   "status": "Completed",
+   "rilis": "Jul 29, 2022",
+   "genre": [
+    "Drama",
+    "Mystery",
+    "Sci-fi"
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null
+  },
+  {
+   "id": 153854,
+   "url": "yatogame-chan-kansatsu-nikki",
+   "judul": "Yatogame-chan Kansatsu Nikki",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1594/108633l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/40d09adcbe8d1e9a.png",
+   "updated": 1775797115,
+   "batch": 0,
+   "studio": "Saetta",
+   "sinopsis": "Setelah besar di Tokyo, siswa sekolah menengah Jin Kaito pindah ke Nagoya di mana dia bertemu Yatogame Monaka, sesama siswa yang menampilkan dialek Nagoya-nya secara penuh. Dengan penampilannya yang seperti kucing dan dialek Nagoya yang tidak dipernis, Yatogame tidak akan terbuka padanya sama sekali.\r\nKomedi lokal populer ini meningkatkan status Nagoya melalui pengamatan Yatogame-chan yang menggemaskan!",
+   "score": "6.26",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "4 April 2019",
+   "genre": [
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 102244,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 110090,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 149008,
+   "url": "tsuki-ga-michibiku-isekai-douchuu-2nd",
+   "judul": "Tsuki ga Michibiku Isekai Douchuu Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/06/series-149008-anilist-139518-133449-51afdeb8.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d0f085e129455558.png",
+   "updated": 1743295700,
+   "batch": 0,
+   "studio": "J.C.Staff",
+   "sinopsis": "Musim kedua Tsuki ga Michibiku Isekai Douchuu melanjutkan kisah Makoto Misumi setelah ia berhasil mengalahkan Mitsurugi dan Sofia Bulga, membuat umat manusia selamat dari gempuran pasukan iblis untuk sementara waktu. Namun, ketenangan itu tidak berlangsung lama, karena sang dewi mulai menyadari kekuatan Makoto yang kian menakutkan dan kini memandangnya bukan sekadar pengganggu, melainkan pesaing.\n\nDi tengah ancaman yang terus mengintai, Makoto melanjutkan perjalanannya untuk memperluas komunitas para “buangan” yang ia lindungi dan menjalin hubungan dengan lebih banyak hyuman. Saat badai baru mulai terbentuk, pertanyaannya tinggal satu: apakah Makoto cukup kuat untuk menahan gelombang yang akan datang?",
+   "score": "7.8",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 8, 2024",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "titleAlt": {
+    "english": "TSUKIMICHI -Moonlit Fantasy- Season 2",
+    "native": "月が導く異世界道中 第二幕",
+    "romaji": "Tsuki ga Michibiku Isekai Douchuu 2nd Season"
+   },
+   "titleSynonyms": [
+    "จันทรานำพาสู่ต่างโลก ภาค 2",
+    "月光下的異世界之旅 第二季",
+    "Благословлённое лунным светом приключение в другом мире 2"
+   ],
+   "relations": [
+    {
+     "id": 125206,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 87224,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 87225,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 178467,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "bJaTrqUGXXU",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/bJaTrqUGXXU/hqdefault.jpg"
+   },
+   "color": "#f17843",
+   "total_episode": 25,
+   "episodes": null
+  },
+  {
+   "id": 153057,
+   "url": "urawa-no-usagi-chan",
+   "judul": "Urawa no Usagi-chan",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/13/86398l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/806f229064be6e8a.png",
+   "updated": 1773798159,
+   "batch": 0,
+   "studio": "A-Real",
+   "sinopsis": "Sebuah anime orisinal yang mempromosikan Kota Urawa di Saitama, Jepang.",
+   "score": "5.39",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "10 April 2015",
+   "genre": [
+    "Comedy"
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 151081,
+   "url": "entotsu-machi-no-poupelle",
+   "judul": "Entotsu Machi no Poupelle",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1206/117114l.jpg",
+   "image_loading": "N/A",
+   "updated": 1769003742,
+   "batch": 0,
+   "studio": "Studio 4°C",
+   "sinopsis": "Pada malam Halloween, seorang penyapu cerobong asap muda bernama Lubicchi berteman dengan seorang pria yang secara ajaib muncul dari sampah. Memberinya nama Poupelle, Lubicchi mampu menciptakan kembali ikatan yang hilang ketika ayahnya meninggal karena tirani para Inkuisitor—sebuah kekuatan penindas yang bertujuan untuk menekan pengetahuan dari luar dan sejarah sebenarnya kota itu. Namun, hubungan baru mereka segera menarik banyak perhatian, dan ancaman para Inkuisitor, bahkan kritik dari beberapa penduduk kota, akan menguji persahabatan keduanya. Terlepas dari itu, Poupelle telah menyentuh hati Lubicchi, dan keduanya bersekongkol untuk mengungkap kebenaran dan membersihkan asap cerobong asap yang menyelimuti langit kota.",
+   "score": "6.6",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "25 Desember 2025",
+   "genre": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150234,
+   "url": "shoukoku-no-altair-2",
+   "judul": "Shoukoku no Altair!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/3/86751.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/8ab08bb46ad4a836.png",
+   "updated": 1734859435,
+   "batch": 0,
+   "studio": "MAPPA",
+   "sinopsis": "Tuğrul Mahmut adalah seorang pasha muda yang bertugas di Divan dari Stratokrasi Turki. Awan perang berkumpul di atas negaranya karena ancaman Kekaisaran yang agresif. Dengan Divan yang terbagi antara para penghasut perang dan kaum pasifis, Mahmut memulai usahanya untuk menjaga perdamaian dengan cara apa pun. Saat ia menemukan dirinya semakin dalam dalam politik dunia kuno, musuh dan sekutu baru muncul. Siapa yang akan menang? Apa yang akan dilakukan Mahmut jika perang terbukti tak terelakkan?",
+   "score": "7.55",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 8, 2017",
+   "genre": [
+    "Adventure",
+    "Drama"
+   ],
+   "relations": [
+    {
+     "id": 31605,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 24,
+   "episodes": null
+  },
+  {
+   "id": 94,
+   "url": "one-turn-kill-sub-indo/",
+   "judul": "Isekai One Turn Kill Neesan",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/09/series-94-anilist-146234-111828-b614f3b5.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/ddf9f0a596248325.jpg",
+   "updated": 1733685504,
+   "batch": 1,
+   "studio": "Gekkou",
+   "sinopsis": "Asahi tergila-gila pada dunia fantasi penuh sihir, dan entah bagaimana ia benar-benar terlempar ke dalamnya. Dengan semangat menggebu, ia siap menjelajah dan memanfaatkan kemampuan barunya, sampai kenyataan pahit muncul: ia ternyata tidak punya kekuatan apa pun.\n\nNamun, Asahi tidak sendirian. Kakaknya, Maya, juga ada di dunia itu dan justru memiliki kemampuan curang terkuat yang bisa dibayangkan, cukup satu serangan untuk menumbangkan monster apa pun. Dimulailah kehidupan baru Asahi di dunia isekai bersama kakak yang super protektif, sekaligus terlalu kuat untuk dibiarkan lepas dari pandangan.",
+   "score": "6.0",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 08, 2023",
+   "genre": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Seinen"
+   ],
+   "titleAlt": {
+    "english": "My One-Hit Kill Sister",
+    "native": "異世界ワンターンキル姉さん ～姉同伴の異世界生活はじめました～",
+    "romaji": "Isekai One Turn Kill Nee-san: Ane Douhan no Isekai Seikatsu Hajimemashita"
+   },
+   "titleSynonyms": [
+    "One Turn Kill พี่สาวจ้าวต่างโลก: เริ่มต้นชีวิตร่วมเดินทางต่างโลกกับพี่สาว",
+    "Minha Mana Apelona"
+   ],
+   "relations": [
+    {
+     "id": 117851,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "trailer": {
+    "id": "8vfqXo_WgJY",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/8vfqXo_WgJY/hqdefault.jpg"
+   },
+   "color": "#50f1d6",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 645,
+   "url": "kenja-mago-sub-indo/",
+   "judul": "Kenja no Mago",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/25/series-645-anilist-100112-201802-3f0b3a14.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/3dc0904197cfb403.png",
+   "updated": 1734056725,
+   "batch": 1,
+   "studio": "Silver Link.",
+   "sinopsis": "Seorang pemuda terlahir kembali di dunia lain dan sejak bayi diadopsi oleh pahlawan legendaris Merlin Wolford. Diberi nama Shin, ia tumbuh besar di bawah asuhan sang kakek angkat yang melatihnya tanpa henti.\n\nMenjelang ulang tahunnya yang ke-15, Shin telah menguasai berbagai kemampuan luar biasa berkat didikan Merlin. Namun, ada satu hal penting yang tak pernah ia pelajari: akal sehat dalam menghadapi dunia nyata, sesuatu yang segera membuat hidupnya jauh dari kata biasa.",
+   "score": "6.4",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 10, 2019",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Magic"
+   ],
+   "titleAlt": {
+    "english": "Wise Man’s Grandchild",
+    "native": "賢者の孫",
+    "romaji": "Kenja no Mago"
+   },
+   "titleSynonyms": [
+    "The Wise Grandson",
+    "The Sage's Grandson",
+    "Philosopher's Grandson",
+    "Magi's Grandson",
+    "หลานจอมปราชญ์"
+   ],
+   "relations": [
+    {
+     "id": 86762,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 87293,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 109945,
+     "relationType": "OTHER"
+    }
+   ],
+   "trailer": {
+    "id": "8TXDk-isqLE ",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/8TXDk-isqLE /hqdefault.jpg"
+   },
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 920,
+   "url": "kimi-todoke-season-2-sub-indo/",
+   "judul": "Kimi ni Todoke Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/31/series-920-anilist-9656-103717-ccf61517.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a016016fb03f5b49.png",
+   "updated": 1723160824,
+   "batch": 1,
+   "studio": "Production I.G",
+   "sinopsis": "Memasuki tahun kedua SMA, Sawako Kuronuma dan teman-temannya kembali berada di kelas yang sama. Hari-hari Sawako yang perlahan mulai dipenuhi kehangatan pun kembali berlanjut, terutama bersama Kazehaya yang selalu membuatnya berdebar sekaligus gugup.\n\nNamun suasana kelas berubah ketika seorang siswa laki-laki pindahan duduk tepat di sebelah Sawako dan menunjukkan ketertarikan padanya. Kehadirannya memicu gelombang perasaan baru, kesalahpahaman, dan ujian yang tak terduga. Di tengah semuanya, Sawako dan Kazehaya harus mencari cara untuk tetap saling memahami dan melangkah maju. Termasuk episode 0, Kataomoi/A Crush.",
+   "score": "7.9",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 12, 2011",
+   "genre": [
+    "Drama",
+    "Romance",
+    "School",
+    "Shoujo",
+    "Slice Of Life"
+   ],
+   "titleAlt": {
+    "english": "Kimi ni Todoke: From Me to You Season 2",
+    "native": "君に届け 2ND SEASON",
+    "romaji": "Kimi ni Todoke 2ND SEASON"
+   },
+   "titleSynonyms": [
+    "Reaching You 2nd Season",
+    "Llegando a ti: Temporada 2"
+   ],
+   "relations": [
+    {
+     "id": 6045,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 33378,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 10536,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 168872,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "9aRQlHYaluU",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/9aRQlHYaluU/hqdefault.jpg"
+   },
+   "color": "#f18635",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 192,
+   "url": "zombieland-the-saga-subtitle-indonesia/",
+   "judul": "Zombieland Saga",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/12/series-192-anilist-103871-142253-71ff6b18.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a65007467555744a.png",
+   "updated": 1733999891,
+   "batch": 1,
+   "studio": "MAPPA",
+   "sinopsis": "Pagi yang biasa, musik yang akrab, dan kehidupan yang berjalan normal. Namun kedamaian tujuh gadis ini seketika runtuh ketika mereka dihadapkan pada sesuatu yang tak pernah mereka bayangkan: para zombie. Terlempar ke dalam dunia yang menakjubkan sekaligus mengerikan, mereka dipaksa menghadapi kenyataan yang sama sekali tidak mereka inginkan.\n\nDi tengah kekacauan itu, hanya satu tekad yang menyatukan mereka: “Kami ingin hidup.” Dari sinilah sebuah saga dimulai, saat ketujuh gadis ini berjuang melampaui batas demi meraih sebuah keajaiban, dalam anime orisinal penuh kejutan dengan gaya zombie yang terasa segar dan berbeda.",
+   "score": "7.4",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 4, 2018",
+   "genre": [
+    "Action",
+    "Horror",
+    "Supernatural"
+   ],
+   "titleAlt": {
+    "english": "ZOMBIE LAND SAGA",
+    "native": "ゾンビランドサガ",
+    "romaji": "Zombie Land Saga"
+   },
+   "titleSynonyms": [
+    "Zombieland Saga",
+    "佐贺偶像是传奇",
+    "Зомбилэнд-Сага"
+   ],
+   "relations": [
+    {
+     "id": 104714,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 110733,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 121035,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 132552,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 145309,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 145433,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 154006,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 185189,
+     "relationType": "OTHER"
+    }
+   ],
+   "trailer": {
+    "id": "O3VO4zinUOI",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/O3VO4zinUOI/hqdefault.jpg"
+   },
+   "color": "#f1ae43",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 152384,
+   "url": "phantasy-star-online-2-the-animation",
+   "judul": "Phantasy Star Online 2 The Animation",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/5/78120l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c2d82a5a164ec067.png",
+   "updated": 1771064128,
+   "batch": 0,
+   "studio": "Telecom Animation Film",
+   "sinopsis": "Pada tahun 2027, video game Phantasy Star Online 2 sedang populer di Seiga Academy. Setiap siswa mengikuti tren ini—kecuali Itsuki Tachibana, siswa berpengetahuan luas yang tidak bermain video game. Karena popularitasnya, game ini sedang ditinjau di Akademi Seiga untuk melihat apakah berdampak negatif pada siswa. Akibatnya,\r\nHal ini menyebabkan Itsuki menarik perhatian Rina Izumi, ketua OSIS perfeksionis yang ingin membuktikan bahwa permainan tersebut tidak bisa disalahkan. \r\n\r\nUntuk mencapai tujuannya, Rina merekrut Itsuki sebagai wakil ketua OSIS dan menugaskannya untuk belajar bermain game sambil menjaga nilainya tetap tinggi.\r\nSekarang diwajibkan untuk melaporkan temuan hariannya tentang game tersebut kepada Rina dan menganalisis manfaatnya, Itsuki memikul nasib Phantasy Star Online 2 di tangannya.",
+   "score": "6.3",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "8 Januari 2016",
+   "genre": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 108358,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 109280,
+     "relationType": "OTHER"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 151065,
+   "url": "dragon-ball-z-movie-14-kami-to-kami",
+   "judul": "Dragon Ball Z Movie 14: Kami to Kami",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1734/93678l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/813cd07080a23aab.png",
+   "updated": 1768964666,
+   "batch": 0,
+   "studio": "Toei Animation",
+   "sinopsis": "Setelah mengalahkan musuh besar, Gokuu Son dan teman-temannya hidup damai di Bumi. Sementara itu, di luar angkasa, Beerus, Dewa Penghancur, terbangun dari tidur panjangnya setelah bermimpi tentang entitas yang dikenal sebagai Super Saiyan God. Dengan bantuan asistennya, Whis, Beerus mencari makhluk kuat ini, karena ia ingin melawan lawan yang sepadan. Setelah mengetahui bahwa planet asal Saiyan telah hancur, ia melacak Saiyan yang tersisa di Bumi, khususnya mencari Gokuu.\r\n\r\nHanya pernah mendengar tentang Super Saiyan God dalam legenda, Gokuu dan rekan-rekannya memanggil Shen Long, Naga Abadi, yang ternyata takut pada Beerus. Setelah mengetahui rahasia Super Saiyan God, pertempuran sengit antara Gokuu dan Beerus dimulai, yang kekuatannya yang luar biasa membahayakan Bumi.",
+   "score": "7.42",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "30 Maret 2013",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150759,
+   "url": "araiguma-calcal-dan",
+   "judul": "Araiguma Calcal-dan",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1016/149942l.jpg",
+   "image_loading": "N/A",
+   "updated": 1768211961,
+   "batch": 0,
+   "studio": "Nippon Animation",
+   "sinopsis": "Sebuah anime slice of life berdurasi pendek tentang sekelompok agen rahasia berwujud rakun yang bekerja di kantor. Setiap episode menampilkan lelucon baru.",
+   "score": "6.02",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "04 April 2025",
+   "genre": [
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 2576,
+     "relationType": "PARENT"
+    }
+   ],
+   "color": "",
+   "total_episode": 24,
+   "episodes": null
+  },
+  {
+   "id": 152281,
+   "url": "twin-martial-souls",
+   "judul": "Twin Martial Souls",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/02/b085f282b398d334.webp",
+   "image_loading": "N/A",
+   "updated": 1773816270,
+   "batch": 0,
+   "studio": "Soyep",
+   "sinopsis": "Lin Fan, seorang pemuda berbakat dari keluarga terhormat di Kabupaten Dalin, dulunya terpilih sebagai penerima Token Kebanggaan Langit. Namun, hidupnya berubah drastis saat tunangannya mengkhianatinya, mencuri Martial Soulnya, dan membuatnya lumpuh. Di tengah keputusasaan, sebuah iblis misterius tiba-tiba merasukinya. Hal itu membangkitkan kembali Martial Soulnya yang hilang dan memberinya tubuh langka dengan dua Martial Soul. Sejak saat itu, Lin Fan memulai perjalanan bangkit dan membalas dendam, dimulai dari kota kecil di daerahnya hingga menembus dunia yang luas dan penuh tantangan di langit.",
+   "score": "8.00",
+   "type": "Donghua",
+   "status": "Completed",
+   "rilis": "Jul 23, 2025",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "color": "",
+   "total_episode": 56,
+   "episodes": null
+  },
+  {
+   "id": 149246,
+   "url": "alice-gear-aegis-doki-actress-darake-no-mermaid-grand-prix",
+   "judul": "Alice Gear Aegis: Doki! Actress Darake no Mermaid Grand Prix",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1039/116828.jpg",
+   "image_loading": "N/A",
+   "updated": 1734084863,
+   "batch": 0,
+   "studio": "Nomad",
+   "sinopsis": "Adaptasi anime dari game menembak ponsel pintar 3D Alice Gear Aegis oleh pengembang COLOPL.",
+   "score": "5.54",
+   "type": "OVA",
+   "status": "Completed",
+   "rilis": "Sep 15, 2021",
+   "genre": [
+    "Action"
+   ],
+   "relations": [
+    {
+     "id": 144188,
+     "relationType": "PARENT"
+    }
+   ],
+   "color": "",
+   "total_episode": 3,
+   "episodes": null
+  },
+  {
+   "id": 152554,
+   "url": "murai-no-koi",
+   "judul": "Murai no Koi",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1260/144801l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/61ff124de1f5add1.jpg",
+   "updated": 1771758247,
+   "batch": 0,
+   "studio": "J.C.Staff",
+   "sinopsis": "Murai adalah siswa kelas dua di SMA Takebe Gakuen yang terdaftar di program persiapan kuliah. Guru wali kelasnya, Tanaka, memanggilnya ke kantornya setelah ia menyatakan bahwa rencananya setelah lulus SMA adalah menikahinya. Tanaka menolak Murai, mengatakan bahwa ia tidak akan pernah tertarik pada anak laki-laki dengan rambut panjang dan hitam. Diam-diam sebagai seorang otaku, ia hanya menyukai Hitotose, karakter dari gim video otome. Keesokan harinya, Murai muncul di hadapan Tanaka sebagai orang yang berubah. Setelah memotong rambutnya pendek dan mewarnainya pirang, Murai tampak persis seperti Hitotose yang dicintainya. Tanaka tidak dapat menyembunyikan keterkejutannya atas perubahan mendadak ini dan mencoba menjauhkan diri dari Murai, sementara Murai terus berusaha untuk merayu gurunya.",
+   "score": "7.52",
+   "type": "ONA",
+   "status": "Completed",
+   "rilis": "04 September 2024",
+   "genre": [
+    "Comedy",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 130256,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 1336,
+   "url": "ryuugajou-nanana-maizoukin-sub-indo/",
+   "judul": "Ryuugajou Nanana no Maizoukin",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/07/series-1336-anilist-20556-212109-894c1c77.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/028f3e1e07b5a5a3.png",
+   "updated": 1691516519,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "“Aku akan membangun tempat di mana anak muda bisa menantang diri untuk meraih mimpi apa pun!” Berangkat dari gagasan unik Nanana Ryugajou, tujuh siswa jenius yang dikenal sebagai GREAT 7 menciptakan Pulau Nanae, sebuah pulau buatan yang dirancang sebagai zona khusus pelajar. Dua belas tahun kemudian, pulau itu berkembang pesat dengan populasi 100.000 jiwa, dan sebagian besarnya adalah siswa yang datang untuk mengejar ambisi mereka.\n\nDi tengah hiruk-pikuk pulau tersebut, Jugo Yama, siswa SMA yang baru pindah setelah diputus hubungan oleh ayahnya, berharap bisa hidup tenang sendirian. Namun semuanya berubah ketika di apartemennya ia bertemu arwah Nanana, sang pendiri yang terbunuh sepuluh tahun lalu, dan kini menjadi “teman sekamar” yang tak biasa. Dari sinilah Jugo terseret ke petualangan menelusuri reruntuhan Pulau Nanae, memecahkan teka-teki, dan memburu harta legendaris yang dikenal sebagai Koleksi Nanana, sambil menghadapi permainan strategi dan adu kecerdikan dengan orang-orang luar biasa yang ia temui.",
+   "score": "6.8",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": [],
+   "titleAlt": {
+    "english": "Nanana's Buried Treasure",
+    "native": "龍ヶ嬢七々々の埋蔵金",
+    "romaji": "Ryuugajou Nanana no Maizoukin"
+   },
+   "titleSynonyms": [
+    "ล่าขุมสมบัติปริศนา นานานะ"
+   ],
+   "relations": [
+    {
+     "id": 13517,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 66733,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 98106,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "CCMShr1Lhfk",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/CCMShr1Lhfk/hqdefault.jpg"
+   },
+   "color": "#e4a15d",
+   "total_episode": 11,
+   "episodes": null
+  },
+  {
+   "id": 1381,
+   "url": "planet-the-with-subtitle-indonesia/",
+   "judul": "Planet With",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/07/series-1381-anilist-101368-214607-8b18601f.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/53b4c0e769770b3e.jpg",
+   "updated": 1733804515,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "Souya Kuroi kerap dihantui mimpi tentang para manusia berkekuatan super yang bertarung melawan naga raksasa di langit. Namun, kenyataan hidupnya tak kalah aneh: setelah kehilangan ingatan selama dua minggu, ia justru tinggal bersama seorang pelayan misterius dan seekor kucing antropomorfik yang menampungnya.\n\nKetika sebuah UFO berbentuk boneka beruang mendekati Sorimasaka City dan berbagai kota besar di dunia, Souya terkejut melihat tujuh pahlawan berkilau warna pelangi melesat untuk menghadangnya, persis seperti dalam mimpinya. Di saat kebingungan itu memuncak, sang pelayan malah mendesaknya keluar dari persembunyian untuk menghadapi para pahlawan dan merebut sumber kekuatan mereka.",
+   "score": "6.9",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": null,
+   "titleAlt": {
+    "english": "Planet With",
+    "native": "プラネット・ウィズ",
+    "romaji": "Planet With"
+   },
+   "relations": [
+    {
+     "id": 101732,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "trailer": {
+    "id": "Dh-j_kBv-B4",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/Dh-j_kBv-B4/hqdefault.jpg"
+   },
+   "color": "#5dbbe4",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 1154,
+   "url": "86-sub-indo/",
+   "judul": "86",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/05/series-1154-anilist-116589-113031-2145f82e.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/5a952a09347044d7.png",
+   "updated": 1767850275,
+   "batch": 1,
+   "studio": "A-1 Pictures",
+   "sinopsis": "Demi menghadapi serangan drone otonom milik Kekaisaran Giad yang dikenal sebagai Legion, Republik San Magnolia menciptakan drone tempur bernama Juggernaut. Namun sebutan “tanpa awak” hanyalah kedok. Di balik kokpitnya, para pilot sebenarnya adalah kaum Eighty-six, kelompok yang dianggap bukan manusia dan diperlakukan tak lebih dari sekadar alat perang.\n\nDi garis depan, Shin, kapten Spearhead Squadron yang semuanya berasal dari Eighty-six, terus bertarung dalam perang yang nyaris tanpa harapan. Dengan tujuan pribadinya yang tak terungkap, ia melangkah maju di medan tempur yang seakan hanya menjanjikan satu akhir.",
+   "score": "8.3",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 11, 2021",
+   "genre": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Military",
+    "Sci-Fi"
+   ],
+   "titleAlt": {
+    "english": "86 EIGHTY-SIX",
+    "native": "86－エイティシックス－",
+    "romaji": "86: Eighty Six"
+   },
+   "titleSynonyms": [
+    "86--EIGHTY-SIX",
+    "86 -เอทตี้ซิกซ์-",
+    "86 ВОСЕМЬДЕСЯТ ШЕСТЬ",
+    "86 -不存在的战区-"
+   ],
+   "relations": [
+    {
+     "id": 98610,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 101606,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 131586,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 164583,
+     "relationType": "SPIN_OFF"
+    }
+   ],
+   "trailer": {
+    "id": "VSdS29SDvn4",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/VSdS29SDvn4/hqdefault.jpg"
+   },
+   "color": "#bbd6f1",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 182,
+   "url": "ansatskyoutsu-subtitle-indonesia/",
+   "judul": "Ansatsu Kyoushitsu",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/12/series-182-anilist-20755-141314-c05c9acb.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/3183887d67137d92.png",
+   "updated": 1746255277,
+   "batch": 1,
+   "studio": "Lerche",
+   "sinopsis": "Murid-murid kelas 3-E mendapat misi yang mustahil: membunuh wali kelas mereka sebelum kelulusan. Sang guru bukan manusia biasa, melainkan monster bertentakel yang sudah menghancurkan bulan dan mengancam akan memusnahkan Bumi jika dalam setahun tak ada yang berhasil menghabisinya.\n\nMasalahnya, target mereka bisa melaju hingga Mach 20 dan nyaris tak tersentuh. Di tengah latihan membunuh yang makin serius, kelas “buangan” ini justru mulai menemukan sesuatu yang tak terduga: mungkin dialah guru terbaik yang pernah mereka miliki.",
+   "score": "7.9",
+   "type": "BD",
+   "status": "Completed",
+   "rilis": "10 Januari 2015",
+   "genre": [
+    "Action",
+    "Comedy",
+    "School",
+    "Shounen"
+   ],
+   "titleAlt": {
+    "english": "Assassination Classroom",
+    "native": "暗殺教室",
+    "romaji": "Ansatsu Kyoushitsu"
+   },
+   "titleSynonyms": [
+    "כיתת ההתנקשות",
+    "فصل الاغتيال",
+    "Klasa skrytobójców"
+   ],
+   "relations": [
+    {
+     "id": 69883,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21170,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 21303,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 21864,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 101102,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 97985,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 19759,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 198373,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "trailer": {
+    "id": "vAuTJFzjNLs",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/vAuTJFzjNLs/hqdefault.jpg"
+   },
+   "color": "#f1e45d",
+   "total_episode": 22,
+   "episodes": null
+  },
+  {
+   "id": 152963,
+   "url": "towa-no-quon-5-souzetsu-no-raifuku",
+   "judul": "Towa no Quon 5: Souzetsu no Raifuku",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/34343l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b0f30534090db48f.png",
+   "updated": 1773616157,
+   "batch": 0,
+   "studio": "Bones",
+   "sinopsis": "Dengan terancamnya keamanan Fantasium Gardens dan hilangnya Quon Mitsuchi, masa depan para Attractor menjadi semakin tidak pasti. Saat mereka mati-matian melarikan diri dari anggota Custos, mereka bertanya-tanya apa yang akan terjadi selanjutnya dan apakah pengorbanan yang telah mereka lakukan untuk sampai sejauh ini sepadan. Sementara itu, terungkapnya bahwa Air Mata Waktu tersembunyi di bawah Fantasium Gardens mengubah pemahaman semua orang tentang status quo.",
+   "score": "7.47",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "05 November 2011",
+   "genre": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 10715,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 10717,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 57823,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 151200,
+   "url": "doraemon-movie-26-nobita-no-kyouryuu-2006",
+   "judul": "Doraemon Movie 26: Nobita no Kyouryuu 2006",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/9/72431l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/f88872e284b32c1a.png",
+   "updated": 1769142550,
+   "batch": 0,
+   "studio": "Shin-Ei Animation",
+   "sinopsis": "Nobita secara tidak sengaja menemukan telur dinosaurus yang telah menjadi fosil, dan dengan bantuan peralatan Doraemon, mereka menetaskan telur tersebut dan mulai membesarkan dinosaurus. Menyadari bahwa mereka tidak dapat memelihara dinosaurus itu selamanya, Nobita terpaksa mengirimnya kembali ke zaman prasejarah di mana sekelompok pemburu dari masa depan mengancam akan membahayakan dinosaurus. Bertekad untuk menyelamatkan dinosaurus dari cengkeraman para pemburu, Doraemon dan kawan-kawan kembali ke masa lalu dan memulai petualangan prasejarah.",
+   "score": "7.65",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "04 Maret 2006",
+   "genre": [
+    "Adventure",
+    "Comedy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150964,
+   "url": "dc-da-capo",
+   "judul": "D.C.: Da Capo",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/4/73936l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a5f919ab24941503.png",
+   "updated": 1768724393,
+   "batch": 0,
+   "studio": "feel.",
+   "sinopsis": "Hatsunejima penuh dengan misteri—salah satunya adalah pohon sakura yang tak pernah layu di kota itu, yang konon dapat mengabulkan keinginan yang paling tulus. Ada juga desas-desus tentang orang-orang yang memiliki kekuatan supranatural, seperti Junichi Asakura, yang dapat melihat mimpi orang lain dan menciptakan permen dari ketiadaan. Bersama saudara perempuannya, Nemu, ia menikmati hidup damai dengan teman-temannya di Akademi Kazami, tetapi memilih untuk merahasiakan identitasnya.\r\n\r\nKehidupan sekolahnya yang tenang terhenti ketika ia mengetahui bahwa teman masa kecilnya, Sakura Yoshino, telah kembali dari Amerika setelah enam tahun. Ia berada di sana untuk satu tujuan: untuk memenuhi janji yang telah ia buat sejak lama dengan Junichi. Namun, tak seorang pun tahu bahwa kemunculan Sakura akan mengubah hidup semua orang—baik untuk kebaikan maupun keburukan.",
+   "score": "6.7",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "05 Juli 2003",
+   "genre": [
+    "Drama",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 291,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 9393,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 9353,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 82339,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 33052,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 82345,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 26,
+   "episodes": null
+  },
+  {
+   "id": 153087,
+   "url": "vampire-knight-season-2",
+   "judul": "Vampire Knight Season 2",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/10075l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/c354e124fe99b37b.png",
+   "updated": 1774239647,
+   "batch": 0,
+   "studio": "Studio Deen",
+   "sinopsis": "Ketika Zero Kiryuu yang hilang kembali ke Akademi Cross, Yuuki Cross merasa lega melihatnya selamat, tetapi mendapati bahwa Zero telah berubah dalam banyak hal. Akibat pilihan yang telah ia buat, Zero dihantui oleh penglihatan-penglihatan, dan ia berusaha mengungkap alasan di baliknya—tanpa menyadari bahwa jawabannya mungkin jauh lebih dekat daripada yang ia kira.\r\n\r\nTak lama kemudian, Yuuki juga mulai disiksa oleh halusinasi mengerikan, dan ia mencari penjelasan tentang masa lalunya yang diselimuti misteri dari satu-satunya orang yang dapat memberikan kejelasan: vampir berdarah murni Kaname Kuran, yang paling dekat di hatinya. Tetapi apa yang akan terjadi ketika kebenaran akhirnya terungkap?",
+   "score": "7.06",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "07 Oktober 2008",
+   "genre": [
+    "Drama",
+    "Mystery",
+    "Romance",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 3457,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 30618,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 150522,
+   "url": "mofa-fannaoi-sub-indo",
+   "judul": "Mofa Gongzhu de Xiao Fannao",
+   "cover": "https://i0.wp.com/otakudesu.blog/wp-content/uploads/2025/09/Who-Made-Me-a-Princess-Subtitle-Indonesia.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/3e0d9502080324b8.png",
+   "updated": 1774334125,
+   "batch": 0,
+   "studio": "Colored Pencil Animation",
+   "sinopsis": "Athanasia de Alger Obelia, satu-satunya putri sah Kekaisaran Obelian, membangkitkan ingatan tentang kehidupan sebelumnya; dari ingatan itu, ia melihat masa depan di mana ia akan mati di tangan ayahnya, Kaisar Claude. Meskipun tatapan Claude penuh kasih sayang kepada kakak perempuan Athanasia, Jennette Margarita, ia hanya memandang Athanasia dengan acuh tak acuh dan membiarkannya merindukan cinta ayahnya.\r\n\r\nUntuk menghindari nasib yang menantinya, Athanasia kecil bertekad untuk melarikan diri dari istana ketika ia dewasa dan, sementara itu, menghindari pertemuan dengan ayahnya dengan segala cara. Namun, jalan mereka bertemu bertahun-tahun sebelum takdirnya, dan Athanasia muda mendapati dirinya berada di bawah belas kasihan keinginan Claude yang tampaknya berubah-ubah. Tetapi satu emosi yang ia harapkan, ketidakpedulian, tidak pernah terlihat di wajah ayahnya. Dengan seorang ayah yang kini menganggapnya sebagai keluarga, Athanasia berusaha untuk tumbuh menjadi putri mahkota yang pantas—tetapi visi suramnya mungkin masih akan menjadi kenyataan.",
+   "score": "7.68",
+   "type": "ONA",
+   "status": "Ongoing",
+   "rilis": "Sep 28, 2025",
+   "genre": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "relations": [
+    {
+     "id": 107521,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 16,
+   "episodes": null
+  },
+  {
+   "id": 1274,
+   "url": "gamers-subtitle-indonesia/",
+   "judul": "Gamers!",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/06/series-1274-anilist-97766-133031-9f617e5d.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/07267129213a3f32.png",
+   "updated": 1733931751,
+   "batch": 1,
+   "studio": "Pine Jam",
+   "sinopsis": "Keita Amano punya satu obsesi sederhana: bermain game. Entah di ponsel atau konsol, ia selalu tenggelam dalam dunia video game. Suatu hari, Karen Tendou, presiden klub game yang populer dan memesona, mengundangnya bergabung, tawaran yang seharusnya sulit ditolak.\n\nNamun Keita justru menolak, membuat Karen terpukul dan penasaran. Sejak saat itu, Karen menjadikan mendekati Keita sebagai “misi” barunya. Masalahnya, perhatian pada Keita ternyata tidak datang dari Karen saja, dan hidup Keita yang tadinya tenang mulai berubah dengan cara yang tak ia duga.",
+   "score": "6.5",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jul 13, 2017",
+   "genre": [
+    "Comedy",
+    "Romance",
+    "School"
+   ],
+   "titleAlt": {
+    "english": "GAMERS!",
+    "native": "ゲーマーズ!",
+    "romaji": "Gamers!"
+   },
+   "titleSynonyms": [
+    "Gamers! Amano Keita to Seishun Continue",
+    "Gamers! Keita Amano and youth continue"
+   ],
+   "relations": [
+    {
+     "id": 94309,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 98786,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "trailer": {
+    "id": "UBq2wniqUOo",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/UBq2wniqUOo/hqdefault.jpg"
+   },
+   "color": "#f1d635",
+   "total_episode": 12,
+   "episodes": null
+  },
+  {
+   "id": 1404,
+   "url": "new-on-game-subtitle-indonesia/",
+   "judul": "New Game!",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/09/series-1404-anilist-21455-132452-5c9a9e50.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/91cdb26e8817a0cd.png",
+   "updated": 1733806184,
+   "batch": 1,
+   "studio": "N/A",
+   "sinopsis": "Baru lulus SMA, Aoba Suzukaze yang berusia 18 tahun memulai hari pertamanya di pekerjaan impian. Ia bergabung dengan tim desain karakter di Eagle Jump, studio yang membuat gim favoritnya. Dengan semangat besar dan mata berbinar, Aoba akhirnya melangkah ke dunia yang selama ini hanya ia kagumi dari layar.\n\nNamun, kehidupan kantor ternyata tidak semudah yang dibayangkan, apalagi untuk pemula yang masih kikuk. Dari hari pertama yang canggung hingga menghadapi tantangan demi tantangan dalam proyek gim pertamanya, Aoba harus belajar banyak hal dengan cepat. Untungnya, ketulusan dan tekadnya perlahan meluluhkan rekan kerja yang unik, dan tanpa disadari, ia mulai menemukan tempatnya di tim.",
+   "score": "7.4",
+   "type": "N/A",
+   "status": "N/A",
+   "rilis": "N/A",
+   "genre": [],
+   "titleAlt": {
+    "english": "NEW GAME!",
+    "native": "NEW GAME!",
+    "romaji": "NEW GAME!"
+   },
+   "titleSynonyms": [
+    "Новая игра!"
+   ],
+   "relations": [
+    {
+     "id": 85697,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97637,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "-5jO-orwaQE",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/-5jO-orwaQE/hqdefault.jpg"
+   },
+   "color": "#6bc9d6",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 153633,
+   "url": "over-drive",
+   "judul": "Over Drive",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/3/89534l.jpg",
+   "image_loading": "N/A",
+   "updated": 1775627633,
+   "batch": 0,
+   "studio": "Xebec",
+   "sinopsis": "Mikoto Shinozaki adalah seorang siswa SMA yang kurang memiliki kesadaran sosial. Selain itu, karena penampilannya yang berantakan dan rendah diri, ia mudah menjadi sasaran perundungan. Terlepas dari itu, setiap kemalangan yang menimpa Mikoto sebagian adalah kesalahannya sendiri—setidaknya, itulah yang diyakini Yuki Fukuzawa, gadis paling populer di kelas. Dengan asumsi ini, Yuki mengajak Mikoto untuk bergabung dengan klub sepeda sekolah, dengan harapan ia dapat memperbaiki diri dan mendapatkan teman baru. Termotivasi oleh perasaannya terhadap Yuki, Mikoto tidak punya alasan untuk menolak tawarannya—kecuali fakta bahwa ia tidak tahu cara mengendarai sepeda.\r\n\r\nMeskipun ia bahkan tidak menguasai dasar-dasarnya, Mikoto tidak bisa melupakan bayangan dirinya di atas sepeda. Akhirnya, ia menyerah pada rasa ingin tahunya dan menyelinap ke halaman sekolah pada malam hari untuk berlatih. Inilah awal perjalanan Mikoto saat ia mengayuh sepedanya melalui dunia bersepeda yang luas, di mana pemandangan hidupnya berubah dengan cara yang tidak pernah ia bayangkan sebelumnya.",
+   "score": "7.52",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "04 April 2007",
+   "genre": [
+    "Sports"
+   ],
+   "relations": [
+    {
+     "id": 32720,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 26,
+   "episodes": null
+  },
+  {
+   "id": 150407,
+   "url": "kowloon-generic-romance-sub-indo",
+   "judul": "Kowloon Generic Romance",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1719/150050l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/fa8f279d8de5e62d.png",
+   "updated": 1779761713,
+   "batch": 0,
+   "studio": "Arvo Animation",
+   "sinopsis": "Dengan lampu jalan yang berkelap-kelip, gang-gang belakang yang berjamur, dan penduduk yang berisik, Kota Bertembok Kowloon Kedua, meskipun kumuh seperti pendahulunya yang sudah dihancurkan, membangkitkan nostalgia khusus yang membuat penduduknya merasa terpikat. Di tengah tembok lanskap yang memudar namun dicintai ini, hiduplah Reiko Kujirai, seorang agen real estat berusia 32 tahun yang sangat mencintai rekan kerjanya, Hajime Kudou, yang dua tahun lebih muda darinya. Meskipun mereka memiliki perbedaan, keduanya cukup akur untuk menikmati kegembiraan kota bertembok bersama.\r\n\r\nNamun, semuanya mulai berantakan ketika Kudou, setengah tertidur, tiba-tiba mencium Kujirai—seolah membalas perasaan yang belum ia akui. Tetapi ketika Kudou menjelaskan bahwa ia salah mengira Kujirai sebagai orang lain, Kujirai mendapati dirinya terseret ke dalam serangkaian peristiwa yang membawanya ke masa lalu yang tidak dapat diingatnya.",
+   "score": "7.34",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "05 April 2025",
+   "genre": [
+    "Mystery",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 112544,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null
+  },
+  {
+   "id": 151815,
+   "url": "mahou-shoujo-lyrical-nanoha-the-movie-1st",
+   "judul": "Mahou Shoujo Lyrical Nanoha: The Movie 1st",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1058/94433l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/cf66f53b023e1a26.jpg",
+   "updated": 1770689043,
+   "batch": 0,
+   "studio": "Seven Arcs",
+   "sinopsis": "Nanoha Takamachi, siswa kelas tiga biasa, mencintai keluarga dan teman-temannya lebih dari apapun. Suatu hari, setelah mengalami mimpi aneh di mana seekor musang terluka, dia melihat musang yang sama di kehidupan nyata dan menyelamatkannya. Musang itu ternyata adalah Yuuno Scrya,\r\nseorang penyihir dari dunia lain yang mencoba menangkap 21 Benih Permata yang tersebar sebelum menyebabkan kerusakan serius pada alam semesta. Yuuno tidak cukup kuat untuk menangkap benih Permata sendirian, jadi dia memberi Nanoha perangkat cerdas \"Raising Heart\" dan mulai melatihnya sebagai penyihir.  \r\n\r\nSayangnya,\r\nBenih Permata yang kuat menarik mereka yang mempunyai niat buruk. Penyihir lain, Fate Testarossa, sangat ingin mengumpulkan benih untuk tujuan yang tidak diketahui dan menyeramkan, meskipun tatapan serius di matanya membuat Nanoha berpikir bahwa Takdir lebih dari yang terlihat. Mahou Shoujo Lyrical Nanoha: The Movie 1st merupakan penceritaan kembali serial aslinya,\r\nyang menceritakan kisah dua penyihir muda dan bagaimana emosi mereka yang kuat membentuk tindakan mereka.",
+   "score": "7.86",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "23 Januari 2010",
+   "genre": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "relations": [
+    {
+     "id": 10153,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 46872,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 76,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 209159,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 89876,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  }
+ ],
+ "timestamp": 1796830556,
+ "_note": "diambil ulang utuh 2026-12-09 (aturan sampel baru): 100 item (limit=100), tanpa potongan dan tanpa penyamaran"
+}

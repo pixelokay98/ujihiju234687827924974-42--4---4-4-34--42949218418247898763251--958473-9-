@@ -1,0 +1,283 @@
+{
+  "created": "2026-12-09T02:44:47.791Z",
+  "count": 4702026,
+  "offset": 0,
+  "release-groups": [
+    {
+      "id": "8e56f05c-d6fc-3ab7-b968-cba52c1733bb",
+      "type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "score": 100,
+      "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "artist-credit-id": "5b835ada-9d61-3ad3-9117-e78bdc13f2d2",
+      "count": 1,
+      "title": "In Your Wildest Dreams",
+      "first-release-date": "1997",
+      "primary-type": "EP",
+      "artist-credit": [
+        {
+          "name": "Whiskeytown",
+          "artist": {
+            "id": "fdb40275-50df-4894-8481-573e86956e81",
+            "name": "Whiskeytown",
+            "sort-name": "Whiskeytown",
+            "aliases": [
+              {
+                "sort-name": "Whiskytown",
+                "name": "Whiskytown",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "fca91f6a-558f-4249-95cf-5cf5ddc1c489",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "In Your Wildest Dreams",
+          "status": "Official"
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "alternative country"
+        }
+      ]
+    },
+    {
+      "id": "714c1217-d4dc-3878-ad5f-c14d0dd55fc7",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "score": 100,
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "artist-credit-id": "c5b949a4-d3d6-3732-9793-7ac2c4002ff3",
+      "count": 1,
+      "title": "The Story of Dave Dee",
+      "primary-type": "Album",
+      "secondary-types": [
+        "Compilation"
+      ],
+      "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ],
+      "artist-credit": [
+        {
+          "name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+          "artist": {
+            "id": "dbd34abc-6c52-4850-bf73-7abaa146b621",
+            "name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+            "sort-name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+            "aliases": [
+              {
+                "sort-name": "Davy Dee, Dozy, Beaky, Mick & Tich",
+                "name": "Davy Dee, Dozy, Beaky, Mick & Tich",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee, Dozy, Beaky, Mitch & Tich",
+                "name": "Dave Dee, Dozy, Beaky, Mitch & Tich",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee, Dozy,Beaky, Mick and Tich",
+                "name": "Dave Dee, Dozy,Beaky, Mick and Tich",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee, Dozy, Beaky Mick & Titch",
+                "name": "Dave Dee, Dozy, Beaky Mick & Titch",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee, Dozy, Beaky, Mick & Titch",
+                "name": "Dave Dee, Dozy, Beaky, Mick & Titch",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave, Dee, Dozy, Beaky, Mick and Tich",
+                "name": "Dave, Dee, Dozy, Beaky, Mick and Tich",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee, Dozy, Beaky, Mich & Tich",
+                "name": "Dave Dee, Dozy, Beaky, Mich & Tich",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dave Dee & Co.",
+                "name": "Dave Dee & Co.",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "DD, D, B, M & T",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "DD, D, B, M & T",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "D. D., D, B, M & T",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "D. D., D, B, M & T",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "8294cc73-d0f2-4e19-a845-b2f647d244a4",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "The Story of Dave Dee",
+          "status": "Official"
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "rock/pop"
+        }
+      ]
+    },
+    {
+      "id": "d2a7c31f-93fb-3c55-8005-a982eac23eeb",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "score": 100,
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "artist-credit-id": "6b80d591-b1a4-32ab-ae64-7299cfc4c1c2",
+      "count": 1,
+      "title": "168",
+      "primary-type": "Album",
+      "artist-credit": [
+        {
+          "name": "Simcoe Street Mob",
+          "artist": {
+            "id": "106da0d5-abf9-403f-b473-549d9e3fbd53",
+            "name": "Simcoe Street Mob",
+            "sort-name": "Simcoe Street Mob"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "efaff22d-19e7-46b7-be46-c1f4add7dde9",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "168",
+          "status": "Official"
+        }
+      ]
+    },
+    {
+      "id": "216bdd86-d144-3d1a-b798-a79b4dcf3271",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "score": 100,
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "artist-credit-id": "72637a12-bd41-3870-bde5-72ef3241baf2",
+      "count": 1,
+      "title": "Ihanaa Leijonat, ihanaa",
+      "first-release-date": "1999",
+      "primary-type": "Single",
+      "artist-credit": [
+        {
+          "name": "A-Tyyppi",
+          "artist": {
+            "id": "8002482f-a994-4786-920b-5372dd40acf9",
+            "name": "A-Tyyppi",
+            "sort-name": "A-Tyyppi"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "627481da-905d-486a-ba38-e61a24b21fab",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Ihanaa Leijonat, ihanaa",
+          "status": "Official"
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "electronic"
+        },
+        {
+          "count": 1,
+          "name": "euro house"
+        }
+      ]
+    },
+    {
+      "id": "a595c87d-380d-3fae-8854-f4aa708d4176",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "score": 100,
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "artist-credit-id": "c6abae5a-f66a-3e6b-892f-738aa64f07f3",
+      "count": 1,
+      "title": "Goodbye Little Rose",
+      "first-release-date": "2005",
+      "primary-type": "Single",
+      "artist-credit": [
+        {
+          "name": "The Little Flames",
+          "artist": {
+            "id": "d75f97e2-ed2e-4909-ab65-535f13446f86",
+            "name": "The Little Flames",
+            "sort-name": "Little Flames, The"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "18facbe0-a779-4dc5-b958-70a0a39c9450",
+          "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+          "title": "Goodbye Little Rose",
+          "status": "Promotion"
+        }
+      ]
+    }
+  ]
+}

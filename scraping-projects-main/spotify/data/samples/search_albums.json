@@ -1,0 +1,75 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "release_date": "2023-07-19",
+     "spotify_uri": "spotify:album:7B6O898MNj77H9ShHbrpCK",
+     "spotify_url": "https://open.spotify.com/album/7B6O898MNj77H9ShHbrpCK?si=hYLjlT2YRVu6FZHvrnRuTA",
+     "subtitle": "JMSN",
+     "title": "Love Me",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2006-11-17",
+     "spotify_uri": "spotify:album:1Ye7yrA7vAlQnoooj8yDXb",
+     "spotify_url": "https://open.spotify.com/album/1Ye7yrA7vAlQnoooj8yDXb?si=iKocNXQwQYmTKbv0SektEA",
+     "subtitle": "The Beatles",
+     "title": "Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2013-10-17",
+     "spotify_uri": "spotify:album:48aNxerOupoy4EbC0el0l8",
+     "spotify_url": "https://open.spotify.com/album/48aNxerOupoy4EbC0el0l8?si=q5c3Q2qYT9mDmiaFYnTiGA",
+     "subtitle": "BESTie",
+     "title": "Love Options",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2025-08-13",
+     "spotify_uri": "spotify:album:4NPsgrwsaqIrY9ZBX97o21",
+     "spotify_url": "https://open.spotify.com/album/4NPsgrwsaqIrY9ZBX97o21?si=kHRcL6w5SIuaA0yh2m5NIg",
+     "subtitle": "Farizki",
+     "title": "Love (Amapiano)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2014-08-22",
+     "spotify_uri": "spotify:album:42j6ji8hAqwHUpvw2H08SU",
+     "spotify_url": "https://open.spotify.com/album/42j6ji8hAqwHUpvw2H08SU?si=ssak44iITbavF2NR56M3Ng",
+     "subtitle": "Ariana Grande, The Weeknd",
+     "title": "Love Me Harder",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Albums",
+   "total_items": 1
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

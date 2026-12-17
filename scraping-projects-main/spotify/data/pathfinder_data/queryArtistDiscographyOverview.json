@@ -1,0 +1,26 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "discography": {
+    "albums": {
+     "totalCount": 34
+    },
+    "all": {
+     "totalCount": 115
+    },
+    "compilations": {
+     "totalCount": 1
+    },
+    "singles": {
+     "totalCount": 80
+    }
+   },
+   "id": "06HL4z0CvFAxyc27GXpf02",
+   "profile": {
+    "name": "Taylor Swift"
+   },
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ }
+}

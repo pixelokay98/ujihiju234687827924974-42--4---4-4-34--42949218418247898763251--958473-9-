@@ -1,0 +1,75 @@
+{
+ "responseContext": {
+  "visitorData": "CgsyQ3NRR0Jrc0hsRSiwlMbYBjIKCgJVUxIEGgAgPA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "maxAgeSeconds": 120,
+  "responseId": "IhMI2OnVlsa3mAMVXJrCAR2C5Qcf"
+ },
+ "contents": {
+  "tabbedSearchResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "title": "YT Music",
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         "..."
+        ],
+        "trackingParams": "CAIQui8iEwjY6dWWxreYAxVcmsIBHYLlBx8=",
+        "header": {
+         "chipCloudRenderer": "..."
+        }
+       }
+      },
+      "tabIdentifier": "music_search_catalog",
+      "trackingParams": "CAEQ8JMBGAAiEwjY6dWWxreYAxVcmsIBHYLlBx8="
+     }
+    }
+   ]
+  }
+ },
+ "trackingParams": "CAAQvGkiEwjY6dWWxreYAxVcmsIBHYLlBx_KAQQdzJbJ"
+}

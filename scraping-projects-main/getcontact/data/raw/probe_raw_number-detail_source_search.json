@@ -1,0 +1,696 @@
+{
+  "endpoint": "/v2.8/number-detail",
+  "httpStatus": 200,
+  "meta": {
+    "httpStatusCode": 200,
+    "errorCode": null,
+    "errorMessage": null
+  },
+  "resultKeys": [
+    "tags",
+    "deletedTags",
+    "deletedTagCount",
+    "subscriptionInfo",
+    "deletedTagRequestButton",
+    "verify",
+    "infoBanner",
+    "teaser",
+    "isBlockedBySearchedUser",
+    "adSettings",
+    "tagGroupingEnabled"
+  ],
+  "response": {
+    "meta": {
+      "requestId": "z502-REQ-6b136b2230f01",
+      "httpStatusCode": 200
+    },
+    "result": {
+      "tags": [
+        {
+          "tag": "Dimas",
+          "count": 23,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila",
+          "count": 7,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Tkj",
+          "count": 5,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dimas",
+          "count": 4,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Horree",
+          "count": 4,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dimas Tkj",
+          "count": 3,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Bang Dimas",
+          "count": 3,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas E",
+          "count": 3,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwiladimas",
+          "count": 3,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Jual Akun Gt Ig",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwil Perumahan Slangen",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Demit Gaming",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Akwila",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Gt",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Coc",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dim Pil",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimpil",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wa[]",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wila",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dm",
+          "count": 2,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dimas Bagus Pramono",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Willa Adv Room Cust",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Anakke Pak Mono ()",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dimas (pkl)",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dimas Bp",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Jual Akun Gt",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "D Seller Ml",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wila Jb Ml",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Suntik Sosmed",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas_ch Tkj",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Pushkontak -",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wila Member",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila Dbp",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Tkj¹",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Bro Akwil",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dek Dimas",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Edn",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Ldp",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas New",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Pkl",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Mas Dimas",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Admin Ft",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwil Jb",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwila B",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Bang Dim",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Buyer Jb",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimas Ta",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wila Jb",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Nak Jb",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "D Cs",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Dimasgandeng",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Bloodstrek",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwilll",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "𝙰𝚔𝚠𝚒𝚕𝚊",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Demith",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Kriwil",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Spirit",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wikmal",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Xcopet",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Akwil",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Wa[d]",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Jbgt",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Mmm",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        },
+        {
+          "tag": "Jb",
+          "count": 1,
+          "isNew": false,
+          "removable": false,
+          "askReason": false
+        }
+      ],
+      "deletedTags": [],
+      "deletedTagCount": 0,
+      "subscriptionInfo": {
+        "isPro": false,
+        "proStats": false,
+        "proAds": false,
+        "proWho": false,
+        "proTelco": false,
+        "proTelcoAi": false,
+        "proAIAssistantCalendar": false,
+        "telco": null,
+        "sNumber": null,
+        "proChatgpt": true,
+        "aibots": [],
+        "proBusPro": false,
+        "proSecNum": false,
+        "proPriMod": false,
+        "hasTariff": false,
+        "isTrialUsed": true,
+        "storeProductId": null,
+        "usage": {
+          "secondNumberOutboundCall": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "dailySecondNumberInboundCall": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "secondNumberOutboundSms": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "dailySecondNumberInboundSms": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "search": {
+            "limit": 200,
+            "remainingCount": 200,
+            "showOffer": false,
+            "isColorRed": false,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "numberDetail": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "trustScore": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": false,
+            "isColorRed": true,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "biography": {
+            "limit": 5,
+            "remainingCount": 5,
+            "showOffer": false,
+            "isColorRed": false,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          }
+        },
+        "usageWithPackage": {
+          "free": {
+            "renewDate": "2026-12-31 23:59:59",
+            "list": [
+              {
+                "limit": 200,
+                "remainingCount": 200,
+                "showOffer": false,
+                "isColorRed": false,
+                "showPackages": false,
+                "color": "#F3BD33",
+                "darkColor": "#F3BD33",
+                "type": "search"
+              },
+              {
+                "limit": 5,
+                "remainingCount": 5,
+                "showOffer": false,
+                "isColorRed": false,
+                "showPackages": false,
+                "color": "#36BDC6",
+                "darkColor": "#36BDC6",
+                "type": "biography"
+              }
+            ],
+            "tabName": "Free",
+            "typeName": "Free",
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": "Try Premium"
+            }
+          }
+        },
+        "premiumType": "free",
+        "premiumTypeName": "Free",
+        "showTrustScoreUsage": false,
+        "showTagUsage": true,
+        "showSubscriptionInfo": true,
+        "isMainSubscriptionMenuActive": true,
+        "showSubscriptionPackages": false,
+        "showStatics": false,
+        "showWhoLookedMyProfile": true,
+        "renewDate": "2026-12-31 23:59:59",
+        "receiptStartDate": "2026-12-01 00:00:00",
+        "receiptEndDate": "2026-12-31 00:00:00",
+        "lastPackageText": "There is no higher subscription offer available in your country.",
+        "subsInfoButtonText": null,
+        "subsInfoButtonIntroText": "Get Getcontact Premium now to increase your search limits even more.",
+        "isShowOwnTagShouldPremium": false,
+        "isDisableOwnTagCount": false,
+        "gracePeriod": false
+      },
+      "deletedTagRequestButton": "approved",
+      "verify": null,
+      "infoBanner": false,
+      "teaser": {
+        "active": false
+      },
+      "isBlockedBySearchedUser": false,
+      "adSettings": {
+        "closeAdBtn": true,
+        "showCM": false,
+        "interstitial": null,
+        "native": {
+          "searchDetail": null,
+          "notificationList": null,
+          "newsFeed": null,
+          "searchDetailTags": null,
+          "myTags": null,
+          "notificationListDirect": null,
+          "quickContactsList": null,
+          "numpadTop": null,
+          "searchHistory": null,
+          "callHistory": null,
+          "callerId": null,
+          "searchLimits": null,
+          "settings": null,
+          "callResult": null,
+          "searchWithGtc": null,
+          "spamSettings": null,
+          "removeTag": null
+        },
+        "adOpen": null,
+        "rewardedAd": {
+          "expired_at": 6000,
+          "monthly_capping": 4,
+          "tag_show_time": 6000,
+          "interval": 50,
+          "noFillInterval": 60,
+          "providers": [],
+          "locations": {
+            "blurryPaywall": false
+          }
+        },
+        "socialAd": null
+      },
+      "tagGroupingEnabled": false
+    }
+  }
+}

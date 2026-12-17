@@ -1,0 +1,129 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 226073,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:53iuhJlwXhSER5J2IYYv1W",
+     "spotify_url": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W?si=hDuvI7gwTI2ombMaf1w28g",
+     "subtitle": null,
+     "title": "The Fate of Ophelia",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 225868,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub",
+     "spotify_url": "https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub?si=mgD6blYlQ1-PBXhlb9HEVQ",
+     "subtitle": null,
+     "title": "Patient Zero",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 231826,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1u8c2t2Cy7UBoG4ArRcF5g",
+     "spotify_url": "https://open.spotify.com/track/1u8c2t2Cy7UBoG4ArRcF5g?si=32N9M1feRbCzfIo36sVzlA",
+     "subtitle": null,
+     "title": "Blank Space",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 235355,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3yWuTOYDztXjZxdE2cIRUa",
+     "spotify_url": "https://open.spotify.com/track/3yWuTOYDztXjZxdE2cIRUa?si=jg3qdCXWQzak4zSaI24tow",
+     "subtitle": null,
+     "title": "Opalite",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 178426,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1BxfuPKGuaTgP7aM0Bbdwr",
+     "spotify_url": "https://open.spotify.com/track/1BxfuPKGuaTgP7aM0Bbdwr?si=7FxIko0lRa6Zh5JXwBvFqA",
+     "subtitle": null,
+     "title": "Cruel Summer",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 231000,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0ug5NqcwcFR2xrfTkc7k8e",
+     "spotify_url": "https://open.spotify.com/track/0ug5NqcwcFR2xrfTkc7k8e?si=7MCDD9FgRumxj1JrwFWvIg",
+     "subtitle": null,
+     "title": "Style",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 219200,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0cqRj7pUJDkTCEsJkx8snD",
+     "spotify_url": "https://open.spotify.com/track/0cqRj7pUJDkTCEsJkx8snD?si=qgK8GgQBTIKzKfHIT0AkfQ",
+     "subtitle": null,
+     "title": "Shake It Off",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 239560,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:4R2kfaDFhslZEMJqAFNpdd",
+     "spotify_url": "https://open.spotify.com/track/4R2kfaDFhslZEMJqAFNpdd?si=eoJX0fcORLu8-Jog2mhCNw",
+     "subtitle": null,
+     "title": "cardigan",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 178186,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5uPaqMMt59KGrdKIitDRqa",
+     "spotify_url": "https://open.spotify.com/track/5uPaqMMt59KGrdKIitDRqa?si=4wLC6CkGSJuGWQIvIBlhJg",
+     "subtitle": null,
+     "title": "I Knew It, I Knew You - From \"Toy Story 5\"",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 261922,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3hUxzQpSfdDqwM3ZTFQY0K",
+     "spotify_url": "https://open.spotify.com/track/3hUxzQpSfdDqwM3ZTFQY0K?si=ixj961SAQV2GM9mKwKanrA",
+     "subtitle": null,
+     "title": "august",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Popular tracks by Taylor Swift",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Love Story (Taylor’s Version)"
+}

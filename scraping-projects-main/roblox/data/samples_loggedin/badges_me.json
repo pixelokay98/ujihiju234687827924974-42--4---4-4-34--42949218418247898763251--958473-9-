@@ -1,0 +1,268 @@
+{
+ "http": 200,
+ "fetched": 60,
+ "pages": 1,
+ "truncated": false,
+ "data": [
+  {
+   "creator": {
+    "id": 4372130,
+    "name": "Gamer Robot Inc",
+    "type": "Group"
+   },
+   "id": 2125253106,
+   "name": "Second Sea",
+   "description": "You have reached the Second Sea! Ready to awaken the true potential of your fruits?",
+   "displayName": "Laut Kedua",
+   "displayDescription": "Anda telah mencapai Laut Kedua! Siap untuk membangkitkan potensi sebenarnya dari buah Anda?",
+   "enabled": true,
+   "iconImageId": 9043500281,
+   "displayIconImageId": 9043500281,
+   "awarder": {
+    "id": 2753915549,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 103867,
+    "awardedCount": 99725199,
+    "winRatePercentage": 0.02
+   },
+   "created": "2022-03-08T08:32:52.703Z",
+   "updated": "2022-03-08T08:32:52.703Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124521334,
+   "name": "Beginner",
+   "description": "Welcome to Vehicle Legends!",
+   "displayName": "Pemula",
+   "displayDescription": "Selamat datang di Vehicle Legends!",
+   "enabled": true,
+   "iconImageId": 9522017594,
+   "displayIconImageId": 9522017594,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 9192,
+    "awardedCount": 279569024,
+    "winRatePercentage": 0.445
+   },
+   "created": "2020-04-02T05:01:36.707Z",
+   "updated": "2022-05-01T23:26:01.58Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124826368,
+   "name": "Own 1 Vehicle",
+   "description": "Own 1 Vehicle!",
+   "displayName": "Miliki 1 Kendaraan",
+   "displayDescription": "Miliki 1 Kendaraan!",
+   "enabled": true,
+   "iconImageId": 122775705830455,
+   "displayIconImageId": 122775705830455,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 8791,
+    "awardedCount": 174430422,
+    "winRatePercentage": 0.425
+   },
+   "created": "2021-09-15T09:40:26.36Z",
+   "updated": "2025-01-08T17:46:55.495Z"
+  },
+  {
+   "creator": {
+    "id": 4645213,
+    "name": "QuadraTech",
+    "type": "Group"
+   },
+   "id": 2124539805,
+   "name": "Fine Tuner",
+   "description": "Customize a vehicle to obtain this badge!",
+   "displayName": "Tuner Halus",
+   "displayDescription": "Sesuaikan kendaraan untuk mendapatkan lencana ini!",
+   "enabled": true,
+   "iconImageId": 5483856857,
+   "displayIconImageId": 5483856857,
+   "awarder": {
+    "id": 4566572536,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 2299,
+    "awardedCount": 63441404,
+    "winRatePercentage": 0.111
+   },
+   "created": "2020-05-22T07:20:45.96Z",
+   "updated": "2020-08-02T15:12:03.413Z"
+  },
+  {
+   "creator": {
+    "id": 4372130,
+    "name": "Gamer Robot Inc",
+    "type": "Group"
+   },
+   "id": 2125253113,
+   "name": "Third Sea",
+   "description": "You have reached the Third Sea! A new adventure awaits...",
+   "displayName": "Laut Ketiga",
+   "displayDescription": "Anda telah mencapai Laut Ketiga! Petualangan baru menanti...",
+   "enabled": true,
+   "iconImageId": 9043502902,
+   "displayIconImageId": 9043502902,
+   "awarder": {
+    "id": 2753915549,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 46528,
+    "awardedCount": 61864977,
+    "winRatePercentage": 0.009
+   },
+   "created": "2022-03-08T08:33:19.25Z",
+   "updated": "2022-03-08T08:33:19.25Z"
+  },
+  {
+   "creator": {
+    "id": 1226491,
+    "name": "RELL World",
+    "type": "Group"
+   },
+   "id": 2124614387,
+   "name": "Welcome!",
+   "description": "You showed up to the party!",
+   "displayName": "Selamat Datang!",
+   "displayDescription": "Anda muncul di pesta!",
+   "enabled": true,
+   "iconImageId": 6000029153,
+   "displayIconImageId": 6000029153,
+   "awarder": {
+    "id": 4616652839,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 4785,
+    "awardedCount": 85568426,
+    "winRatePercentage": 0.089
+   },
+   "created": "2020-09-28T20:04:40.94Z",
+   "updated": "2020-11-25T08:41:08.057Z"
+  },
+  {
+   "creator": {
+    "id": 4626344,
+    "name": "Playduo Studio",
+    "type": "Group"
+   },
+   "id": 2124454182,
+   "name": "Welcome to Expedition Antarctica! ❄️",
+   "description": "Play Expedition Antarctica for the first time!",
+   "displayName": "Selamat datang di Ekspedisi Antartika! ❄️",
+   "displayDescription": "Mainkan Ekspedisi Antartika untuk pertama kalinya!",
+   "enabled": true,
+   "iconImageId": 18405748795,
+   "displayIconImageId": 18405748795,
+   "awarder": {
+    "id": 2693023319,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 31657,
+    "awardedCount": 177074419,
+    "winRatePercentage": 0.819
+   },
+   "created": "2019-02-09T10:13:54.42Z",
+   "updated": "2024-11-25T12:28:14.249Z"
+  },
+  {
+   "creator": {
+    "id": 4626344,
+    "name": "Playduo Studio",
+    "type": "Group"
+   },
+   "id": 4130766912258049,
+   "name": "Aurora Encounter! 🌌",
+   "description": "Witness the mesmerizing glow of the Aurora Australis in the night sky.\n[NOTE: You need to be in the vicinity of the Aurora Australis]",
+   "displayName": "Pertemuan Aurora! 🌌",
+   "displayDescription": "Saksikan cahaya mempesona Aurora Australis di langit malam.\n[CATATAN: Anda harus berada di sekitar Aurora Australis]",
+   "enabled": true,
+   "iconImageId": 123261367018781,
+   "displayIconImageId": 123261367018781,
+   "awarder": {
+    "id": 2693023319,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 20568,
+    "awardedCount": 65925446,
+    "winRatePercentage": 0.532
+   },
+   "created": "2024-11-19T10:10:53.393Z",
+   "updated": "2024-12-06T08:56:01.738Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 3539168827011746,
+   "name": "You Played!",
+   "description": "Welcome to Fisherman Island!",
+   "displayName": "Anda bermain!",
+   "displayDescription": "Selamat datang di Pulau Nelayan!",
+   "enabled": true,
+   "iconImageId": 85414389661808,
+   "displayIconImageId": 85414389661808,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 37427,
+    "awardedCount": 104678285,
+    "winRatePercentage": 0.104
+   },
+   "created": "2024-12-07T13:14:16.848Z",
+   "updated": "2025-10-07T21:26:29.808Z"
+  },
+  {
+   "creator": {
+    "id": 35102746,
+    "name": "Fish Atelier",
+    "type": "Group"
+   },
+   "id": 1900815178450382,
+   "name": "Caught BIG",
+   "description": "You caught a BIG fish!",
+   "displayName": "Tertangkap BESAR",
+   "displayDescription": "Anda menangkap ikan BESAR!",
+   "enabled": true,
+   "iconImageId": 80805672279804,
+   "displayIconImageId": 80805672279804,
+   "awarder": {
+    "id": 121864768012064,
+    "type": "Place"
+   },
+   "statistics": {
+    "pastDayAwardedCount": 12385,
+    "awardedCount": 40523236,
+    "winRatePercentage": 0.035
+   },
+   "created": "2024-12-28T10:22:27.04Z",
+   "updated": "2024-12-28T10:22:27.04Z"
+  }
+ ]
+}

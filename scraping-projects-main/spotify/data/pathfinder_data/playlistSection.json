@@ -1,0 +1,12 @@
+{
+ "data": {
+  "homeSections": {
+   "__typename": "HomeSectionCollection",
+   "sections": [
+    {
+     "__typename": "NotFound"
+    }
+   ]
+  }
+ }
+}

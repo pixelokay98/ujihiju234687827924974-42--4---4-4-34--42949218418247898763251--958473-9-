@@ -1,0 +1,10 @@
+# data besar & artefak runtime — diterbitkan via Releases, bukan git
+*.jsonl
+data/endpoints/
+data/sitemaps/
+data/comments/
+__pycache__/
+.venv/
+*.log
+*.pid
+cookies.txt

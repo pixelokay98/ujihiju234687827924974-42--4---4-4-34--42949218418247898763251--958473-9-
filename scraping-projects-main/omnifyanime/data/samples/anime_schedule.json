@@ -1,0 +1,285 @@
+{
+ "request": "GET /anime/schedule?day=senin",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796823847"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "day": "Senin",
+    "items": [
+     {
+      "id": "km-3187-the-idolm-at-ster-shiny-colors-2nd-season",
+      "title": "The iDOLM@STER Shiny Colors 2nd Season",
+      "air_time": "Jam 04:39 WIB",
+      "genres": [
+       "Music"
+      ],
+      "views": 2590,
+      "favorites": 34,
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/97D8ZkT_0YjBwn11_YUPUdcqCBK6ILd_V8Ti5yg_0RjJZiBjbu3SdrS5NDpJsDU8scWB3raNI8200RPW3eb3Fgr59uyJXHfKIUzk-pq43MYCyxGr5gWVsKIKhb8d55bMqMcBugWmrNf7YvMQZE3oSInC2BgIpnbwRGft6h9_4sM62ahCetDdtMshP4etfpQuWEL41SU0pQ3bllItq34.png"
+     },
+     {
+      "id": "km-5267-mahou-no-shimai-lulutto-lilly-part-2",
+      "title": "Mahou no Shimai Lulutto Lilly Part 2",
+      "air_time": "Jam 11:57 WIB",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/QIAG3d15MikPk-gcLNYMYgaxzjVij5CCUvG4ykb8jDUICKHjEpM4VPn5-RzX_paXCWxX-6vK0s5gFAQxRrtJZxG_x1cYfTmKgPYOAFmyd5N0Hb7K4-khF_gPPsqRxH_aRfUEwSwCIIHjCpC75YY7ctR3aPAFfkfqhnKSGQRbvfQGxBN1Az9ny-ThrD3n_Koqcazj4Go0hEWIMnC-vv9Z_jPiC0RpzejkMy2alWhus8wmaanjM7Obbfsv.png"
+     },
+     {
+      "id": "km-5152-jie-men-zhi-xia",
+      "title": "Jie Men Zhi Xia",
+      "air_time": "Jam 12:46 WIB",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/7fpxUdmfYVLwHzW4tGbloagcoTcymbCiamxiUtcaCIWX2uFs6gyUeOUgDJzhQ0K8LuzfZY3N946UupXQHRnIscMzuOJHh2d0GAqSYHbZ2TeBM5zUAJzoSG3kAaOiMA-eNs3QOIIjdhoRLUDFaXfPa14xrVc4dgGPfHsfeOfMHudLgPvBjTzIQ0xMbke1qRB7xAH-maVnPzC0QzC7njgF63NyU0b6mGIfvktfIQE-GOEgp8RSTYTHUSga.png"
+     },
+     {
+      "id": "km-5018-fanren-xiu-xian-zhuan-mulan-zhi-zhan",
+      "title": "Fanren Xiu Xian Zhuan: Mulan Zhi Zhan",
+      "air_time": "Jam 14:32 WIB",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/jL4tLZdf0jBM3QSZI60oN_BGkDRr08LmcUBggwvbJJckrnxhj5uWLxnL4_i96ORzA9MFrazsmqlaeZxKkY_bBjD4jW46R-euWOiOBJodLHijqxBuRtShxJGpuXyV7sbSlw-Ab0BDBfP1678Os6pFkO5-ri2ezcLGCU1KHwKfIMCsy2tkli68b3kswQXNV6p1kM_ZiD-wYxxeV4bSbudoYUbp01SYbA_91552TP9smSQmOWtZf6iuvHsO.png"
+     },
+     {
+      "id": "km-1639-cardfight-vanguard-willdress-season-2",
+      "title": "Cardfight!! Vanguard: will+Dress Season 2",
+      "air_time": "Jam 19:36 WIB",
+      "genres": [
+       "Action",
+       "Adventure"
+      ],
+      "views": 2261,
+      "favorites": 31,
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/B5t8WYrORQn4v38oF06RtEAUH0gm7FavPt5tVT9LmAUkG_BWy8klf9C-vgdNWFXfn4Kstl2EBiUOYWb659nAsOrk2KJT_7GPoE0xUZIwmf3-VCt4ld6fF36cEHaHef0s4VlyaUvYfkSweOOe5gnmn1ppbMtNjAs2D17-Knx7zIHU6ABC_OnfjaYW-Z6Rkf1DPfhJCPWq5bYpCYaGTkc.png"
+     },
+     {
+      "id": "tensei-goblin-dakedo-shitsumon-aru",
+      "title": "Tensei Goblin dakedo Shitsumon Aru?",
+      "air_time": "Jam 20:25 WIB",
+      "episode": 10,
+      "genres": [
+       "Fantasy"
+      ],
+      "views": 25556,
+      "favorites": 289,
+      "updated_at": "2026-12-07T14:04:57.919Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/f2-QldvKLuzFUHC0PKWU-pB3P2zyI0B37NlY3yLFoCi9IcnNlQ8--n06ijRiiLK4btbjLPA-IY_LeTiUgQiO8V0HA6-YHtlizl806UBd4PHZyPzf75Ro0GV_D40rN1YzJcAHzUoP6DW3sJpJZB-tCaZ9LQw8zFEA_7C9mU58UKxsai373e0Qkmo2xbwDzJTw5KveSFl6dPiUxfqkXx47NXp6GS30j2vQZ0-fEkFyVyifPxqpfRJkTnfZ.png",
+      "uploaded_ago": "1 hari lalu"
+     },
+     {
+      "id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "air_time": "Jam 21:00 WIB",
+      "episode": 10,
+      "genres": [
+       "Fantasy",
+       "Romance"
+      ],
+      "views": 36548,
+      "favorites": 622,
+      "updated_at": "2026-12-07T14:12:05.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/n_JXZyqT2giWgKblRsahuZM_woxn9KKj6-nz0Stju-6wHVwcCeUqr8nPty9K0e3YFBY0x5lELU9CXz9wfW10Rxf_a97aHdnM_jBGo6K0tiNHGDFqpwW4ypFWRUafaP5C0_srbIPvXXf7E8y0atUYL8h0DsGVKXStlvYixaHrBdhddVyPrskqEy758P0JgsTUBzBRr_RnuBLPqesVag8K1YCuavG4Wj6yqVxJfpgxPLN34yjhNJMvUUde.png",
+      "uploaded_ago": "1 hari lalu"
+     },
+     {
+      "id": "psyren",
+      "title": "Psyren",
+      "air_time": "Jam 22:14 WIB",
+      "episode": 7,
+      "genres": [
+       "Action",
+       "Sci-Fi",
+       "Romance",
+       "Suspense",
+       "Supernatural"
+      ],
+      "views": 25829,
+      "favorites": 361,
+      "updated_at": "2026-12-07T16:05:09.611Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/BaE0G1BMRvKWXG-z3-MqJPwwGAgAl7Llt6L1TdGBb28R-aWgHqxKTLYbH1y0ceKqOZVAAIyfYlarNHUCFi6IgJcVlxG_mv8p9AiLa3r69057fJvZnZzBTiWOOQtGqVnorqYEe5O4FM0i1AHaWbF4QBLnLAQAapKbc6_dHxaMJYr4ueGpoYvpIt3DoV1dDNpm2kFagZGYaPQ4LK196B3WPqQI6VVbEx5_mj9_mweYW21viT3w_IUnwqnv.png",
+      "uploaded_ago": "1 hari lalu"
+     },
+     {
+      "id": "swallowed-star-season-3",
+      "title": "Swallowed Star Season 3",
+      "air_time": "18:37",
+      "episode": 253,
+      "genres": [
+       "Action",
+       "Sci-Fi"
+      ],
+      "views": 1632,
+      "favorites": 73,
+      "updated_at": "2026-12-07T11:37:55.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/7uhTgE1WfxVNIIZ1FWEDSi5LJcoNG9eQrMyoAWZ0lMASavGML1DQ2G0xsWGat8gh3Oe8_eOIuuyQi0WCAMkHInbBFNMtDA5XD0afrkqmdg4TjR_LSCFAWHYs74xOiavwCgycgaI_qIGxApc9RsgUACAlULEp-NJQmto8VSTEdpyo4-qcTdTwUy9_RazNWqOKesyOxepFtq-hhpxI2Fw4pHC5iL4aZmOb.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "lingwu-continent",
+      "title": "Lingwu Continent",
+      "air_time": "13:19",
+      "episode": 239,
+      "genres": [
+       "Action",
+       "Adventure",
+       "Fantasy"
+      ],
+      "views": 410,
+      "favorites": 13,
+      "updated_at": "2026-12-07T06:19:52.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/2H2kFVTjCkTV0bRY8577KjzA24NbOYlvSdIaVphrL_QXiV3vxVpee7eE4757cQgm-XNM_a3lpRw-8Jt8X4W3D3ciWQCwHTGDmiM6o_M_pnss-IGrliRyweJM33TKLse2UnOe9mpkfHVzBAwQTFu64Z-n00O5HmuXXtBnC9Oo8_7hwuMIseo0WFTsqF_cGS9HvZ8MH_yU_DfMevGYXXH25CTM-2zKTIub.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "one-slash-to-the-heavens",
+      "title": "One Slash to the Heavens",
+      "air_time": "11:32",
+      "episode": 21,
+      "genres": [
+       "Action",
+       "Fantasy"
+      ],
+      "views": 461,
+      "favorites": 10,
+      "updated_at": "2026-12-07T04:32:39.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/ox-UufMM011xiaknKYaMDvFKXe02k-NfeXaXw7v6_mVXZJwGgvhXsxKt8r3HMZ_eBa_lzHd3IXhnNYsrkyZZloOUuyC7L9UKc8D5JYfXdPXxO2u2LVgQ9e3TsVid5kntqga2XxLrsva4HGdc3zGFsdi78eYwXAs1883SoW0HLINUR7nB4Q3b4OuzH1WAEv9dQ0JoNBRz9YrOusH9bo9EFDlyn4zVDeHx.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "against-the-sky-supreme",
+      "title": "Against the Sky Supreme",
+      "air_time": "10:52",
+      "episode": 573,
+      "genres": [
+       "Action",
+       "Fantasy"
+      ],
+      "views": 1236,
+      "favorites": 69,
+      "updated_at": "2026-12-07T03:52:09.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/LtUS82JSSbjYNnoJmaT1AXb9OPcwzlxm4XxVFeQk9OD7z6WDu7KRNqZojkob0zDgiRd4pMsLxw_2IGytYUyWHerxXSvhA_9dpXDg-yh2z1hqEW6PNKHMuig1VKf0mf4tlO5BYM6gKieyX4xm6RdK4CqE4EqFZmV1fh2RXEZVpB93euvWCOehC-ydQdxWedyAwnyOGTPSitpFdO2fuWkWxxcA3VUCEn73.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
+      "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+      "air_time": "08:49",
+      "episode": 10,
+      "updated_at": "2026-12-07T01:49:32.864Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/bA3nJ3PEtCmQTa-SUjNhIv-d3RQClu1P30p4OcLvZj9G8RbRb8KE7XdB8Tm7zukXHGbdJmI1-48MmLx16hT2o1LprxdfrwdgoKlQTgMkts_JMrcEtLdt5Pqi6G-WzOeWwZ7R9TAm-vGh5SbZGRuI9E03XLmzjv-SDsTETtJ-XNxGXekKgyqqThfQFJv9HWYFq1ZdZswCNwi9hILuXY0HtySPRgxUKPcAJmD57EuiKY51KcjkbHH8CyOT9-xq_LovKx2dEgEpkZSPh05RBNlpYF_LCY_Apyq1-JYjhM_QNf9hYZJ9d7Ow5yv7czPdp9TtViaSIv627p8.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "hotel-inhumans-2nd-season",
+      "title": "Hotel Inhumans 2nd Season",
+      "air_time": "08:44",
+      "episode": 10,
+      "genres": [
+       "Action",
+       "Drama"
+      ],
+      "views": 4097,
+      "favorites": 42,
+      "updated_at": "2026-12-07T01:44:16.931Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/4iQghI5FAEl8Ouf2ExRR20qCfinF34LsAEWrfybTMsiESScU2-T45aeLy-Je9A-DHPwjenv3uUm1zi1vUTz5KBzDFp5UIEPBJAUY4LwDtMPyW83SVowx2RelxZk_k5vDYxMjx8uyKjfIaxv6AkSr2n4seSg_2_wSNHKRNxPW5yrD2SeVSqsDu0nR-EO2Z9gBCoW7wlqYFcPmAINYbJEU4SbM64hHVpQd8Kfu.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "surviving-the-apocalypse",
+      "title": "Surviving The Apocalypse",
+      "air_time": "07:48",
+      "episode": 8,
+      "updated_at": "2026-12-07T00:48:36.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/__VgJrjTuPEqn_jhiEBCRtanmKhkj67C-erdn_zrG9tojgynbo2zCcEIJZojjXONRatC-yYhuApCj9fdFhbIkC_UG3hRzpOEueHecaLh1Y6kPcp_EroDzQb3Rj3EVPCgMlc-vd0HOaF5j1eMxe_ZaCRLa6_8Ecy-30rRk6aXRqoZg9WF6dSqTTW-m3zGE-xwnyOvT3KPa44ZdIpK-Zsw2DMvUeMLJszJ-qY.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "air_time": "01:07",
+      "episode": 9,
+      "genres": [
+       "Adventure",
+       "Fantasy"
+      ],
+      "views": 26850,
+      "favorites": 271,
+      "updated_at": "2026-12-06T18:42:04.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/IQBlqXw3CAl2-AKypJRuyrgnhEb4_GB8nNs2sBPrLJpw2PHSa2AicFO5s0C_7Ciy0lK1S9yyCm8F8I9-Z3gdAjfVwYSjLvBu1OcUrYCikGEfkkGjVCWAMVFVU3VJx1YaarQCUILRKbtEf0GxZ7VAFLHfglULLhsjETtvqbEtI-teka366KzedbMaMQ96NQN9Yse6NG1p4bGC5-DWteCI2iqvzHAq45VKJ1Q8L0KqcUOasGIvFRWrw3qMyovGo4Hn0susp5JXkwA.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "swallowed-star",
+      "title": "Swallowed Star",
+      "episode": 253,
+      "genres": [
+       "Action",
+       "Adventure",
+       "Fantasy",
+       "Sci-Fi"
+      ],
+      "views": 4287,
+      "favorites": 185,
+      "updated_at": "2026-12-07T10:31:27.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/vuq2-zll_grn7UX6zPc5T_5VvQ54pTPsDnrhvnX-CdNjpvKmcIgl0YDeyVmlSQn9_NgDty7-3fKxVAEzC5n_WGY0YwsIX47mkeYRCfTq5pjig02Q3SJJBjq9sZ1hoFwpj97weqLStS-rlJ0C7C64ejtDd6pC9-7XBqxU1JqMykrdnRZ6hK7haIskmNb5nOp1l1iaKdX6yfwSgjsxmINpDKXqOIiLvpDRz1tX4rOMuJ_MqOPqxdCgWbWchjTO3QoH.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "tensei-skill-nariagaru-s3-sub-ind",
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "genres": [
+       "Adventure",
+       "Fantasy"
+      ],
+      "views": 32919,
+      "favorites": 436,
+      "updated_at": "2026-12-07T08:00:05.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/OLzRRxK3uMe68drkhwt9ILAWiOxAmRls9qi2jz4jzfJ7Xzd_QzLUUjH00DX8M0A5Too1emlvpwuQ9UpqN0TXfzCU0_z0a-hd0CTxtirOScHFy8ufzRYUX81JVPmFxtOqrUDWxm1dh9UeAsmgmYkqIGEa0ytoBE4rXc-utRlNJ4um_32tb0uZDTxc7zzobgX39XCfGOpvuL0Xz3aBow.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "tempal-chikara-sub-indo",
+      "title": "Temppal: Item no Chikara",
+      "updated_at": "2026-12-06T16:51:04.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/sumYFXyicWIIs-fqiwrsExOXCv4QfGClZHK0K70NStWs4CPDJpqwJo6SylOWZwUJ7lHTzPdRJSY0vzfkdQEJ5MrXkoovExJcpWUYdhRibtWt6BSwQz_I4cH7beI7sZjRBSbzhjOnfzG9f9fVe5zu8Lrwx0_CJibL8OteeFWOh2WhG7ATT1GW4DaGu43uBw8rRfTfuYrXmyuWEJ-ZTUPt2FdhmdsLNxbalW_uhG8o-3ZmC9oHg3s.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "kanata-kara-sub-indo",
+      "title": "Kanata Kara",
+      "genres": [
+       "Adventure",
+       "Fantasy",
+       "Romance"
+      ],
+      "views": 6739,
+      "favorites": 54,
+      "updated_at": "2026-12-06T19:54:04.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/xEwhD-qdbYVx0BkOJrtA0-QmmQum3uTBe5wgE7TbvxpljP1kSg6r6SsPRJZom14NwWuVBCfzjNloFUbaZvJeu91rJwMnAw0x4EuVNZ4S1_H0cTA_T-Tvkr-Gu3b1pvbBVbQWXVaP-hV3lJhQIx898jE1O_ePMPTdnRa37mDdDU8WfivaAZPWgIAiIPXQiIt7OA5GvjnzNVI5q4QZ95MOtbZCqMs1RUcoXGc-UI5NSo3slpjL4Sc.png",
+      "uploaded_ago": "2 hari lalu"
+     },
+     {
+      "id": "seitokai-ana-aru-sub-indo",
+      "title": "Seitokai ni mo Ana wa Aru!",
+      "genres": [
+       "Comedy",
+       "Ecchi",
+       "Slice of Life"
+      ],
+      "views": 59686,
+      "favorites": 1161,
+      "updated_at": "2026-12-06T07:31:13.000Z",
+      "poster": "https://anime.omnifylabs.sbs/proxy/image/sECg5K19X1Ep0ZVgGmtueP5cBlxfE6CTRq5dXA_bR8y4-9h4cr-G9GrJMHPn6cAeFVC2uBvClvoWp6xc7nJ-dmGRmw2_ndoNX7Htj7-M3zoWkSgyxYrl2d296CDD0JDWRjl6z1G_juwWwniI0lUfswpceZRJm3p5dmREeU_8T2k_zdF1MYnYMjgZdi6jPg0w1r6qvqxSbVsGFFPhzg.png",
+      "uploaded_ago": "3 hari lalu"
+     }
+    ]
+   }
+  ]
+ }
+}

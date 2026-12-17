@@ -1,0 +1,564 @@
+{
+ "responseContext": {
+  "visitorData": "CgtpR2V5NDNzOVJ4SSicl8bYBjIKCgJVUxIEGgAgJQ%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "FEmusic_library_landing"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "logged_in",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "1"
+     },
+     {
+      "key": "GetBrowseLibraryLandingPage_rid",
+      "value": "0xd64565cd5787fe21"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMI-cOqxMe3mAMVHoPCAR02jwI-"
+ },
+ "contents": {
+  "singleColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "clickTrackingParams": "CAEQ8JMBGAAiEwj5w6rEx7eYAxUeg8IBHTaPAj7KAQRG2PUp",
+       "commandExecutorCommand": {
+        "commands": [
+         {
+          "clickTrackingParams": "CAEQ8JMBGAAiEwj5w6rEx7eYAxUeg8IBHTaPAj7KAQRG2PUp",
+          "musicLibraryPersistLaunchNavigationCommand": {
+           "command": {
+            "clickTrackingParams": "CAEQ8JMBGAAiEwj5w6rEx7eYAxUeg8IBHTaPAj7KAQRG2PUp",
+            "browseEndpoint": {
+             "browseId": "FEmusic_library_landing"
+            }
+           }
+          }
+         },
+         {
+          "clickTrackingParams": "CAEQ8JMBGAAiEwj5w6rEx7eYAxUeg8IBHTaPAj7KAQRG2PUp",
+          "browseEndpoint": {
+           "browseId": "FEmusic_library_landing",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_LIBRARY_CONTENT_LANDING_PAGE"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "title": "Library",
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "itemSectionRenderer": {
+           "contents": [
+            {
+             "messageRenderer": {
+              "text": {
+               "runs": [
+                {
+                 "text": "No content yet"
+                }
+               ]
+              },
+              "icon": {
+               "iconType": "AUDIOTRACK"
+              },
+              "trackingParams": "CAwQljsYACITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+              "subtext": {
+               "messageSubtextRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Content you save to your library will show here"
+                  }
+                 ]
+                }
+               }
+              },
+              "style": {
+               "value": "RENDER_STYLE_VERTICAL_CENTERED"
+              }
+             }
+            }
+           ],
+           "trackingParams": "CAsQuy8YACITCPnDqsTHt5gDFR6DwgEdNo8CPg=="
+          }
+         }
+        ],
+        "trackingParams": "CAIQui8iEwj5w6rEx7eYAxUeg8IBHTaPAj4=",
+        "header": {
+         "musicSideAlignedItemRenderer": {
+          "startItems": [
+           {
+            "chipCloudRenderer": {
+             "chips": [
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Playlists"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_liked_playlists"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_liked_playlists"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show playlists"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAoQ_V0YACITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Playlists"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Songs"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_liked_videos"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_liked_videos"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show songs"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAkQ_V0YASITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Songs"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Albums"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_liked_albums"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_liked_albums"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show albums"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAgQ_V0YAiITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Albums"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Artists"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_corpus_track_artists"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_corpus_track_artists"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show artists"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAcQ_V0YAyITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Artists"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Profiles"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_user_profile_channels_list",
+                     "params": "ggMCCAc%3D"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_user_profile_channels_list",
+                       "params": "ggMCCAc%3D"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show subscribed profiles"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAYQ_V0YBCITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Profiles"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Podcasts"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_non_music_audio_list"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_non_music_audio_list"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "trackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPg==",
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Show podcasts"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "browseEndpoint": {
+                     "browseId": "FEmusic_library_landing"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                    "musicLibraryPersistLaunchNavigationCommand": {
+                     "command": {
+                      "clickTrackingParams": "CAUQ_V0YBSITCPnDqsTHt5gDFR6DwgEdNo8CPsoBBEbY9Sk=",
+                      "browseEndpoint": {
+                       "browseId": "FEmusic_library_landing"
+                      }
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                "uniqueId": "Podcasts"
+               }
+              }
+             ],
+             "trackingParams": "CAQQ_F0YACITCPnDqsTHt5gDFR6DwgEdNo8CPg=="
+            }
+           }
+          ],
+          "trackingParams": "CAMQxv4DIhMI-cOqxMe3mAMVHoPCAR02jwI-"
+         }
+        }
+       }
+      },
+      "tabIdentifier": "FEmusic_library_landing",
+      "trackingParams": "CAEQ8JMBGAAiEwj5w6rEx7eYAxUeg8IBHTaPAj4="
+     }
+    }
+   ]
+  }
+ },
+ "trackingParams": "CAAQhGciEwj5w6rEx7eYAxUeg8IBHTaPAj7KAQRG2PUp"
+}

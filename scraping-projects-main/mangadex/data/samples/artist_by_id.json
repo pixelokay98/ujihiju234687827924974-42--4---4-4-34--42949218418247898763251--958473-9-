@@ -1,0 +1,46 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "ee9b6a35-c679-4c04-8182-3a135808f0e9",
+  "type": "author",
+  "attributes": {
+   "name": "Hyeseong (혜성)",
+   "imageUrl": null,
+   "biography": {
+    "en": "The artist Hyesong, who is different from the author [Hyesong](https://mangadex.org/author/261abae1-a35b-48fa-854e-424d64bc96e6/)."
+   },
+   "twitter": null,
+   "pixiv": null,
+   "melonBook": null,
+   "fanBox": null,
+   "booth": null,
+   "namicomi": null,
+   "nicoVideo": null,
+   "skeb": null,
+   "fantia": null,
+   "tumblr": null,
+   "youtube": null,
+   "weibo": null,
+   "naver": null,
+   "website": null,
+   "createdAt": "2023-10-31T16:13:47+00:00",
+   "updatedAt": "2025-10-16T13:44:06+00:00",
+   "version": 3
+  },
+  "relationships": [
+   {
+    "id": "b5fdc0c0-5168-4ad0-a7b2-5e9b258b1797",
+    "type": "manga"
+   },
+   {
+    "id": "5783d385-09d8-470f-90d9-87231ea20900",
+    "type": "manga"
+   },
+   {
+    "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+    "type": "manga"
+   }
+  ]
+ }
+}

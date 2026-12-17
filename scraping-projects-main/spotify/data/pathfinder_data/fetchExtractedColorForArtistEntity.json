@@ -1,0 +1,16 @@
+{
+ "data": {
+  "artistUnion": {
+   "__typename": "Artist",
+   "visuals": {
+    "avatarImage": {
+     "extractedColors": {
+      "colorDark": {
+       "hex": "#383030"
+      }
+     }
+    }
+   }
+  }
+ }
+}

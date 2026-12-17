@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_read",
+ "message": "Maaf, Anda tidak diizinkan mengakses kelompok font.",
+ "data": {
+  "status": 401
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "_request": "GET /api/v2/favorites",
+ "_status": 401,
+ "_content_type": "application/json",
+ "body": {
+  "error": "Authentication required"
+ }
+}

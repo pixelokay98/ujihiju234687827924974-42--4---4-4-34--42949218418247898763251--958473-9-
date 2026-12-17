@@ -1,0 +1,973 @@
+{
+ "_request": "GET /api/v2/tags/parody?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 90671,
+    "type": "parody",
+    "name": "original",
+    "slug": "original",
+    "url": "/parody/original/",
+    "count": 164398
+   },
+   {
+    "id": 18024,
+    "type": "parody",
+    "name": "touhou project",
+    "slug": "touhou-project",
+    "url": "/parody/touhou-project/",
+    "count": 23616
+   },
+   {
+    "id": 1841,
+    "type": "parody",
+    "name": "kantai collection",
+    "slug": "kantai-collection",
+    "url": "/parody/kantai-collection/",
+    "count": 19629
+   },
+   {
+    "id": 35605,
+    "type": "parody",
+    "name": "fate grand order",
+    "slug": "fate-grand-order",
+    "url": "/parody/fate-grand-order/",
+    "count": 17774
+   },
+   {
+    "id": 20925,
+    "type": "parody",
+    "name": "the idolmaster",
+    "slug": "the-idolmaster",
+    "url": "/parody/the-idolmaster/",
+    "count": 17584
+   },
+   {
+    "id": 128408,
+    "type": "parody",
+    "name": "blue archive",
+    "slug": "blue-archive",
+    "url": "/parody/blue-archive/",
+    "count": 16190,
+    "description": "The characters, storyline etc. are related to the smartphone video game Blue Archive made by Nexon."
+   },
+   {
+    "id": 972,
+    "type": "parody",
+    "name": "granblue fantasy",
+    "slug": "granblue-fantasy",
+    "url": "/parody/granblue-fantasy/",
+    "count": 4680
+   },
+   {
+    "id": 123503,
+    "type": "parody",
+    "name": "genshin impact",
+    "slug": "genshin-impact",
+    "url": "/parody/genshin-impact/",
+    "count": 4557
+   },
+   {
+    "id": 11219,
+    "type": "parody",
+    "name": "pokemon",
+    "slug": "pokemon",
+    "url": "/parody/pokemon/",
+    "count": 4430
+   },
+   {
+    "id": 78245,
+    "type": "parody",
+    "name": "azur lane",
+    "slug": "azur-lane",
+    "url": "/parody/azur-lane/",
+    "count": 4225
+   },
+   {
+    "id": 127065,
+    "type": "parody",
+    "name": "hololive",
+    "slug": "hololive",
+    "url": "/parody/hololive/",
+    "count": 3380
+   },
+   {
+    "id": 17137,
+    "type": "parody",
+    "name": "neon genesis evangelion",
+    "slug": "neon-genesis-evangelion",
+    "url": "/parody/neon-genesis-evangelion/",
+    "count": 3071
+   },
+   {
+    "id": 3185,
+    "type": "parody",
+    "name": "love live",
+    "slug": "love-live",
+    "url": "/parody/love-live/",
+    "count": 2823
+   },
+   {
+    "id": 391,
+    "type": "parody",
+    "name": "girls und panzer",
+    "slug": "girls-und-panzer",
+    "url": "/parody/girls-und-panzer/",
+    "count": 2701
+   },
+   {
+    "id": 22174,
+    "type": "parody",
+    "name": "one piece",
+    "slug": "one-piece",
+    "url": "/parody/one-piece/",
+    "count": 2585
+   },
+   {
+    "id": 15021,
+    "type": "parody",
+    "name": "sailor moon",
+    "slug": "sailor-moon",
+    "url": "/parody/sailor-moon/",
+    "count": 2474
+   },
+   {
+    "id": 4505,
+    "type": "parody",
+    "name": "mahou shoujo lyrical nanoha",
+    "slug": "mahou-shoujo-lyrical-nanoha",
+    "url": "/parody/mahou-shoujo-lyrical-nanoha/",
+    "count": 2468
+   },
+   {
+    "id": 10222,
+    "type": "parody",
+    "name": "fate stay night",
+    "slug": "fate-stay-night",
+    "url": "/parody/fate-stay-night/",
+    "count": 2390
+   },
+   {
+    "id": 13159,
+    "type": "parody",
+    "name": "naruto",
+    "slug": "naruto",
+    "url": "/parody/naruto/",
+    "count": 2237
+   },
+   {
+    "id": 108082,
+    "type": "parody",
+    "name": "arknights",
+    "slug": "arknights",
+    "url": "/parody/arknights/",
+    "count": 2199
+   },
+   {
+    "id": 3984,
+    "type": "parody",
+    "name": "sword art online",
+    "slug": "sword-art-online",
+    "url": "/parody/sword-art-online/",
+    "count": 2092
+   },
+   {
+    "id": 27431,
+    "type": "parody",
+    "name": "to love-ru",
+    "slug": "to-love-ru",
+    "url": "/parody/to-love-ru/",
+    "count": 2038
+   },
+   {
+    "id": 12232,
+    "type": "parody",
+    "name": "my hero academia",
+    "slug": "my-hero-academia",
+    "url": "/parody/my-hero-academia/",
+    "count": 1999
+   },
+   {
+    "id": 127052,
+    "type": "parody",
+    "name": "nijisanji",
+    "slug": "nijisanji",
+    "url": "/parody/nijisanji/",
+    "count": 1832
+   },
+   {
+    "id": 3603,
+    "type": "parody",
+    "name": "street fighter",
+    "slug": "street-fighter",
+    "url": "/parody/street-fighter/",
+    "count": 1767
+   },
+   {
+    "id": 91195,
+    "type": "parody",
+    "name": "princess connect",
+    "slug": "princess-connect",
+    "url": "/parody/princess-connect/",
+    "count": 1737
+   },
+   {
+    "id": 16285,
+    "type": "parody",
+    "name": "puella magi madoka magica",
+    "slug": "puella-magi-madoka-magica",
+    "url": "/parody/puella-magi-madoka-magica/",
+    "count": 1580
+   },
+   {
+    "id": 153382,
+    "type": "parody",
+    "name": "zenless zone zero",
+    "slug": "zenless-zone-zero",
+    "url": "/parody/zenless-zone-zero/",
+    "count": 1504
+   },
+   {
+    "id": 7259,
+    "type": "parody",
+    "name": "touken ranbu",
+    "slug": "touken-ranbu",
+    "url": "/parody/touken-ranbu/",
+    "count": 1404
+   },
+   {
+    "id": 13924,
+    "type": "parody",
+    "name": "yu-gi-oh",
+    "slug": "yu-gi-oh",
+    "url": "/parody/yu-gi-oh/",
+    "count": 1361
+   },
+   {
+    "id": 3163,
+    "type": "parody",
+    "name": "king of fighters",
+    "slug": "king-of-fighters",
+    "url": "/parody/king-of-fighters/",
+    "count": 1333
+   },
+   {
+    "id": 25430,
+    "type": "parody",
+    "name": "vocaloid",
+    "slug": "vocaloid",
+    "url": "/parody/vocaloid/",
+    "count": 1329
+   },
+   {
+    "id": 19080,
+    "type": "parody",
+    "name": "code geass",
+    "slug": "code-geass",
+    "url": "/parody/code-geass/",
+    "count": 1307
+   },
+   {
+    "id": 13508,
+    "type": "parody",
+    "name": "final fantasy vii",
+    "slug": "final-fantasy-vii",
+    "url": "/parody/final-fantasy-vii/",
+    "count": 1278
+   },
+   {
+    "id": 26172,
+    "type": "parody",
+    "name": "k-on",
+    "slug": "k-on",
+    "url": "/parody/k-on/",
+    "count": 1274
+   },
+   {
+    "id": 5037,
+    "type": "parody",
+    "name": "bleach",
+    "slug": "bleach",
+    "url": "/parody/bleach/",
+    "count": 1267
+   },
+   {
+    "id": 17077,
+    "type": "parody",
+    "name": "cardcaptor sakura",
+    "slug": "cardcaptor-sakura",
+    "url": "/parody/cardcaptor-sakura/",
+    "count": 1254
+   },
+   {
+    "id": 146890,
+    "type": "parody",
+    "name": "honkai star rail",
+    "slug": "honkai-star-rail",
+    "url": "/parody/honkai-star-rail/",
+    "count": 1241
+   },
+   {
+    "id": 37544,
+    "type": "parody",
+    "name": "love live sunshine",
+    "slug": "love-live-sunshine",
+    "url": "/parody/love-live-sunshine/",
+    "count": 1228
+   },
+   {
+    "id": 10954,
+    "type": "parody",
+    "name": "shingeki no kyojin",
+    "slug": "shingeki-no-kyojin",
+    "url": "/parody/shingeki-no-kyojin/",
+    "count": 1189
+   },
+   {
+    "id": 8485,
+    "type": "parody",
+    "name": "dragon ball z",
+    "slug": "dragon-ball-z",
+    "url": "/parody/dragon-ball-z/",
+    "count": 1171
+   },
+   {
+    "id": 37109,
+    "type": "parody",
+    "name": "kono subarashii sekai ni syukufuku o",
+    "slug": "kono-subarashii-sekai-ni-syukufuku-o",
+    "url": "/parody/kono-subarashii-sekai-ni-syukufuku-o/",
+    "count": 1136
+   },
+   {
+    "id": 27547,
+    "type": "parody",
+    "name": "the melancholy of haruhi suzumiya",
+    "slug": "the-melancholy-of-haruhi-suzumiya",
+    "url": "/parody/the-melancholy-of-haruhi-suzumiya/",
+    "count": 1107
+   },
+   {
+    "id": 32687,
+    "type": "parody",
+    "name": "free",
+    "slug": "free",
+    "url": "/parody/free/",
+    "count": 1106
+   },
+   {
+    "id": 22146,
+    "type": "parody",
+    "name": "dead or alive",
+    "slug": "dead-or-alive",
+    "url": "/parody/dead-or-alive/",
+    "count": 1091
+   },
+   {
+    "id": 79467,
+    "type": "parody",
+    "name": "kimetsu no yaiba",
+    "slug": "kimetsu-no-yaiba",
+    "url": "/parody/kimetsu-no-yaiba/",
+    "count": 1086
+   },
+   {
+    "id": 20025,
+    "type": "parody",
+    "name": "gochuumon wa usagi desu ka",
+    "slug": "gochuumon-wa-usagi-desu-ka",
+    "url": "/parody/gochuumon-wa-usagi-desu-ka/",
+    "count": 1083
+   },
+   {
+    "id": 4577,
+    "type": "parody",
+    "name": "toheart2",
+    "slug": "toheart2",
+    "url": "/parody/toheart2/",
+    "count": 1083
+   },
+   {
+    "id": 74788,
+    "type": "parody",
+    "name": "girls frontline",
+    "slug": "girls-frontline",
+    "url": "/parody/girls-frontline/",
+    "count": 1080
+   },
+   {
+    "id": 24886,
+    "type": "parody",
+    "name": "fate kaleid liner prisma illya",
+    "slug": "fate-kaleid-liner-prisma-illya",
+    "url": "/parody/fate-kaleid-liner-prisma-illya/",
+    "count": 1017
+   },
+   {
+    "id": 3218,
+    "type": "parody",
+    "name": "bakemonogatari",
+    "slug": "bakemonogatari",
+    "url": "/parody/bakemonogatari/",
+    "count": 991
+   },
+   {
+    "id": 126114,
+    "type": "parody",
+    "name": "jujutsu kaisen",
+    "slug": "jujutsu-kaisen",
+    "url": "/parody/jujutsu-kaisen/",
+    "count": 971
+   },
+   {
+    "id": 144055,
+    "type": "parody",
+    "name": "goddess of victory nikke",
+    "slug": "goddess-of-victory-nikke",
+    "url": "/parody/goddess-of-victory-nikke/",
+    "count": 955
+   },
+   {
+    "id": 4369,
+    "type": "parody",
+    "name": "monster hunter",
+    "slug": "monster-hunter",
+    "url": "/parody/monster-hunter/",
+    "count": 927
+   },
+   {
+    "id": 74918,
+    "type": "parody",
+    "name": "bang dream",
+    "slug": "bang-dream",
+    "url": "/parody/bang-dream/",
+    "count": 887
+   },
+   {
+    "id": 12624,
+    "type": "parody",
+    "name": "ore no imouto ga konna ni kawaii wake ga nai",
+    "slug": "ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai",
+    "url": "/parody/ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai/",
+    "count": 886
+   },
+   {
+    "id": 14345,
+    "type": "parody",
+    "name": "ojamajo doremi",
+    "slug": "ojamajo-doremi",
+    "url": "/parody/ojamajo-doremi/",
+    "count": 851
+   },
+   {
+    "id": 16707,
+    "type": "parody",
+    "name": "detective conan",
+    "slug": "detective-conan",
+    "url": "/parody/detective-conan/",
+    "count": 843
+   },
+   {
+    "id": 16639,
+    "type": "parody",
+    "name": "haikyuu",
+    "slug": "haikyuu",
+    "url": "/parody/haikyuu/",
+    "count": 799
+   },
+   {
+    "id": 18350,
+    "type": "parody",
+    "name": "ragnarok online",
+    "slug": "ragnarok-online",
+    "url": "/parody/ragnarok-online/",
+    "count": 789
+   },
+   {
+    "id": 6999,
+    "type": "parody",
+    "name": "toaru kagaku no railgun",
+    "slug": "toaru-kagaku-no-railgun",
+    "url": "/parody/toaru-kagaku-no-railgun/",
+    "count": 783
+   },
+   {
+    "id": 21674,
+    "type": "parody",
+    "name": "dragon quest iii",
+    "slug": "dragon-quest-iii",
+    "url": "/parody/dragon-quest-iii/",
+    "count": 782
+   },
+   {
+    "id": 37914,
+    "type": "parody",
+    "name": "re zero kara hajimeru isekai seikatsu",
+    "slug": "re-zero-kara-hajimeru-isekai-seikatsu",
+    "url": "/parody/re-zero-kara-hajimeru-isekai-seikatsu/",
+    "count": 760
+   },
+   {
+    "id": 34823,
+    "type": "parody",
+    "name": "ensemble stars",
+    "slug": "ensemble-stars",
+    "url": "/parody/ensemble-stars/",
+    "count": 756
+   },
+   {
+    "id": 22032,
+    "type": "parody",
+    "name": "boku wa tomodachi ga sukunai",
+    "slug": "boku-wa-tomodachi-ga-sukunai",
+    "url": "/parody/boku-wa-tomodachi-ga-sukunai/",
+    "count": 753
+   },
+   {
+    "id": 7832,
+    "type": "parody",
+    "name": "darkstalkers",
+    "slug": "darkstalkers",
+    "url": "/parody/darkstalkers/",
+    "count": 753
+   },
+   {
+    "id": 120519,
+    "type": "parody",
+    "name": "love live nijigasaki high school idol club",
+    "slug": "love-live-nijigasaki-high-school-idol-club",
+    "url": "/parody/love-live-nijigasaki-high-school-idol-club/",
+    "count": 752
+   },
+   {
+    "id": 18238,
+    "type": "parody",
+    "name": "danganronpa",
+    "slug": "danganronpa",
+    "url": "/parody/danganronpa/",
+    "count": 752
+   },
+   {
+    "id": 35251,
+    "type": "parody",
+    "name": "osomatsu-san",
+    "slug": "osomatsu-san",
+    "url": "/parody/osomatsu-san/",
+    "count": 738
+   },
+   {
+    "id": 32394,
+    "type": "parody",
+    "name": "samurai spirits",
+    "slug": "samurai-spirits",
+    "url": "/parody/samurai-spirits/",
+    "count": 729
+   },
+   {
+    "id": 36418,
+    "type": "parody",
+    "name": "voiceroid",
+    "slug": "voiceroid",
+    "url": "/parody/voiceroid/",
+    "count": 714
+   },
+   {
+    "id": 24135,
+    "type": "parody",
+    "name": "ah my goddess",
+    "slug": "ah-my-goddess",
+    "url": "/parody/ah-my-goddess/",
+    "count": 714
+   },
+   {
+    "id": 1283,
+    "type": "parody",
+    "name": "queens blade",
+    "slug": "queens-blade",
+    "url": "/parody/queens-blade/",
+    "count": 714
+   },
+   {
+    "id": 12285,
+    "type": "parody",
+    "name": "ranma 12",
+    "slug": "ranma-12",
+    "url": "/parody/ranma-12/",
+    "count": 710
+   },
+   {
+    "id": 7408,
+    "type": "parody",
+    "name": "league of legends",
+    "slug": "league-of-legends",
+    "url": "/parody/league-of-legends/",
+    "count": 696
+   },
+   {
+    "id": 26336,
+    "type": "parody",
+    "name": "yu-gi-oh zexal",
+    "slug": "yu-gi-oh-zexal",
+    "url": "/parody/yu-gi-oh-zexal/",
+    "count": 688
+   },
+   {
+    "id": 16984,
+    "type": "parody",
+    "name": "persona 4",
+    "slug": "persona-4",
+    "url": "/parody/persona-4/",
+    "count": 683
+   },
+   {
+    "id": 148265,
+    "type": "parody",
+    "name": "sousou no frieren",
+    "slug": "sousou-no-frieren",
+    "url": "/parody/sousou-no-frieren/",
+    "count": 667
+   },
+   {
+    "id": 22210,
+    "type": "parody",
+    "name": "guilty gear",
+    "slug": "guilty-gear",
+    "url": "/parody/guilty-gear/",
+    "count": 665
+   },
+   {
+    "id": 1910,
+    "type": "parody",
+    "name": "smile precure",
+    "slug": "smile-precure",
+    "url": "/parody/smile-precure/",
+    "count": 664
+   },
+   {
+    "id": 52098,
+    "type": "parody",
+    "name": "persona 5",
+    "slug": "persona-5",
+    "url": "/parody/persona-5/",
+    "count": 651
+   },
+   {
+    "id": 18569,
+    "type": "parody",
+    "name": "kuroko no basuke",
+    "slug": "kuroko-no-basuke",
+    "url": "/parody/kuroko-no-basuke/",
+    "count": 651
+   },
+   {
+    "id": 30587,
+    "type": "parody",
+    "name": "sakura taisen",
+    "slug": "sakura-taisen",
+    "url": "/parody/sakura-taisen/",
+    "count": 643
+   },
+   {
+    "id": 5085,
+    "type": "parody",
+    "name": "senki zesshou symphogear",
+    "slug": "senki-zesshou-symphogear",
+    "url": "/parody/senki-zesshou-symphogear/",
+    "count": 642
+   },
+   {
+    "id": 16166,
+    "type": "parody",
+    "name": "mahou sensei negima",
+    "slug": "mahou-sensei-negima",
+    "url": "/parody/mahou-sensei-negima/",
+    "count": 632
+   },
+   {
+    "id": 8470,
+    "type": "parody",
+    "name": "infinite stratos",
+    "slug": "infinite-stratos",
+    "url": "/parody/infinite-stratos/",
+    "count": 627
+   },
+   {
+    "id": 8708,
+    "type": "parody",
+    "name": "to heart",
+    "slug": "to-heart",
+    "url": "/parody/to-heart/",
+    "count": 608
+   },
+   {
+    "id": 11624,
+    "type": "parody",
+    "name": "the legend of zelda",
+    "slug": "the-legend-of-zelda",
+    "url": "/parody/the-legend-of-zelda/",
+    "count": 602
+   },
+   {
+    "id": 70802,
+    "type": "parody",
+    "name": "kemono friends",
+    "slug": "kemono-friends",
+    "url": "/parody/kemono-friends/",
+    "count": 600
+   },
+   {
+    "id": 947,
+    "type": "parody",
+    "name": "gundam seed destiny",
+    "slug": "gundam-seed-destiny",
+    "url": "/parody/gundam-seed-destiny/",
+    "count": 599
+   },
+   {
+    "id": 23429,
+    "type": "parody",
+    "name": "pretty cure",
+    "slug": "pretty-cure",
+    "url": "/parody/pretty-cure/",
+    "count": 598
+   },
+   {
+    "id": 18512,
+    "type": "parody",
+    "name": "strike witches",
+    "slug": "strike-witches",
+    "url": "/parody/strike-witches/",
+    "count": 594
+   },
+   {
+    "id": 22708,
+    "type": "parody",
+    "name": "saki",
+    "slug": "saki",
+    "url": "/parody/saki/",
+    "count": 593
+   },
+   {
+    "id": 32363,
+    "type": "parody",
+    "name": "toaru majutsu no index",
+    "slug": "toaru-majutsu-no-index",
+    "url": "/parody/toaru-majutsu-no-index/",
+    "count": 584
+   },
+   {
+    "id": 24783,
+    "type": "parody",
+    "name": "dragon ball",
+    "slug": "dragon-ball",
+    "url": "/parody/dragon-ball/",
+    "count": 580
+   },
+   {
+    "id": 22677,
+    "type": "parody",
+    "name": "tenchi muyo",
+    "slug": "tenchi-muyo",
+    "url": "/parody/tenchi-muyo/",
+    "count": 578
+   },
+   {
+    "id": 23201,
+    "type": "parody",
+    "name": "kanon",
+    "slug": "kanon",
+    "url": "/parody/kanon/",
+    "count": 564
+   },
+   {
+    "id": 33159,
+    "type": "parody",
+    "name": "axis powers hetalia",
+    "slug": "axis-powers-hetalia",
+    "url": "/parody/axis-powers-hetalia/",
+    "count": 556
+   },
+   {
+    "id": 31027,
+    "type": "parody",
+    "name": "lucky star",
+    "slug": "lucky-star",
+    "url": "/parody/lucky-star/",
+    "count": 548
+   },
+   {
+    "id": 394,
+    "type": "parody",
+    "name": "love hina",
+    "slug": "love-hina",
+    "url": "/parody/love-hina/",
+    "count": 546
+   },
+   {
+    "id": 7633,
+    "type": "parody",
+    "name": "pripara",
+    "slug": "pripara",
+    "url": "/parody/pripara/",
+    "count": 540
+   },
+   {
+    "id": 27704,
+    "type": "parody",
+    "name": "amagami",
+    "slug": "amagami",
+    "url": "/parody/amagami/",
+    "count": 514
+   },
+   {
+    "id": 81023,
+    "type": "parody",
+    "name": "xenoblade chronicles 2",
+    "slug": "xenoblade-chronicles-2",
+    "url": "/parody/xenoblade-chronicles-2/",
+    "count": 507
+   },
+   {
+    "id": 22215,
+    "type": "parody",
+    "name": "super robot wars",
+    "slug": "super-robot-wars",
+    "url": "/parody/super-robot-wars/",
+    "count": 501
+   },
+   {
+    "id": 2112,
+    "type": "parody",
+    "name": "dungeon ni deai o motomeru no wa machigatteiru darou ka",
+    "slug": "dungeon-ni-deai-o-motomeru-no-wa-machigatteiru-darou-ka",
+    "url": "/parody/dungeon-ni-deai-o-motomeru-no-wa-machigatteiru-darou-ka/",
+    "count": 500
+   },
+   {
+    "id": 27567,
+    "type": "parody",
+    "name": "hayate no gotoku",
+    "slug": "hayate-no-gotoku",
+    "url": "/parody/hayate-no-gotoku/",
+    "count": 492
+   },
+   {
+    "id": 20606,
+    "type": "parody",
+    "name": "tsukihime",
+    "slug": "tsukihime",
+    "url": "/parody/tsukihime/",
+    "count": 484
+   },
+   {
+    "id": 23610,
+    "type": "parody",
+    "name": "yahari ore no seishun love come wa machigatteiru",
+    "slug": "yahari-ore-no-seishun-love-come-wa-machigatteiru",
+    "url": "/parody/yahari-ore-no-seishun-love-come-wa-machigatteiru/",
+    "count": 479
+   },
+   {
+    "id": 75023,
+    "type": "parody",
+    "name": "dragon quest xi",
+    "slug": "dragon-quest-xi",
+    "url": "/parody/dragon-quest-xi/",
+    "count": 465
+   },
+   {
+    "id": 143889,
+    "type": "parody",
+    "name": "bocchi the rock",
+    "slug": "bocchi-the-rock",
+    "url": "/parody/bocchi-the-rock/",
+    "count": 464
+   },
+   {
+    "id": 101399,
+    "type": "parody",
+    "name": "gotoubun no hanayome",
+    "slug": "gotoubun-no-hanayome",
+    "url": "/parody/gotoubun-no-hanayome/",
+    "count": 463
+   },
+   {
+    "id": 7502,
+    "type": "parody",
+    "name": "one punch man",
+    "slug": "one-punch-man",
+    "url": "/parody/one-punch-man/",
+    "count": 461
+   },
+   {
+    "id": 1163,
+    "type": "parody",
+    "name": "rozen maiden",
+    "slug": "rozen-maiden",
+    "url": "/parody/rozen-maiden/",
+    "count": 459
+   },
+   {
+    "id": 123787,
+    "type": "parody",
+    "name": "chainsaw man",
+    "slug": "chainsaw-man",
+    "url": "/parody/chainsaw-man/",
+    "count": 457
+   },
+   {
+    "id": 15041,
+    "type": "parody",
+    "name": "martian successor nadesico",
+    "slug": "martian-successor-nadesico",
+    "url": "/parody/martian-successor-nadesico/",
+    "count": 457
+   },
+   {
+    "id": 86645,
+    "type": "parody",
+    "name": "uma musume pretty derby",
+    "slug": "uma-musume-pretty-derby",
+    "url": "/parody/uma-musume-pretty-derby/",
+    "count": 448
+   },
+   {
+    "id": 20763,
+    "type": "parody",
+    "name": "inazuma eleven",
+    "slug": "inazuma-eleven",
+    "url": "/parody/inazuma-eleven/",
+    "count": 448
+   },
+   {
+    "id": 15427,
+    "type": "parody",
+    "name": "dragon quest iv",
+    "slug": "dragon-quest-iv",
+    "url": "/parody/dragon-quest-iv/",
+    "count": 448
+   },
+   {
+    "id": 2497,
+    "type": "parody",
+    "name": "urusei yatsura",
+    "slug": "urusei-yatsura",
+    "url": "/parody/urusei-yatsura/",
+    "count": 446
+   },
+   {
+    "id": 6140,
+    "type": "parody",
+    "name": "shinrabansho",
+    "slug": "shinrabansho",
+    "url": "/parody/shinrabansho/",
+    "count": 445
+   }
+  ],
+  "num_pages": 37,
+  "per_page": 120,
+  "total": 4424
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "request": "GET /anime/ongoing?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "71",
+  "x-ratelimit-reset": "1796823813"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 103,
+   "total_pages": 21,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "sora-wa-akai-kawa-no-hotori-sub-indo",
+    "title": "Sora wa Akai Kawa no Hotori",
+    "alt_titles": [
+     "Red River",
+     "天は赤い河のほとり",
+     "Anatolia Story"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/EoE_tyDKwpIRNhwEzBwMg8Sm80phae_0orbUBaR1IZPbBMT2YLpMTLYjDwUTlIw9xQuY_57nWYjiGODo4qt7RKA9TBYLEOsNALRK998JOrtPq28QawWI6YyXBnQy8UpMtntDmlXMGJJp9h9ySipIetL-Ny6brW7WrfHhbkeWWG9t0Hag_b2mh0oCCjBiCbdvVtK-K5qHT8Ayy9N-X8xpAEQ4WiWl3YcdIQjus1OR5fN3gtfU0Ro.png",
+    "rating": "9.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 12395,
+    "favorites": 140,
+    "current_episode": 23,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   },
+   {
+    "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai-sub-indo",
+    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "alt_titles": [
+     "The Cold Sato-san is Only Sweet to Me",
+     "塩対応の佐藤さんが俺にだけ甘い",
+     "しおあま",
+     "ShioAma",
+     "The Salty Koharu Has a Soft Spot for Me",
+     "Aren't You Too Sweet Salt-God Sato-san"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/T6-HZSsgpmLE_QiOl8Ag_lqQ7-tI6C5xFJAcGkMFSHnoDTQl4xXxC66ITTudyMczzsR_ZEcSrbJVaPDf1h-Sziw99Yx3ghzA3phtPMvsVqSCNoCtQq6x3JwQ4eGZbwXwavwGR1_32ehHTt0iYk4GEm2Phm9lQj1mgr8oG_KCIfIh2Uq_AZlIk7-ob6LavrS4kJNRVZkaWXzWzU2MR9-E024Zeg2KI-hnw-rVAL1ucbYOsomExNg.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/Pd8Ohh6g4A8V2yR4K66a4vcCr-nnJw_YokhXKhdN-i0wDeAylubjuSKgb0fjEHfDz_w_T44nrWjqQHzD_7Qzuukh41OyJSXIwoNP8leqDBTx8pkCksu4hJGtEH_k_Ek-zcpQk0N5oxQG55T2fgPKMJ4GsRqVBzYYB33XWbNdQp70gCuUpYdQkS23EqhRRU9cP40YudZxrl8Ow4LaTaASyOvtZ788V_Si6iDuYo2Fcw.png",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "views": 26084,
+    "favorites": 317,
+    "updated_at": "2026-12-08T14:39:55.279Z",
+    "uploaded_ago": "23 jam lalu",
+    "current_episode": 10,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   },
+   {
+    "id": "chitose-kun-wa-ramune-bin-no-naka-part-2-sub-indo",
+    "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "alt_titles": [
+     "Chitose Is in the Ramune Bottle 2nd Cour",
+     "千歳くんはラムネ瓶のなか 2クール",
+     "Chiramune",
+     "チラムネ",
+     "Chitose Is in the Ramune Bottle Part 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/u26N7kSMfvMUbepXo3hNxs5DPSOZWehTC1L-guW_CYDQDVJpRog8ej3LNRTjzk0uCeHylnWeVOkTDejUz04IxCX-ldQ9jvf0N3UmaeQntztx-AcBYd55h7PdjVb_S96Yx55dDL5wAbLDSmRCwh3F4wv4qOU6xFf4pFfFHXdqYKmccNk_hYzzfoQy5Fkfytwctq8Snp6jJP5edNaKF6TDljoR4twtavyQNWigYUyDRbs4Mg7lpRE.png",
+    "rating": "10.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "views": 18060,
+    "favorites": 260,
+    "updated_at": "2026-12-08T17:43:29.960Z",
+    "uploaded_ago": "19 jam lalu",
+    "current_episode": 9,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   },
+   {
+    "id": "chii-fuyo-sub-indo",
+    "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "alt_titles": [
+     "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+     "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+     "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons",
+     "But Also to Everything, and I Can Unlock the Effect at Any Time of My Will",
+     "But are the Rest Okay?",
+     "Chii-Fuyo",
+     "チー付与",
+     "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+     "Chii Fuyo",
+     "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku",
+     "Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi",
+     "Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo",
+     "Nokotta Hitotachi Daijoubu?",
+     "But Also to Everything",
+     "and I Can Unlock the Effect at Any Time of My Will",
+     "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku",
+     "Ore no Ishi de Itsudemo Kouka wo Kaijo",
+     "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru.",
+     "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+     "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons",
+     "Tsuihou Sareta Cheat Fuyo"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/MLQu56SR0_uNcInsnhrEyG0JzuO1uXddQJxIX8C3Hpl6v1fsvI2f4EkIdaivIoXsdb76nrzkm6--VpR3_orsoKKF0O_6cp3KF7miieBwnOM8rtuZkgp1mRFaYOPLrbrD7XZBpBzg26sNYCwBip2JHAowPhn3GDoCSJ2P-VoqJcukWUgkirI9bZKzQZwI4-ltAIVBikEdVf7ro8l8N4x9rlhxtwDcuZcxObdmPwF83pvmbgNnxk8.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/DzntOyfBVZ2YooTMH2eG3PAYW9AK-zglSx4-3Q5hoBwZ7IOoE2iWhXZbz2i5zzCd-8O1O4eKg4q4r79da3sUCAZePfDZIRaWvTn9EznLFxMGpqB4-_ZRdOZPAuaqC9W1w5LnMJPSE_tUMJ8R40PPyyBGN7gCTmQL4rBsVLTBEASqwb8UUdRB4isdcu-zindItQifmgY6TCl7a7_KjpB6KROyJCXxBKNPXHPw-TKfUQ.png",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Slice of Life",
+     "Action"
+    ],
+    "views": 58333,
+    "favorites": 930,
+    "updated_at": "2026-12-08T16:44:55.163Z",
+    "uploaded_ago": "20 jam lalu",
+    "current_episode": 10,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   },
+   {
+    "id": "gensou-suikoden-sub-indo",
+    "title": "Gensou Suikoden",
+    "alt_titles": [
+     "Suikoden",
+     "幻想水滸伝",
+     "Suikoden: The Anime"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ZCJJs9ShAQBUiBGGo2llIXtNNDiqlzKIo8XoWRKP_uc72CMwu4T6_C8ry3byeQOmX6GVVBFhwJNRRUh72Zs02lKg4UFvUGjLpmybYW2x_LaaPAsLvjfMkr3GIoH2b-zB8EMiUXQBqEtsYhNeE5wLChlEyZK6umUQRk6jnhvUR5X81iG3tk3upLjbOdsfA-ai9J7L11E53zk6IzJ0yGOReoLXw9Uon-8R2YNA3cvEEnOVy9_Gl_E.png",
+    "rating": "9.6",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "views": 8351,
+    "favorites": 92,
+    "updated_at": "2026-12-08T16:27:00.355Z",
+    "uploaded_ago": "21 jam lalu",
+    "current_episode": 10,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   }
+  ]
+ }
+}

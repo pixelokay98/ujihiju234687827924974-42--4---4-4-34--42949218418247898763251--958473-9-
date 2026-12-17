@@ -1,0 +1,5818 @@
+[
+ {
+  "country": "AD",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "Después, 11,99 €/mes"
+ },
+ {
+  "country": "AD",
+  "plan": "Premium para Estudiantes",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "Después, 6,49 €/mes"
+ },
+ {
+  "country": "AD",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "16,99 € al mes"
+ },
+ {
+  "country": "AD",
+  "plan": "Premium Familiar",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "20,99 € al mes"
+ },
+ {
+  "country": "AE",
+  "plan": "Premium Standard",
+  "amount": 23.99,
+  "currency": "AED",
+  "usd_approx": 6.53,
+  "raw": "23.99 د.إ. شهرياً بعد ذلك"
+ },
+ {
+  "country": "AE",
+  "plan": "Premium Platinum",
+  "amount": 59.99,
+  "currency": "AED",
+  "usd_approx": 16.33,
+  "raw": "59.99 د.إ./الشهر"
+ },
+ {
+  "country": "AE",
+  "plan": "Premium للطلاب",
+  "amount": 12.99,
+  "currency": "AED",
+  "usd_approx": 3.54,
+  "raw": "12.99 د.إ. شهرياً بعد ذلك"
+ },
+ {
+  "country": "AG",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "AG",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "AG",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "AG",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "AL",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "AL",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29/month after"
+ },
+ {
+  "country": "AL",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "AL",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "AM",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "AM",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "AM",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "AM",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "AO",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "AO",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "AO",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "AO",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "AR",
+  "plan": "Premium Individual",
+  "amount": 4499.0,
+  "currency": "ARS",
+  "usd_approx": 2.78,
+  "raw": "Después, cuesta $ 4.499*** al mes"
+ },
+ {
+  "country": "AR",
+  "plan": "Premium para Estudiantes",
+  "amount": 2299.0,
+  "currency": "ARS",
+  "usd_approx": 1.42,
+  "raw": "Después, cuesta $ 2.299*** al mes"
+ },
+ {
+  "country": "AR",
+  "plan": "Premium Duo",
+  "amount": 5999.0,
+  "currency": "ARS",
+  "usd_approx": 3.71,
+  "raw": "$ 5.999*** al mes"
+ },
+ {
+  "country": "AR",
+  "plan": "Premium Familiar",
+  "amount": 7599.0,
+  "currency": "ARS",
+  "usd_approx": 4.7,
+  "raw": "$ 7.599*** al mes"
+ },
+ {
+  "country": "AT",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "Danach € 12,99/Monat"
+ },
+ {
+  "country": "AT",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "Danach € 6,99/Monat"
+ },
+ {
+  "country": "AT",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "€ 16,99/Monat"
+ },
+ {
+  "country": "AT",
+  "plan": "Premium Family",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "€ 20,99/Monat"
+ },
+ {
+  "country": "AU",
+  "plan": "Premium Individual",
+  "amount": 15.99,
+  "currency": "AUD",
+  "usd_approx": 10.61,
+  "raw": "$15.99/month after"
+ },
+ {
+  "country": "AU",
+  "plan": "Premium Student",
+  "amount": 7.99,
+  "currency": "AUD",
+  "usd_approx": 5.3,
+  "raw": "$7.99/month after"
+ },
+ {
+  "country": "AU",
+  "plan": "Premium Duo",
+  "amount": 22.99,
+  "currency": "AUD",
+  "usd_approx": 15.25,
+  "raw": "$22.99 / month"
+ },
+ {
+  "country": "AU",
+  "plan": "Premium Family",
+  "amount": 27.99,
+  "currency": "AUD",
+  "usd_approx": 18.57,
+  "raw": "$27.99 / month"
+ },
+ {
+  "country": "AZ",
+  "plan": "Premium Fərdi",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "Sonra aylıq 5,49 US$"
+ },
+ {
+  "country": "AZ",
+  "plan": "Premium Tələbə",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "Sonra aylıq 2,99 US$"
+ },
+ {
+  "country": "AZ",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "7,49 US$/ay"
+ },
+ {
+  "country": "AZ",
+  "plan": "Premium Ailə",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "9,49 US$/ay"
+ },
+ {
+  "country": "BA",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "BA",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29/month after"
+ },
+ {
+  "country": "BA",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "BA",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "BB",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "BB",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "BB",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "BB",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "BD",
+  "plan": "Premium ইন্ডিভিজুয়াল",
+  "amount": 219.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "তার পরে ২১৯৳টাকা/মাসে"
+ },
+ {
+  "country": "BD",
+  "plan": "Premium স্টুডেন্ট",
+  "amount": 109.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "তার পরে ১০৯৳টাকা/মাসে"
+ },
+ {
+  "country": "BD",
+  "plan": "Premium ডুও",
+  "amount": 299.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "২৯৯৳ টাকা / মাস"
+ },
+ {
+  "country": "BD",
+  "plan": "Premium ফ্যামিলি",
+  "amount": 379.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "৩৭৯৳ টাকা / মাস"
+ },
+ {
+  "country": "BE",
+  "plan": "Premium Personnel",
+  "amount": 13.99,
+  "currency": "EUR",
+  "usd_approx": 15.18,
+  "raw": "13,99 €/mois ensuite"
+ },
+ {
+  "country": "BE",
+  "plan": "Premium Étudiants",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "6,99 €/mois ensuite"
+ },
+ {
+  "country": "BE",
+  "plan": "Premium Duo",
+  "amount": 19.99,
+  "currency": "EUR",
+  "usd_approx": 21.68,
+  "raw": "19,99 €/mois"
+ },
+ {
+  "country": "BE",
+  "plan": "Premium Famille",
+  "amount": 23.99,
+  "currency": "EUR",
+  "usd_approx": 26.02,
+  "raw": "23,99 €/mois"
+ },
+ {
+  "country": "BF",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "BF",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "BF",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "BF",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "BG",
+  "plan": "Premium Individual",
+  "amount": 5.62,
+  "currency": "EUR",
+  "usd_approx": 6.1,
+  "raw": "5,62 €/месец след това"
+ },
+ {
+  "country": "BG",
+  "plan": "Premium Student",
+  "amount": 2.81,
+  "currency": "EUR",
+  "usd_approx": 3.05,
+  "raw": "2,81 €/месец след това"
+ },
+ {
+  "country": "BG",
+  "plan": "Premium Duo",
+  "amount": 7.92,
+  "currency": "EUR",
+  "usd_approx": 8.59,
+  "raw": "7,92 €/месец"
+ },
+ {
+  "country": "BG",
+  "plan": "Premium Family",
+  "amount": 9.97,
+  "currency": "EUR",
+  "usd_approx": 10.81,
+  "raw": "9,97 €/месец"
+ },
+ {
+  "country": "BH",
+  "plan": "Premium للأفراد",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٤٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "BH",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "BH",
+  "plan": "Premium للثنائي",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "BH",
+  "plan": "Premium للعائلة",
+  "amount": 9.0,
+  "currency": "USD",
+  "usd_approx": 9.0,
+  "raw": "٩٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "BI",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "$3.29/month after"
+ },
+ {
+  "country": "BI",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "$1.69/month after"
+ },
+ {
+  "country": "BI",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "$4.49 / month"
+ },
+ {
+  "country": "BI",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "$5.79 / month"
+ },
+ {
+  "country": "BJ",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "BJ",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "BJ",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "BJ",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "BN",
+  "plan": "Premium Individual",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49/month after"
+ },
+ {
+  "country": "BN",
+  "plan": "Premium Student",
+  "amount": 3.99,
+  "currency": "USD",
+  "usd_approx": 3.99,
+  "raw": "US$3.99/month after"
+ },
+ {
+  "country": "BN",
+  "plan": "Premium Duo",
+  "amount": 10.49,
+  "currency": "USD",
+  "usd_approx": 10.49,
+  "raw": "US$10.49 / month"
+ },
+ {
+  "country": "BN",
+  "plan": "Premium Family",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "US$12.99 / month"
+ },
+ {
+  "country": "BO",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, USD 6,49 por mes"
+ },
+ {
+  "country": "BO",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, USD 3,49 por mes"
+ },
+ {
+  "country": "BO",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "USD 8,99 al mes"
+ },
+ {
+  "country": "BO",
+  "plan": "Premium Familiar",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "USD 11,49 al mes"
+ },
+ {
+  "country": "BR",
+  "plan": "Premium Individual",
+  "amount": 23.9,
+  "currency": "BRL",
+  "usd_approx": 4.28,
+  "raw": "R$23.90/month after"
+ },
+ {
+  "country": "BR",
+  "plan": "Premium Student",
+  "amount": 12.9,
+  "currency": "BRL",
+  "usd_approx": 2.31,
+  "raw": "R$12.90/month after"
+ },
+ {
+  "country": "BR",
+  "plan": "Premium Duo",
+  "amount": 31.9,
+  "currency": "BRL",
+  "usd_approx": 5.71,
+  "raw": "R$31.90 / month"
+ },
+ {
+  "country": "BR",
+  "plan": "Premium Family",
+  "amount": 40.9,
+  "currency": "BRL",
+  "usd_approx": 7.32,
+  "raw": "R$40.90 / month"
+ },
+ {
+  "country": "BS",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "BS",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "BS",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "BS",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "BT",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "BT",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "BT",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "BT",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "BW",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "BW",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "BW",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "BW",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "BY",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "BY",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "BY",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "BY",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "BZ",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "BZ",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "BZ",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "BZ",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "CA",
+  "plan": "Premium Individual",
+  "amount": 13.99,
+  "currency": "CAD",
+  "usd_approx": 9.83,
+  "raw": "$13.99 / month after. Cancel anytime."
+ },
+ {
+  "country": "CA",
+  "plan": "Premium Student",
+  "amount": 6.39,
+  "currency": "CAD",
+  "usd_approx": 4.49,
+  "raw": "$6.39 / month after. Cancel anytime."
+ },
+ {
+  "country": "CA",
+  "plan": "Premium Duo",
+  "amount": 19.99,
+  "currency": "CAD",
+  "usd_approx": 14.04,
+  "raw": "$19.99 / month"
+ },
+ {
+  "country": "CA",
+  "plan": "Premium Family",
+  "amount": 23.99,
+  "currency": "CAD",
+  "usd_approx": 16.85,
+  "raw": "$23.99 / month"
+ },
+ {
+  "country": "CD",
+  "plan": "Premium Personnel",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "3,29 $US/mois ensuite"
+ },
+ {
+  "country": "CD",
+  "plan": "Premium Étudiants",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "1,69 $US/mois ensuite"
+ },
+ {
+  "country": "CD",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "4,49 $US/mois"
+ },
+ {
+  "country": "CD",
+  "plan": "Premium Famille",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "5,79 $US/mois"
+ },
+ {
+  "country": "CG",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "CG",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "CH",
+  "plan": "Premium Individual",
+  "amount": 15.95,
+  "currency": "CHF",
+  "usd_approx": 18.79,
+  "raw": "Danach CHF 15.95/Monat"
+ },
+ {
+  "country": "CH",
+  "plan": "Premium Student",
+  "amount": 8.95,
+  "currency": "CHF",
+  "usd_approx": 10.54,
+  "raw": "Danach CHF 8.95/Monat"
+ },
+ {
+  "country": "CH",
+  "plan": "Premium Duo",
+  "amount": 21.95,
+  "currency": "CHF",
+  "usd_approx": 25.85,
+  "raw": "CHF 21.95/Monat"
+ },
+ {
+  "country": "CH",
+  "plan": "Premium Family",
+  "amount": 26.95,
+  "currency": "CHF",
+  "usd_approx": 31.74,
+  "raw": "CHF 26.95/Monat"
+ },
+ {
+  "country": "CI",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "CI",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "CI",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "CI",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "CL",
+  "plan": "Premium Individual",
+  "amount": 4950.0,
+  "currency": "CLP",
+  "usd_approx": 4.81,
+  "raw": "Después, $4.950 por mes"
+ },
+ {
+  "country": "CL",
+  "plan": "Premium para Estudiantes",
+  "amount": 2700.0,
+  "currency": "CLP",
+  "usd_approx": 2.62,
+  "raw": "Después, $2.700 por mes"
+ },
+ {
+  "country": "CL",
+  "plan": "Premium Duo",
+  "amount": 6750.0,
+  "currency": "CLP",
+  "usd_approx": 6.56,
+  "raw": "$6.750 al mes"
+ },
+ {
+  "country": "CL",
+  "plan": "Premium Familiar",
+  "amount": 8250.0,
+  "currency": "CLP",
+  "usd_approx": 8.02,
+  "raw": "$8.250 al mes"
+ },
+ {
+  "country": "CM",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "CM",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "CM",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "CM",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "CO",
+  "plan": "Premium Individual",
+  "amount": 18500.0,
+  "currency": "COP",
+  "usd_approx": 5.38,
+  "raw": "COP 18,500/month after"
+ },
+ {
+  "country": "CO",
+  "plan": "Premium Student",
+  "amount": 10100.0,
+  "currency": "COP",
+  "usd_approx": 2.94,
+  "raw": "COP 10,100/month after"
+ },
+ {
+  "country": "CO",
+  "plan": "Premium Duo",
+  "amount": 24500.0,
+  "currency": "COP",
+  "usd_approx": 7.12,
+  "raw": "COP 24,500 / month"
+ },
+ {
+  "country": "CO",
+  "plan": "Premium Family",
+  "amount": 30500.0,
+  "currency": "COP",
+  "usd_approx": 8.87,
+  "raw": "COP 30,500 / month"
+ },
+ {
+  "country": "CR",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "Después, USD 6,99*** por mes"
+ },
+ {
+  "country": "CR",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.99,
+  "currency": "USD",
+  "usd_approx": 3.99,
+  "raw": "Después, USD 3,99*** por mes"
+ },
+ {
+  "country": "CR",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "USD 8,99*** al mes"
+ },
+ {
+  "country": "CR",
+  "plan": "Premium Familiar 4",
+  "amount": 10.99,
+  "currency": "USD",
+  "usd_approx": 10.99,
+  "raw": "USD 10,99*** al mes"
+ },
+ {
+  "country": "CR",
+  "plan": "Premium Familiar 6",
+  "amount": 11.99,
+  "currency": "USD",
+  "usd_approx": 11.99,
+  "raw": "USD 11,99*** al mes"
+ },
+ {
+  "country": "CV",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "CV",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "CV",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "CV",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "CW",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "CW",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "CW",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "CW",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "CY",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "EUR",
+  "usd_approx": 9.75,
+  "raw": "€8.99/month after"
+ },
+ {
+  "country": "CY",
+  "plan": "Premium Student",
+  "amount": 4.99,
+  "currency": "EUR",
+  "usd_approx": 5.41,
+  "raw": "€4.99/month after"
+ },
+ {
+  "country": "CY",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99 / month"
+ },
+ {
+  "country": "CY",
+  "plan": "Premium Family",
+  "amount": 14.99,
+  "currency": "EUR",
+  "usd_approx": 16.26,
+  "raw": "€14.99 / month"
+ },
+ {
+  "country": "CZ",
+  "plan": "Premium Individual",
+  "amount": 185.0,
+  "currency": "CZK",
+  "usd_approx": 8.25,
+  "raw": "Potom 185 Kč/měsíc"
+ },
+ {
+  "country": "CZ",
+  "plan": "Premium Student",
+  "amount": 97.0,
+  "currency": "CZK",
+  "usd_approx": 4.33,
+  "raw": "Potom 97 Kč/měsíc"
+ },
+ {
+  "country": "CZ",
+  "plan": "Premium Duo",
+  "amount": 249.0,
+  "currency": "CZK",
+  "usd_approx": 11.1,
+  "raw": "249 Kč/měsíc"
+ },
+ {
+  "country": "CZ",
+  "plan": "Premium Family",
+  "amount": 299.0,
+  "currency": "CZK",
+  "usd_approx": 13.33,
+  "raw": "299 Kč/měsíc"
+ },
+ {
+  "country": "DE",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "Danach 12,99 €/Monat"
+ },
+ {
+  "country": "DE",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "Danach 6,99 €/Monat"
+ },
+ {
+  "country": "DE",
+  "plan": "Premium Duo",
+  "amount": 17.99,
+  "currency": "EUR",
+  "usd_approx": 19.51,
+  "raw": "17,99 €/Monat"
+ },
+ {
+  "country": "DE",
+  "plan": "Premium Family",
+  "amount": 21.99,
+  "currency": "EUR",
+  "usd_approx": 23.85,
+  "raw": "21,99 €/Monat"
+ },
+ {
+  "country": "DJ",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "DJ",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "DJ",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "DJ",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "DK",
+  "plan": "Premium Individual",
+  "amount": 129.0,
+  "currency": "DKK",
+  "usd_approx": 18.74,
+  "raw": "Derefter 129 kr./måned"
+ },
+ {
+  "country": "DK",
+  "plan": "Premium Student",
+  "amount": 65.0,
+  "currency": "DKK",
+  "usd_approx": 9.44,
+  "raw": "Derefter 65 kr./måned"
+ },
+ {
+  "country": "DK",
+  "plan": "Premium Duo",
+  "amount": 189.0,
+  "currency": "DKK",
+  "usd_approx": 27.45,
+  "raw": "189 kr./måneden"
+ },
+ {
+  "country": "DK",
+  "plan": "Premium Family",
+  "amount": 229.0,
+  "currency": "DKK",
+  "usd_approx": 33.26,
+  "raw": "229 kr./måneden"
+ },
+ {
+  "country": "DM",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "DM",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "DM",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "DM",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "DO",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, US$6.49 por mes"
+ },
+ {
+  "country": "DO",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, US$3.49 por mes"
+ },
+ {
+  "country": "DO",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 al mes"
+ },
+ {
+  "country": "DO",
+  "plan": "Premium Familiar 4",
+  "amount": 10.99,
+  "currency": "USD",
+  "usd_approx": 10.99,
+  "raw": "US$10.99 al mes"
+ },
+ {
+  "country": "DO",
+  "plan": "Premium Familiar 6",
+  "amount": 11.99,
+  "currency": "USD",
+  "usd_approx": 11.99,
+  "raw": "US$11.99 al mes"
+ },
+ {
+  "country": "DZ",
+  "plan": "Premium للأفراد",
+  "amount": 4.99,
+  "currency": "USD",
+  "usd_approx": 4.99,
+  "raw": "بتمن 4,99 US$/شهرياً من بعد."
+ },
+ {
+  "country": "DZ",
+  "plan": "Premium للطلاب",
+  "amount": 2.49,
+  "currency": "USD",
+  "usd_approx": 2.49,
+  "raw": "بتمن 2,49 US$/شهرياً من بعد."
+ },
+ {
+  "country": "DZ",
+  "plan": "Premium للثنائي",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "6,49 US$ شهرياً"
+ },
+ {
+  "country": "DZ",
+  "plan": "Premium للعائلة",
+  "amount": 7.99,
+  "currency": "USD",
+  "usd_approx": 7.99,
+  "raw": "7,99 US$ شهرياً"
+ },
+ {
+  "country": "EC",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "Después, $6,99*** por mes"
+ },
+ {
+  "country": "EC",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.99,
+  "currency": "USD",
+  "usd_approx": 3.99,
+  "raw": "Después, $3,99*** por mes"
+ },
+ {
+  "country": "EC",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "$8,99*** al mes"
+ },
+ {
+  "country": "EC",
+  "plan": "Premium Familiar",
+  "amount": 10.99,
+  "currency": "USD",
+  "usd_approx": 10.99,
+  "raw": "$10,99*** al mes"
+ },
+ {
+  "country": "EE",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99/month after"
+ },
+ {
+  "country": "EE",
+  "plan": "Premium Student",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "€6.49/month after"
+ },
+ {
+  "country": "EE",
+  "plan": "Premium Duo",
+  "amount": 15.99,
+  "currency": "EUR",
+  "usd_approx": 17.34,
+  "raw": "€15.99 / month"
+ },
+ {
+  "country": "EE",
+  "plan": "Premium Family",
+  "amount": 19.99,
+  "currency": "EUR",
+  "usd_approx": 21.68,
+  "raw": "€19.99 / month"
+ },
+ {
+  "country": "EG",
+  "plan": "Premium Individual",
+  "amount": 79.0,
+  "currency": "EGP",
+  "usd_approx": 1.46,
+  "raw": "EGP 79/month after"
+ },
+ {
+  "country": "EG",
+  "plan": "Premium Student",
+  "amount": 39.0,
+  "currency": "EGP",
+  "usd_approx": 0.72,
+  "raw": "EGP 39/month after"
+ },
+ {
+  "country": "EG",
+  "plan": "Premium Duo",
+  "amount": 109.0,
+  "currency": "EGP",
+  "usd_approx": 2.02,
+  "raw": "EGP 109 / month"
+ },
+ {
+  "country": "EG",
+  "plan": "Premium Family",
+  "amount": 139.0,
+  "currency": "EGP",
+  "usd_approx": 2.57,
+  "raw": "EGP 139 / month"
+ },
+ {
+  "country": "ES",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "Después, 11,99 €/mes"
+ },
+ {
+  "country": "ES",
+  "plan": "Premium para Estudiantes",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "Después, 6,49 €/mes"
+ },
+ {
+  "country": "ES",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "16,99 € al mes"
+ },
+ {
+  "country": "ES",
+  "plan": "Premium Familiar",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "20,99 € al mes"
+ },
+ {
+  "country": "ET",
+  "plan": "Premium ግለሰብ",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/በወር በኋላ"
+ },
+ {
+  "country": "ET",
+  "plan": "Premium ተማሪ",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/በወር በኋላ"
+ },
+ {
+  "country": "ET",
+  "plan": "Premium ጥምር",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 /ወር"
+ },
+ {
+  "country": "ET",
+  "plan": "Premium ቤተሰብ",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 /ወር"
+ },
+ {
+  "country": "FI",
+  "plan": "Yksilö-Premium",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "Myöhemmin 12,99 €/kk"
+ },
+ {
+  "country": "FI",
+  "plan": "Opiskelija-Premium",
+  "amount": 7.49,
+  "currency": "EUR",
+  "usd_approx": 8.12,
+  "raw": "Myöhemmin 7,49 €/kk"
+ },
+ {
+  "country": "FI",
+  "plan": "Duo-Premium",
+  "amount": 18.49,
+  "currency": "EUR",
+  "usd_approx": 20.06,
+  "raw": "18,49 € kuukaudessa"
+ },
+ {
+  "country": "FI",
+  "plan": "Perhe-Premium",
+  "amount": 21.99,
+  "currency": "EUR",
+  "usd_approx": 23.85,
+  "raw": "21,99 € kuukaudessa"
+ },
+ {
+  "country": "FJ",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "FJ",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "FJ",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "FJ",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "FM",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "FM",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "FM",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "FM",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "FR",
+  "plan": "Premium Personnel",
+  "amount": 12.14,
+  "currency": "EUR",
+  "usd_approx": 13.17,
+  "raw": "12,14 €/mois ensuite"
+ },
+ {
+  "country": "FR",
+  "plan": "Premium Étudiants",
+  "amount": 7.07,
+  "currency": "EUR",
+  "usd_approx": 7.67,
+  "raw": "7,07 €/mois ensuite"
+ },
+ {
+  "country": "FR",
+  "plan": "Premium Duo",
+  "amount": 17.2,
+  "currency": "EUR",
+  "usd_approx": 18.66,
+  "raw": "17,20 €/mois"
+ },
+ {
+  "country": "FR",
+  "plan": "Premium Famille",
+  "amount": 21.24,
+  "currency": "EUR",
+  "usd_approx": 23.04,
+  "raw": "21,24 €/mois"
+ },
+ {
+  "country": "GA",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "GA",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "GA",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "GA",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "GD",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "GD",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "GD",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "GD",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "GE",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "5,49 US$/month after"
+ },
+ {
+  "country": "GE",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "2,99 US$/month after"
+ },
+ {
+  "country": "GE",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "7,49 US$ / month"
+ },
+ {
+  "country": "GE",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "9,49 US$ / month"
+ },
+ {
+  "country": "GH",
+  "plan": "Premium Individual",
+  "amount": 24.0,
+  "currency": "GHS",
+  "usd_approx": 2.02,
+  "raw": "GH₵24/month after"
+ },
+ {
+  "country": "GH",
+  "plan": "Premium Student",
+  "amount": 12.0,
+  "currency": "GHS",
+  "usd_approx": 1.01,
+  "raw": "GH₵12/month after"
+ },
+ {
+  "country": "GH",
+  "plan": "Premium Duo",
+  "amount": 33.0,
+  "currency": "GHS",
+  "usd_approx": 2.78,
+  "raw": "GH₵33 / month"
+ },
+ {
+  "country": "GH",
+  "plan": "Premium Family",
+  "amount": 43.0,
+  "currency": "GHS",
+  "usd_approx": 3.62,
+  "raw": "GH₵43 / month"
+ },
+ {
+  "country": "GM",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "GM",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "GM",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "GM",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "GN",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "GN",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "GN",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "GN",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "GQ",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "GQ",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "GQ",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "GQ",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "GR",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "EUR",
+  "usd_approx": 9.75,
+  "raw": "8,99 €/μήνα στη συνέχεια"
+ },
+ {
+  "country": "GR",
+  "plan": "Premium Student",
+  "amount": 4.99,
+  "currency": "EUR",
+  "usd_approx": 5.41,
+  "raw": "4,99 €/μήνα στη συνέχεια"
+ },
+ {
+  "country": "GR",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "11,99 € / μήνα"
+ },
+ {
+  "country": "GR",
+  "plan": "Premium Family",
+  "amount": 14.99,
+  "currency": "EUR",
+  "usd_approx": 16.26,
+  "raw": "14,99 € / μήνα"
+ },
+ {
+  "country": "GT",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, USD 6.49 por mes"
+ },
+ {
+  "country": "GT",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, USD 3.49 por mes"
+ },
+ {
+  "country": "GT",
+  "plan": "Premium Duo",
+  "amount": 7.99,
+  "currency": "USD",
+  "usd_approx": 7.99,
+  "raw": "USD 7.99 al mes"
+ },
+ {
+  "country": "GT",
+  "plan": "Premium Familiar",
+  "amount": 9.99,
+  "currency": "USD",
+  "usd_approx": 9.99,
+  "raw": "USD 9.99 al mes"
+ },
+ {
+  "country": "GW",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "GW",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "GW",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "GW",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "GY",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "GY",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "GY",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "GY",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "HK",
+  "plan": "Premium Individual",
+  "amount": 78.0,
+  "currency": "HKD",
+  "usd_approx": 9.95,
+  "raw": "HK$78/month after"
+ },
+ {
+  "country": "HK",
+  "plan": "Premium Student",
+  "amount": 48.0,
+  "currency": "HKD",
+  "usd_approx": 6.13,
+  "raw": "HK$48/month after"
+ },
+ {
+  "country": "HK",
+  "plan": "Premium Duo",
+  "amount": 98.0,
+  "currency": "HKD",
+  "usd_approx": 12.51,
+  "raw": "HK$98 / month"
+ },
+ {
+  "country": "HK",
+  "plan": "Premium Family",
+  "amount": 128.0,
+  "currency": "HKD",
+  "usd_approx": 16.33,
+  "raw": "HK$128 / month"
+ },
+ {
+  "country": "HN",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, USD 6.49 por mes"
+ },
+ {
+  "country": "HN",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, USD 3.49 por mes"
+ },
+ {
+  "country": "HN",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "USD 8.99 al mes"
+ },
+ {
+  "country": "HN",
+  "plan": "Premium Familiar",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "USD 11.49 al mes"
+ },
+ {
+  "country": "HR",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "€6.99/month after"
+ },
+ {
+  "country": "HR",
+  "plan": "Premium Student",
+  "amount": 3.99,
+  "currency": "EUR",
+  "usd_approx": 4.33,
+  "raw": "€3.99/month after"
+ },
+ {
+  "country": "HR",
+  "plan": "Premium Duo",
+  "amount": 9.99,
+  "currency": "EUR",
+  "usd_approx": 10.84,
+  "raw": "€9.99 / month"
+ },
+ {
+  "country": "HR",
+  "plan": "Premium Family",
+  "amount": 12.49,
+  "currency": "EUR",
+  "usd_approx": 13.55,
+  "raw": "€12.49 / month"
+ },
+ {
+  "country": "HT",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "HT",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "HT",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "HT",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "HU",
+  "plan": "Egyéni Premium csomag",
+  "amount": 2190.0,
+  "currency": "HUF",
+  "usd_approx": 6.44,
+  "raw": "Utána 2190 Ft/hó"
+ },
+ {
+  "country": "HU",
+  "plan": "Hallgatói Premium",
+  "amount": 1190.0,
+  "currency": "HUF",
+  "usd_approx": 3.5,
+  "raw": "Utána 1190 Ft/hó"
+ },
+ {
+  "country": "HU",
+  "plan": "Premium Duo",
+  "amount": 3090.0,
+  "currency": "HUF",
+  "usd_approx": 9.09,
+  "raw": "3090 Ft/hó"
+ },
+ {
+  "country": "HU",
+  "plan": "Családi Premium 4",
+  "amount": 3690.0,
+  "currency": "HUF",
+  "usd_approx": 10.86,
+  "raw": "3690 Ft/hó"
+ },
+ {
+  "country": "HU",
+  "plan": "Családi Premium 6",
+  "amount": 4090.0,
+  "currency": "HUF",
+  "usd_approx": 12.03,
+  "raw": "4090 Ft/hó"
+ },
+ {
+  "country": "ID",
+  "plan": "Premium Standard",
+  "amount": 59900.0,
+  "currency": "IDR",
+  "usd_approx": 3.25,
+  "raw": "Rp 59.900/month after"
+ },
+ {
+  "country": "ID",
+  "plan": "Premium Platinum",
+  "amount": 119900.0,
+  "currency": "IDR",
+  "usd_approx": 6.51,
+  "raw": "Rp 119.900/month after"
+ },
+ {
+  "country": "ID",
+  "plan": "Premium Student",
+  "amount": 29900.0,
+  "currency": "IDR",
+  "usd_approx": 1.62,
+  "raw": "Rp 29.900/month after"
+ },
+ {
+  "country": "IE",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "€12.99/month after"
+ },
+ {
+  "country": "IE",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "€6.99/month after"
+ },
+ {
+  "country": "IE",
+  "plan": "Premium Duo",
+  "amount": 18.99,
+  "currency": "EUR",
+  "usd_approx": 20.6,
+  "raw": "€18.99 / month"
+ },
+ {
+  "country": "IE",
+  "plan": "Premium Family",
+  "amount": 22.99,
+  "currency": "EUR",
+  "usd_approx": 24.94,
+  "raw": "€22.99 / month"
+ },
+ {
+  "country": "IL",
+  "plan": "Premium Individual",
+  "amount": 23.9,
+  "currency": "ILS",
+  "usd_approx": 7.31,
+  "raw": "₪23.90/month after"
+ },
+ {
+  "country": "IL",
+  "plan": "Premium Student",
+  "amount": 12.9,
+  "currency": "ILS",
+  "usd_approx": 3.94,
+  "raw": "₪12.90/month after"
+ },
+ {
+  "country": "IL",
+  "plan": "Premium Duo",
+  "amount": 33.9,
+  "currency": "ILS",
+  "usd_approx": 10.37,
+  "raw": "₪33.90 / month"
+ },
+ {
+  "country": "IL",
+  "plan": "Premium Family",
+  "amount": 39.9,
+  "currency": "ILS",
+  "usd_approx": 12.2,
+  "raw": "₪39.90 / month"
+ },
+ {
+  "country": "IN",
+  "plan": "Premium Standard",
+  "amount": 139.0,
+  "currency": "INR",
+  "usd_approx": 1.49,
+  "raw": "₹139/month after"
+ },
+ {
+  "country": "IN",
+  "plan": "Premium Platinum",
+  "amount": 299.0,
+  "currency": "INR",
+  "usd_approx": 3.21,
+  "raw": "₹299 / month"
+ },
+ {
+  "country": "IN",
+  "plan": "Premium Student",
+  "amount": 69.0,
+  "currency": "INR",
+  "usd_approx": 0.74,
+  "raw": "₹69/month after"
+ },
+ {
+  "country": "IQ",
+  "plan": "Premium للأفراد",
+  "amount": 4.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "٤٬٩٠٠ د.ع. شهرياً بعد ذلك"
+ },
+ {
+  "country": "IQ",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "٢٬٤٥٠ د.ع. شهرياً بعد ذلك"
+ },
+ {
+  "country": "IQ",
+  "plan": "Premium للثنائي",
+  "amount": 6.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "٦٬٧٠٠ د.ع./الشهر"
+ },
+ {
+  "country": "IQ",
+  "plan": "Premium للعائلة",
+  "amount": 8.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "٨٬٤٠٠ د.ع./الشهر"
+ },
+ {
+  "country": "IS",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "€12.99/month after"
+ },
+ {
+  "country": "IS",
+  "plan": "Premium Student",
+  "amount": 7.49,
+  "currency": "EUR",
+  "usd_approx": 8.12,
+  "raw": "€7.49/month after"
+ },
+ {
+  "country": "IS",
+  "plan": "Premium Duo",
+  "amount": 18.49,
+  "currency": "EUR",
+  "usd_approx": 20.06,
+  "raw": "€18.49 / month"
+ },
+ {
+  "country": "IS",
+  "plan": "Premium Family",
+  "amount": 21.99,
+  "currency": "EUR",
+  "usd_approx": 23.85,
+  "raw": "€21.99 / month"
+ },
+ {
+  "country": "IT",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "Dopo, 11,99 € al mese"
+ },
+ {
+  "country": "IT",
+  "plan": "Premium Student",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "Dopo, 6,49 € al mese"
+ },
+ {
+  "country": "IT",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "16,99 € / mese"
+ },
+ {
+  "country": "IT",
+  "plan": "Premium Family",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "20,99 € / mese"
+ },
+ {
+  "country": "JM",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "JM",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "JM",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "JM",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "JO",
+  "plan": "Premium للأفراد",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٤٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "JO",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "JO",
+  "plan": "Premium للثنائي",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "JO",
+  "plan": "Premium للعائلة",
+  "amount": 9.0,
+  "currency": "USD",
+  "usd_approx": 9.0,
+  "raw": "٩٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "JP",
+  "plan": "Premium Standard",
+  "amount": 1080.0,
+  "currency": "JPY",
+  "usd_approx": 6.71,
+  "raw": "キャンペーン期間終了後は月額￥1,080"
+ },
+ {
+  "country": "JP",
+  "plan": "Premium Student",
+  "amount": 580.0,
+  "currency": "JPY",
+  "usd_approx": 3.61,
+  "raw": "キャンペーン期間終了後は月額￥580"
+ },
+ {
+  "country": "JP",
+  "plan": "Premium Duo",
+  "amount": 1480.0,
+  "currency": "JPY",
+  "usd_approx": 9.2,
+  "raw": "月額￥1,480"
+ },
+ {
+  "country": "JP",
+  "plan": "Premium Family",
+  "amount": 1880.0,
+  "currency": "JPY",
+  "usd_approx": 11.69,
+  "raw": "月額￥1,880"
+ },
+ {
+  "country": "KE",
+  "plan": "Premium Individual",
+  "amount": 419.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Ksh 419/month after"
+ },
+ {
+  "country": "KE",
+  "plan": "Premium Student",
+  "amount": 209.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Ksh 209/month after"
+ },
+ {
+  "country": "KE",
+  "plan": "Premium Duo",
+  "amount": 549.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Ksh 549 / month"
+ },
+ {
+  "country": "KE",
+  "plan": "Premium Family",
+  "amount": 669.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Ksh 669 / month"
+ },
+ {
+  "country": "KG",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "KG",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "KG",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "KG",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "KH",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "KH",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "KH",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "KH",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "KI",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "$12.99/month after"
+ },
+ {
+  "country": "KI",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "$6.99/month after"
+ },
+ {
+  "country": "KI",
+  "plan": "Premium Duo",
+  "amount": 17.99,
+  "currency": "USD",
+  "usd_approx": 17.99,
+  "raw": "$17.99 / month"
+ },
+ {
+  "country": "KI",
+  "plan": "Premium Family",
+  "amount": 22.49,
+  "currency": "USD",
+  "usd_approx": 22.49,
+  "raw": "$22.49 / month"
+ },
+ {
+  "country": "KM",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "KM",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "KM",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "KM",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "KN",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "KN",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "KN",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "KN",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "KR",
+  "plan": "Premium Individual",
+  "amount": 11990.0,
+  "currency": "KRW",
+  "usd_approx": 9.04,
+  "raw": "₩11,990 (incl. VAT)/month after"
+ },
+ {
+  "country": "KR",
+  "plan": "Premium Basic",
+  "amount": 6600.0,
+  "currency": "KRW",
+  "usd_approx": 4.97,
+  "raw": "₩6,600 (incl. VAT)/month after"
+ },
+ {
+  "country": "KR",
+  "plan": "Premium Student",
+  "amount": 6600.0,
+  "currency": "KRW",
+  "usd_approx": 4.97,
+  "raw": "₩6,600 (incl. VAT)/month after"
+ },
+ {
+  "country": "KR",
+  "plan": "Premium Duo",
+  "amount": 17985.0,
+  "currency": "KRW",
+  "usd_approx": 13.56,
+  "raw": "₩17,985 (incl. VAT) / month"
+ },
+ {
+  "country": "KW",
+  "plan": "Premium للأفراد",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٤٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "KW",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "KW",
+  "plan": "Premium للثنائي",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "KW",
+  "plan": "Premium للعائلة",
+  "amount": 9.0,
+  "currency": "USD",
+  "usd_approx": 9.0,
+  "raw": "٩٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "KZ",
+  "plan": "Premium Individual",
+  "amount": 4.99,
+  "currency": "USD",
+  "usd_approx": 4.99,
+  "raw": "US$4.99/month after"
+ },
+ {
+  "country": "KZ",
+  "plan": "Premium Student",
+  "amount": 2.49,
+  "currency": "USD",
+  "usd_approx": 2.49,
+  "raw": "US$2.49/month after"
+ },
+ {
+  "country": "KZ",
+  "plan": "Premium Duo",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49 / month"
+ },
+ {
+  "country": "KZ",
+  "plan": "Premium Family",
+  "amount": 7.99,
+  "currency": "USD",
+  "usd_approx": 7.99,
+  "raw": "US$7.99 / month"
+ },
+ {
+  "country": "LA",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "LA",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "LA",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "LA",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "LB",
+  "plan": "Premium للأفراد",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٤٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "LB",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "LB",
+  "plan": "Premium للثنائي",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "LB",
+  "plan": "Premium للعائلة",
+  "amount": 9.0,
+  "currency": "USD",
+  "usd_approx": 9.0,
+  "raw": "٩٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "LC",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "LC",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "LC",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "LC",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "LI",
+  "plan": "Premium Individual",
+  "amount": 15.95,
+  "currency": "CHF",
+  "usd_approx": 18.79,
+  "raw": "Danach CHF 15.95/Monat"
+ },
+ {
+  "country": "LI",
+  "plan": "Premium Student",
+  "amount": 8.95,
+  "currency": "CHF",
+  "usd_approx": 10.54,
+  "raw": "Danach CHF 8.95/Monat"
+ },
+ {
+  "country": "LI",
+  "plan": "Premium Duo",
+  "amount": 21.95,
+  "currency": "CHF",
+  "usd_approx": 25.85,
+  "raw": "CHF 21.95/Monat"
+ },
+ {
+  "country": "LI",
+  "plan": "Premium Family",
+  "amount": 26.95,
+  "currency": "CHF",
+  "usd_approx": 31.74,
+  "raw": "CHF 26.95/Monat"
+ },
+ {
+  "country": "LK",
+  "plan": "Premium Individual",
+  "amount": 749.0,
+  "currency": "LKR",
+  "usd_approx": 2.25,
+  "raw": "LKR 749/month after"
+ },
+ {
+  "country": "LK",
+  "plan": "Premium Student",
+  "amount": 375.0,
+  "currency": "LKR",
+  "usd_approx": 1.13,
+  "raw": "LKR 375/month after"
+ },
+ {
+  "country": "LK",
+  "plan": "Premium Duo",
+  "amount": 969.0,
+  "currency": "LKR",
+  "usd_approx": 2.91,
+  "raw": "LKR 969 / month"
+ },
+ {
+  "country": "LK",
+  "plan": "Premium Family",
+  "amount": 1269.0,
+  "currency": "LKR",
+  "usd_approx": 3.81,
+  "raw": "LKR 1,269 / month"
+ },
+ {
+  "country": "LR",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "LR",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "LR",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "LR",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "LS",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "LS",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "LS",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "LS",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "LT",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "EUR",
+  "usd_approx": 9.75,
+  "raw": "€8.99/month after"
+ },
+ {
+  "country": "LT",
+  "plan": "Premium Student",
+  "amount": 4.99,
+  "currency": "EUR",
+  "usd_approx": 5.41,
+  "raw": "€4.99/month after"
+ },
+ {
+  "country": "LT",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99 / month"
+ },
+ {
+  "country": "LT",
+  "plan": "Premium Family",
+  "amount": 14.99,
+  "currency": "EUR",
+  "usd_approx": 16.26,
+  "raw": "€14.99 / month"
+ },
+ {
+  "country": "LU",
+  "plan": "Premium Individual",
+  "amount": 13.99,
+  "currency": "EUR",
+  "usd_approx": 15.18,
+  "raw": "Danach 13,99 €/Monat"
+ },
+ {
+  "country": "LU",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "Danach 6,99 €/Monat"
+ },
+ {
+  "country": "LU",
+  "plan": "Premium Duo",
+  "amount": 19.99,
+  "currency": "EUR",
+  "usd_approx": 21.68,
+  "raw": "19,99 €/Monat"
+ },
+ {
+  "country": "LU",
+  "plan": "Premium Family",
+  "amount": 23.99,
+  "currency": "EUR",
+  "usd_approx": 26.02,
+  "raw": "23,99 €/Monat"
+ },
+ {
+  "country": "LV",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99/month after"
+ },
+ {
+  "country": "LV",
+  "plan": "Premium Student",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "€6.49/month after"
+ },
+ {
+  "country": "LV",
+  "plan": "Premium Duo",
+  "amount": 15.99,
+  "currency": "EUR",
+  "usd_approx": 17.34,
+  "raw": "€15.99 / month"
+ },
+ {
+  "country": "LV",
+  "plan": "Premium Family",
+  "amount": 19.99,
+  "currency": "EUR",
+  "usd_approx": 21.68,
+  "raw": "€19.99 / month"
+ },
+ {
+  "country": "LY",
+  "plan": "Premium للأفراد",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "بتمن 3,29 US$/شهرياً من بعد."
+ },
+ {
+  "country": "LY",
+  "plan": "Premium للطلاب",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "بتمن 1,69 US$/شهرياً من بعد."
+ },
+ {
+  "country": "MA",
+  "plan": "Premium للأفراد",
+  "amount": 45.0,
+  "currency": "MAD",
+  "usd_approx": 4.45,
+  "raw": "بتمن 45 د.م./شهرياً من بعد."
+ },
+ {
+  "country": "MA",
+  "plan": "Premium للطلاب",
+  "amount": 23.0,
+  "currency": "MAD",
+  "usd_approx": 2.28,
+  "raw": "بتمن 23 د.م./شهرياً من بعد."
+ },
+ {
+  "country": "MA",
+  "plan": "Premium للثنائي",
+  "amount": 60.0,
+  "currency": "MAD",
+  "usd_approx": 5.94,
+  "raw": "بتمن 60 د.م./شهرياً من بعد."
+ },
+ {
+  "country": "MA",
+  "plan": "Premium للعائلة",
+  "amount": 75.0,
+  "currency": "MAD",
+  "usd_approx": 7.42,
+  "raw": "بتمن 75 د.م./شهرياً من بعد."
+ },
+ {
+  "country": "MC",
+  "plan": "Premium Personnel",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "11,99 €/mois ensuite"
+ },
+ {
+  "country": "MC",
+  "plan": "Premium Étudiants",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "6,99 €/mois ensuite"
+ },
+ {
+  "country": "MC",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "16,99 €/mois"
+ },
+ {
+  "country": "MC",
+  "plan": "Premium Famille",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "20,99 €/mois"
+ },
+ {
+  "country": "MD",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "MD",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "MD",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "MD",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "ME",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "ME",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29/month after"
+ },
+ {
+  "country": "ME",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "ME",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "MG",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "MG",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "MG",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "MG",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "MH",
+  "plan": "Premium Individual",
+  "amount": 10.99,
+  "currency": "USD",
+  "usd_approx": 10.99,
+  "raw": "$10.99 / month after"
+ },
+ {
+  "country": "MH",
+  "plan": "Premium Student",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "$5.49 / month after"
+ },
+ {
+  "country": "MH",
+  "plan": "Premium Duo",
+  "amount": 14.99,
+  "currency": "USD",
+  "usd_approx": 14.99,
+  "raw": "$14.99 / month"
+ },
+ {
+  "country": "MH",
+  "plan": "Premium Family",
+  "amount": 18.99,
+  "currency": "USD",
+  "usd_approx": 18.99,
+  "raw": "$18.99 / month"
+ },
+ {
+  "country": "MK",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "MK",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29/month after"
+ },
+ {
+  "country": "MK",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "MK",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "ML",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "ML",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "ML",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "ML",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "MN",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "MN",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "MN",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "MN",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "MO",
+  "plan": "Premium Individual",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49/month after"
+ },
+ {
+  "country": "MO",
+  "plan": "Premium Student",
+  "amount": 3.99,
+  "currency": "USD",
+  "usd_approx": 3.99,
+  "raw": "US$3.99/month after"
+ },
+ {
+  "country": "MO",
+  "plan": "Premium Duo",
+  "amount": 10.49,
+  "currency": "USD",
+  "usd_approx": 10.49,
+  "raw": "US$10.49 / month"
+ },
+ {
+  "country": "MO",
+  "plan": "Premium Family",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "US$12.99 / month"
+ },
+ {
+  "country": "MR",
+  "plan": "Premium للأفراد",
+  "amount": 3.0,
+  "currency": "USD",
+  "usd_approx": 3.0,
+  "raw": "بتمن ٣٫٢٩ US$/شهرياً من بعد."
+ },
+ {
+  "country": "MR",
+  "plan": "Premium للطلاب",
+  "amount": 1.0,
+  "currency": "USD",
+  "usd_approx": 1.0,
+  "raw": "بتمن ١٫٦٩ US$/شهرياً من بعد."
+ },
+ {
+  "country": "MR",
+  "plan": "Premium للثنائي",
+  "amount": 4.0,
+  "currency": "USD",
+  "usd_approx": 4.0,
+  "raw": "٤٫٤٩ US$ شهرياً"
+ },
+ {
+  "country": "MR",
+  "plan": "Premium للعائلة",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٧٩ US$ شهرياً"
+ },
+ {
+  "country": "MT",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "EUR",
+  "usd_approx": 9.75,
+  "raw": "€8.99/month after"
+ },
+ {
+  "country": "MT",
+  "plan": "Premium Student",
+  "amount": 4.99,
+  "currency": "EUR",
+  "usd_approx": 5.41,
+  "raw": "€4.99/month after"
+ },
+ {
+  "country": "MT",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99 / month"
+ },
+ {
+  "country": "MT",
+  "plan": "Premium Family",
+  "amount": 14.99,
+  "currency": "EUR",
+  "usd_approx": 16.26,
+  "raw": "€14.99 / month"
+ },
+ {
+  "country": "MU",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "MU",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "MU",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "MU",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "MV",
+  "plan": "Premium للأفراد",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "5.49 US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "MV",
+  "plan": "Premium للطلاب",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "2.99 US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "MV",
+  "plan": "Premium للثنائي",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "7.49 US$/الشهر"
+ },
+ {
+  "country": "MV",
+  "plan": "Premium للعائلة",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "9.49 US$/الشهر"
+ },
+ {
+  "country": "MW",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "MW",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "MW",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "MW",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "MX",
+  "plan": "Premium Individual",
+  "amount": 139.0,
+  "currency": "MXN",
+  "usd_approx": 7.1,
+  "raw": "Después, cuesta $139 por mes"
+ },
+ {
+  "country": "MX",
+  "plan": "Premium para Estudiantes",
+  "amount": 74.0,
+  "currency": "MXN",
+  "usd_approx": 3.78,
+  "raw": "Después, cuesta $74 por mes"
+ },
+ {
+  "country": "MX",
+  "plan": "Premium Duo",
+  "amount": 189.0,
+  "currency": "MXN",
+  "usd_approx": 9.66,
+  "raw": "$189/mes"
+ },
+ {
+  "country": "MX",
+  "plan": "Premium Familiar",
+  "amount": 239.0,
+  "currency": "MXN",
+  "usd_approx": 12.21,
+  "raw": "$239/mes"
+ },
+ {
+  "country": "MY",
+  "plan": "Premium Individual",
+  "amount": 17.5,
+  "currency": "MYR",
+  "usd_approx": 4.2,
+  "raw": "RM 17.50/month after"
+ },
+ {
+  "country": "MY",
+  "plan": "Premium Student",
+  "amount": 9.5,
+  "currency": "MYR",
+  "usd_approx": 2.28,
+  "raw": "RM 9.50/month after"
+ },
+ {
+  "country": "MY",
+  "plan": "Premium Duo",
+  "amount": 24.5,
+  "currency": "MYR",
+  "usd_approx": 5.89,
+  "raw": "RM 24.50/month after"
+ },
+ {
+  "country": "MY",
+  "plan": "Premium Family",
+  "amount": 27.9,
+  "currency": "MYR",
+  "usd_approx": 6.7,
+  "raw": "RM 27.90 / month"
+ },
+ {
+  "country": "MZ",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "MZ",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "MZ",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "MZ",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "NA",
+  "plan": "Premium Individu",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "USD 3,29/maand daarna"
+ },
+ {
+  "country": "NA",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "USD 1,69/maand daarna"
+ },
+ {
+  "country": "NA",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "USD 4,49/maand"
+ },
+ {
+  "country": "NA",
+  "plan": "Premium Familie",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "USD 5,79/maand"
+ },
+ {
+  "country": "NE",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "NE",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "NE",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "NE",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "NG",
+  "plan": "Premium Individual",
+  "amount": 1600.0,
+  "currency": "NGN",
+  "usd_approx": 1.18,
+  "raw": "₦1,600/month after"
+ },
+ {
+  "country": "NG",
+  "plan": "Premium Student",
+  "amount": 800.0,
+  "currency": "NGN",
+  "usd_approx": 0.59,
+  "raw": "₦800/month after"
+ },
+ {
+  "country": "NG",
+  "plan": "Premium Duo",
+  "amount": 2100.0,
+  "currency": "NGN",
+  "usd_approx": 1.54,
+  "raw": "₦2,100 / month"
+ },
+ {
+  "country": "NG",
+  "plan": "Premium Family",
+  "amount": 2500.0,
+  "currency": "NGN",
+  "usd_approx": 1.84,
+  "raw": "₦2,500 / month"
+ },
+ {
+  "country": "NI",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, USD 6.49 por mes"
+ },
+ {
+  "country": "NI",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, USD 3.49 por mes"
+ },
+ {
+  "country": "NI",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "USD 8.99 al mes"
+ },
+ {
+  "country": "NI",
+  "plan": "Premium Familiar",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "USD 11.49 al mes"
+ },
+ {
+  "country": "NL",
+  "plan": "Premium Individual",
+  "amount": 13.99,
+  "currency": "EUR",
+  "usd_approx": 15.18,
+  "raw": "Daarna € 13,99 per maand"
+ },
+ {
+  "country": "NL",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "Daarna € 6,99 per maand"
+ },
+ {
+  "country": "NL",
+  "plan": "Premium Duo",
+  "amount": 19.99,
+  "currency": "EUR",
+  "usd_approx": 21.68,
+  "raw": "€ 19,99 per maand"
+ },
+ {
+  "country": "NL",
+  "plan": "Premium Family",
+  "amount": 23.99,
+  "currency": "EUR",
+  "usd_approx": 26.02,
+  "raw": "€ 23,99 per maand"
+ },
+ {
+  "country": "NO",
+  "plan": "Premium Individual",
+  "amount": 139.0,
+  "currency": "NOK",
+  "usd_approx": 14.15,
+  "raw": "139 kr/month after"
+ },
+ {
+  "country": "NO",
+  "plan": "Premium Student",
+  "amount": 75.0,
+  "currency": "NOK",
+  "usd_approx": 7.63,
+  "raw": "75 kr/month after"
+ },
+ {
+  "country": "NO",
+  "plan": "Premium Duo",
+  "amount": 189.0,
+  "currency": "NOK",
+  "usd_approx": 19.24,
+  "raw": "189 kr / month"
+ },
+ {
+  "country": "NO",
+  "plan": "Premium Family",
+  "amount": 219.0,
+  "currency": "NOK",
+  "usd_approx": 22.29,
+  "raw": "219 kr / month"
+ },
+ {
+  "country": "NP",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "NP",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "NP",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "NP",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "NR",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "$12.99/month after"
+ },
+ {
+  "country": "NR",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "$6.99/month after"
+ },
+ {
+  "country": "NR",
+  "plan": "Premium Duo",
+  "amount": 17.99,
+  "currency": "USD",
+  "usd_approx": 17.99,
+  "raw": "$17.99 / month"
+ },
+ {
+  "country": "NR",
+  "plan": "Premium Family",
+  "amount": 22.49,
+  "currency": "USD",
+  "usd_approx": 22.49,
+  "raw": "$22.49 / month"
+ },
+ {
+  "country": "NZ",
+  "plan": "Premium Individual",
+  "amount": 20.99,
+  "currency": "NZD",
+  "usd_approx": 11.39,
+  "raw": "$20.99/month after"
+ },
+ {
+  "country": "NZ",
+  "plan": "Premium Student",
+  "amount": 10.49,
+  "currency": "NZD",
+  "usd_approx": 5.69,
+  "raw": "$10.49/month after"
+ },
+ {
+  "country": "NZ",
+  "plan": "Premium Duo",
+  "amount": 28.99,
+  "currency": "NZD",
+  "usd_approx": 15.73,
+  "raw": "$28.99 / month"
+ },
+ {
+  "country": "NZ",
+  "plan": "Premium Family",
+  "amount": 33.99,
+  "currency": "NZD",
+  "usd_approx": 18.45,
+  "raw": "$33.99 / month"
+ },
+ {
+  "country": "OM",
+  "plan": "Premium للأفراد",
+  "amount": 5.0,
+  "currency": "USD",
+  "usd_approx": 5.0,
+  "raw": "٥٫٤٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "OM",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "OM",
+  "plan": "Premium للثنائي",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "OM",
+  "plan": "Premium للعائلة",
+  "amount": 9.0,
+  "currency": "USD",
+  "usd_approx": 9.0,
+  "raw": "٩٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "PA",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "Después, USD 6.99 por mes"
+ },
+ {
+  "country": "PA",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.99,
+  "currency": "USD",
+  "usd_approx": 3.99,
+  "raw": "Después, USD 3.99 por mes"
+ },
+ {
+  "country": "PA",
+  "plan": "Premium Duo",
+  "amount": 9.99,
+  "currency": "USD",
+  "usd_approx": 9.99,
+  "raw": "USD 9.99 al mes"
+ },
+ {
+  "country": "PA",
+  "plan": "Premium Familiar",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "USD 12.99 al mes"
+ },
+ {
+  "country": "PE",
+  "plan": "Premium Individual",
+  "amount": 20.9,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Después, S/ 20.90 por mes"
+ },
+ {
+  "country": "PE",
+  "plan": "Premium para Estudiantes",
+  "amount": 11.9,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "Después, S/ 11.90 por mes"
+ },
+ {
+  "country": "PE",
+  "plan": "Premium Duo",
+  "amount": 26.9,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "S/ 26.90 al mes"
+ },
+ {
+  "country": "PE",
+  "plan": "Premium Familiar",
+  "amount": 32.9,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "S/ 32.90 al mes"
+ },
+ {
+  "country": "PG",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "PG",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "PG",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "PG",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "PH",
+  "plan": "Premium Individual",
+  "amount": 169.0,
+  "currency": "PHP",
+  "usd_approx": 2.64,
+  "raw": "₱169 / month after"
+ },
+ {
+  "country": "PH",
+  "plan": "Premium Student",
+  "amount": 85.0,
+  "currency": "PHP",
+  "usd_approx": 1.33,
+  "raw": "₱85 / month after"
+ },
+ {
+  "country": "PH",
+  "plan": "Premium Duo",
+  "amount": 229.0,
+  "currency": "PHP",
+  "usd_approx": 3.58,
+  "raw": "₱229 / month after"
+ },
+ {
+  "country": "PH",
+  "plan": "Premium Family",
+  "amount": 279.0,
+  "currency": "PHP",
+  "usd_approx": 4.36,
+  "raw": "₱279 / month after"
+ },
+ {
+  "country": "PK",
+  "plan": "Premium Individual",
+  "amount": 379.0,
+  "currency": "PKR",
+  "usd_approx": 1.37,
+  "raw": "Rs 379/month after"
+ },
+ {
+  "country": "PK",
+  "plan": "Premium Student",
+  "amount": 199.0,
+  "currency": "PKR",
+  "usd_approx": 0.72,
+  "raw": "Rs 199/month after"
+ },
+ {
+  "country": "PK",
+  "plan": "Premium Duo",
+  "amount": 519.0,
+  "currency": "PKR",
+  "usd_approx": 1.88,
+  "raw": "Rs 519 / month"
+ },
+ {
+  "country": "PK",
+  "plan": "Premium Family",
+  "amount": 679.0,
+  "currency": "PKR",
+  "usd_approx": 2.46,
+  "raw": "Rs 679 / month"
+ },
+ {
+  "country": "PL",
+  "plan": "Premium Individual",
+  "amount": 26.99,
+  "currency": "PLN",
+  "usd_approx": 6.61,
+  "raw": "Po tym okresie 26,99 zł/miesiąc."
+ },
+ {
+  "country": "PL",
+  "plan": "Premium Student",
+  "amount": 14.49,
+  "currency": "PLN",
+  "usd_approx": 3.55,
+  "raw": "Po tym okresie 14,49 zł/miesiąc."
+ },
+ {
+  "country": "PL",
+  "plan": "Premium Duo",
+  "amount": 36.99,
+  "currency": "PLN",
+  "usd_approx": 9.06,
+  "raw": "36,99 zł miesięcznie"
+ },
+ {
+  "country": "PL",
+  "plan": "Premium Family",
+  "amount": 45.99,
+  "currency": "PLN",
+  "usd_approx": 11.27,
+  "raw": "45,99 zł miesięcznie"
+ },
+ {
+  "country": "PS",
+  "plan": "Premium للأفراد",
+  "amount": 4.0,
+  "currency": "USD",
+  "usd_approx": 4.0,
+  "raw": "٤٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "PS",
+  "plan": "Premium للطلاب",
+  "amount": 2.0,
+  "currency": "USD",
+  "usd_approx": 2.0,
+  "raw": "٢٫٩٩ US$ شهرياً بعد ذلك"
+ },
+ {
+  "country": "PS",
+  "plan": "Premium للثنائي",
+  "amount": 6.0,
+  "currency": "USD",
+  "usd_approx": 6.0,
+  "raw": "٦٫٤٩ US$/الشهر"
+ },
+ {
+  "country": "PS",
+  "plan": "Premium للعائلة",
+  "amount": 7.0,
+  "currency": "USD",
+  "usd_approx": 7.0,
+  "raw": "٧٫٩٩ US$/الشهر"
+ },
+ {
+  "country": "PT",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "EUR",
+  "usd_approx": 9.75,
+  "raw": "€8.99/month after"
+ },
+ {
+  "country": "PT",
+  "plan": "Premium Student",
+  "amount": 4.99,
+  "currency": "EUR",
+  "usd_approx": 5.41,
+  "raw": "€4.99/month after"
+ },
+ {
+  "country": "PT",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99 / month"
+ },
+ {
+  "country": "PT",
+  "plan": "Premium Family 4",
+  "amount": 15.49,
+  "currency": "EUR",
+  "usd_approx": 16.8,
+  "raw": "€15.49 / month"
+ },
+ {
+  "country": "PT",
+  "plan": "Premium Family 6",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "€16.99 / month"
+ },
+ {
+  "country": "PW",
+  "plan": "Premium Individual",
+  "amount": 10.99,
+  "currency": "USD",
+  "usd_approx": 10.99,
+  "raw": "US$10.99/month after"
+ },
+ {
+  "country": "PW",
+  "plan": "Premium Student",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "PW",
+  "plan": "Premium Duo",
+  "amount": 14.99,
+  "currency": "USD",
+  "usd_approx": 14.99,
+  "raw": "US$14.99 / month"
+ },
+ {
+  "country": "PW",
+  "plan": "Premium Family",
+  "amount": 18.99,
+  "currency": "USD",
+  "usd_approx": 18.99,
+  "raw": "US$18.99 / month"
+ },
+ {
+  "country": "PY",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "USD",
+  "usd_approx": 5.99,
+  "raw": "Después, USD 5,99*** por mes"
+ },
+ {
+  "country": "PY",
+  "plan": "Premium para Estudiantes",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "Después, USD 2,99*** por mes"
+ },
+ {
+  "country": "PY",
+  "plan": "Premium Duo",
+  "amount": 7.99,
+  "currency": "USD",
+  "usd_approx": 7.99,
+  "raw": "USD 7,99*** al mes"
+ },
+ {
+  "country": "PY",
+  "plan": "Premium Familiar",
+  "amount": 9.99,
+  "currency": "USD",
+  "usd_approx": 9.99,
+  "raw": "USD 9,99*** al mes"
+ },
+ {
+  "country": "QA",
+  "plan": "Premium للأفراد",
+  "amount": 21.0,
+  "currency": "QAR",
+  "usd_approx": 5.77,
+  "raw": "٢١٫٩٩ ر.ق. شهرياً بعد ذلك"
+ },
+ {
+  "country": "QA",
+  "plan": "Premium للطلاب",
+  "amount": 10.0,
+  "currency": "QAR",
+  "usd_approx": 2.75,
+  "raw": "١٠٫٩٩ ر.ق. شهرياً بعد ذلك"
+ },
+ {
+  "country": "QA",
+  "plan": "Premium للثنائي",
+  "amount": 29.0,
+  "currency": "QAR",
+  "usd_approx": 7.97,
+  "raw": "٢٩٫٩٩ ر.ق./الشهر"
+ },
+ {
+  "country": "QA",
+  "plan": "Premium للعائلة",
+  "amount": 37.0,
+  "currency": "QAR",
+  "usd_approx": 10.16,
+  "raw": "٣٧٫٩٩ ر.ق./الشهر"
+ },
+ {
+  "country": "RO",
+  "plan": "Premium Individual",
+  "amount": 26.0,
+  "currency": "RON",
+  "usd_approx": 5.29,
+  "raw": "26 RON/month after"
+ },
+ {
+  "country": "RO",
+  "plan": "Premium Student",
+  "amount": 14.0,
+  "currency": "RON",
+  "usd_approx": 2.85,
+  "raw": "14 RON/month after"
+ },
+ {
+  "country": "RO",
+  "plan": "Premium Duo",
+  "amount": 35.0,
+  "currency": "RON",
+  "usd_approx": 7.12,
+  "raw": "35 RON / month"
+ },
+ {
+  "country": "RO",
+  "plan": "Premium Family",
+  "amount": 42.0,
+  "currency": "RON",
+  "usd_approx": 8.54,
+  "raw": "42 RON / month"
+ },
+ {
+  "country": "RS",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "RS",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29 / month"
+ },
+ {
+  "country": "RS",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "RS",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "RW",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "RW",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "RW",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "RW",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "SA",
+  "plan": "Premium Standard",
+  "amount": 23.0,
+  "currency": "SAR",
+  "usd_approx": 6.13,
+  "raw": "٢٣٫٩٩ ر.س. شهريًا بعد كذا"
+ },
+ {
+  "country": "SA",
+  "plan": "Premium Platinum",
+  "amount": 59.0,
+  "currency": "SAR",
+  "usd_approx": 15.73,
+  "raw": "٥٩٫٩٩ ر.س. شهريًا"
+ },
+ {
+  "country": "SA",
+  "plan": "Premium للطلاب",
+  "amount": 12.0,
+  "currency": "SAR",
+  "usd_approx": 3.2,
+  "raw": "١٢٫٩٩ ر.س. شهريًا بعد كذا"
+ },
+ {
+  "country": "SB",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "SB",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "SB",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "SB",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "SC",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "SC",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "SC",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "SC",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "SE",
+  "plan": "Premium Individual",
+  "amount": 149.0,
+  "currency": "SEK",
+  "usd_approx": 14.43,
+  "raw": "149 kr/månad därefter"
+ },
+ {
+  "country": "SE",
+  "plan": "Premium Student",
+  "amount": 70.0,
+  "currency": "SEK",
+  "usd_approx": 6.78,
+  "raw": "70 kr/månad därefter"
+ },
+ {
+  "country": "SE",
+  "plan": "Premium Duo",
+  "amount": 199.0,
+  "currency": "SEK",
+  "usd_approx": 19.27,
+  "raw": "199 kr/månad"
+ },
+ {
+  "country": "SE",
+  "plan": "Premium Family",
+  "amount": 249.0,
+  "currency": "SEK",
+  "usd_approx": 24.11,
+  "raw": "249 kr/månad"
+ },
+ {
+  "country": "SG",
+  "plan": "Premium Individual",
+  "amount": 11.98,
+  "currency": "SGD",
+  "usd_approx": 9.26,
+  "raw": "$11.98/month after"
+ },
+ {
+  "country": "SG",
+  "plan": "Premium Student",
+  "amount": 6.48,
+  "currency": "SGD",
+  "usd_approx": 5.01,
+  "raw": "$6.48/month after"
+ },
+ {
+  "country": "SG",
+  "plan": "Premium Duo",
+  "amount": 16.98,
+  "currency": "SGD",
+  "usd_approx": 13.12,
+  "raw": "$16.98 / month"
+ },
+ {
+  "country": "SG",
+  "plan": "Premium Family",
+  "amount": 20.98,
+  "currency": "SGD",
+  "usd_approx": 16.21,
+  "raw": "$20.98 / month"
+ },
+ {
+  "country": "SI",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "€6.99/month after"
+ },
+ {
+  "country": "SI",
+  "plan": "Premium Student",
+  "amount": 3.99,
+  "currency": "EUR",
+  "usd_approx": 4.33,
+  "raw": "€3.99/month after"
+ },
+ {
+  "country": "SI",
+  "plan": "Premium Duo",
+  "amount": 9.99,
+  "currency": "EUR",
+  "usd_approx": 10.84,
+  "raw": "€9.99 / month"
+ },
+ {
+  "country": "SI",
+  "plan": "Premium Family",
+  "amount": 12.49,
+  "currency": "EUR",
+  "usd_approx": 13.55,
+  "raw": "€12.49 / month"
+ },
+ {
+  "country": "SK",
+  "plan": "Premium Individual",
+  "amount": 6.99,
+  "currency": "EUR",
+  "usd_approx": 7.58,
+  "raw": "€6.99/month after"
+ },
+ {
+  "country": "SK",
+  "plan": "Premium Student",
+  "amount": 3.99,
+  "currency": "EUR",
+  "usd_approx": 4.33,
+  "raw": "€3.99/month after"
+ },
+ {
+  "country": "SK",
+  "plan": "Premium Duo",
+  "amount": 9.99,
+  "currency": "EUR",
+  "usd_approx": 10.84,
+  "raw": "€9.99 / month"
+ },
+ {
+  "country": "SK",
+  "plan": "Premium Family 4",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99 / month"
+ },
+ {
+  "country": "SK",
+  "plan": "Premium Family 6",
+  "amount": 12.99,
+  "currency": "EUR",
+  "usd_approx": 14.09,
+  "raw": "€12.99 / month"
+ },
+ {
+  "country": "SL",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "SL",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "SL",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "SL",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "SM",
+  "plan": "Premium Individual",
+  "amount": 11.99,
+  "currency": "EUR",
+  "usd_approx": 13.01,
+  "raw": "€11.99/month after"
+ },
+ {
+  "country": "SM",
+  "plan": "Premium Student",
+  "amount": 6.49,
+  "currency": "EUR",
+  "usd_approx": 7.04,
+  "raw": "€6.49/month after"
+ },
+ {
+  "country": "SM",
+  "plan": "Premium Duo",
+  "amount": 16.99,
+  "currency": "EUR",
+  "usd_approx": 18.43,
+  "raw": "€16.99 / month"
+ },
+ {
+  "country": "SM",
+  "plan": "Premium Family",
+  "amount": 20.99,
+  "currency": "EUR",
+  "usd_approx": 22.77,
+  "raw": "€20.99 / month"
+ },
+ {
+  "country": "SN",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "SN",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "SN",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "SN",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "SR",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "SR",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "SR",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "SR",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "ST",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "ST",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "ST",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "ST",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "SV",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "Después, $6.49 por mes"
+ },
+ {
+  "country": "SV",
+  "plan": "Premium para Estudiantes",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "Después, $3.49 por mes"
+ },
+ {
+  "country": "SV",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "$8.99 al mes"
+ },
+ {
+  "country": "SV",
+  "plan": "Premium Familiar",
+  "amount": 11.99,
+  "currency": "USD",
+  "usd_approx": 11.99,
+  "raw": "$11.99 al mes"
+ },
+ {
+  "country": "SZ",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "SZ",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "SZ",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "SZ",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "TD",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "TD",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "TD",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "TD",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "TG",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "TG",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "TG",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "TG",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "TH",
+  "plan": "Premium Individual",
+  "amount": 149.0,
+  "currency": "THB",
+  "usd_approx": 4.38,
+  "raw": "THB 149/month after"
+ },
+ {
+  "country": "TH",
+  "plan": "Premium Student",
+  "amount": 79.0,
+  "currency": "THB",
+  "usd_approx": 2.32,
+  "raw": "THB 79/month after"
+ },
+ {
+  "country": "TH",
+  "plan": "Premium Duo",
+  "amount": 209.0,
+  "currency": "THB",
+  "usd_approx": 6.14,
+  "raw": "THB 209/month after"
+ },
+ {
+  "country": "TH",
+  "plan": "Premium Family",
+  "amount": 249.0,
+  "currency": "THB",
+  "usd_approx": 7.32,
+  "raw": "THB 249/month after"
+ },
+ {
+  "country": "TJ",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "TJ",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "TL",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "TL",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "TL",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "TL",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "TN",
+  "plan": "Premium للأفراد",
+  "amount": 12.5,
+  "currency": "TND",
+  "usd_approx": 4.05,
+  "raw": "بتمن 12,50 د.ت./شهرياً من بعد."
+ },
+ {
+  "country": "TN",
+  "plan": "Premium للثنائي",
+  "amount": 16.5,
+  "currency": "TND",
+  "usd_approx": 5.35,
+  "raw": "بتمن 16,50 د.ت./شهرياً من بعد."
+ },
+ {
+  "country": "TN",
+  "plan": "Premium للعائلة",
+  "amount": 19.9,
+  "currency": "TND",
+  "usd_approx": 6.45,
+  "raw": "بتمن 19,90 د.ت./شهرياً من بعد."
+ },
+ {
+  "country": "TO",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "TO",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "TO",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "TO",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "TR",
+  "plan": "Premium Individual",
+  "amount": 115.0,
+  "currency": "TRY",
+  "usd_approx": 2.26,
+  "raw": "TRY 115/month after"
+ },
+ {
+  "country": "TR",
+  "plan": "Premium Student",
+  "amount": 60.0,
+  "currency": "TRY",
+  "usd_approx": 1.18,
+  "raw": "TRY 60/month after"
+ },
+ {
+  "country": "TR",
+  "plan": "Premium Duo",
+  "amount": 159.0,
+  "currency": "TRY",
+  "usd_approx": 3.12,
+  "raw": "TRY 159 / month"
+ },
+ {
+  "country": "TR",
+  "plan": "Premium Family",
+  "amount": 199.0,
+  "currency": "TRY",
+  "usd_approx": 3.91,
+  "raw": "TRY 199 / month"
+ },
+ {
+  "country": "TT",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "TT",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "TT",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "TT",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "TV",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "$12.99/month after"
+ },
+ {
+  "country": "TV",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "$6.99/month after"
+ },
+ {
+  "country": "TV",
+  "plan": "Premium Duo",
+  "amount": 17.99,
+  "currency": "USD",
+  "usd_approx": 17.99,
+  "raw": "$17.99 / month"
+ },
+ {
+  "country": "TV",
+  "plan": "Premium Family",
+  "amount": 22.49,
+  "currency": "USD",
+  "usd_approx": 22.49,
+  "raw": "$22.49 / month"
+ },
+ {
+  "country": "TW",
+  "plan": "Premium Individual",
+  "amount": 168.0,
+  "currency": "TWD",
+  "usd_approx": 5.1,
+  "raw": "後續每月只要 $168"
+ },
+ {
+  "country": "TW",
+  "plan": "Premium Student",
+  "amount": 88.0,
+  "currency": "TWD",
+  "usd_approx": 2.67,
+  "raw": "後續每月只要 $88"
+ },
+ {
+  "country": "TW",
+  "plan": "Premium Duo",
+  "amount": 228.0,
+  "currency": "TWD",
+  "usd_approx": 6.92,
+  "raw": "每月 $228"
+ },
+ {
+  "country": "TW",
+  "plan": "Premium Family",
+  "amount": 298.0,
+  "currency": "TWD",
+  "usd_approx": 9.04,
+  "raw": "每月 $298"
+ },
+ {
+  "country": "TZ",
+  "plan": "Premium Individual",
+  "amount": 7500.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "TSh 7,500/month after"
+ },
+ {
+  "country": "TZ",
+  "plan": "Premium Student",
+  "amount": 4000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "TSh 4,000/month after"
+ },
+ {
+  "country": "TZ",
+  "plan": "Premium Duo",
+  "amount": 10000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "TSh 10,000 / month"
+ },
+ {
+  "country": "TZ",
+  "plan": "Premium Family",
+  "amount": 13000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "TSh 13,000 / month"
+ },
+ {
+  "country": "UA",
+  "plan": "Premium Individual",
+  "amount": 4.99,
+  "currency": "USD",
+  "usd_approx": 4.99,
+  "raw": "4,99 US$/month after"
+ },
+ {
+  "country": "UA",
+  "plan": "Premium Student",
+  "amount": 2.49,
+  "currency": "USD",
+  "usd_approx": 2.49,
+  "raw": "2,49 US$/month after"
+ },
+ {
+  "country": "UA",
+  "plan": "Premium Duo",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "6,49 US$ / month"
+ },
+ {
+  "country": "UA",
+  "plan": "Premium Family",
+  "amount": 7.99,
+  "currency": "USD",
+  "usd_approx": 7.99,
+  "raw": "7,99 US$ / month"
+ },
+ {
+  "country": "UG",
+  "plan": "Premium Individual",
+  "amount": 11000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "USh 11,000/month after"
+ },
+ {
+  "country": "UG",
+  "plan": "Premium Student",
+  "amount": 5500.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "USh 5,500/month after"
+ },
+ {
+  "country": "UG",
+  "plan": "Premium Duo",
+  "amount": 15000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "USh 15,000 / month"
+ },
+ {
+  "country": "UG",
+  "plan": "Premium Family",
+  "amount": 19000.0,
+  "currency": null,
+  "usd_approx": null,
+  "raw": "USh 19,000 / month"
+ },
+ {
+  "country": "UK",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "GBP",
+  "usd_approx": 16.91,
+  "raw": "£12.99/month after"
+ },
+ {
+  "country": "UK",
+  "plan": "Premium Student",
+  "amount": 5.99,
+  "currency": "GBP",
+  "usd_approx": 7.8,
+  "raw": "£5.99/month after"
+ },
+ {
+  "country": "UK",
+  "plan": "Premium Duo",
+  "amount": 17.99,
+  "currency": "GBP",
+  "usd_approx": 23.41,
+  "raw": "£17.99 / month"
+ },
+ {
+  "country": "UK",
+  "plan": "Premium Family",
+  "amount": 21.99,
+  "currency": "GBP",
+  "usd_approx": 28.62,
+  "raw": "£21.99 / month"
+ },
+ {
+  "country": "US",
+  "plan": "Premium Individual",
+  "amount": 12.99,
+  "currency": "USD",
+  "usd_approx": 12.99,
+  "raw": "$12.99 / month after"
+ },
+ {
+  "country": "US",
+  "plan": "Premium Student",
+  "amount": 6.99,
+  "currency": "USD",
+  "usd_approx": 6.99,
+  "raw": "$6.99 / month after"
+ },
+ {
+  "country": "US",
+  "plan": "Premium Duo",
+  "amount": 18.99,
+  "currency": "USD",
+  "usd_approx": 18.99,
+  "raw": "$18.99 / month"
+ },
+ {
+  "country": "US",
+  "plan": "Premium Family",
+  "amount": 21.99,
+  "currency": "USD",
+  "usd_approx": 21.99,
+  "raw": "$21.99 / month"
+ },
+ {
+  "country": "UY",
+  "plan": "Premium Individual",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "Después, US$ 8,99 por mes"
+ },
+ {
+  "country": "UY",
+  "plan": "Premium para Estudiantes",
+  "amount": 4.99,
+  "currency": "USD",
+  "usd_approx": 4.99,
+  "raw": "Después, US$ 4,99 por mes"
+ },
+ {
+  "country": "UY",
+  "plan": "Premium Duo",
+  "amount": 11.99,
+  "currency": "USD",
+  "usd_approx": 11.99,
+  "raw": "US$ 11,99 al mes"
+ },
+ {
+  "country": "UY",
+  "plan": "Premium Familiar",
+  "amount": 14.99,
+  "currency": "USD",
+  "usd_approx": 14.99,
+  "raw": "US$ 14,99 al mes"
+ },
+ {
+  "country": "UZ",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "UZ",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "UZ",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "UZ",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "VC",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "VC",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "VC",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "VC",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "VE",
+  "plan": "Premium Individual",
+  "amount": 6.49,
+  "currency": "USD",
+  "usd_approx": 6.49,
+  "raw": "US$6.49/month after"
+ },
+ {
+  "country": "VE",
+  "plan": "Premium Student",
+  "amount": 3.49,
+  "currency": "USD",
+  "usd_approx": 3.49,
+  "raw": "US$3.49/month after"
+ },
+ {
+  "country": "VE",
+  "plan": "Premium Duo",
+  "amount": 8.99,
+  "currency": "USD",
+  "usd_approx": 8.99,
+  "raw": "US$8.99 / month"
+ },
+ {
+  "country": "VE",
+  "plan": "Premium Family",
+  "amount": 11.49,
+  "currency": "USD",
+  "usd_approx": 11.49,
+  "raw": "US$11.49 / month"
+ },
+ {
+  "country": "VN",
+  "plan": "Premium Individual",
+  "amount": 65000.0,
+  "currency": "VND",
+  "usd_approx": 2.48,
+  "raw": "₫65,000/month after"
+ },
+ {
+  "country": "VN",
+  "plan": "Premium Student",
+  "amount": 33000.0,
+  "currency": "VND",
+  "usd_approx": 1.26,
+  "raw": "₫33,000/month after"
+ },
+ {
+  "country": "VU",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "VU",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "VU",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "VU",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "WS",
+  "plan": "Premium Individual",
+  "amount": 5.49,
+  "currency": "USD",
+  "usd_approx": 5.49,
+  "raw": "US$5.49/month after"
+ },
+ {
+  "country": "WS",
+  "plan": "Premium Student",
+  "amount": 2.99,
+  "currency": "USD",
+  "usd_approx": 2.99,
+  "raw": "US$2.99/month after"
+ },
+ {
+  "country": "WS",
+  "plan": "Premium Duo",
+  "amount": 7.49,
+  "currency": "USD",
+  "usd_approx": 7.49,
+  "raw": "US$7.49 / month"
+ },
+ {
+  "country": "WS",
+  "plan": "Premium Family",
+  "amount": 9.49,
+  "currency": "USD",
+  "usd_approx": 9.49,
+  "raw": "US$9.49 / month"
+ },
+ {
+  "country": "XK",
+  "plan": "Premium Individual",
+  "amount": 5.99,
+  "currency": "EUR",
+  "usd_approx": 6.5,
+  "raw": "€5.99/month after"
+ },
+ {
+  "country": "XK",
+  "plan": "Premium Student",
+  "amount": 3.29,
+  "currency": "EUR",
+  "usd_approx": 3.57,
+  "raw": "€3.29/month after"
+ },
+ {
+  "country": "XK",
+  "plan": "Premium Duo",
+  "amount": 8.49,
+  "currency": "EUR",
+  "usd_approx": 9.21,
+  "raw": "€8.49 / month"
+ },
+ {
+  "country": "XK",
+  "plan": "Premium Family",
+  "amount": 10.49,
+  "currency": "EUR",
+  "usd_approx": 11.38,
+  "raw": "€10.49 / month"
+ },
+ {
+  "country": "ZA",
+  "plan": "Premium Standard",
+  "amount": 69.99,
+  "currency": "ZAR",
+  "usd_approx": 4.03,
+  "raw": "R 69,99/month after"
+ },
+ {
+  "country": "ZA",
+  "plan": "Premium Platinum",
+  "amount": 179.99,
+  "currency": "ZAR",
+  "usd_approx": 10.36,
+  "raw": "R 179,99 / month"
+ },
+ {
+  "country": "ZA",
+  "plan": "Premium Student",
+  "amount": 37.99,
+  "currency": "ZAR",
+  "usd_approx": 2.19,
+  "raw": "R 37,99/month after"
+ },
+ {
+  "country": "ZM",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "ZM",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "ZM",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "ZM",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ },
+ {
+  "country": "ZW",
+  "plan": "Premium Individual",
+  "amount": 3.29,
+  "currency": "USD",
+  "usd_approx": 3.29,
+  "raw": "US$3.29/month after"
+ },
+ {
+  "country": "ZW",
+  "plan": "Premium Student",
+  "amount": 1.69,
+  "currency": "USD",
+  "usd_approx": 1.69,
+  "raw": "US$1.69/month after"
+ },
+ {
+  "country": "ZW",
+  "plan": "Premium Duo",
+  "amount": 4.49,
+  "currency": "USD",
+  "usd_approx": 4.49,
+  "raw": "US$4.49 / month"
+ },
+ {
+  "country": "ZW",
+  "plan": "Premium Family",
+  "amount": 5.79,
+  "currency": "USD",
+  "usd_approx": 5.79,
+  "raw": "US$5.79 / month"
+ }
+]

@@ -1,0 +1,68 @@
+{
+ "chapter_id": 636494,
+ "chapter_slug": "nano-machine-chapter-341",
+ "series_id": "5179",
+ "series_slug": "nano-machine",
+ "comment_total": 2,
+ "reaction_total": 7,
+ "reaction_emotes": [
+  {
+   "emote": "haha",
+   "total": 4
+  },
+  {
+   "emote": "love",
+   "total": 3
+  }
+ ],
+ "comments": [
+  {
+   "hash_id": "1519c3d0c2fa4405aaebaa031b0d8a9c",
+   "member_code": "15410556425013",
+   "series_id": "5179",
+   "chapter_id": "636494",
+   "series_title": "Nano Machine",
+   "chapter_title": "Ch. 341",
+   "body": "Mala adu cucu gini cik",
+   "sticker_image": "sticker-items/8382423b-a12b-46f4-b424-5352dcbac8aa.png",
+   "type": "text",
+   "state": "shown",
+   "created_at": "2026-12-03 03:38:01",
+   "updated_at": "2026-12-03 03:38:01",
+   "member_display_name": "Yun Seigun",
+   "member_profile_image": "https://lh3.googleusercontent.com/a/ACg8ocJdspiXQpLSI0gzwnfBzsy30g44Mz76N4TThTv8_GBrjBgSUkNfrg=s96-c",
+   "member_is_subscribed": true,
+   "relative_time": "6 jam lalu",
+   "is_edited": false,
+   "member_is_followed": false,
+   "reaction_total": null,
+   "reaction_emotes": null,
+   "reaction_self": null,
+   "reply_total": null
+  },
+  {
+   "hash_id": "083ed73931494ea7bc79b5269f3ed129",
+   "member_code": "15486210397888",
+   "series_id": "5179",
+   "chapter_id": "636494",
+   "series_title": "Nano Machine",
+   "chapter_title": "Ch. 341",
+   "body": "hadehh filler",
+   "sticker_image": null,
+   "type": "text",
+   "state": "shown",
+   "created_at": "2026-12-03 03:07:37",
+   "updated_at": "2026-12-03 03:07:37",
+   "member_display_name": "Ryzz Karl",
+   "member_profile_image": "https://lh3.googleusercontent.com/a/ACg8ocKSXIC3ZLVbLPoEMgW0UWuTSVHSj5SfSrERjXapfEf50zy_zlI=s96-c",
+   "member_is_subscribed": true,
+   "relative_time": "6 jam lalu",
+   "is_edited": false,
+   "member_is_followed": false,
+   "reaction_total": null,
+   "reaction_emotes": null,
+   "reaction_self": null,
+   "reply_total": null
+  }
+ ]
+}

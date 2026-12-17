@@ -1,0 +1,569 @@
+[
+ {
+  "family": "adventurer_a",
+  "display_name": "Adventurer A",
+  "tiers": [
+   {
+    "source": "adventurer_a",
+    "name": "A-Rank Adventurer",
+    "color": "#7C3AED",
+    "icon": "https://cdn.shinigami.gg/assets/badges/adventurer.svg",
+    "description": "Berkomentar di 500 komik berbeda",
+    "threshold": 500,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "adventurer_b",
+  "display_name": "Adventurer B",
+  "tiers": [
+   {
+    "source": "adventurer_b",
+    "name": "B-Rank Adventurer",
+    "color": "#2563EB",
+    "icon": "https://cdn.shinigami.gg/assets/badges/adventurer.svg",
+    "description": "Berkomentar di 100 komik berbeda",
+    "threshold": 100,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "adventurer_c",
+  "display_name": "Adventurer C",
+  "tiers": [
+   {
+    "source": "adventurer_c",
+    "name": "C-Rank Adventurer",
+    "color": "#65A30D",
+    "icon": "https://cdn.shinigami.gg/assets/badges/adventurer.svg",
+    "description": "Berkomentar di 50 komik berbeda",
+    "threshold": 50,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "adventurer_f",
+  "display_name": "Adventurer F",
+  "tiers": [
+   {
+    "source": "adventurer_f",
+    "name": "F-Rank Adventurer",
+    "color": "#78716C",
+    "icon": "https://cdn.shinigami.gg/assets/badges/adventurer.svg",
+    "description": "Berkomentar di 10 komik berbeda",
+    "threshold": 10,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "adventurer_s",
+  "display_name": "Adventurer S",
+  "tiers": [
+   {
+    "source": "adventurer_s",
+    "name": "S-Rank Adventurer",
+    "color": "#D97706",
+    "icon": "https://cdn.shinigami.gg/assets/badges/adventurer.svg",
+    "description": "Berkomentar di 1.000 komik berbeda",
+    "threshold": 1000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_12000",
+  "display_name": "Aura 12000",
+  "tiers": [
+   {
+    "source": "aura_12000",
+    "name": "Hunter B-Rank",
+    "color": "#e0559a",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 12.000 aura",
+    "threshold": 12000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_2000",
+  "display_name": "Aura 2000",
+  "tiers": [
+   {
+    "source": "aura_2000",
+    "name": "Hunter D-Rank",
+    "color": "#7db4ff",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 2.000 aura",
+    "threshold": 2000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_25000",
+  "display_name": "Aura 25000",
+  "tiers": [
+   {
+    "source": "aura_25000",
+    "name": "Hunter A-Rank",
+    "color": "#e0559a",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 25.000 aura",
+    "threshold": 25000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_500",
+  "display_name": "Aura 500",
+  "tiers": [
+   {
+    "source": "aura_500",
+    "name": "Hunter E-Rank",
+    "color": "#b9c2cf",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 500 aura",
+    "threshold": 500,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_5000",
+  "display_name": "Aura 5000",
+  "tiers": [
+   {
+    "source": "aura_5000",
+    "name": "Hunter C-Rank",
+    "color": "#7db4ff",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 5.000 aura",
+    "threshold": 5000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "aura_50000",
+  "display_name": "Aura 50000",
+  "tiers": [
+   {
+    "source": "aura_50000",
+    "name": "Hunter S-Rank",
+    "color": "#ffd257",
+    "icon": "https://cdn.shinigami.gg/assets/badges/wings.svg",
+    "description": "Capai 50.000 aura",
+    "threshold": 50000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "awakened",
+  "display_name": "Awakened",
+  "tiers": [
+   {
+    "source": "awakened",
+    "name": "Awakened",
+    "color": "#10B981",
+    "icon": "https://cdn.shinigami.gg/assets/badges/awakened.svg",
+    "description": "Kirim komentar pertamamu",
+    "threshold": 1,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_bug_hunter",
+  "display_name": "Bug Hunter",
+  "tiers": [
+   {
+    "source": "external_bug_hunter",
+    "name": "Bug Hunter",
+    "color": "#3D6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bug-hunter.svg",
+    "description": "Melaporkan bug yang terkonfirmasi",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_early_member",
+  "display_name": "Early Member",
+  "tiers": [
+   {
+    "source": "external_early_member",
+    "name": "Early Member",
+    "color": "#3D6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/early-member.svg",
+    "description": "Gabung di musim pertama",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_founder",
+  "display_name": "Founder",
+  "tiers": [
+   {
+    "source": "external_founder",
+    "name": "Founder",
+    "color": "#FFFFFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/d20.svg",
+    "description": "Anggota pendiri Shinigami",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_librarian",
+  "display_name": "Librarian",
+  "tiers": [
+   {
+    "source": "external_librarian_5",
+    "name": "Librarian V",
+    "color": "#8A8A9C",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bookmarker.svg",
+    "description": "Simpan 10 bookmark",
+    "threshold": 10,
+    "rung": 0
+   },
+   {
+    "source": "external_librarian_4",
+    "name": "Librarian IV",
+    "color": "#3D6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bookmarker.svg",
+    "description": "Simpan 50 bookmark",
+    "threshold": 50,
+    "rung": 0
+   },
+   {
+    "source": "external_librarian_3",
+    "name": "Librarian III",
+    "color": "#9478FF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bookmarker.svg",
+    "description": "Simpan 150 bookmark",
+    "threshold": 150,
+    "rung": 0
+   },
+   {
+    "source": "external_librarian_2",
+    "name": "Librarian II",
+    "color": "#8A6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bookmarker.svg",
+    "description": "Simpan 500 bookmark",
+    "threshold": 500,
+    "rung": 0
+   },
+   {
+    "source": "external_librarian_1",
+    "name": "Librarian I",
+    "color": "#8A6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/bookmarker.svg",
+    "description": "Simpan 1.000 bookmark",
+    "threshold": 1000,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_manga_enthusiast",
+  "display_name": "Manga Enthusiast",
+  "tiers": [
+   {
+    "source": "external_manga_enthusiast",
+    "name": "Manga Enthusiast",
+    "color": "#3D6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/manga-torii.svg",
+    "description": "Koleksi bookmark kamu didominasi manga",
+    "threshold": 60,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_manhua_enthusiast",
+  "display_name": "Manhua Enthusiast",
+  "tiers": [
+   {
+    "source": "external_manhua_enthusiast",
+    "name": "Manhua Enthusiast",
+    "color": "#3D6BFF",
+    "icon": "https://cdn.shinigami.gg/assets/badges/manhua-fan.svg",
+    "description": "Koleksi bookmark kamu didominasi manhua",
+    "threshold": 60,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "external_manhwa_enthusiast",
+  "display_name": "Manhwa Enthusiast",
+  "tiers": [
+   {
+    "source": "external_manhwa_enthusiast",
+    "name": "Manhwa Enthusiast",
+    "color": "#EC4899",
+    "icon": "https://cdn.shinigami.gg/assets/badges/manhwa-taegeuk.svg",
+    "description": "At least 60% of your bookmark library is manhwa.",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "heard",
+  "display_name": "Heard",
+  "tiers": [
+   {
+    "source": "heard",
+    "name": "Heard",
+    "color": "#0EA5E9",
+    "icon": "https://cdn.shinigami.gg/assets/badges/heard.svg",
+    "description": "Dapat upvote pertama dari pembaca lain",
+    "threshold": 1,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "ice_breaker",
+  "display_name": "Ice Breaker",
+  "tiers": [
+   {
+    "source": "ice_breaker",
+    "name": "Ice Breaker",
+    "color": "#06B6D4",
+    "icon": "https://cdn.shinigami.gg/assets/badges/icebreaker.svg",
+    "description": "Kirim pesan chat pertamamu",
+    "threshold": 1,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "komentator",
+  "display_name": "Komentator",
+  "tiers": [
+   {
+    "source": "komentator_5",
+    "name": "Sage V",
+    "color": "#b9c2cf",
+    "icon": "https://cdn.shinigami.gg/assets/badges/star.svg",
+    "description": "Tulis 10 komentar",
+    "threshold": 10,
+    "rung": 0
+   },
+   {
+    "source": "komentator_4",
+    "name": "Sage IV",
+    "color": "#b9c2cf",
+    "icon": "https://cdn.shinigami.gg/assets/badges/star.svg",
+    "description": "Tulis 50 komentar",
+    "threshold": 50,
+    "rung": 0
+   },
+   {
+    "source": "komentator_3",
+    "name": "Sage III",
+    "color": "#7db4ff",
+    "icon": "https://cdn.shinigami.gg/assets/badges/star.svg",
+    "description": "Tulis 200 komentar",
+    "threshold": 200,
+    "rung": 0
+   },
+   {
+    "source": "komentator_2",
+    "name": "Sage II",
+    "color": "#7db4ff",
+    "icon": "https://cdn.shinigami.gg/assets/badges/star.svg",
+    "description": "Tulis 800 komentar",
+    "threshold": 800,
+    "rung": 0
+   },
+   {
+    "source": "komentator_1",
+    "name": "Sage I",
+    "color": "#e0559a",
+    "icon": "https://cdn.shinigami.gg/assets/badges/star.svg",
+    "description": "Tulis 2.500 komentar",
+    "threshold": 2500,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "reaper_manga",
+  "display_name": "Reaper Manga",
+  "tiers": [
+   {
+    "source": "reaper_manga",
+    "name": "Reaper of Manga",
+    "color": "#B91C1C",
+    "icon": "https://cdn.shinigami.gg/assets/badges/reaper-manga.svg",
+    "description": "Masuk 5 besar aura di satu judul manga",
+    "threshold": 25,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "reaper_manhua",
+  "display_name": "Reaper Manhua",
+  "tiers": [
+   {
+    "source": "reaper_manhua",
+    "name": "Reaper of Manhua",
+    "color": "#7F1D1D",
+    "icon": "https://cdn.shinigami.gg/assets/badges/reaper-manhua.svg",
+    "description": "Masuk 5 besar aura di satu judul manhua",
+    "threshold": 25,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "reaper_manhwa",
+  "display_name": "Reaper Manhwa",
+  "tiers": [
+   {
+    "source": "reaper_manhwa",
+    "name": "Reaper of Manhwa",
+    "color": "#9F1239",
+    "icon": "https://cdn.shinigami.gg/assets/badges/reaper-manhwa.svg",
+    "description": "Masuk 5 besar aura di satu judul manhwa",
+    "threshold": 25,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "season_1_champion",
+  "display_name": "Season 1 Champion",
+  "tiers": [
+   {
+    "source": "season_1_champion",
+    "name": "S1 Champion",
+    "color": "#F59E0B",
+    "icon": "https://cdn.shinigami.gg/assets/badges/season-champion.svg",
+    "description": "Peringkat #1 di Season 1 (2026-11-17 – 2026-12-31 WIB)",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "season_1_contender",
+  "display_name": "Season 1 Contender",
+  "tiers": [
+   {
+    "source": "season_1_contender",
+    "name": "S1 Contender",
+    "color": "#B45309",
+    "icon": "https://cdn.shinigami.gg/assets/badges/season-contender.svg",
+    "description": "Peringkat #51–100 di Season 1 (2026-11-17 – 2026-12-31 WIB)",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "season_1_elite",
+  "display_name": "Season 1 Elite",
+  "tiers": [
+   {
+    "source": "season_1_elite",
+    "name": "S1 Elite",
+    "color": "#1E3A8A",
+    "icon": "https://cdn.shinigami.gg/assets/badges/season-elite.svg",
+    "description": "Peringkat #11–50 di Season 1 (2026-11-17 – 2026-12-31 WIB)",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "season_1_vanguard",
+  "display_name": "Season 1 Vanguard",
+  "tiers": [
+   {
+    "source": "season_1_vanguard",
+    "name": "S1 Vanguard",
+    "color": "#8B5CF6",
+    "icon": "https://cdn.shinigami.gg/assets/badges/season-vanguard.svg",
+    "description": "Peringkat #2–10 di Season 1 (2026-11-17 – 2026-12-31 WIB)",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "shadow_king",
+  "display_name": "Shadow King",
+  "tiers": [
+   {
+    "source": "shadow_king",
+    "name": "Shadow King",
+    "color": "#6D28D9",
+    "icon": "https://cdn.shinigami.gg/assets/badges/shadow-king.svg",
+    "description": "Peringkat #2–10 aura sepanjang masa",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "shadow_knight",
+  "display_name": "Shadow Knight",
+  "tiers": [
+   {
+    "source": "shadow_knight",
+    "name": "Shadow Knight",
+    "color": "#334155",
+    "icon": "https://cdn.shinigami.gg/assets/badges/shadow-knight.svg",
+    "description": "Peringkat #51–100 aura sepanjang masa",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "shadow_monarch",
+  "display_name": "Shadow Monarch",
+  "tiers": [
+   {
+    "source": "shadow_monarch",
+    "name": "Shadow Monarch",
+    "color": "#5B21B6",
+    "icon": "https://cdn.shinigami.gg/assets/badges/shadow-monarch.svg",
+    "description": "Peringkat #1 aura sepanjang masa",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ },
+ {
+  "family": "shadow_prince",
+  "display_name": "Shadow Prince",
+  "tiers": [
+   {
+    "source": "shadow_prince",
+    "name": "Shadow Prince",
+    "color": "#4338CA",
+    "icon": "https://cdn.shinigami.gg/assets/badges/shadow-prince.svg",
+    "description": "Peringkat #11–50 aura sepanjang masa",
+    "threshold": 0,
+    "rung": 0
+   }
+  ]
+ }
+]

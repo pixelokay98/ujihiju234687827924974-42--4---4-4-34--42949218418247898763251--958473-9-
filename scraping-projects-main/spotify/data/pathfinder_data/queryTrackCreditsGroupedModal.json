@@ -1,0 +1,148 @@
+{
+ "data": {
+  "trackUnion": {
+   "__typename": "Track",
+   "artists": {
+    "items": [
+     {
+      "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+     }
+    ]
+   },
+   "creditsTrait": {
+    "contributors": {
+     "items": [
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Main Artist",
+       "roleGroup": {
+        "name": "Artist"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Composer",
+       "roleGroup": {
+        "name": "Composition & Lyrics"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": "https://artists.spotify.com/songwriter/1Pk7rcCDQIzm46M7Z50xDh"
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Lyricist",
+       "roleGroup": {
+        "name": "Composition & Lyrics"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": "https://artists.spotify.com/songwriter/1Pk7rcCDQIzm46M7Z50xDh"
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Christopher Rowe",
+       "role": "Producer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": "spotify:artist:4xdGmudHzArSjYoWURqEx3",
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Christopher Rowe",
+       "role": "Recording Engineer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": "spotify:artist:4xdGmudHzArSjYoWURqEx3",
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Taylor Swift",
+       "role": "Producer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Sam Holland",
+       "role": "Vocal Engineer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": null,
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "David Payne",
+       "role": "Recording Engineer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": null,
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Sean Badum",
+       "role": "Recording Second Engineer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": null,
+       "url": null
+      },
+      {
+       "aiAttribution": {
+        "hasAiAttribution": false
+       },
+       "name": "Serban Ghenea",
+       "role": "Mixing Engineer",
+       "roleGroup": {
+        "name": "Production & Engineering"
+       },
+       "uri": "spotify:artist:2QI5dd0OQLZzjUaLCY4d5t",
+       "url": null
+      }
+     ]
+    },
+    "sources": {
+     "items": [
+      {
+       "name": "Taylor Swift"
+      }
+     ]
+    }
+   },
+   "name": "Love Story (Taylor\u2019s Version)"
+  }
+ }
+}

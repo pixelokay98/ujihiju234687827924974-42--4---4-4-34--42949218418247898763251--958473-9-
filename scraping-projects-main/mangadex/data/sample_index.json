@@ -1,0 +1,102 @@
+{
+ "artist_by_id": {
+  "file": "data/raw/artist_by_id.json",
+  "sample": "data/samples/artist_by_id.json"
+ },
+ "at_home_server": {
+  "file": "data/raw/at_home_server.json",
+  "sample": "data/samples/at_home_server.json"
+ },
+ "author_by_id": {
+  "file": "data/raw/author_by_id.json",
+  "sample": "data/samples/author_by_id.json"
+ },
+ "author_list": {
+  "file": "data/raw/author_list.json",
+  "sample": "data/samples/author_list.json"
+ },
+ "chapter_by_id": {
+  "file": "data/raw/chapter_by_id.json",
+  "sample": "data/samples/chapter_by_id.json"
+ },
+ "chapter_list": {
+  "file": "data/raw/chapter_list.json",
+  "sample": "data/samples/chapter_list.json"
+ },
+ "cover_by_id": {
+  "file": "data/raw/cover_by_id.json",
+  "sample": "data/samples/cover_by_id.json"
+ },
+ "cover_list": {
+  "file": "data/raw/cover_list.json",
+  "sample": "data/samples/cover_list.json"
+ },
+ "group_by_id": {
+  "file": "data/raw/group_by_id.json",
+  "sample": "data/samples/group_by_id.json"
+ },
+ "group_list": {
+  "file": "data/raw/group_list.json",
+  "sample": "data/samples/group_list.json"
+ },
+ "manga_aggregate": {
+  "file": "data/raw/manga_aggregate.json",
+  "sample": "data/samples/manga_aggregate.json"
+ },
+ "manga_by_id": {
+  "file": "data/raw/manga_by_id.json",
+  "sample": "data/samples/manga_by_id.json"
+ },
+ "manga_feed": {
+  "file": "data/raw/manga_feed.json",
+  "sample": "data/samples/manga_feed.json"
+ },
+ "manga_list": {
+  "file": "data/raw/manga_list.json",
+  "sample": "data/samples/manga_list.json"
+ },
+ "manga_random": {
+  "file": "data/raw/manga_random.json",
+  "sample": "data/samples/manga_random.json"
+ },
+ "manga_recommendation": {
+  "file": "data/raw/manga_recommendation.json",
+  "sample": "data/samples/manga_recommendation.json"
+ },
+ "manga_relation_list": {
+  "file": "data/raw/manga_relation_list.json",
+  "sample": "data/samples/manga_relation_list.json"
+ },
+ "manga_tag_list": {
+  "file": "data/raw/manga_tag_list.json",
+  "sample": "data/samples/manga_tag_list.json"
+ },
+ "report_reasons_manga": {
+  "file": "data/raw/report_reasons_manga.json",
+  "sample": "data/samples/report_reasons_manga.json"
+ },
+ "statistics_chapter": {
+  "file": "data/raw/statistics_chapter.json",
+  "sample": "data/samples/statistics_chapter.json"
+ },
+ "statistics_group": {
+  "file": "data/raw/statistics_group.json",
+  "sample": "data/samples/statistics_group.json"
+ },
+ "statistics_manga": {
+  "file": "data/raw/statistics_manga.json",
+  "sample": "data/samples/statistics_manga.json"
+ },
+ "statistics_manga_batch": {
+  "file": "data/raw/statistics_manga_batch.json",
+  "sample": "data/samples/statistics_manga_batch.json"
+ },
+ "user_by_id": {
+  "file": "data/raw/user_by_id.json",
+  "sample": "data/samples/user_by_id.json"
+ },
+ "user_public_lists": {
+  "file": "data/raw/user_public_lists.json",
+  "sample": "data/samples/user_public_lists.json"
+ }
+}

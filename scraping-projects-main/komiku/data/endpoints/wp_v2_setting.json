@@ -1,0 +1,4726 @@
+[
+ {
+  "id": 619774,
+  "date": "2026-11-16T00:36:21",
+  "date_gmt": "2026-11-15T17:36:21",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=619774"
+  },
+  "modified": "2026-11-17T12:27:56",
+  "modified_gmt": "2026-11-17T05:27:56",
+  "slug": "crawlsoftkomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlsoftkomik/",
+  "title": {
+   "rendered": "crawlSoftkomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-619774",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/619774",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=619774"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=619774"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585463,
+  "date": "2026-10-27T14:41:56",
+  "date_gmt": "2026-10-27T07:41:56",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585463"
+  },
+  "modified": "2026-10-28T16:54:07",
+  "modified_gmt": "2026-10-28T09:54:07",
+  "slug": "crawlshiyurasub",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlshiyurasub/",
+  "title": {
+   "rendered": "crawlShiyurasub"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585463",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585463",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585463"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585463"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585462,
+  "date": "2026-10-27T14:41:54",
+  "date_gmt": "2026-10-27T07:41:54",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585462"
+  },
+  "modified": "2026-10-28T16:54:04",
+  "modified_gmt": "2026-10-28T09:54:04",
+  "slug": "crawlngamenkomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlngamenkomik/",
+  "title": {
+   "rendered": "crawlNgamenkomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585462",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585462",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585462"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585462"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585461,
+  "date": "2026-10-27T14:41:53",
+  "date_gmt": "2026-10-27T07:41:53",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585461"
+  },
+  "modified": "2026-10-28T16:54:00",
+  "modified_gmt": "2026-10-28T09:54:00",
+  "slug": "crawllepoytl",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawllepoytl/",
+  "title": {
+   "rendered": "crawlLepoytl"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585461",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585461",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585461"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585461"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585460,
+  "date": "2026-10-27T14:41:52",
+  "date_gmt": "2026-10-27T07:41:52",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585460"
+  },
+  "modified": "2026-10-28T16:53:57",
+  "modified_gmt": "2026-10-28T09:53:57",
+  "slug": "crawlarlas",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlarlas/",
+  "title": {
+   "rendered": "crawlArlas"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585460",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585460",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585460"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585460"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585459,
+  "date": "2026-10-27T14:41:50",
+  "date_gmt": "2026-10-27T07:41:50",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585459"
+  },
+  "modified": "2026-10-28T03:58:24",
+  "modified_gmt": "2026-10-27T20:58:24",
+  "slug": "crawlkomikmu",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikmu/",
+  "title": {
+   "rendered": "crawlKomikmu"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585459",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585459",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585459"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585459"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585458,
+  "date": "2026-10-27T14:41:34",
+  "date_gmt": "2026-10-27T07:41:34",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585458"
+  },
+  "modified": "2026-11-16T00:36:07",
+  "modified_gmt": "2026-11-15T17:36:07",
+  "slug": "crawlhwago",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlhwago/",
+  "title": {
+   "rendered": "crawlHwago"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585458",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585458",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585458"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585458"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585457,
+  "date": "2026-10-27T14:41:33",
+  "date_gmt": "2026-10-27T07:41:33",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585457"
+  },
+  "modified": "2026-10-28T16:53:51",
+  "modified_gmt": "2026-10-28T09:53:51",
+  "slug": "crawlmaid",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlmaid/",
+  "title": {
+   "rendered": "crawlMaid"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585457",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585457",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585457"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585457"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585456,
+  "date": "2026-10-27T14:41:31",
+  "date_gmt": "2026-10-27T07:41:31",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585456"
+  },
+  "modified": "2026-10-30T13:52:32",
+  "modified_gmt": "2026-10-30T06:52:32",
+  "slug": "crawlkomikuasia",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikuasia/",
+  "title": {
+   "rendered": "crawlKomikuasia"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585456",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585456",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585456"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585456"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585455,
+  "date": "2026-10-27T14:41:30",
+  "date_gmt": "2026-10-27T07:41:30",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585455"
+  },
+  "modified": "2026-10-28T16:53:45",
+  "modified_gmt": "2026-10-28T09:53:45",
+  "slug": "crawlbacakomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlbacakomik/",
+  "title": {
+   "rendered": "crawlBacakomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585455",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585455",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585455"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585455"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585454,
+  "date": "2026-10-27T14:41:28",
+  "date_gmt": "2026-10-27T07:41:28",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585454"
+  },
+  "modified": "2026-10-28T16:53:42",
+  "modified_gmt": "2026-10-28T09:53:42",
+  "slug": "crawlkeikomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkeikomik/",
+  "title": {
+   "rendered": "crawlKeikomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585454",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585454",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585454"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585454"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585453,
+  "date": "2026-10-27T14:41:27",
+  "date_gmt": "2026-10-27T07:41:27",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585453"
+  },
+  "modified": "2026-11-16T00:36:00",
+  "modified_gmt": "2026-11-15T17:36:00",
+  "slug": "crawlsiikomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlsiikomik/",
+  "title": {
+   "rendered": "crawlSiikomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585453",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585453",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585453"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585453"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585452,
+  "date": "2026-10-27T14:41:26",
+  "date_gmt": "2026-10-27T07:41:26",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585452"
+  },
+  "modified": "2026-10-28T16:53:36",
+  "modified_gmt": "2026-10-28T09:53:36",
+  "slug": "crawlklikmanga",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlklikmanga/",
+  "title": {
+   "rendered": "crawlKlikmanga"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585452",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585452",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585452"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585452"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585451,
+  "date": "2026-10-27T14:41:24",
+  "date_gmt": "2026-10-27T07:41:24",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585451"
+  },
+  "modified": "2026-10-28T16:53:33",
+  "modified_gmt": "2026-10-28T09:53:33",
+  "slug": "crawlnoromax",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlnoromax/",
+  "title": {
+   "rendered": "crawlNoromax"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585451",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585451",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585451"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585451"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585450,
+  "date": "2026-10-27T14:41:09",
+  "date_gmt": "2026-10-27T07:41:09",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585450"
+  },
+  "modified": "2026-10-28T16:46:07",
+  "modified_gmt": "2026-10-28T09:46:07",
+  "slug": "crawlngomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlngomik/",
+  "title": {
+   "rendered": "crawlNgomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585450",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585450",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585450"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585450"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585449,
+  "date": "2026-10-27T14:41:08",
+  "date_gmt": "2026-10-27T07:41:08",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585449"
+  },
+  "modified": "2026-10-28T16:53:30",
+  "modified_gmt": "2026-10-28T09:53:30",
+  "slug": "crawlmanhwalist",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlmanhwalist/",
+  "title": {
+   "rendered": "crawlManhwalist"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585449",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585449",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585449"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585449"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585448,
+  "date": "2026-10-27T14:41:06",
+  "date_gmt": "2026-10-27T07:41:06",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585448"
+  },
+  "modified": "2026-10-28T16:53:27",
+  "modified_gmt": "2026-10-28T09:53:27",
+  "slug": "crawlkomikstation",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikstation/",
+  "title": {
+   "rendered": "crawlKomikstation"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585448",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585448",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585448"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585448"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585447,
+  "date": "2026-10-27T14:41:05",
+  "date_gmt": "2026-10-27T07:41:05",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585447"
+  },
+  "modified": "2026-10-28T16:53:24",
+  "modified_gmt": "2026-10-28T09:53:24",
+  "slug": "crawlizanamiscans",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlizanamiscans/",
+  "title": {
+   "rendered": "crawlIzanamiscans"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585447",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585447",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585447"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585447"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585446,
+  "date": "2026-10-27T14:41:03",
+  "date_gmt": "2026-10-27T07:41:03",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585446"
+  },
+  "modified": "2026-10-28T16:53:21",
+  "modified_gmt": "2026-10-28T09:53:21",
+  "slug": "crawlwurmz",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlwurmz/",
+  "title": {
+   "rendered": "crawlWurmz"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585446",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585446",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585446"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585446"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585445,
+  "date": "2026-10-27T14:41:01",
+  "date_gmt": "2026-10-27T07:41:01",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585445"
+  },
+  "modified": "2026-10-28T16:53:18",
+  "modified_gmt": "2026-10-28T09:53:18",
+  "slug": "crawllumoskomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawllumoskomik/",
+  "title": {
+   "rendered": "crawlLumoskomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585445",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585445",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585445"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585445"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585444,
+  "date": "2026-10-27T14:41:00",
+  "date_gmt": "2026-10-27T07:41:00",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585444"
+  },
+  "modified": "2026-10-28T03:57:38",
+  "modified_gmt": "2026-10-27T20:57:38",
+  "slug": "crawlluvya",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlluvya/",
+  "title": {
+   "rendered": "crawlLuvya"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585444",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585444",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585444"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585444"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585443,
+  "date": "2026-10-27T14:40:58",
+  "date_gmt": "2026-10-27T07:40:58",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585443"
+  },
+  "modified": "2026-10-30T13:52:16",
+  "modified_gmt": "2026-10-30T06:52:16",
+  "slug": "crawlmanhwaindo",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlmanhwaindo/",
+  "title": {
+   "rendered": "crawlManhwaindo"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585443",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585443",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585443"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585443"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 585442,
+  "date": "2026-10-27T14:40:43",
+  "date_gmt": "2026-10-27T07:40:43",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=585442"
+  },
+  "modified": "2026-10-28T16:53:11",
+  "modified_gmt": "2026-10-28T09:53:11",
+  "slug": "crawlcosmicscans",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlcosmicscans/",
+  "title": {
+   "rendered": "crawlCosmicscans"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-585442",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/585442",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=585442"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=585442"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 533721,
+  "date": "2026-07-21T11:49:49",
+  "date_gmt": "2026-07-21T04:49:49",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=533721"
+  },
+  "modified": "2026-08-01T14:11:52",
+  "modified_gmt": "2026-08-01T07:11:52",
+  "slug": "crawltranslatekomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawltranslatekomik/",
+  "title": {
+   "rendered": "crawlTranslateKomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-533721",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/533721",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=533721"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=533721"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 520737,
+  "date": "2026-06-23T12:08:59",
+  "date_gmt": "2026-06-23T05:08:59",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=520737"
+  },
+  "modified": "2026-10-28T16:53:08",
+  "modified_gmt": "2026-10-28T09:53:08",
+  "slug": "crawlbacami",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlbacami/",
+  "title": {
+   "rendered": "crawlBacami"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-520737",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/520737",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=520737"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=520737"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 514786,
+  "date": "2026-06-12T17:05:31",
+  "date_gmt": "2026-06-12T10:05:31",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=514786"
+  },
+  "modified": "2026-06-27T14:49:47",
+  "modified_gmt": "2026-06-27T07:49:47",
+  "slug": "crawlkomikpedia",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikpedia/",
+  "title": {
+   "rendered": "crawlKomikpedia"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-514786",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/514786",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=514786"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=514786"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 512022,
+  "date": "2026-06-04T22:29:26",
+  "date_gmt": "2026-06-04T15:29:26",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=512022"
+  },
+  "modified": "2026-06-04T22:29:26",
+  "modified_gmt": "2026-06-04T15:29:26",
+  "slug": "notifmanga",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/notifmanga/",
+  "title": {
+   "rendered": "notifManga"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-512022",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/512022",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=512022"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=512022"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 510206,
+  "date": "2026-06-02T15:38:09",
+  "date_gmt": "2026-06-02T08:38:09",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=510206"
+  },
+  "modified": "2026-06-02T15:38:09",
+  "modified_gmt": "2026-06-02T08:38:09",
+  "slug": "reportplus",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/reportplus/",
+  "title": {
+   "rendered": "reportPlus"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-510206",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/510206",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=510206"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=510206"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 510205,
+  "date": "2026-06-02T15:37:56",
+  "date_gmt": "2026-06-02T08:37:56",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=510205"
+  },
+  "modified": "2026-06-02T15:37:56",
+  "modified_gmt": "2026-06-02T08:37:56",
+  "slug": "komentarplus",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/komentarplus/",
+  "title": {
+   "rendered": "komentarPlus"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-510205",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/510205",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=510205"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=510205"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 509251,
+  "date": "2026-05-31T13:45:49",
+  "date_gmt": "2026-05-31T06:45:49",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=509251"
+  },
+  "modified": "2026-05-31T13:45:49",
+  "modified_gmt": "2026-05-31T06:45:49",
+  "slug": "clearcache",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/clearcache/",
+  "title": {
+   "rendered": "clearCache"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-509251",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/509251",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=509251"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=509251"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 509238,
+  "date": "2026-05-31T12:40:00",
+  "date_gmt": "2026-05-31T05:40:00",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=509238"
+  },
+  "modified": "2026-05-31T12:40:00",
+  "modified_gmt": "2026-05-31T05:40:00",
+  "slug": "logadmin",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/logadmin/",
+  "title": {
+   "rendered": "logAdmin"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-509238",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/509238",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=509238"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=509238"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 509006,
+  "date": "2026-05-30T16:03:13",
+  "date_gmt": "2026-05-30T09:03:13",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=509006"
+  },
+  "modified": "2026-05-30T16:03:13",
+  "modified_gmt": "2026-05-30T09:03:13",
+  "slug": "statuscrawl",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/statuscrawl/",
+  "title": {
+   "rendered": "statusCrawl"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-509006",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/509006",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=509006"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=509006"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 508536,
+  "date": "2026-05-29T14:32:19",
+  "date_gmt": "2026-05-29T07:32:19",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=508536"
+  },
+  "modified": "2026-05-29T14:32:19",
+  "modified_gmt": "2026-05-29T07:32:19",
+  "slug": "checkchapter",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/checkchapter/",
+  "title": {
+   "rendered": "checkChapter"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-508536",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/508536",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=508536"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=508536"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 508531,
+  "date": "2026-05-29T14:27:45",
+  "date_gmt": "2026-05-29T07:27:45",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=508531"
+  },
+  "modified": "2026-05-29T14:27:45",
+  "modified_gmt": "2026-05-29T07:27:45",
+  "slug": "errormanga",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/errormanga/",
+  "title": {
+   "rendered": "errorManga"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-508531",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/508531",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=508531"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=508531"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 508505,
+  "date": "2026-05-29T13:40:37",
+  "date_gmt": "2026-05-29T06:40:37",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=508505"
+  },
+  "modified": "2026-05-29T13:40:37",
+  "modified_gmt": "2026-05-29T06:40:37",
+  "slug": "editmanga",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/editmanga/",
+  "title": {
+   "rendered": "editManga"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-508505",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/508505",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=508505"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=508505"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 484352,
+  "date": "2026-04-15T12:03:32",
+  "date_gmt": "2026-04-15T05:03:32",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=484352"
+  },
+  "modified": "2026-10-28T16:53:05",
+  "modified_gmt": "2026-10-28T09:53:05",
+  "slug": "crawlainzscans",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlainzscans/",
+  "title": {
+   "rendered": "crawlAinzscans"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-484352",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/484352",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=484352"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=484352"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 468230,
+  "date": "2026-03-13T18:28:06",
+  "date_gmt": "2026-03-13T11:28:06",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=468230"
+  },
+  "modified": "2026-03-13T18:28:06",
+  "modified_gmt": "2026-03-13T11:28:06",
+  "slug": "errorchapter",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/errorchapter/",
+  "title": {
+   "rendered": "errorChapter"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-468230",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/468230",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=468230"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=468230"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 467772,
+  "date": "2026-03-12T18:24:56",
+  "date_gmt": "2026-03-12T11:24:56",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=467772"
+  },
+  "modified": "2026-03-12T18:24:56",
+  "modified_gmt": "2026-03-12T11:24:56",
+  "slug": "mangadraft",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/mangadraft/",
+  "title": {
+   "rendered": "mangaDraft"
+  },
+  "template": "",
+  "stag": [],
+  "class_list": [
+   "post-467772",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/467772",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=467772"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=467772"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 416934,
+  "date": "2025-10-23T23:43:15",
+  "date_gmt": "2025-10-23T16:43:15",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=416934"
+  },
+  "modified": "2026-05-30T17:09:57",
+  "modified_gmt": "2026-05-30T10:09:57",
+  "slug": "mangakitacrawl",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/mangakitacrawl/",
+  "title": {
+   "rendered": "MangakitaCrawl"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-416934",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/416934",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=416934"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=416934"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 383366,
+  "date": "2025-06-16T14:53:33",
+  "date_gmt": "2025-06-16T07:53:33",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=383366"
+  },
+  "modified": "2025-07-04T14:29:12",
+  "modified_gmt": "2025-07-04T07:29:12",
+  "slug": "botclearfield",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botclearfield/",
+  "title": {
+   "rendered": "botClearField"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-383366",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/383366",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=383366"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=383366"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 370964,
+  "date": "2025-06-13T15:05:40",
+  "date_gmt": "2025-06-13T08:05:40",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=370964"
+  },
+  "modified": "2026-11-16T00:36:03",
+  "modified_gmt": "2026-11-15T17:36:03",
+  "slug": "crawlsoulsscans",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlsoulsscans/",
+  "title": {
+   "rendered": "CrawlSoulscans"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-370964",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/370964",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=370964"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=370964"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 370954,
+  "date": "2025-06-13T15:02:58",
+  "date_gmt": "2025-06-13T08:02:58",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=370954"
+  },
+  "modified": "2026-10-28T16:52:59",
+  "modified_gmt": "2026-10-28T09:52:59",
+  "slug": "crawlikiru",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlikiru/",
+  "title": {
+   "rendered": "crawlIkiru"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-370954",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/370954",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=370954"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=370954"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 370933,
+  "date": "2025-06-13T14:34:32",
+  "date_gmt": "2025-06-13T07:34:32",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=370933"
+  },
+  "modified": "2026-10-28T16:52:56",
+  "modified_gmt": "2026-10-28T09:52:56",
+  "slug": "crawlnatsuid",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlnatsuid/",
+  "title": {
+   "rendered": "crawlNatsuid"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-370933",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/370933",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=370933"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=370933"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 370930,
+  "date": "2025-06-13T14:29:30",
+  "date_gmt": "2025-06-13T07:29:30",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=370930"
+  },
+  "modified": "2026-05-30T17:10:10",
+  "modified_gmt": "2026-05-30T10:10:10",
+  "slug": "crawlapkomik",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlapkomik/",
+  "title": {
+   "rendered": "crawlApkomik"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-370930",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/370930",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=370930"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=370930"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 360474,
+  "date": "2025-05-25T19:58:01",
+  "date_gmt": "2025-05-25T12:58:01",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=360474"
+  },
+  "modified": "2026-10-28T16:52:53",
+  "modified_gmt": "2026-10-28T09:52:53",
+  "slug": "crawlkomikindo",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikindo/",
+  "title": {
+   "rendered": "crawlKomikindo"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-360474",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/360474",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=360474"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=360474"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 360287,
+  "date": "2025-05-24T22:21:00",
+  "date_gmt": "2025-05-24T15:21:00",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=360287"
+  },
+  "modified": "2025-05-24T23:59:46",
+  "modified_gmt": "2025-05-24T16:59:46",
+  "slug": "botclearcachejob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botclearcachejob/",
+  "title": {
+   "rendered": "botClearCacheJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-360287",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/360287",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=360287"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=360287"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 351614,
+  "date": "2025-05-17T12:49:00",
+  "date_gmt": "2025-05-17T05:49:00",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=351614"
+  },
+  "modified": "2026-11-27T22:30:59",
+  "modified_gmt": "2026-11-27T15:30:59",
+  "slug": "botupdatelatestjob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdatelatestjob/",
+  "title": {
+   "rendered": "botUpdateLatestJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-351614",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/351614",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=351614"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=351614"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 339106,
+  "date": "2025-05-13T15:13:40",
+  "date_gmt": "2025-05-13T08:13:40",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=339106"
+  },
+  "modified": "2026-11-25T03:14:19",
+  "modified_gmt": "2026-11-24T20:14:19",
+  "slug": "crawlshinigami",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlshinigami/",
+  "title": {
+   "rendered": "crawlShinigami"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-339106",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/339106",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=339106"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=339106"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 325427,
+  "date": "2025-05-08T01:22:18",
+  "date_gmt": "2025-05-07T18:22:18",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=325427"
+  },
+  "modified": "2025-05-08T01:22:18",
+  "modified_gmt": "2025-05-07T18:22:18",
+  "slug": "botdeletechapterjob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botdeletechapterjob/",
+  "title": {
+   "rendered": "botDeleteChapterJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-325427",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/325427",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=325427"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=325427"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 325004,
+  "date": "2025-05-08T00:34:06",
+  "date_gmt": "2025-05-07T17:34:06",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=325004"
+  },
+  "modified": "2025-09-24T17:14:22",
+  "modified_gmt": "2025-09-24T10:14:22",
+  "slug": "botdateupdatejob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botdateupdatejob/",
+  "title": {
+   "rendered": "botDateUpdateJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-325004",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/325004",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=325004"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=325004"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313757,
+  "date": "2025-05-07T02:29:09",
+  "date_gmt": "2025-05-06T19:29:09",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=313757"
+  },
+  "modified": "2025-05-21T17:09:34",
+  "modified_gmt": "2025-05-21T10:09:34",
+  "slug": "botupdatejob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdatejob/",
+  "title": {
+   "rendered": "botUpdateJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-313757",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/313757",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313757"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=313757"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313756,
+  "date": "2025-05-06T23:06:19",
+  "date_gmt": "2025-05-06T16:06:19",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=313756"
+  },
+  "modified": "2026-10-28T16:52:50",
+  "modified_gmt": "2026-10-28T09:52:50",
+  "slug": "crawlkiryuu",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkiryuu/",
+  "title": {
+   "rendered": "crawlKiryuu"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-313756",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/313756",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313756"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=313756"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313080,
+  "date": "2025-05-05T13:49:31",
+  "date_gmt": "2025-05-05T06:49:31",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=313080"
+  },
+  "modified": "2026-11-16T00:41:35",
+  "modified_gmt": "2026-11-15T17:41:35",
+  "slug": "crawlwestmanga",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlwestmanga/",
+  "title": {
+   "rendered": "crawlWestmanga"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-313080",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/313080",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313080"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=313080"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 313077,
+  "date": "2025-05-03T21:43:03",
+  "date_gmt": "2025-05-03T14:43:03",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=313077"
+  },
+  "modified": "2025-05-03T21:43:03",
+  "modified_gmt": "2025-05-03T14:43:03",
+  "slug": "botbasicdescjob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botbasicdescjob/",
+  "title": {
+   "rendered": "botBasicDescJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-313077",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/313077",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=313077"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=313077"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 311391,
+  "date": "2025-04-29T18:07:37",
+  "date_gmt": "2025-04-29T11:07:37",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=311391"
+  },
+  "modified": "2026-03-08T03:01:11",
+  "modified_gmt": "2026-03-07T20:01:11",
+  "slug": "botkomikudescjob",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botkomikudescjob/",
+  "title": {
+   "rendered": "botKomikuDescJob"
+  },
+  "template": "",
+  "stag": [
+   5973
+  ],
+  "class_list": [
+   "post-311391",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botjob"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/311391",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=311391"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=311391"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 163609,
+  "date": "2025-04-20T22:36:54",
+  "date_gmt": "2025-04-20T15:36:54",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=163609"
+  },
+  "modified": "2025-04-20T22:36:54",
+  "modified_gmt": "2025-04-20T15:36:54",
+  "slug": "botupload-5",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupload-5/",
+  "title": {
+   "rendered": "botUpload 5"
+  },
+  "template": "",
+  "stag": [
+   5970
+  ],
+  "class_list": [
+   "post-163609",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupload"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/163609",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=163609"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=163609"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 163602,
+  "date": "2025-04-20T22:36:46",
+  "date_gmt": "2025-04-20T15:36:46",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=163602"
+  },
+  "modified": "2025-04-20T22:36:46",
+  "modified_gmt": "2025-04-20T15:36:46",
+  "slug": "botupload-4",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupload-4/",
+  "title": {
+   "rendered": "botUpload 4"
+  },
+  "template": "",
+  "stag": [
+   5970
+  ],
+  "class_list": [
+   "post-163602",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupload"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/163602",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=163602"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=163602"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 162966,
+  "date": "2025-04-20T22:15:16",
+  "date_gmt": "2025-04-20T15:15:16",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=162966"
+  },
+  "modified": "2025-04-20T22:15:16",
+  "modified_gmt": "2025-04-20T15:15:16",
+  "slug": "botupdate-5",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdate-5/",
+  "title": {
+   "rendered": "botUpdate 5"
+  },
+  "template": "",
+  "stag": [
+   5969
+  ],
+  "class_list": [
+   "post-162966",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupdate"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/162966",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=162966"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=162966"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 162961,
+  "date": "2025-04-20T22:15:10",
+  "date_gmt": "2025-04-20T15:15:10",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=162961"
+  },
+  "modified": "2025-04-20T22:15:10",
+  "modified_gmt": "2025-04-20T15:15:10",
+  "slug": "botupdate-4",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdate-4/",
+  "title": {
+   "rendered": "botUpdate 4"
+  },
+  "template": "",
+  "stag": [
+   5969
+  ],
+  "class_list": [
+   "post-162961",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupdate"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/162961",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=162961"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=162961"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6510,
+  "date": "2025-04-19T05:09:24",
+  "date_gmt": "2025-04-19T05:09:24",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6510"
+  },
+  "modified": "2025-04-20T02:10:12",
+  "modified_gmt": "2025-04-19T19:10:12",
+  "slug": "botupload-3",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupload-3/",
+  "title": {
+   "rendered": "botUpload 3"
+  },
+  "template": "",
+  "stag": [
+   5970
+  ],
+  "class_list": [
+   "post-6510",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupload"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6510",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6510"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6510"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6509,
+  "date": "2025-04-19T05:09:14",
+  "date_gmt": "2025-04-19T05:09:14",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6509"
+  },
+  "modified": "2025-04-19T05:09:14",
+  "modified_gmt": "2025-04-19T05:09:14",
+  "slug": "botupload-2",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupload-2/",
+  "title": {
+   "rendered": "botUpload 2"
+  },
+  "template": "",
+  "stag": [
+   5970
+  ],
+  "class_list": [
+   "post-6509",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupload"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6509",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6509"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6509"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6508,
+  "date": "2025-04-19T05:08:36",
+  "date_gmt": "2025-04-19T05:08:36",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6508"
+  },
+  "modified": "2025-04-20T22:53:19",
+  "modified_gmt": "2025-04-20T15:53:19",
+  "slug": "botupdate-3",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdate-3/",
+  "title": {
+   "rendered": "botUpdate 3"
+  },
+  "template": "",
+  "stag": [
+   5969
+  ],
+  "class_list": [
+   "post-6508",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupdate"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6508",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6508"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6508"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6507,
+  "date": "2025-04-19T05:08:26",
+  "date_gmt": "2025-04-19T05:08:26",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6507"
+  },
+  "modified": "2025-04-20T22:53:21",
+  "modified_gmt": "2025-04-20T15:53:21",
+  "slug": "botupdate-2",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdate-2/",
+  "title": {
+   "rendered": "botUpdate 2"
+  },
+  "template": "",
+  "stag": [
+   5969
+  ],
+  "class_list": [
+   "post-6507",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupdate"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6507",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6507"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6507"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6506,
+  "date": "2025-04-19T05:01:32",
+  "date_gmt": "2025-04-19T05:01:32",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6506"
+  },
+  "modified": "2025-04-19T05:01:32",
+  "modified_gmt": "2025-04-19T05:01:32",
+  "slug": "botupload-1",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupload-1/",
+  "title": {
+   "rendered": "botUpload 1"
+  },
+  "template": "",
+  "stag": [
+   5970
+  ],
+  "class_list": [
+   "post-6506",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupload"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6506",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6506"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6506"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6489,
+  "date": "2025-04-19T04:52:09",
+  "date_gmt": "2025-04-19T04:52:09",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6489"
+  },
+  "modified": "2025-04-20T22:53:17",
+  "modified_gmt": "2025-04-20T15:53:17",
+  "slug": "botupdate-1",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/botupdate-1/",
+  "title": {
+   "rendered": "botUpdate 1"
+  },
+  "template": "",
+  "stag": [
+   5969
+  ],
+  "class_list": [
+   "post-6489",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-botupdate"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6489",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6489"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6489"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6493,
+  "date": "2025-04-19T04:42:35",
+  "date_gmt": "2025-04-19T04:42:35",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=6493"
+  },
+  "modified": "2026-03-06T19:41:43",
+  "modified_gmt": "2026-03-06T12:41:43",
+  "slug": "global",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/global/",
+  "title": {
+   "rendered": "global"
+  },
+  "template": "",
+  "stag": [
+   5971
+  ],
+  "class_list": [
+   "post-6493",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-global"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/6493",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=6493"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=6493"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 163,
+  "date": "2025-04-13T09:40:30",
+  "date_gmt": "2025-04-13T09:40:30",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?post_type=setting&#038;p=163"
+  },
+  "modified": "2026-11-24T15:42:12",
+  "modified_gmt": "2026-11-24T08:42:12",
+  "slug": "crawlkomikcast",
+  "status": "publish",
+  "type": "setting",
+  "link": "https://secure.komikid.org/setting/crawlkomikcast/",
+  "title": {
+   "rendered": "crawlKomikcast"
+  },
+  "template": "",
+  "stag": [
+   12
+  ],
+  "class_list": [
+   "post-163",
+   "setting",
+   "type-setting",
+   "status-publish",
+   "hentry",
+   "stag-crawl"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting/163",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/setting"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/setting"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=163"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "stag",
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/stag?post=163"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

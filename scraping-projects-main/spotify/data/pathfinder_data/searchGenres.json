@@ -1,0 +1,138 @@
+{
+ "data": {
+  "searchV2": {
+   "genres": {
+    "items": [
+     {
+      "__typename": "GenreResponseWrapper",
+      "data": {
+       "__typename": "Genre",
+       "image": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#104848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 274,
+          "url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+          "width": 274
+         }
+        ]
+       },
+       "name": "Hits only, please",
+       "uri": "spotify:genre:0JQ5IMCbQBLx6cwpPOdPar"
+      }
+     },
+     {
+      "__typename": "GenreResponseWrapper",
+      "data": {
+       "__typename": "Genre",
+       "image": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#104848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 274,
+          "url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+          "width": 274
+         }
+        ]
+       },
+       "name": "Pop Throwbacks",
+       "uri": "spotify:genre:0JQ5IMCbQBLmcZWO4bmt66"
+      }
+     },
+     {
+      "__typename": "GenreResponseWrapper",
+      "data": {
+       "__typename": "Genre",
+       "image": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#104848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 274,
+          "url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+          "width": 274
+         }
+        ]
+       },
+       "name": "Women of the 90s",
+       "uri": "spotify:genre:0JQ5IMCbQBLp1fSZvqwz9m"
+      }
+     },
+     {
+      "__typename": "GenreResponseWrapper",
+      "data": {
+       "__typename": "Genre",
+       "image": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#104848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 274,
+          "url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+          "width": 274
+         }
+        ]
+       },
+       "name": "Official Disney Playlists",
+       "uri": "spotify:genre:0JQ5IMCbQBLyqlDYyyepVk"
+      }
+     },
+     {
+      "__typename": "GenreResponseWrapper",
+      "data": {
+       "__typename": "Genre",
+       "image": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#104848",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 274,
+          "url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+          "width": 274
+         }
+        ]
+       },
+       "name": "Popular Hip-Hop Playlists",
+       "uri": "spotify:genre:0JQ5IMCbQBLohgvOV8aNQ6"
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 50
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "30802631-7822-66d4-6d50-31922a2e9e3e/C35O"
+   }
+  }
+ }
+}

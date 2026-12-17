@@ -1,0 +1,22 @@
+{
+ "data": {
+  "searchV2": {
+   "authors": {
+    "items": [],
+    "pagingInfo": {
+     "limit": 0,
+     "nextOffset": null
+    },
+    "totalCount": 0
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "40e3d1f4-ead6-99d8-d1a1-981bb4fb28a8/fFIj"
+   }
+  }
+ }
+}

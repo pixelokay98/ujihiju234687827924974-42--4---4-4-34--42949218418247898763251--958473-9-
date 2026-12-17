@@ -1,0 +1,246 @@
+{
+ "responseContext": {
+  "visitorData": "CgtWeXBFWmtCUV9LcyixlMbYBjIKCgJVUxIEGgAgOQ%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMIoee_l8a3mAMVYl1DBR1VzRPQ"
+ },
+ "contents": [
+  {
+   "searchSuggestionsSectionRenderer": {
+    "contents": [
+     {
+      "searchSuggestionRenderer": {
+       "suggestion": {
+        "runs": [
+         "...",
+         "..."
+        ]
+       },
+       "navigationEndpoint": {
+        "clickTrackingParams": "CE4QpWEYByITCKHnv5fGt5gDFWJdQwUdVc0T0MoBBJJu5Pk=",
+        "searchEndpoint": {
+         "query": "..."
+        }
+       },
+       "trackingParams": "CE4QpWEYByITCKHnv5fGt5gDFWJdQwUdVc0T0A==",
+       "icon": {
+        "iconType": "SEARCH"
+       }
+      }
+     },
+     {
+      "searchSuggestionRenderer": {
+       "suggestion": {
+        "runs": [
+         "...",
+         "..."
+        ]
+       },
+       "navigationEndpoint": {
+        "clickTrackingParams": "CE0QpWEYCCITCKHnv5fGt5gDFWJdQwUdVc0T0MoBBJJu5Pk=",
+        "searchEndpoint": {
+         "query": "..."
+        }
+       },
+       "trackingParams": "CE0QpWEYCCITCKHnv5fGt5gDFWJdQwUdVc0T0A==",
+       "icon": {
+        "iconType": "SEARCH"
+       }
+      }
+     },
+     {
+      "searchSuggestionRenderer": {
+       "suggestion": {
+        "runs": [
+         "...",
+         "..."
+        ]
+       },
+       "navigationEndpoint": {
+        "clickTrackingParams": "CEwQpWEYCSITCKHnv5fGt5gDFWJdQwUdVc0T0MoBBJJu5Pk=",
+        "searchEndpoint": {
+         "query": "..."
+        }
+       },
+       "trackingParams": "CEwQpWEYCSITCKHnv5fGt5gDFWJdQwUdVc0T0A==",
+       "icon": {
+        "iconType": "SEARCH"
+       }
+      }
+     },
+     "... (6 items total)"
+    ]
+   }
+  },
+  {
+   "searchSuggestionsSectionRenderer": {
+    "contents": [
+     {
+      "musicResponsiveListItemRenderer": {
+       "trackingParams": "CEEQ_OkFGAIiEwih57-XxreYAxViXUMFHVXNE9A=",
+       "thumbnail": {
+        "musicThumbnailRenderer": {
+         "thumbnail": "...",
+         "thumbnailCrop": "...",
+         "thumbnailScale": "...",
+         "trackingParams": "..."
+        }
+       },
+       "flexColumns": [
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        },
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        }
+       ],
+       "menu": {
+        "menuRenderer": {
+         "items": "...",
+         "trackingParams": "...",
+         "accessibility": "..."
+        }
+       },
+       "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+       "navigationEndpoint": {
+        "clickTrackingParams": "CEEQ_OkFGAIiEwih57-XxreYAxViXUMFHVXNE9DKAQSSbuT5",
+        "browseEndpoint": {
+         "browseId": "...",
+         "browseEndpointContextSupportedConfigs": "..."
+        }
+       },
+       "itemHeight": "MUSIC_RESPONSIVE_LIST_ITEM_HEIGHT_MEDIUM"
+      }
+     },
+     {
+      "musicResponsiveListItemRenderer": {
+       "trackingParams": "CDEQ_ukFGAMiEwih57-XxreYAxViXUMFHVXNE9A=",
+       "thumbnail": {
+        "musicThumbnailRenderer": {
+         "thumbnail": "...",
+         "thumbnailCrop": "...",
+         "thumbnailScale": "...",
+         "trackingParams": "..."
+        }
+       },
+       "flexColumns": [
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        },
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        },
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        }
+       ],
+       "menu": {
+        "menuRenderer": {
+         "items": "...",
+         "trackingParams": "...",
+         "accessibility": "..."
+        }
+       },
+       "playlistItemData": {
+        "videoId": "V-uIp-WuD60"
+       },
+       "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+       "navigationEndpoint": {
+        "clickTrackingParams": "CDEQ_ukFGAMiEwih57-XxreYAxViXUMFHVXNE9BIrZ-4rf6U4vVXygEEkm7k-Q==",
+        "watchEndpoint": {
+         "videoId": "...",
+         "watchEndpointMusicSupportedConfigs": "..."
+        }
+       }
+      }
+     },
+     {
+      "musicResponsiveListItemRenderer": {
+       "trackingParams": "CCEQ_ukFGAQiEwih57-XxreYAxViXUMFHVXNE9A=",
+       "thumbnail": {
+        "musicThumbnailRenderer": {
+         "thumbnail": "...",
+         "thumbnailCrop": "...",
+         "thumbnailScale": "...",
+         "trackingParams": "..."
+        }
+       },
+       "flexColumns": [
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        },
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        },
+        {
+         "musicResponsiveListItemFlexColumnRenderer": "..."
+        }
+       ],
+       "menu": {
+        "menuRenderer": {
+         "items": "...",
+         "trackingParams": "...",
+         "accessibility": "..."
+        }
+       },
+       "playlistItemData": {
+        "videoId": "G-C9t4MLrbA"
+       },
+       "flexColumnDisplayStyle": "MUSIC_RESPONSIVE_LIST_ITEM_FLEX_COLUMN_DISPLAY_STYLE_TWO_LINE_STACK",
+       "navigationEndpoint": {
+        "clickTrackingParams": "CCEQ_ukFGAQiEwih57-XxreYAxViXUMFHVXNE9BIsNuumPi2r_AbygEEkm7k-Q==",
+        "watchEndpoint": {
+         "videoId": "...",
+         "watchEndpointMusicSupportedConfigs": "..."
+        }
+       }
+      }
+     },
+     "... (5 items total)"
+    ]
+   }
+  }
+ ],
+ "trackingParams": "CAAQi24iEwih57-XxreYAxViXUMFHVXNE9DKAQSSbuT5"
+}

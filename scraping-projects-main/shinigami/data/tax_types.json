@@ -1,0 +1,14 @@
+[
+ {
+  "taxonomy_id": 13,
+  "slug": "mirror",
+  "name": "Mirror",
+  "type": "Type"
+ },
+ {
+  "taxonomy_id": 12,
+  "slug": "project",
+  "name": "Project",
+  "type": "Type"
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "method": "GET",
+  "path": "/openapi.json",
+  "http_status": 404,
+  "response": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": false,
+    "error": {
+      "code": "NOT_FOUND",
+      "message": "Route GET /openapi.json not found"
+    }
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "created": "2026-12-09T02:45:54.223Z",
+  "count": 1064,
+  "offset": 0,
+  "instruments": [
+    {
+      "id": "d2385a89-bb39-4316-b562-27b2c19ff531",
+      "type": "Ensemble",
+      "type-id": "98d6049d-3823-41ef-af2e-c13c214a787c",
+      "score": 100,
+      "name": "string quintet",
+      "disambiguation": "ensemble of 2 violins, viola, cello and a fifth string instrument",
+      "description": "Chamber ensemble of five players (two violins, one viola & one cello, then either a second viola, a second cello or a double bass).",
+      "tags": [
+        {
+          "count": 1,
+          "name": "cello"
+        },
+        {
+          "count": 1,
+          "name": "violin"
+        },
+        {
+          "count": 1,
+          "name": "viola"
+        },
+        {
+          "count": 1,
+          "name": "ensemble"
+        },
+        {
+          "count": 1,
+          "name": "contrabass"
+        }
+      ]
+    },
+    {
+      "id": "e0e1d384-09fa-4eba-ad0a-a659ac9f194d",
+      "type": "Wind instrument",
+      "type-id": "876464a8-e74f-3f40-9bd3-637d2b1743ae",
+      "score": 100,
+      "name": "gaita sanabresa",
+      "disambiguation": "Small single drone Sanabrian bagpipe",
+      "description": "From Sanabria, it is distinct from other Spanish bagpipes, with its single drone and open fingering, it is accompanied by percussion in folk music.",
+      "aliases": [
+        {
+          "sort-name": "gaita sanabresa",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "gaita sanabresa",
+          "locale": "pt",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "gaita xabresa",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "gaita xabresa",
+          "locale": "gl",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "gaita sanabresa",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "gaita sanabresa",
+          "locale": "en",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "folk"
+        },
+        {
+          "count": 1,
+          "name": "spain"
+        },
+        {
+          "count": 1,
+          "name": "bellows"
+        },
+        {
+          "count": 1,
+          "name": "open fingering"
+        }
+      ]
+    },
+    {
+      "id": "21d5d4ec-f8ef-44dc-b02f-e564de057dcc",
+      "type": "Wind instrument",
+      "type-id": "876464a8-e74f-3f40-9bd3-637d2b1743ae",
+      "score": 100,
+      "name": "xeremies",
+      "disambiguation": "Mallorcan bagpipe",
+      "description": "For the two tube bagless used on Ibiza, see <a href=\"/instrument/1464f316-aca0-4690-9115-28805720f846\">reclam de xeremies</a>.<br /> For the Latin American oboe, see <a href=\"/instrument/174e4a7a-dad6-4b3b-95e2-e3010b53a0ca\">chirimía</a>.<br /> For the mediaeval woodwind, see <a href=\"/instrument/b4f112c3-d666-47f2-bb85-bae28572ca13\">shawm</a>.<br /> For the Catalan shawm also called xaramita or xirimita, see <a href=\"/instrument/ad0ddf4c-05ca-4d9b-a159-8caed25e6bf4\">gralla</a>.<br /><br /> Used historically since the middle ages on the Iberian islands, its bag is made of skin and it has one chanter with usually 3 drones, but of these usually one is real and the others are only decorative.",
+      "aliases": [
+        {
+          "sort-name": "xirimíes (Balearic Catalan)",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xirimíes",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremía",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremía",
+          "locale": "es",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremia",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremia",
+          "locale": "en",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremía (Balearic Catalan)",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremía",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xirimia (Balearic Catalan)",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xirimia",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Xeremia",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "Xeremia",
+          "locale": "de",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremia",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremia",
+          "locale": "it",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremia",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremia",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremies",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremies",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "xeremíes (Balearic Catalan)",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "xeremíes",
+          "locale": "ca",
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "sheremia",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "シェレミア",
+          "locale": "ja",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 2,
+          "name": "medieval"
+        },
+        {
+          "count": 2,
+          "name": "bagpipe"
+        },
+        {
+          "count": 2,
+          "name": "cobla"
+        },
+        {
+          "count": 2,
+          "name": "iberian"
+        },
+        {
+          "count": 2,
+          "name": "mallorca"
+        },
+        {
+          "count": 2,
+          "name": "hs 422.112"
+        }
+      ]
+    },
+    {
+      "id": "0139871c-60da-4356-99d0-89c87cde2ca2",
+      "type": "Wind instrument",
+      "type-id": "876464a8-e74f-3f40-9bd3-637d2b1743ae",
+      "score": 100,
+      "name": "somu dūdas",
+      "disambiguation": "Latvian bagpipe",
+      "description": "Used since the 16th century, it is made of lamb, kid or in the north, sealskin. it has1-2 drones and a chanter with 4-7 fingerholes.<br /> <br /> The name dudy/duda(s) is used for very many folk bagpipes in Europe and western Asia - see annotation(s) for more.",
+      "aliases": [
+        {
+          "sort-name": "dudas",
+          "type-id": "7d5ef40f-4856-3000-8667-aa13b9db547d",
+          "name": "dudas",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "dükas",
+          "type-id": "7d5ef40f-4856-3000-8667-aa13b9db547d",
+          "name": "dükas",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "düdas",
+          "type-id": "7d5ef40f-4856-3000-8667-aa13b9db547d",
+          "name": "düdas",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "somu stabule",
+          "name": "somu stabule",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "soms",
+          "name": "soms",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "dūkas",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "dūkas",
+          "locale": null,
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "soma dudas",
+          "name": "soma dudas",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "somas stabules",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "somas stabules",
+          "locale": null,
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "somu dūdas",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "somu dūdas",
+          "locale": "lv",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "dudasu",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "ドゥダス",
+          "locale": "ja",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "somu dūkas",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "somu dūkas",
+          "locale": null,
+          "type": "Instrument name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "dūdas",
+          "type-id": "2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd",
+          "name": "dūdas",
+          "locale": "en",
+          "type": "Instrument name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "latvian"
+        },
+        {
+          "count": 1,
+          "name": "bagpipe"
+        },
+        {
+          "count": 1,
+          "name": "hs 422.22-62"
+        },
+        {
+          "count": 1,
+          "name": "bagroll"
+        }
+      ]
+    },
+    {
+      "id": "2ab4c035-374a-4188-bb7a-81c2558254f7",
+      "type": "String instrument",
+      "type-id": "cc00f97f-cf3d-3ae2-9163-041cb1a0d726",
+      "score": 100,
+      "name": "krar",
+      "description": "The krar is a five or six-stringed bowl-shaped lyre from Eritrea and Ethiopia."
+    }
+  ]
+}

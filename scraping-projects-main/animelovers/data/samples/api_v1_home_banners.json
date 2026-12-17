@@ -1,0 +1,39 @@
+{
+ "success": true,
+ "message": "OK",
+ "data": [
+  {
+   "id": 7,
+   "title": "Promo VIP 12.12 harga turun",
+   "placement": "home",
+   "series_id": 0,
+   "media_type": "image",
+   "media_url": "https://assets.animekita.org/banners/2026/12/1796756482-bec375740ac1.webp",
+   "poster_url": "https://assets.animekita.org/banners/2026/12/1796756482-bec375740ac1.webp",
+   "width": 1080,
+   "height": 270,
+   "link": "vip",
+   "audience": "all",
+   "starts_at": 1796755930,
+   "ends_at": 1797267599,
+   "sort_order": 1
+  },
+  {
+   "id": 3,
+   "title": "Belajar Bahasa Jepang",
+   "placement": "home",
+   "series_id": 0,
+   "media_type": "image",
+   "media_url": "https://assets.animekita.org/banners/2026/12/1796431190-6f9c9800b69f.jpg",
+   "poster_url": "https://assets.animekita.org/banners/2026/12/1796431190-6f9c9800b69f.jpg",
+   "width": 1080,
+   "height": 270,
+   "link": "webapp:belajar",
+   "audience": "all",
+   "starts_at": 0,
+   "ends_at": 0,
+   "sort_order": 2
+  }
+ ],
+ "timestamp": 1796830558
+}

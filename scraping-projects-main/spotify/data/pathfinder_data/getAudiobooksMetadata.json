@@ -1,0 +1,79 @@
+{
+ "data": {
+  "podcasts": [
+   {
+    "__typename": "Audiobook",
+    "accessInfo": {
+     "accessExplanation": {
+      "__typename": "EngagementAccessExplanation"
+     },
+     "isUserMemberOfAtLeastOneGroup": false,
+     "signifier": {
+      "icon": null,
+      "text": ""
+     },
+     "unlockedBy": []
+    },
+    "authorsV2": [
+     {
+      "name": "Ali Hazelwood",
+      "uri": "spotify:author:1J6QbZ2l9RSOpUpGi0LhC8"
+     }
+    ],
+    "contentRatingV2": null,
+    "coverArt": {
+     "sources": [
+      {
+       "height": 64,
+       "url": "https://i.scdn.co/image/ab6766630000703b1d92a68071a493227ac4c1a1",
+       "width": 64
+      },
+      {
+       "height": 300,
+       "url": "https://i.scdn.co/image/ab6766630000db5b1d92a68071a493227ac4c1a1",
+       "width": 300
+      },
+      {
+       "height": 640,
+       "url": "https://i.scdn.co/image/ab676663000022a81d92a68071a493227ac4c1a1",
+       "width": 640
+      }
+     ]
+    },
+    "duration": {
+     "totalMilliseconds": 42708924
+    },
+    "genres": [
+     {
+      "contextualName": "Comedic Romance",
+      "destinationUri": "",
+      "shortName": "Comedic Romance"
+     },
+     {
+      "contextualName": "Contemporary Romance",
+      "destinationUri": "",
+      "shortName": "Contemporary Romance"
+     },
+     {
+      "contextualName": "Romance",
+      "destinationUri": "",
+      "shortName": "Romance"
+     }
+    ],
+    "htmlDescriptionPlain": "The Instant New York Times Bestseller and TikTok Sensation!<br /><br />When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman&#39;s carefully calculated theories on love into chaos.<br /><br />As a third-year Ph.D. candidate, Olive Smith doesn&#39;t believe in lasting romantic relationships--but her best friend does, and that&#39;s what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.<br /><br />That man is none other than Adam Carlsen, a young hotshot professor--and well-known ass. Which is why Olive is positively floored when Stanford&#39;s reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive&#39;s career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs.<br /><br />Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+    "name": "The Love Hypothesis",
+    "rating": {
+     "averageRating": {
+      "average": 4.444639718804915,
+      "showAverage": true
+     }
+    },
+    "sharingInfo": {
+     "shareId": "7wRiYXD8S7eYr5pxPS-D8g",
+     "shareUrl": "https://open.spotify.com/show/44dTPHiE4nqcocLpdY1NKd?si=7wRiYXD8S7eYr5pxPS-D8g"
+    },
+    "uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd"
+   }
+  ]
+ }
+}

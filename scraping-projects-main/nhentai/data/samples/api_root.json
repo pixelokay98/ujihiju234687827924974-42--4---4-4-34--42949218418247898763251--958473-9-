@@ -1,0 +1,9 @@
+{
+ "_request": "GET /api/v2",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "version": "2.0.0+bc15bef",
+  "message": "Abandon all hope, ye who develop here. See /docs"
+ }
+}

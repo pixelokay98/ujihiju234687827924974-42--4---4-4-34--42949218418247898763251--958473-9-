@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_view",
+ "message": "Maaf, Anda tidak diizinkan untuk melihat menu.",
+ "data": {
+  "status": 401
+ }
+}

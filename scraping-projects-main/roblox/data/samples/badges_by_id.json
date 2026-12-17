@@ -1,0 +1,22 @@
+{
+ "id": 823979884544596,
+ "name": "Bloxxer Badge (The Hunt: Roblox 20 Main Quest)",
+ "description": "The Bloxxer badge was a Roblox badge released on 22 December 2006 and was awarded to users who reached at least 250 knockouts.\n\nEarn this limited time badge as part of The Hunt: Roblox 20, by earning 5 knockouts in glorious combat.",
+ "displayName": "Bloxxer Badge (The Hunt: Roblox 20 Main Quest)",
+ "displayDescription": "The Bloxxer badge was a Roblox badge released on 22 December 2006 and was awarded to users who reached at least 250 knockouts.\n\nEarn this limited time badge as part of The Hunt: Roblox 20, by earning 5 knockouts in glorious combat.",
+ "enabled": true,
+ "iconImageId": 105658369435032,
+ "displayIconImageId": 105658369435032,
+ "created": "2026-09-15T17:49:21.866+00:00",
+ "updated": "2026-09-17T21:23:43.777+00:00",
+ "statistics": {
+  "pastDayAwardedCount": 0,
+  "awardedCount": 5772177,
+  "winRatePercentage": 0.0
+ },
+ "awardingUniverse": {
+  "id": 295594,
+  "name": "Chaos Canyon",
+  "rootPlaceId": 14403
+ }
+}

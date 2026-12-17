@@ -1,0 +1,1976 @@
+{
+ "keyword": "dominus",
+ "previousPageCursor": null,
+ "nextPageCursor": "2_1_d74d269bd1fd9ee2f7d1442f0db15b95",
+ "data": [
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2010-01-23T01:25:00.407Z",
+   "id": 21070012,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Empyreus",
+   "description": "Quidquid latine dictum sit, altum sonatur...\n\nOur original hat in the Dominus series.",
+   "productId": 6177208935907577,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "LimitedUnique"
+   ],
+   "creatorHasVerifiedBadge": true,
+   "creatorType": "User",
+   "creatorTargetId": 1,
+   "creatorName": "Roblox",
+   "price": 13337,
+   "lowestPrice": 618033988,
+   "lowestResalePrice": 618033988,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 248098,
+   "offSaleDeadline": null,
+   "collectibleItemId": "36ab1e53-cd46-4a19-8182-55baca28936d",
+   "totalQuantity": 23,
+   "saleLocationType": "ShopOnly",
+   "hasResellers": true,
+   "isOffSale": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "7yGywzp5JeDsNjhXWJqSw3",
+     "taxonomyName": "Back Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-05-26T13:35:25.031Z",
+   "id": 120440029216471,
+   "itemType": "Asset",
+   "assetType": 46,
+   "name": "Dominus Praefectus Cape",
+   "description": "https://www.roblox.com/communities/73835185/Vorynix#!/about",
+   "productId": 7470128535800724,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 73835185,
+   "creatorName": "Vorynix",
+   "price": 140,
+   "lowestPrice": 140,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 43,
+   "offSaleDeadline": null,
+   "collectibleItemId": "500acdec-4643-4375-92ff-fd7226666b0f",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-06-01T05:29:31.055Z",
+   "id": 101364452882517,
+   "itemType": "Asset",
+   "assetType": 42,
+   "name": "Dominus Mask Add-On",
+   "description": "Mask Add-On For Any Dominus",
+   "productId": 1057131253022827,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 35429900,
+   "creatorName": "Prosperious",
+   "price": 105,
+   "lowestPrice": 105,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 26,
+   "offSaleDeadline": null,
+   "collectibleItemId": "a0a59da5-6176-4461-a499-6b3bea01786f",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-10-05T10:54:48.647Z",
+   "id": 120387115509743,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Infinity Horned Dominus ♾️[Gold]",
+   "description": "MORE UGC AND ANIMATION HERE!\nhttps://www.roblox.com/communities/33405299/Rafaels-Corp#!/store\nhttps://www.roblox.com/communities/33198007/Animation-Corp#!/store\nhttps://www.roblox.com/communities/32992317/UGC-Corp#!/store\nhttps://www.roblox.com/communities/89421783/Fumble-Blox#!/store",
+   "productId": 2141596547838693,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 33405299,
+   "creatorName": "Rafaels Corp.",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 243,
+   "offSaleDeadline": null,
+   "collectibleItemId": "d46e6e53-9b2c-4a8b-8b1f-45acabdf4b20",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "7yGywzp5JeDsNjhXWJqSw3",
+     "taxonomyName": "Back Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-03-23T19:46:50.504Z",
+   "id": 133923169943823,
+   "itemType": "Asset",
+   "assetType": 46,
+   "name": "Gubby Dominus Hood",
+   "description": "Gubby Dominus Hood\n",
+   "productId": 2560904634245884,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 1077351106,
+   "creatorName": "Valeag",
+   "price": 140,
+   "lowestPrice": 140,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 54,
+   "offSaleDeadline": null,
+   "collectibleItemId": "49c76af3-ed08-4ffb-9220-b8d71c803425",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-10-26T20:23:13.573Z",
+   "id": 77376459092515,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Frigidus 2",
+   "description": "Get here:\nhttps://www.roblox.com/games/117805202298125/DOOMs-Castle\n\n/doomugc",
+   "productId": 6202628111441421,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 153321153,
+   "creatorName": "Calamity²",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 75,
+   "offSaleDeadline": null,
+   "collectibleItemId": "a30f2929-d94c-4786-82fb-edc1b30dd67d",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-08-31T07:04:25.707Z",
+   "id": 14632093486,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Excited - Dominus Mask",
+   "description": "Scaled and positioned to fit on most domini.\n(Does not fit on Halloween dominus because of its unusual shape.)",
+   "productId": 3381788200174723,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 96198756,
+   "creatorName": "Viewported",
+   "price": 101,
+   "lowestPrice": 101,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 453,
+   "offSaleDeadline": null,
+   "collectibleItemId": "43e090b2-5c40-43bd-b22e-6e3de08355f2",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-09-04T02:48:21.64Z",
+   "id": 117065879006587,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[100 Copies] Dominus Astralis",
+   "description": "Dominus Nox: https://www.roblox.com/catalog/90887263549087/Dominus-Nox\nLimited to 666 copies. Price increases as stock sells.",
+   "productId": 7469136193542635,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 1026899616,
+   "creatorName": "lā rēquiēm",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 95,
+   "unitsAvailableForConsumption": 134,
+   "favoriteCount": 290,
+   "offSaleDeadline": null,
+   "collectibleItemId": "5955410a-7ba9-4aad-8ff1-9e1f2eb279ff",
+   "totalQuantity": 666,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-08-25T17:44:28.848Z",
+   "id": 105284940128514,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Red and gold dominus",
+   "description": "yup just a hood with feather",
+   "productId": 1713345206377928,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 4080702231,
+   "creatorName": "RobIox_Dev001",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 133,
+   "offSaleDeadline": null,
+   "collectibleItemId": "30d819bb-1849-430c-8761-a0c88f52506e",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-11-08T18:03:05.347Z",
+   "id": 135146163777801,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Frosty",
+   "description": "🌟JOIN THE GROUP🌟\n\nhttps://www.roblox.com/share/g/249576808",
+   "productId": 5098991573581056,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 249576808,
+   "creatorName": "LAST DROP UGC CY",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 2396,
+   "favoriteCount": 26,
+   "offSaleDeadline": null,
+   "collectibleItemId": "46fd2dc7-f18f-4cb1-a474-08be2ea18818",
+   "totalQuantity": 2500,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-03-23T16:36:49.924Z",
+   "id": 134167826314304,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Vuittonus White Gold",
+   "description": "Back on sale! (But only for a limited time!)\n\nImportant! it is recommended to adjust the size of the head smaller, so that parts of the head won't be seen.",
+   "productId": 1604190067672043,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 4419557885,
+   "creatorName": "Devolper_Tucu",
+   "price": 195,
+   "lowestPrice": 195,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 37,
+   "offSaleDeadline": null,
+   "collectibleItemId": "4b9de86e-88d6-4a43-9c87-6b4b3e2ed890",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-12-01T02:44:16.111Z",
+   "id": 78677183316656,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus astra top hat",
+   "description": "Dominus astra tophat\nBuy more at Clothing limbo!\n\nDMCA active\n(Please dont steal!)",
+   "productId": 6127911393210460,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 206554137,
+   "creatorName": "Clothing Limbo",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 2,
+   "offSaleDeadline": null,
+   "collectibleItemId": "af11d745-11c8-4575-9ec8-015c673cebdf",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-04-17T00:47:26.98Z",
+   "id": 17175384170,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Kentucky Fried Dominus",
+   "description": "YUM! This is best tasting dominus.\n\nΩ | Omerta Société Anonyme\n\n₪▬▬▬▬▬▬▬▬▬▬▬๑۩๑▬▬▬▬▬▬▬▬▬▬▬₪\n\nMade for R6 Body Types by Omerta Ω\n\n\n\n\n\n\n\n\n\n\n\n\n\nshadow hoodie y2k vamp emo goth boy trendy black Popular Cute Kawaii Supreme Louis Vuitton LV Champion Nike Adidas Gucci Off White Limited Rainbow Galaxy Aesthetic Pastel Fortnite Butterfly Crop Designer Converse Spring Autumn Winter Fall Floral Easter Christmas Valentines Halloween Thanksgiving St. Patricks Day Night Fox Bunny Cat Dog Fish Bear Animal Furry Anime Unicorn Dress Suit Tuxedo Queen King Girl Boy Sweater Socks Shirt Pants Hoodie Summer Jacket Goth Angel Devil Goddess Barbie Sleeves Heart Tomboy Candy Sugar Tank Top Emo Army Dragon Shorts Fashion Free Muscles Abs Vintage Retro Tribal Boots Jeans Hipster Victorias Plaid Checkered Fish Nets Bracelet Scrunchy Animal Print Warm Fluffy Polka Dot Soccer Basketball Football Jersey Bikini Beach Bape Ripped Memes Gamer Egg Hightops Swimsuit Camo Soccer Trading Waist Classy Casual Orange Yellow",
+   "productId": 5489642321182775,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 9299619,
+   "creatorName": "Ω | Omerta",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 60,
+   "offSaleDeadline": null,
+   "collectibleItemId": "f052d471-78ef-4db6-9dc6-a47793981e32",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-10-17T21:10:38.254Z",
+   "id": 121375382994699,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus With Sakura Horns [LIMITED U]",
+   "description": "Dominus With Sakura Horns [LIMITED U]",
+   "productId": 2566831467192085,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 1025205856,
+   "creatorName": "UGC.MOS.KOS",
+   "price": 135,
+   "lowestPrice": 135,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 2960,
+   "favoriteCount": 32,
+   "offSaleDeadline": null,
+   "collectibleItemId": "84d58f7a-29fc-465c-bb45-952f1dc49f4c",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-11-17T12:07:15.324Z",
+   "id": 121426996376564,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Christmas Dominus",
+   "description": "Please click the star and buy if you love this item, please 😓 thank you so much :D 🍀 more Like This? Shop Here -> https://www.roblox.com/communities/35729287/Finek-studio#!/store",
+   "productId": 3130362140994192,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 35729287,
+   "creatorName": "Finek_studio",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 6,
+   "offSaleDeadline": null,
+   "collectibleItemId": "8eb4fc2d-1f10-436a-8db7-4fcc1d434d6d",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-07-10T03:56:19.2Z",
+   "id": 123049302145940,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Reworked Rubber Fruit Dominus",
+   "description": "Ngl, this hood is satisfyingly chewy!\n\n\nPart of the Reworked Rubber King set:\n\nhttps://www.roblox.com/catalog/129566846773808/Rubber-Fruit-Tux-Bottom\nhttps://www.roblox.com/catalog/110747953247636/Rubber-Fruit-Tux-Top\nhttps://www.roblox.com/catalog/106701283891208/Reworked-Rubber-Arms\n\nIf you enjoy my UGC, joining the group, favoriting this item, or following my account really helps me keep making more.\nNo pressure — I appreciate the support!\n\n\n\nTags: Blox Fruits, Rubber Fruit, Reworked Rubber Fruit",
+   "productId": 817705607134458,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 35907428,
+   "creatorName": "LED’s UGC",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 778,
+   "offSaleDeadline": null,
+   "collectibleItemId": "a0ae782b-d7a2-4d09-8683-3f1ed67f61b9",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "7yGywzp5JeDsNjhXWJqSw3",
+     "taxonomyName": "Back Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-02-22T02:15:35.19Z",
+   "id": 89235519361583,
+   "itemType": "Asset",
+   "assetType": 46,
+   "name": "Dominus Messor Wings",
+   "description": "Wings of emerald, wings of ruby. Wings of leveled, wings of beauty.\n\nMore UGC here: https://www.roblox.com/catalog?Category=11&CreatorName=vatewed&salesTypeFilter=1&SortType=3&IncludeNotForSale",
+   "productId": 3912484605027754,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 1812401575,
+   "creatorName": "vatewed",
+   "price": 140,
+   "lowestPrice": 140,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 198,
+   "offSaleDeadline": null,
+   "collectibleItemId": "5355eb44-396d-4f4d-900f-5614d9befe15",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-01-24T09:41:11.678Z",
+   "id": 92685318522685,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "Dominus",
+   "productId": 843626538984949,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 772425432,
+   "creatorName": "！",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 106,
+   "offSaleDeadline": null,
+   "collectibleItemId": "576bd799-fe10-441d-bd64-3f7935a8290b",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-11-22T08:03:36.4Z",
+   "id": 15427103138,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Aureus Hat / Head Pal",
+   "description": "Slightly elevated position to accommodate hairs and hats.\n\nRight shoulder: https://www.roblox.com/catalog/15427106440/\nLeft shoulder: https://www.roblox.com/catalog/15427106440",
+   "productId": 52724728892379,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": true,
+   "creatorType": "Group",
+   "creatorTargetId": 4740060,
+   "creatorName": "Maxxell",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 78,
+   "offSaleDeadline": null,
+   "collectibleItemId": "5bda202f-e167-4600-9894-c271ad56fd5e",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-12-01T08:46:54.297Z",
+   "id": 126257727092980,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Golden Rabbinus Dominus",
+   "description": "We've met before on New Year's Eve\nCreated By Conn0r Studio's 12/1/25\n\nSupport by Joining our community group!\nhttps://www.roblox.com/communities/10390531/Conn0r-Studios\n\n\nTags: Dominus, Golden Rabbinus, Bunny, Rabbit, Golden, Gold, Limited, 2023, Classic, Hood, Headwear, Golden Dominus, Rabbit Ears, Bunny Ears, Fantasy, Royal, New Year's Eve",
+   "productId": 3232132298708675,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 138717751,
+   "creatorName": "Conn0rLUL",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 10332,
+   "offSaleDeadline": null,
+   "collectibleItemId": "0cbb320f-bf58-4827-b807-4a1b83aa5524",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-07-04T04:23:23.459Z",
+   "id": 121911095370592,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "Broken Dominus",
+   "productId": 1656770446637453,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 455464063,
+   "creatorName": "Br0ken Studio Stores",
+   "price": 105,
+   "lowestPrice": 105,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 1,
+   "offSaleDeadline": null,
+   "collectibleItemId": "80262826-ee18-446a-a2c4-18231edbb34e",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-07-28T19:58:47.073Z",
+   "id": 18698685179,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[🔥] Dough Fruit Dominus V2 (Magenta)",
+   "description": "🔥MORE ITEMS!🔥 \nhttps://www.roblox.com/catalog?Category=1&CreatorName=Bloxzy%20UGC&CreatorType=Group&CurrencyType=3&pxMin=1&pxMax=180&salesTypeFilter=1&SortType=3",
+   "productId": 8127122236130111,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 15144616,
+   "creatorName": "Brottweiler",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 45,
+   "offSaleDeadline": null,
+   "collectibleItemId": "ca350162-f9d1-4e4a-8df7-713f264dfc81",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-08-31T07:03:58.403Z",
+   "id": 14632091064,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Spooky Eyes - Dominus Mask",
+   "description": "Scaled and positioned to fit on most domini.\n(Does not fit on Halloween dominus because of its unusual shape.",
+   "productId": 5477904623847880,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 96198756,
+   "creatorName": "Viewported",
+   "price": 101,
+   "lowestPrice": 101,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 88,
+   "offSaleDeadline": null,
+   "collectibleItemId": "e3464396-9687-45b8-847c-626fd5dfa52a",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-04-18T15:56:30.593Z",
+   "id": 138739306007285,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Azurelight Dominus",
+   "description": "⭐FAVORITE FOR FREE⭐\n❗ leave suggestions in group wall ❗\n• Works with 3D clothing! \nJOIN GROUP: https://www.roblox.com/communities/546696259/ouline#!/about",
+   "productId": 4736896787620708,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 546696259,
+   "creatorName": "$ouline",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 594,
+   "offSaleDeadline": null,
+   "collectibleItemId": "aff2bff1-876b-49d7-88fd-28d3fa335e6c",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-09-09T07:11:31.325Z",
+   "id": 135614222912962,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "WARNING! Custom lower positioned Dominus eyes!",
+   "description": "NOTICE TO BUYERS: these eyes are specially positioned much lower than normal. PLEASE BUY THE REGULAR EYES HERE: https://www.roblox.com/catalog/119042873463475",
+   "productId": 553559936633447,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 36007879,
+   "creatorName": "Make Addons Great Again",
+   "price": 500,
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 11,
+   "offSaleDeadline": null,
+   "collectibleItemId": "061f61eb-0d48-482a-975b-082de73b1755",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-09-04T03:03:33.747Z",
+   "id": 134504642782866,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[EMISSIVE] Glowing Gold Dominus Eyes - Aureus",
+   "description": "ALL COLOURS AVAILABLE!\n\nDominus eyes that REALLY GLOW, try in-game! Recommended to use ACCESSORY ADJUSTMENT to place the eyes more precisely; the default position is a general spot to accommodate the most amount of room for accessory adjustment.\n\nRed: https://www.roblox.com/catalog/119042873463475\nOrange: https://www.roblox.com/catalog/92435808203951\nGold: https://www.roblox.com/catalog/134504642782866\nLime green: https://www.roblox.com/catalog/103923761280961\nGreen: https://www.roblox.com/catalog/74183491327310\nGhost blue: https://www.roblox.com/catalog/138798418944098\nBlue: https://www.roblox.com/catalog/129206640554501\nDark purple: https://www.roblox.com/catalog/123402402782981\nBright purple: https://www.roblox.com/catalog/106949092930771\nPink: https://www.roblox.com/catalog/80114887256001\nWhite: https://www.roblox.com/catalog/122222394013673",
+   "productId": 4958009884999797,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 36007879,
+   "creatorName": "Make Addons Great Again",
+   "price": 500,
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 22,
+   "offSaleDeadline": null,
+   "collectibleItemId": "342ba7c9-91db-4db3-ac78-523475e11370",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-05-22T19:10:33.867Z",
+   "id": 13521489477,
+   "itemType": "Asset",
+   "assetType": 42,
+   "name": "Ice Blue Dominus Shades",
+   "description": "S.B.U. were here 🤑",
+   "productId": 2625572833031632,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 12265541,
+   "creatorName": "TXTO's UGC",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 59,
+   "offSaleDeadline": null,
+   "collectibleItemId": "b38e4e71-4aa6-4381-a06c-f9aef18c4909",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-05-05T03:13:11.827Z",
+   "id": 17389867969,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[⏰]Dominus",
+   "description": "These designs were entirely created and rendered by me, with no borrowed or stolen elements, and are inspired by the aesthetics of Dominus.  These creations are not meant to detract from the sales of the original versions.\n\nMore Variants :\nhttps://www.roblox.com/catalog?Keyword=Dominus&Category=1&CreatorName=ValerieVin&CreatorType=Group&salesTypeFilter=1",
+   "productId": 3122033473992190,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 33092141,
+   "creatorName": "Valtric",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 190,
+   "offSaleDeadline": null,
+   "collectibleItemId": "d8fd515c-1e3e-471b-a2ba-93888fa20cad",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-08-25T13:40:12.737Z",
+   "id": 123040545948294,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Void Electric Dominus",
+   "description": "🔥 Get now the Void Electric Dominus, Only 600 copies and its price is going to increase\n\n✨ Combine Accesorys:\nhttps://www.roblox.com/catalog?Keyword=Electric&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=SINISTER+UGC%27s&salesTypeFilter=1\n\nhttps://www.roblox.com/catalog?Keyword=Electric&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=SINISTER+UGC%27s+PLUS&salesTypeFilter=1\n\n👔 Combine Cloths:\nhttps://www.roblox.com/catalog/77855035266262/Void-Electric-Shirt\nhttps://www.roblox.com/catalog/90802181053852/Void-Electric-Pants",
+   "productId": 8667630686835333,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 982613282,
+   "creatorName": "Sinister UGC's Plus",
+   "price": 650,
+   "lowestPrice": 199,
+   "lowestResalePrice": 199,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 147,
+   "offSaleDeadline": null,
+   "collectibleItemId": "44ae901a-7499-40e1-bfdc-789e1e8ffeb7",
+   "totalQuantity": 600,
+   "saleLocationType": "ShopOnly",
+   "hasResellers": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-03-23T23:56:38.048Z",
+   "id": 121680639772271,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "PRICE GOES UP AS MORE SELL!",
+   "productId": 5911114216810160,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 701834581,
+   "creatorName": "AURAL1TH",
+   "price": 300,
+   "lowestPrice": 300,
+   "lowestResalePrice": 300,
+   "unitsAvailableForConsumption": 2489,
+   "favoriteCount": 460,
+   "offSaleDeadline": null,
+   "collectibleItemId": "772d9ee9-a2b5-485e-9c12-342cce204ea9",
+   "totalQuantity": 2999,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-08-04T22:27:54.232Z",
+   "id": 123889282729360,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[⌛] DIY Fiery Dominus",
+   "description": "Favourite for More! ⭐",
+   "productId": 2680900048309131,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 194360184,
+   "creatorName": "Man Face UGC",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 4,
+   "offSaleDeadline": null,
+   "collectibleItemId": "4ad7c0d7-6d78-416b-97e5-cec89c7c49e0",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-12-07T02:18:50.938Z",
+   "id": 90375583311162,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Christmas Dominus",
+   "description": "HoHoHoHo buy me so santa gives you lots of gifts",
+   "productId": 7504028744369995,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 949778794,
+   "creatorName": "NAMD Creative Studio2",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 0,
+   "offSaleDeadline": null,
+   "collectibleItemId": "ded14cef-6b41-40e4-a598-87ad3a7567e8",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-07-19T21:09:20.847Z",
+   "id": 14123443057,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Creature Skull (Dominus Praefectus fit)",
+   "description": "This is a modified version of this creature to fit Praefectus. The front horns are removed and the side horn placement is adjusted, so it's not really going to work on its own. I would suggest waiting for the regular release.",
+   "productId": 8534746637572948,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": true,
+   "creatorType": "Group",
+   "creatorTargetId": 4740060,
+   "creatorName": "Maxxell",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 607,
+   "offSaleDeadline": null,
+   "collectibleItemId": "be4f59fc-9315-4061-8cd7-41d52e89351b",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "pdftcazVqwGjmgpC29ELFY",
+     "taxonomyName": "Full Masks"
+    }
+   ],
+   "itemCreatedUtc": "2023-11-05T02:19:21.44Z",
+   "id": 15270555145,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "2D Dominus Eyes - Dark Red (V1 *OLD*)",
+   "description": "Version 2: https://www.roblox.com/catalog/15270615699 \n\nThese eyes fit the following Dominus and ALL Maxxell Dominus: Empyreus, Infernus, Frigidus, Messor, Vespertilio, Aureus, Rex, Pittacium \nIf you do not own one of the above Dominus you need to use the V2 version. \n\nThis is a final, definitive edition of my dominus eyes that fit all of Roblox's Dominus between the two versions (besides Formidulosus). \n\nEyes drawn by Vickytoriaah\n\nView all available 2D Dominus eyes in my Maxxell group or at the following link: https://www.roblox.com/catalog?Keyword=dominus%20eyes&Category=1&CreatorName=Maxxell&CreatorType=Group&salesTypeFilter=1",
+   "productId": 4900626717591063,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": true,
+   "creatorType": "Group",
+   "creatorTargetId": 4740060,
+   "creatorName": "Maxxell",
+   "price": 90,
+   "lowestPrice": 90,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 133,
+   "offSaleDeadline": null,
+   "collectibleItemId": "e09c00b8-1a1c-432c-87b5-ea0d86e92f59",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-04-23T01:50:39.965Z",
+   "id": 92559641423515,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus ",
+   "description": "PRICE WILL RISE WEEKLY UP TO 100k.",
+   "productId": 1270213581859247,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 410277430,
+   "creatorName": "VoidStar UGC",
+   "price": 1,
+   "lowestPrice": 4000,
+   "lowestResalePrice": 4000,
+   "unitsAvailableForConsumption": 2581,
+   "favoriteCount": 685,
+   "offSaleDeadline": null,
+   "collectibleItemId": "dc1dcfb6-a0c2-4f40-8a96-e01edffba25c",
+   "totalQuantity": 2999,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true,
+   "quantityLimitPerUser": 500
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-01-10T07:27:14.883Z",
+   "id": 88198620826296,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "As the cycle of the zodiac begins anew in 2026, the Great Dragon awakens to weave a thread of eternal prosperity. They say that he who dons this cowl shall see their fortune stretch across a thousand lifetimes, a golden era with no sunset and no horizon. May your wealth, your spirit, and your reign be as the dragon itself... undying, unbreaking, and ever ascending. I wish I would never see an end to it all. ",
+   "productId": 7520905517489129,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 482174368,
+   "creatorName": "These UGC's seems familiar..",
+   "price": 215,
+   "lowestPrice": 215,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 2907,
+   "favoriteCount": 430,
+   "offSaleDeadline": null,
+   "collectibleItemId": "2a848ecf-bb84-4f02-8f59-40ebb89f0272",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-07-23T07:32:38.123Z",
+   "id": 134126789278289,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Bone Blossom Dominus Grow a Garden",
+   "description": ", Favorite this item if you love it and Don't Forget to Join on our group! 🔥\n\nhttps://www.roblox.com/communities/495452882/GAG-OUTFITS#!/about",
+   "productId": 8981988701902757,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 495452882,
+   "creatorName": "GAG OUTFITS",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 52,
+   "offSaleDeadline": null,
+   "collectibleItemId": "680cf85d-3738-4cf2-8f5d-a424697162e3",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-11-16T04:19:04.643Z",
+   "id": 123644546071074,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Golden Dominus Brickreus [ PBR ]",
+   "description": "⭐ Claim this ACTUALLY free item here! ⭐\nhttps://www.roblox.com/games/73736328365917/Unlimited-UGC-World\n\nLateres manducans me placet facere me sentire bonum...",
+   "productId": 7509651168718570,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 578071637,
+   "creatorName": "3cow",
+   "price": 0,
+   "lowestPrice": 5000000000,
+   "lowestResalePrice": 5000000000,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 85,
+   "offSaleDeadline": null,
+   "collectibleItemId": "55209f97-abe8-4e40-99a1-9df3be0b0b3e",
+   "totalQuantity": 50,
+   "saleLocationType": "ExperiencesDevApiOnly",
+   "hasResellers": true,
+   "isOffSale": true,
+   "quantityLimitPerUser": 1
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-10-27T17:11:50.667Z",
+   "id": 15185075608,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Commander's Decor - Fire | Dominus Add-on",
+   "description": "not for sale",
+   "productId": 6737493453496087,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 33085592,
+   "creatorName": "Extraterrestrial Productions",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 18,
+   "offSaleDeadline": null,
+   "collectibleItemId": "6d55e7d1-9e78-4b95-8aaf-9e1591feef7a",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-09-15T21:15:58.381Z",
+   "id": 115964980201318,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[Animated 👁️]  Dominus Red Eye of the Void",
+   "description": "The eye never sleeps. The void is always watching.\n\nJoin Devilz UGC for More",
+   "productId": 7129874177818735,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 6985912,
+   "creatorName": "Devilz UGC",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 95,
+   "unitsAvailableForConsumption": 2891,
+   "favoriteCount": 29,
+   "offSaleDeadline": null,
+   "collectibleItemId": "351e93b0-78c7-457a-9860-19f36572ba1a",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-08-20T17:55:21.44Z",
+   "id": 104002267887259,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Cabbit Ears Dominus Addon [ Black ]",
+   "description": "Face - https://www.roblox.com/catalog/87845772075544\n \nEars - https://www.roblox.com/catalog/104002267887259\n\nAnother Colors - https://www.roblox.com/catalog?Keyword=cabbit&Category=1&CreatorName=AlAlann%27s+99&CreatorType=Group&salesTypeFilter=1&SortType=3&IncludeNotForSale\n",
+   "productId": 4475841803359386,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 33333400,
+   "creatorName": "AlAlann's 99",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 18,
+   "offSaleDeadline": null,
+   "collectibleItemId": "cc1c571c-adfc-4a94-a459-69bc4f32caf1",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-12-15T20:44:49.507Z",
+   "id": 100743872208241,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "Dominus",
+   "productId": 4642451132924083,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 5160989556,
+   "creatorName": "SigmaRebel444",
+   "price": 195,
+   "lowestPrice": 195,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 74,
+   "offSaleDeadline": null,
+   "collectibleItemId": "eeb848c9-c670-4d3b-b224-92c976f2ece1",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "pdftcazVqwGjmgpC29ELFY",
+     "taxonomyName": "Full Masks"
+    }
+   ],
+   "itemCreatedUtc": "2026-01-07T21:27:14.88Z",
+   "id": 108370457228883,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "⏳Reworked Control Dominus (Glowing) [LIMITED]⏳",
+   "description": "The Reworked Control King got a flashy new hood with his rework!!!\n\n\nJoin the group to see the day this limited releases! Favoriting this item, joining the group and following the group owner are some of the requirements to get the Limited.",
+   "productId": 4108736970931474,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 35907428,
+   "creatorName": "LED’s UGC",
+   "price": 0,
+   "lowestPrice": 2450,
+   "lowestResalePrice": 2450,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 5945,
+   "offSaleDeadline": null,
+   "collectibleItemId": "4164d46a-e3b0-4e2f-96a8-f0476df79093",
+   "totalQuantity": 200,
+   "saleLocationType": "ExperiencesDevApiOnly",
+   "hasResellers": true,
+   "quantityLimitPerUser": 1
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-08-21T15:09:30.085Z",
+   "id": 92556711513957,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "DOMINUS",
+   "description": "DOMINUS",
+   "productId": 5630541785223498,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 10979880765,
+   "creatorName": "NUNzzz8888",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 1,
+   "offSaleDeadline": null,
+   "collectibleItemId": "a999f298-b217-43a9-a1b9-02ab45cd074e",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-09-15T00:43:07.883Z",
+   "id": 84776115790221,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "dominus",
+   "description": "iqcl",
+   "productId": 2738166310172860,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 5087625999,
+   "creatorName": "Lxzr_uf",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 5,
+   "offSaleDeadline": null,
+   "collectibleItemId": "d807db8e-c13f-49ce-b5b9-7026d756ae20",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "b5rkQhGSfwhfTK177y6ERa",
+     "taxonomyName": "Face Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2023-01-11T07:15:41.97Z",
+   "id": 12119112895,
+   "itemType": "Asset",
+   "assetType": 42,
+   "name": "Dominus Aureus neck / chin fat rolls fix",
+   "description": "This fixes the issue with the fat rolls on the Aureus neck.",
+   "productId": 8841169329877533,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": true,
+   "creatorType": "Group",
+   "creatorTargetId": 4740060,
+   "creatorName": "Maxxell",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 198,
+   "offSaleDeadline": null,
+   "collectibleItemId": "e8507973-a21c-4bad-9f70-3a6207e8cd78",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-01-20T09:55:41.913Z",
+   "id": 120867972700629,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "[✅] Viperion Dominus",
+   "description": "qui audet, vincit.",
+   "productId": 5199133622571554,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "User",
+   "creatorTargetId": 5405548057,
+   "creatorName": "1337V1P3R",
+   "price": 1,
+   "lowestPrice": 500,
+   "lowestResalePrice": 500,
+   "unitsAvailableForConsumption": 2822,
+   "favoriteCount": 761,
+   "offSaleDeadline": null,
+   "collectibleItemId": "aa20f474-7c93-4dd1-a9c4-d735c1782c56",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-02-20T22:01:40.29Z",
+   "id": 131682385813347,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Robux Dominus",
+   "description": "Favorite for Free ⭐️ \n\n\nMore Ugc: https://www.roblox.com/catalog?Category=1&CreatorName=The+Coolest+Moon+Gang&salesTypeFilter=1",
+   "productId": 3474880773551499,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 33137717,
+   "creatorName": "The Coolest Moon Gang",
+   "price": 95,
+   "lowestPrice": 230,
+   "lowestResalePrice": 230,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 1271,
+   "offSaleDeadline": null,
+   "collectibleItemId": "ecf5d685-e425-411f-befc-36fea5fb8249",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-03-23T19:57:46.287Z",
+   "id": 105581039606760,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "PRICE INCREASES AS MORE SELL!   ",
+   "productId": 4105803349758735,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 410277430,
+   "creatorName": "VoidStar UGC",
+   "price": 1,
+   "lowestPrice": 2000000,
+   "lowestResalePrice": 2000000,
+   "unitsAvailableForConsumption": 2305,
+   "favoriteCount": 636,
+   "offSaleDeadline": null,
+   "collectibleItemId": "9a342d2e-53f8-43e6-b9e6-7db8cf33375f",
+   "totalQuantity": 2999,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-10-26T19:16:32.43Z",
+   "id": 102517466434727,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Ruby Dominus",
+   "description": "This is a one of a kind item, only to be sold here.",
+   "productId": 1792362764061976,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 16042449,
+   "creatorName": "The Cutt",
+   "price": 1,
+   "lowestPrice": 6998,
+   "lowestResalePrice": 6998,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 53,
+   "offSaleDeadline": null,
+   "collectibleItemId": "7cf6f97f-0a73-4736-b79a-2f69fd0c01ae",
+   "totalQuantity": 40,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-02-13T23:20:02.023Z",
+   "id": 118676399156750,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus",
+   "description": "UGC inspired by the most sought-after trends: minimal headphone style, hair details, horn aesthetic vibes, and a design reminiscent of classic Crown dominoes. Includes clock shadow effects for a unique and modern look. Perfect for clean, or alt outfits.\ndomino crown, domino, domino accessory, classic domino crown, headphones, headset, over ear headphones, audio accessory, antlers, stylized antlers, geometric antlers, clockwork shadows, shadow accessory, shadow outline, scene hair, scenecore hair, alt hair\nJoin the community to stay up-to-date on new UGC, receive release notifications, provide feedback on styles, and participate in exclusive events. The perfect place for those who love unique and creative accessories.\n\nhttps://www.roblox.com/it/communities/157224754/FRKs-Ugc#!/about",
+   "productId": 7218031657736738,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 157224754,
+   "creatorName": "FRK's Ugc",
+   "price": 1,
+   "lowestPrice": 380,
+   "lowestResalePrice": 380,
+   "unitsAvailableForConsumption": 2587,
+   "favoriteCount": 2900,
+   "offSaleDeadline": null,
+   "collectibleItemId": "9c658116-f423-4826-ae0e-8cb67160eeea",
+   "totalQuantity": 3000,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-05-11T21:40:34.33Z",
+   "id": 115223348809518,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Purple Cartoony Dominus",
+   "description": "❤️ Get now the Purple Cartoony Dominus by the timed codes in Flex UGC\n\n🔥 Also in giveaways in the linked server",
+   "productId": 8348052418797436,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 982613282,
+   "creatorName": "Sinister UGC's Plus",
+   "price": 0,
+   "lowestPrice": 0,
+   "lowestResalePrice": 3098,
+   "priceStatus": "Free",
+   "unitsAvailableForConsumption": 1,
+   "favoriteCount": 3833,
+   "offSaleDeadline": null,
+   "collectibleItemId": "1c04224c-f505-4a7d-bbc9-9d37ff2d7044",
+   "totalQuantity": 20,
+   "saleLocationType": "ExperiencesDevApiOnly",
+   "hasResellers": true,
+   "quantityLimitPerUser": 1
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-12-08T18:51:32.664Z",
+   "id": 99318846965060,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus Christmas Holly",
+   "description": "A festive Dominus dressed in the spirit of christmas, featuring a snowy red hat ,golden ornaments, enchanted holly leaves and peppermint candies. A perfect symbol of holiday cheer.\n\nMore itens at:\nhttps://www.roblox.com/share/g/1066013616",
+   "productId": 1586531122051952,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 1066013616,
+   "creatorName": "The Hyrum",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 1,
+   "offSaleDeadline": null,
+   "collectibleItemId": "7316a47b-8c52-458f-8a17-045b1e26ac51",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-07-25T09:43:52.827Z",
+   "id": 130335361994753,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Dominus candy 🍬🍬",
+   "description": "Candy dominus???? XD\n\nUnete a nosotros Bv: https://www.roblox.com/es/communities/6657662/I-G-N-I-T-I-O-N#!/about",
+   "productId": 5734790100064277,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 6657662,
+   "creatorName": "IGNITION UGC",
+   "price": 105,
+   "lowestPrice": 105,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 37,
+   "offSaleDeadline": null,
+   "collectibleItemId": "3b3a3bf3-bd12-43c3-8db7-45ba2d89a105",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-06-27T10:05:31.672Z",
+   "id": 112072348401419,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Blue Cartoony Dominus",
+   "description": "Get now the Blue Cartoony Dominus\n\n✨ Combine Accesorys:\nhttps://www.roblox.com/catalog?Keyword=Cartoony&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=SINISTER+UGC%27s&salesTypeFilter=1\n\nhttps://www.roblox.com/catalog?Keyword=Dominus&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=SINISTER+UGC%27s+PLUS&salesTypeFilter=1\n\n👔 Combine Cloths:\nhttps://www.roblox.com/catalog/111295130913531/Blue-Cartoony-Shirt\nhttps://www.roblox.com/catalog/123344709241365/Blue-Cartoony-Shirt",
+   "productId": 2918544327935863,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 982613282,
+   "creatorName": "Sinister UGC's Plus",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 22,
+   "offSaleDeadline": null,
+   "collectibleItemId": "feab4215-f1ad-48a3-a86f-aa6b09ae11c5",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-04-26T17:22:11.808Z",
+   "id": 131991616564683,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Youtube Dominus",
+   "description": "Make sure To join the group for more UGC!",
+   "productId": 4119462008903701,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 9659699,
+   "creatorName": "EZSimpleUGC'S",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 87,
+   "offSaleDeadline": null,
+   "collectibleItemId": "dbadc9f0-d107-43b0-a298-1e8f158580e7",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2026-03-27T15:47:20.76Z",
+   "id": 119600898847510,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Red Cartoony Dominus",
+   "description": "check for more cool stuff: https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=da+emote&CreatorType=Group&salesTypeFilter=1",
+   "productId": 8004627670559047,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 537615624,
+   "creatorName": "da emote",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 26,
+   "offSaleDeadline": null,
+   "collectibleItemId": "9614eb5e-dc4a-49fd-af8f-be7470252f9c",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2025-12-17T21:08:54.683Z",
+   "id": 104358444411817,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Christmas Dominus",
+   "description": "Best christmas Accessory\n\nTags: Christmas, Santa, Festive, Red, White, Dominus",
+   "productId": 5065162278292012,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 34287311,
+   "creatorName": "AsDevs",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 9,
+   "offSaleDeadline": null,
+   "collectibleItemId": "a5bf5b94-ebaa-476d-9c2f-83682018cd12",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopOnly",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-12-31T15:18:23.753Z",
+   "id": 138418565844947,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Pirate Dominus",
+   "description": "lets get this captain the boat is ready!!\nFavorite and Join my group!\n\ntags: dominus, pirate, captain, hood, skull-and-crossbones, Roblox, treasure, legendary, rare, ship, helm, eyepatch, adventure, exclusive, nautical, crimson, black, rare hat, high seas, sailor, collectible, limited edition, buccaneer, adventurer, treasure hunter, ship captain, rogue, gold accents, ship sails, swashbuckler, Dominus collector, maritime, mysterious hood, seafarer, premium, pirate legend, Robloxian fashion, rarest hat, stormy seas, oceanic, crimson design, shipwreck, ghostly captain, nautical design, golden eyepatch, storm-themed, pirate-themed, sea voyager, compass, ancient treasure, elite collectible, rare treasure, Roblox exclusive, pirate relic, virtual rarity, crimson fashion, mythical pirate, naval commander, cursed treasure, Roblox rare item, epic rarity, legendary look, Dominus legacy, pirate flair, Roblox dominance",
+   "productId": 5982412375978075,
+   "itemStatus": [],
+   "itemRestrictions": [],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 35394632,
+   "creatorName": "ROB'S STUDIO.",
+   "price": 95,
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 3764,
+   "offSaleDeadline": null,
+   "collectibleItemId": "b28af4c5-54c2-4533-9188-122039b71bd6",
+   "totalQuantity": 0,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": false
+  },
+  {
+   "bundledItems": [],
+   "taxonomy": [
+    {
+     "taxonomyId": "thukPQUFe5EHxRrtsgq43u",
+     "taxonomyName": "Head Accessories"
+    }
+   ],
+   "itemCreatedUtc": "2024-04-14T21:35:56.703Z",
+   "id": 17152072774,
+   "itemType": "Asset",
+   "assetType": 8,
+   "name": "Moon Dominus",
+   "description": "Its delicate contours reflect the moonlight, while its intricate details tell ancient stories of the secrets kept by the night. This moon dominus is more than just an accessory; it is a link to the mysteries of the universe, a constant reminder of the vastness and beauty that surrounds us when darkness falls🌑. Obtain this item through codes, which can be obtained on our server. Don't forget to join our group to make your code work\nServer to get code: open our group and click on the blue symbol to join our server\nGroup: https://www.roblox.com/groups/16317728/Mooons-UGC#!/about\n🌑concept: Natch🌑",
+   "productId": 1010740828487987,
+   "itemStatus": [],
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "creatorHasVerifiedBadge": false,
+   "creatorType": "Group",
+   "creatorTargetId": 16317728,
+   "creatorName": "Ônix UGC",
+   "price": 0,
+   "lowestPrice": 9999999999,
+   "lowestResalePrice": 9999999999,
+   "unitsAvailableForConsumption": 0,
+   "favoriteCount": 310,
+   "offSaleDeadline": null,
+   "collectibleItemId": "77f2f5bb-58c4-4805-9c69-9e8ce6087ba7",
+   "totalQuantity": 35,
+   "saleLocationType": "ShopAndAllExperiences",
+   "hasResellers": true,
+   "isOffSale": true
+  }
+ ]
+}

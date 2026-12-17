@@ -1,0 +1,2515 @@
+{
+ "data": {
+  "searchV2": {
+   "episodes": {
+    "items": [
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "accessInfo": null,
+         "consumptionOrderV2": "RECENT",
+         "contentRatingV2": {
+          "labels": [
+           "NOT_FOR_CHILDREN"
+          ]
+         },
+         "contentType": "CONTENT_TYPE_PODCAST",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68d6ddd650486751d34288ba8d5",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1f6ddd650486751d34288ba8d5",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8a6ddd650486751d34288ba8d5",
+            "width": 640
+           }
+          ]
+         },
+         "description": "Take a bite out of The Toast, weekdays with Jackie & Claudia Oshry.",
+         "episodesV2": {
+          "__typename": "ContextEpisodePage",
+          "items": [
+           {
+            "entity": {
+             "__typename": "EpisodeResponseWrapper",
+             "data": {
+              "__typename": "Episode",
+              "creator": null,
+              "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC"
+             }
+            }
+           }
+          ]
+         },
+         "gatedEntityRelations": [
+          {
+           "badges": [
+            {
+             "displayText": "Bonus episodes"
+            }
+           ],
+           "fallbackGatedEntity": null,
+           "relatedEntity": {
+            "__typename": "PodcastResponseWrapper",
+            "_uri": "spotify:show:5GhSRtcTUACuzh9OPGR9hl",
+            "data": {
+             "__typename": "Podcast",
+             "accessInfo": {
+              "accessExplanation": {
+               "__typename": "UpsellAccessExplanation",
+               "actionText": "Get access",
+               "body": "Some content is only available to subscribers.",
+               "title": "Love this show? Support the creator with a subscription",
+               "url": "https://content-access.spotify.com/link/5dATeyeXLvIZLY5y6D34U1?spotifyShowUri=spotify%3Ashow%3A5GhSRtcTUACuzh9OPGR9hl"
+              },
+              "isUserMemberOfAtLeastOneGroup": false,
+              "signifier": {
+               "text": ""
+              },
+              "unlockedBy": []
+             },
+             "coverArt": {
+              "sources": [
+               {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab6765630000f68d39a92974464977b153c642c4",
+                "width": 64
+               },
+               {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67656300005f1f39a92974464977b153c642c4",
+                "width": 300
+               },
+               {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab6765630000ba8a39a92974464977b153c642c4",
+                "width": 640
+               }
+              ]
+             }
+            }
+           },
+           "summary": {
+            "forUserWithAccess": "You\u2019re subscribed to this show and have exclusive benefits",
+            "forUserWithoutAccess": "Exclusive benefits for subscribers"
+           }
+          }
+         ],
+         "htmlDescription": "<p>Take a bite out of The Toast, weekdays with Jackie &amp; Claudia Oshry.</p>",
+         "id": "2pC9RlB48sW1pwtz5PieJE",
+         "mediaType": "MIXED",
+         "name": "The Toast",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE",
+          "unplayabilityReasons": []
+         },
+         "publisher": {
+          "name": "Dear Media"
+         },
+         "rating": {
+          "averageRating": {
+           "average": 4.360462048139751,
+           "showAverage": true,
+           "totalRatings": 34109
+          },
+          "canRate": true,
+          "rating": {
+           "rating": 0
+          }
+         },
+         "saved": false,
+         "sharingInfo": {
+          "shareId": "bjgifpC9S2ysBN9kuqW7mQ",
+          "shareUrl": "https://open.spotify.com/show/2pC9RlB48sW1pwtz5PieJE?si=bjgifpC9S2ysBN9kuqW7mQ"
+         },
+         "showTypes": [],
+         "topics": {
+          "items": [
+           {
+            "__typename": "PodcastTopic",
+            "title": "Comedy",
+            "uri": "spotify:genre:0JQ5DAqbMKFNr6gDrHHVKL"
+           }
+          ]
+         },
+         "trailerV2": null,
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE",
+         "visualIdentity": {
+          "sixteenByNineCoverImage": null,
+          "squareCoverImage": {
+           "__typename": "VisualIdentityImage",
+           "extractedColorSet": {
+            "encoreBaseSetTextColor": {
+             "alpha": 255,
+             "blue": 177,
+             "green": 159,
+             "red": 255
+            },
+            "highContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 60,
+              "green": 0,
+              "red": 156
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 29,
+              "green": 0,
+              "red": 96
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 199,
+              "green": 187,
+              "red": 255
+             }
+            },
+            "higherContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 31,
+              "green": 0,
+              "red": 101
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 67,
+              "green": 51,
+              "red": 146
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 96,
+              "green": 215,
+              "red": 30
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 199,
+              "green": 187,
+              "red": 255
+             }
+            },
+            "minContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 88,
+              "green": 48,
+              "red": 192
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 55,
+              "green": 0,
+              "red": 149
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             }
+            }
+           }
+          }
+         }
+        }
+       },
+       "accessInfo": null,
+       "audio": {
+        "items": [
+         {
+          "url": "https://p.scdn.co/mp3-preview/162d115d7ec871cc203d1e720f5371a01033e7b5"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/3f1559e353b3e8dffa41e51dfca1aaafffaf04c7"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/dbdbb77f2ce9522e4676e9fb9193beb94ce04129"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/d073614d09d09283dde7d9cc269e1ef96d0cc79e"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/bb50309bfcde60ae63157324cef9a445c9f53e6f"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/8c3cb1ad041713d3d3bed27a2b79fbce161dabf5"
+         }
+        ]
+       },
+       "contentInformation": null,
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contents": [],
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68dc4ff3545c0b49a61521cba17",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fc4ff3545c0b49a61521cba17",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ac4ff3545c0b49a61521cba17",
+          "width": 640
+         }
+        ]
+       },
+       "creator": null,
+       "description": "1. Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time (AP) (18:46) 2. Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96 (PEOPLE) (31:29) 3. Michael Caine, Two-Time Oscar Winner and Beloved Star of The Dark Knight Trilogy, Dies at 93 (PEOPLE) (35:54) 4. Gwyneth Paltrow Opens Up About 3 Decades of Fame, Launching a New Podcast and Why She Doesn\u2019t Correct \u2018Misperceptions\u2019: \u2018I Know My Principles\u2019 (PEOPLE) (41:57) 5. Taylor Swift Gets Personal With Julia Roberts: \u201cI\u2019ll Live or Die by Being in Control\u201d (The Hollywood Reporter) (48:38)  The Toast with Jackie (@JackieOshry) and Claudia Oshry (@girlwithnojob)  \u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060\u00a0 \u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060The Camper & The Counselor\u2060\u2060\u2060\u2060 Learn more about your ad choices. Visit megaphone.fm/adchoices",
+       "duration": {
+        "totalMilliseconds": 3622869
+       },
+       "gatedEntityRelations": [],
+       "htmlDescription": "<p>1. Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time (AP) (18:46)</p>\n<p>2. Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96 (PEOPLE) (31:29)</p>\n<p>3. Michael Caine, Two-Time Oscar Winner and Beloved Star of The Dark Knight Trilogy, Dies at 93 (PEOPLE) (35:54)</p>\n<p>4. Gwyneth Paltrow Opens Up About 3 Decades of Fame, Launching a New Podcast and Why She Doesn\u2019t Correct \u2018Misperceptions\u2019: \u2018I Know My Principles\u2019 (PEOPLE) (41:57)</p>\n<p>5. Taylor Swift Gets Personal With Julia Roberts: \u201cI\u2019ll Live or Die by Being in Control\u201d (The Hollywood Reporter) (48:38)</p>\n<p><br /></p>\n<p>The Toast with Jackie (&#64;JackieOshry) and Claudia Oshry (&#64;girlwithnojob)</p>\n<p><br /></p>\n<p><a href=\"https://www.patreon.com/thetoast\" rel=\"nofollow\">\u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060</a>\u00a0</p>\n<p><a href=\"https://www.shoptoastmerch.com/\" rel=\"nofollow\">\u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060</a></p>\n<p><a href=\"https://www.girlwithnojob.com/book\" rel=\"nofollow\">\u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060</a></p>\n<p><a href=\"https://www.thecamperandthecounselor.com/\" rel=\"nofollow\">\u2060\u2060\u2060\u2060The Camper &amp; The Counselor\u2060\u2060\u2060\u2060</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\" rel=\"nofollow\">megaphone.fm/adchoices</a></p>",
+       "id": "6iwfnrqRYzupuslBwxsOoC",
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "Wrapping It Up: Wednesday, December 2nd, 2026",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE",
+        "unplayabilityReasons": []
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "previewPlayback": {
+        "audioPreview": {
+         "cdnUrl": "https://p.scdn.co/mp3-preview/44d890344e79e360a11097ca1cdde51bae004c91.mp3"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-12-02T16:15:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "segments": null,
+       "sharingInfo": {
+        "shareId": "BG8-r2nJThaPTDMDoKxY8A",
+        "shareUrl": "https://open.spotify.com/episode/6iwfnrqRYzupuslBwxsOoC?si=BG8-r2nJThaPTDMDoKxY8A"
+       },
+       "transcripts": {
+        "items": []
+       },
+       "type": "PODCAST_EPISODE",
+       "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC",
+       "visualIdentity": {
+        "sixteenByNineCoverImage": {
+         "image": {
+          "data": {
+           "__typename": "ImageV2",
+           "sources": [
+            {
+             "maxHeight": 720,
+             "maxWidth": 1280,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae9716fcca1e7b4676002035f0"
+            },
+            {
+             "maxHeight": 360,
+             "maxWidth": 640,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e79716fcca1e7b4676002035f0"
+            }
+           ]
+          }
+         }
+        },
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 175,
+           "green": 159,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 69,
+            "green": 48,
+            "red": 141
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 33,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 36,
+            "green": 3,
+            "red": 100
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 71,
+            "green": 52,
+            "red": 145
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 122,
+            "red": 223
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 114,
+            "green": 97,
+            "red": 195
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "accessInfo": null,
+         "consumptionOrderV2": "RECENT",
+         "contentRatingV2": {
+          "labels": [
+           "NOT_FOR_CHILDREN"
+          ]
+         },
+         "contentType": "CONTENT_TYPE_PODCAST",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68de38924d58011c9a1b114c40d",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fe38924d58011c9a1b114c40d",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8ae38924d58011c9a1b114c40d",
+            "width": 640
+           }
+          ]
+         },
+         "description": "A groundbreaking podcast for curious kids aged 4-12 that proves people are anything but boring.Join our fictional AI hosts Mira, a brilliant 9-year-old, and her younger brother Finn, age 7, as they tell the true story of one remarkable person in every episode. Footballers and scientists, singers and astronauts, inventors, explorers and world changers, from any time and any walk of life.Whether it's the boy who grew up to become one of football's greatest players, the girl from a one-room cabin who became a music legend, the scientist who discovered two new elements, or the preacher whose dream changed a nation - People Are Not Boring tells how each life really happened: the talent, the practice nobody clapped for, the luck, the setbacks and the moments it all came together.Because every remarkable person started out as a kid, just like you.A note on why we use AI. For us, AI allows us to deliver learning at a scale and quality that previously would have been too expensive. If we make the odd technical error, or the sound goes a bit funny, bear with us, we're trying our best. We hope you enjoy the show!",
+         "episodesV2": {
+          "__typename": "ContextEpisodePage",
+          "items": [
+           {
+            "entity": {
+             "__typename": "EpisodeResponseWrapper",
+             "data": {
+              "__typename": "Episode",
+              "creator": null,
+              "uri": "spotify:episode:5MFny7Y9geDfWIsw956lVW"
+             }
+            }
+           }
+          ]
+         },
+         "gatedEntityRelations": [],
+         "htmlDescription": "<p>A groundbreaking podcast for curious kids aged 4-12 that proves people are anything but boring.<br /><br />Join our fictional AI hosts Mira, a brilliant 9-year-old, and her younger brother Finn, age 7, as they tell the true story of one remarkable person in every episode. Footballers and scientists, singers and astronauts, inventors, explorers and world changers, from any time and any walk of life.<br /><br />Whether it&#39;s the boy who grew up to become one of football&#39;s greatest players, the girl from a one-room cabin who became a music legend, the scientist who discovered two new elements, or the preacher whose dream changed a nation - People Are Not Boring tells how each life really happened: the talent, the practice nobody clapped for, the luck, the setbacks and the moments it all came together.<br /><br />Because every remarkable person started out as a kid, just like you.<br /><br />A note on why we use AI. For us, AI allows us to deliver learning at a scale and quality that previously would have been too expensive. If we make the odd technical error, or the sound goes a bit funny, bear with us, we&#39;re trying our best. We hope you enjoy the show!<br /><br /></p>",
+         "id": "5SlwOYEeceSD2pCUDjRmET",
+         "mediaType": "AUDIO",
+         "name": "Famous People for Kids / People Are Not Boring: The Kids Biographies Podcast",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE",
+          "unplayabilityReasons": []
+         },
+         "publisher": {
+          "name": "Kidopoly"
+         },
+         "rating": {
+          "averageRating": {
+           "average": 4.8414634146341475,
+           "showAverage": true,
+           "totalRatings": 82
+          },
+          "canRate": true,
+          "rating": {
+           "rating": 0
+          }
+         },
+         "saved": false,
+         "sharingInfo": {
+          "shareId": "WQV_PHp6RVGbMls56TtRsA",
+          "shareUrl": "https://open.spotify.com/show/5SlwOYEeceSD2pCUDjRmET?si=WQV_PHp6RVGbMls56TtRsA"
+         },
+         "showTypes": [],
+         "topics": {
+          "items": []
+         },
+         "trailerV2": null,
+         "uri": "spotify:show:5SlwOYEeceSD2pCUDjRmET",
+         "visualIdentity": {
+          "sixteenByNineCoverImage": null,
+          "squareCoverImage": {
+           "__typename": "VisualIdentityImage",
+           "extractedColorSet": {
+            "encoreBaseSetTextColor": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 197,
+             "red": 91
+            },
+            "highContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 142,
+              "green": 84,
+              "red": 0
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 103,
+              "green": 48,
+              "red": 0
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 214,
+              "red": 145
+             }
+            },
+            "higherContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 106,
+              "green": 50,
+              "red": 0
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 144,
+              "green": 86,
+              "red": 40
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 96,
+              "green": 215,
+              "red": 30
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 214,
+              "red": 145
+             }
+            },
+            "minContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 232,
+              "green": 160,
+              "red": 40
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 203,
+              "green": 133,
+              "red": 0
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             }
+            }
+           }
+          }
+         }
+        }
+       },
+       "accessInfo": null,
+       "audio": {
+        "items": [
+         {
+          "url": "https://p.scdn.co/mp3-preview/7b39e004a58312cf1dc98d90042018c113161848"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/e28627a8236bc8c4da4ae906e4edea61e9157f64"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/157c8fa5fe38a8414079aa1e563f10f6a4a22d1e"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/a473dbf99385438ed68125ab8fade22e23f7f4e3"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/a4ca1ac41848276b6638c8062eb06e8ea0a7ef8a"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/c7a883491757923913b51818f75e79b31e111228"
+         }
+        ]
+       },
+       "contentInformation": null,
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contents": [],
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68d664ccc944f8a17f30fa71e34",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1f664ccc944f8a17f30fa71e34",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8a664ccc944f8a17f30fa71e34",
+          "width": 640
+         }
+        ]
+       },
+       "creator": null,
+       "description": "Have you ever wondered how a little girl growing up on a Christmas tree farm became the biggest music star in the entire world? Meet Taylor Swift! Long before she was flying across massive stadium stages in sparkling outfits on her record-breaking Eras Tour, Taylor was just a kid in Pennsylvania checking pine trees for bugs. She loved country music so much that she spent hours practicing her guitar until she literally got tough calluses on her fingers! When she was only 11 years old, she bravely knocked on the doors of big record labels in Nashville, Tennessee. They all said no! But Taylor did not give up. She realized the absolute best way to stand out was to write her very own songs. By age 15, she finally signed a record deal, and she hasn't stopped making history since! Discover how her incredible songwriting helped her become the first artist ever to win the Grammy for Album of the Year four times. Get ready to trade some colorful bracelets and sing along, because this amazing story will show you how writing down your true feelings can change the world!",
+       "duration": {
+        "totalMilliseconds": 663562
+       },
+       "gatedEntityRelations": [],
+       "htmlDescription": "Have you ever wondered how a little girl growing up on a Christmas tree farm became the biggest music star in the entire world? Meet Taylor Swift! Long before she was flying across massive stadium stages in sparkling outfits on her record-breaking Eras Tour, Taylor was just a kid in Pennsylvania checking pine trees for bugs. She loved country music so much that she spent hours practicing her guitar until she literally got tough calluses on her fingers! When she was only 11 years old, she bravely knocked on the doors of big record labels in Nashville, Tennessee. They all said no! But Taylor did not give up. She realized the absolute best way to stand out was to write her very own songs. By age 15, she finally signed a record deal, and she hasn&#39;t stopped making history since! Discover how her incredible songwriting helped her become the first artist ever to win the Grammy for Album of the Year four times. Get ready to trade some colorful bracelets and sing along, because this amazing story will show you how writing down your true feelings can change the world!",
+       "id": "0CI3ldneloXSeoKV59CMgH",
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Who is Taylor Swift?",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE",
+        "unplayabilityReasons": []
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "previewPlayback": {
+        "audioPreview": {
+         "cdnUrl": "https://p.scdn.co/mp3-preview/422f44e85ccaf46eb0ecacbac2ce1d080fb5583d.mp3"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-11-16T09:16:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "segments": null,
+       "sharingInfo": {
+        "shareId": "mldouU05RkyFgD2ECNpDpQ",
+        "shareUrl": "https://open.spotify.com/episode/0CI3ldneloXSeoKV59CMgH?si=mldouU05RkyFgD2ECNpDpQ"
+       },
+       "transcripts": {
+        "items": []
+       },
+       "type": "PODCAST_EPISODE",
+       "uri": "spotify:episode:0CI3ldneloXSeoKV59CMgH",
+       "visualIdentity": {
+        "sixteenByNineCoverImage": null,
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 248,
+           "green": 175,
+           "red": 199
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 135,
+            "green": 71,
+            "red": 94
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 98,
+            "green": 37,
+            "red": 61
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 195,
+            "red": 218
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 100,
+            "green": 39,
+            "red": 64
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 73,
+            "red": 97
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 195,
+            "red": 218
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 211,
+            "green": 141,
+            "red": 165
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 185,
+            "green": 116,
+            "red": 140
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "accessInfo": null,
+         "consumptionOrderV2": "EPISODIC",
+         "contentRatingV2": {
+          "labels": [
+           "NOT_FOR_CHILDREN"
+          ]
+         },
+         "contentType": "CONTENT_TYPE_PODCAST",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+            "width": 640
+           }
+          ]
+         },
+         "description": "Nora Princiotti and Nathan Hubbard are two pop music enthusiasts. Together, they break down every single album from some of your favorite stars, like Taylor Swift, Adele, and Harry Styles. Topics include favorite collaborators, track five meanings, where these artists get their inspiration, and more.",
+         "episodesV2": {
+          "__typename": "ContextEpisodePage",
+          "items": [
+           {
+            "entity": {
+             "__typename": "EpisodeResponseWrapper",
+             "data": {
+              "__typename": "Episode",
+              "creator": null,
+              "uri": "spotify:episode:61L9CZvKnPsGoXJVHAVOFn"
+             }
+            }
+           }
+          ]
+         },
+         "gatedEntityRelations": [],
+         "htmlDescription": "<p>Nora Princiotti and Nathan Hubbard are two pop music enthusiasts. Together, they break down every single album from some of your favorite stars, like Taylor Swift, Adele, and Harry Styles. Topics include favorite collaborators, track five meanings, where these artists get their inspiration, and more.</p>",
+         "id": "7yOItp0P3MZIVLYyFB2SnH",
+         "mediaType": "MIXED",
+         "name": "Every Single Album",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE",
+          "unplayabilityReasons": []
+         },
+         "publisher": {
+          "name": "The Ringer"
+         },
+         "rating": {
+          "averageRating": {
+           "average": 4.598747115067586,
+           "showAverage": true,
+           "totalRatings": 3033
+          },
+          "canRate": true,
+          "rating": {
+           "rating": 0
+          }
+         },
+         "saved": false,
+         "sharingInfo": {
+          "shareId": "Nrm4W3UaST2wnZUbdlbZYQ",
+          "shareUrl": "https://open.spotify.com/show/7yOItp0P3MZIVLYyFB2SnH?si=Nrm4W3UaST2wnZUbdlbZYQ"
+         },
+         "showTypes": [
+          "SHOW_TYPE_ORIGINAL"
+         ],
+         "topics": {
+          "items": [
+           {
+            "__typename": "PodcastTopic",
+            "title": "Music",
+            "uri": "spotify:genre:music_interviews_podcasts-page"
+           }
+          ]
+         },
+         "trailerV2": {
+          "_uri": "spotify:episode:2BhCQOiltMvLp5TeuIwKUP",
+          "data": {
+           "__typename": "Episode",
+           "accessInfo": null,
+           "audio": {
+            "items": [
+             {
+              "url": "https://p.scdn.co/mp3-preview/d3df7b7518dea8c9c2f48b34c179bdde24095ca5"
+             },
+             {
+              "url": "https://p.scdn.co/mp3-preview/f2e10c3bf15f40b100fa04b35360c7cb19e4c411"
+             },
+             {
+              "url": "https://p.scdn.co/mp3-preview/1e01b8183e47c75f98cdd18d1cad4d8a548e4f1c"
+             },
+             {
+              "url": "https://p.scdn.co/mp3-preview/c76877758316820534851c78b517b338ed147e9c"
+             },
+             {
+              "url": "https://p.scdn.co/mp3-preview/4e3de4bbff6775ec85ef33290729b027d1e03be4"
+             },
+             {
+              "url": "https://p.scdn.co/mp3-preview/97ed07f0fd9c953b6edcc0e3ffe0fd9886da27a4"
+             }
+            ]
+           },
+           "contentInformation": null,
+           "contentRating": {
+            "label": "NONE"
+           },
+           "contents": [],
+           "coverArt": {
+            "sources": [
+             {
+              "height": 64,
+              "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+              "width": 64
+             },
+             {
+              "height": 300,
+              "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+              "width": 300
+             },
+             {
+              "height": 640,
+              "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+              "width": 640
+             }
+            ]
+           },
+           "creator": null,
+           "description": "Nora Princiotti and Nathan Hubbard, two music superfans, examine the careers of some of our most iconic pop stars by going through every single one of their albums. They've covered Taylor Swift, from her self-titled debut to the rerelease of \u2018Fearless,\u2019 and up next is her 2021 rerelease of \u2018Red.\u2019 After that will be Adele, starting with \u201830\u2019 and following with her three other iconic albums. Along the way, Nora and Nathan will talk about the impact and legacies of each album, search out Easter eggs, and assess the albums\u2019 impacts on the music industry. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+           "duration": {
+            "totalMilliseconds": 100179
+           },
+           "gatedEntityRelations": [],
+           "htmlDescription": "<p>Nora Princiotti and Nathan Hubbard, two music superfans, examine the careers of some of our most iconic pop stars by going through every single one of their albums. They&#39;ve covered Taylor Swift, from her self-titled debut to the rerelease of \u2018Fearless,\u2019 and up next is her 2021 rerelease of \u2018Red.\u2019 After that will be Adele, starting with \u201830\u2019 and following with her three other iconic albums. Along the way, Nora and Nathan will talk about the impact and legacies of each album, search out Easter eggs, and assess the albums\u2019 impacts on the music industry.</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://podcastchoices.com/adchoices\" rel=\"nofollow\">podcastchoices.com/adchoices</a></p>",
+           "id": "2BhCQOiltMvLp5TeuIwKUP",
+           "mediaTypes": [
+            "AUDIO"
+           ],
+           "name": "Every Single Album",
+           "playability": {
+            "playable": true,
+            "reason": "PLAYABLE",
+            "unplayabilityReasons": []
+           },
+           "playedState": {
+            "playPositionMilliseconds": 0,
+            "state": "NOT_STARTED"
+           },
+           "podcastV2": {
+            "data": {
+             "__typename": "Podcast",
+             "coverArt": {
+              "sources": [
+               {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+                "width": 64
+               },
+               {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+                "width": 300
+               },
+               {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+                "width": 640
+               }
+              ]
+             },
+             "name": "Every Single Album",
+             "showTypes": [
+              "SHOW_TYPE_ORIGINAL"
+             ],
+             "trailerV2": {
+              "data": {
+               "__typename": "Episode",
+               "mediaTypes": [
+                "AUDIO"
+               ],
+               "uri": "spotify:episode:2BhCQOiltMvLp5TeuIwKUP"
+              }
+             },
+             "uri": "spotify:show:7yOItp0P3MZIVLYyFB2SnH",
+             "accessInfo": null
+            }
+           },
+           "previewPlayback": {
+            "audioPreview": {
+             "cdnUrl": "https://podz-content.spotifycdn.com/audio/clips/2Dmma3y5oqxjCzN4ko0eY2/clip_23321_83321.mp3"
+            }
+           },
+           "releaseDate": {
+            "isoString": "2021-11-09T11:00:00Z",
+            "precision": "MINUTE"
+           },
+           "restrictions": {
+            "paywallContent": false
+           },
+           "segments": null,
+           "sharingInfo": {
+            "shareId": "t5n2tFVeR8yjRhRfLOh_Ug",
+            "shareUrl": "https://open.spotify.com/episode/2BhCQOiltMvLp5TeuIwKUP?si=t5n2tFVeR8yjRhRfLOh_Ug"
+           },
+           "transcripts": {
+            "items": []
+           },
+           "type": "PODCAST_EPISODE",
+           "uri": "spotify:episode:2BhCQOiltMvLp5TeuIwKUP",
+           "visualIdentity": {
+            "sixteenByNineCoverImage": null,
+            "squareCoverImage": {
+             "__typename": "VisualIdentityImage",
+             "extractedColorSet": {
+              "encoreBaseSetTextColor": {
+               "alpha": 255,
+               "blue": 209,
+               "green": 189,
+               "red": 169
+              },
+              "highContrast": {
+               "backgroundBase": {
+                "alpha": 255,
+                "blue": 64,
+                "green": 48,
+                "red": 32
+               },
+               "backgroundTintedBase": {
+                "alpha": 255,
+                "blue": 101,
+                "green": 83,
+                "red": 66
+               },
+               "textBase": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               },
+               "textBrightAccent": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               },
+               "textSubdued": {
+                "alpha": 255,
+                "blue": 228,
+                "green": 208,
+                "red": 188
+               }
+              },
+              "higherContrast": {
+               "backgroundBase": {
+                "alpha": 255,
+                "blue": 64,
+                "green": 48,
+                "red": 32
+               },
+               "backgroundTintedBase": {
+                "alpha": 255,
+                "blue": 101,
+                "green": 83,
+                "red": 66
+               },
+               "textBase": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               },
+               "textBrightAccent": {
+                "alpha": 255,
+                "blue": 96,
+                "green": 215,
+                "red": 30
+               },
+               "textSubdued": {
+                "alpha": 255,
+                "blue": 228,
+                "green": 208,
+                "red": 188
+               }
+              },
+              "minContrast": {
+               "backgroundBase": {
+                "alpha": 255,
+                "blue": 64,
+                "green": 48,
+                "red": 32
+               },
+               "backgroundTintedBase": {
+                "alpha": 255,
+                "blue": 101,
+                "green": 83,
+                "red": 66
+               },
+               "textBase": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               },
+               "textBrightAccent": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               },
+               "textSubdued": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+               }
+              }
+             }
+            }
+           }
+          }
+         },
+         "uri": "spotify:show:7yOItp0P3MZIVLYyFB2SnH",
+         "visualIdentity": {
+          "sixteenByNineCoverImage": null,
+          "squareCoverImage": {
+           "__typename": "VisualIdentityImage",
+           "extractedColorSet": {
+            "encoreBaseSetTextColor": {
+             "alpha": 255,
+             "blue": 209,
+             "green": 189,
+             "red": 169
+            },
+            "highContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 64,
+              "green": 48,
+              "red": 32
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 101,
+              "green": 83,
+              "red": 66
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 228,
+              "green": 208,
+              "red": 188
+             }
+            },
+            "higherContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 64,
+              "green": 48,
+              "red": 32
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 101,
+              "green": 83,
+              "red": 66
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 96,
+              "green": 215,
+              "red": 30
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 228,
+              "green": 208,
+              "red": 188
+             }
+            },
+            "minContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 64,
+              "green": 48,
+              "red": 32
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 101,
+              "green": 83,
+              "red": 66
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             }
+            }
+           }
+          }
+         }
+        }
+       },
+       "accessInfo": null,
+       "audio": {
+        "items": [
+         {
+          "url": "https://p.scdn.co/mp3-preview/4aaaa1f4a0ab49fac5abfed3f1eea4fcd2021de6"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/94edabce9fd6227982a767ad3201acb4c8b9b136"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/8e0430ceda4f86a0a0937b2a570b3528e057ad7e"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/52b9ec319fd2ce07341a6453d7587938d505abd2"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/11a7ef7dbbbcd373a72d2755069c76fbf225840c"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/11fba88273555c2ad302a73d8c97d96b1ec6cfb4"
+         }
+        ]
+       },
+       "contentInformation": null,
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contents": [],
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68de61fba1ad761386d301e6f51",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fe61fba1ad761386d301e6f51",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8ae61fba1ad761386d301e6f51",
+          "width": 640
+         }
+        ]
+       },
+       "creator": null,
+       "description": "It's official: Taylor Swift has been in our lives for 20 years. To celebrate the 20-year anniversary of the release of Swift's first album, 'Taylor Swift,' Nora ranked every single song from the pop star\u2014and Nathan had some thoughts. They talk about their own respective top 10s (1:00), whether or not \"Christmas Tree Farm\" was ranked high enough (16:44), and why you should never trust a Swift song with a single exclamation point in the title (34:09). Read the full ranking here. And drop your top ten favorite Swift songs in the comments below!Hosts: Nora Princiotti and Nathan HubbardProducer: Kaya McMullen Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+       "duration": {
+        "totalMilliseconds": 4996800
+       },
+       "gatedEntityRelations": [],
+       "htmlDescription": "<p>It&#39;s official: Taylor Swift has been in our lives for 20 years. To celebrate the 20-year anniversary of the release of Swift&#39;s first album, &#39;Taylor Swift,&#39; Nora ranked every single song from the pop star\u2014and Nathan had some thoughts. They talk about their own respective top 10s (1:00), whether or not &#34;Christmas Tree Farm&#34; was ranked high enough (16:44), and why you should never trust a Swift song with a single exclamation point in the title (34:09).</p>\n<p>Read the full ranking <a href=\"https://www.theringer.com/2026/10/21/music/ranking-every-taylor-swift-song\" rel=\"nofollow\">here</a>. And drop your top ten favorite Swift songs in the comments below!<br />Hosts: Nora Princiotti and Nathan Hubbard<br />Producer: Kaya McMullen</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://podcastchoices.com/adchoices\" rel=\"nofollow\">podcastchoices.com/adchoices</a></p>",
+       "id": "5amfacm5diBhs0zVz0zFhl",
+       "mediaTypes": [
+        "AUDIO"
+       ],
+       "name": "Ranking Every Single Taylor Swift Song",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE",
+        "unplayabilityReasons": []
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "previewPlayback": {
+        "audioPreview": {
+         "cdnUrl": "https://p.scdn.co/mp3-preview/05252da0d51aa975732dbb97a6b73a29ce365207.mp3"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-10-22T18:32:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "segments": null,
+       "sharingInfo": {
+        "shareId": "9C5p-H08TwSFxsVGEQjIYg",
+        "shareUrl": "https://open.spotify.com/episode/5amfacm5diBhs0zVz0zFhl?si=9C5p-H08TwSFxsVGEQjIYg"
+       },
+       "transcripts": {
+        "items": []
+       },
+       "type": "PODCAST_EPISODE",
+       "uri": "spotify:episode:5amfacm5diBhs0zVz0zFhl",
+       "visualIdentity": {
+        "sixteenByNineCoverImage": null,
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 209,
+           "green": 189,
+           "red": 169
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 228,
+            "green": 208,
+            "red": 188
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 228,
+            "green": 208,
+            "red": 188
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 64,
+            "green": 48,
+            "red": 32
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 101,
+            "green": 83,
+            "red": 66
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "accessInfo": null,
+         "consumptionOrderV2": "RECENT",
+         "contentRatingV2": {
+          "labels": [
+           "NOT_FOR_CHILDREN"
+          ]
+         },
+         "contentType": "CONTENT_TYPE_PODCAST",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68d6ddd650486751d34288ba8d5",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1f6ddd650486751d34288ba8d5",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8a6ddd650486751d34288ba8d5",
+            "width": 640
+           }
+          ]
+         },
+         "description": "Take a bite out of The Toast, weekdays with Jackie & Claudia Oshry.",
+         "episodesV2": {
+          "__typename": "ContextEpisodePage",
+          "items": [
+           {
+            "entity": {
+             "__typename": "EpisodeResponseWrapper",
+             "data": {
+              "__typename": "Episode",
+              "creator": null,
+              "uri": "spotify:episode:6iwfnrqRYzupuslBwxsOoC"
+             }
+            }
+           }
+          ]
+         },
+         "gatedEntityRelations": [
+          {
+           "badges": [
+            {
+             "displayText": "Bonus episodes"
+            }
+           ],
+           "fallbackGatedEntity": null,
+           "relatedEntity": {
+            "__typename": "PodcastResponseWrapper",
+            "_uri": "spotify:show:5GhSRtcTUACuzh9OPGR9hl",
+            "data": {
+             "__typename": "Podcast",
+             "accessInfo": {
+              "accessExplanation": {
+               "__typename": "UpsellAccessExplanation",
+               "actionText": "Get access",
+               "body": "Some content is only available to subscribers.",
+               "title": "Love this show? Support the creator with a subscription",
+               "url": "https://content-access.spotify.com/link/5dATeyeXLvIZLY5y6D34U1?spotifyShowUri=spotify%3Ashow%3A5GhSRtcTUACuzh9OPGR9hl"
+              },
+              "isUserMemberOfAtLeastOneGroup": false,
+              "signifier": {
+               "text": ""
+              },
+              "unlockedBy": []
+             },
+             "coverArt": {
+              "sources": [
+               {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab6765630000f68d39a92974464977b153c642c4",
+                "width": 64
+               },
+               {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67656300005f1f39a92974464977b153c642c4",
+                "width": 300
+               },
+               {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab6765630000ba8a39a92974464977b153c642c4",
+                "width": 640
+               }
+              ]
+             }
+            }
+           },
+           "summary": {
+            "forUserWithAccess": "You\u2019re subscribed to this show and have exclusive benefits",
+            "forUserWithoutAccess": "Exclusive benefits for subscribers"
+           }
+          }
+         ],
+         "htmlDescription": "<p>Take a bite out of The Toast, weekdays with Jackie &amp; Claudia Oshry.</p>",
+         "id": "2pC9RlB48sW1pwtz5PieJE",
+         "mediaType": "MIXED",
+         "name": "The Toast",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE",
+          "unplayabilityReasons": []
+         },
+         "publisher": {
+          "name": "Dear Media"
+         },
+         "rating": {
+          "averageRating": {
+           "average": 4.360462048139751,
+           "showAverage": true,
+           "totalRatings": 34109
+          },
+          "canRate": true,
+          "rating": {
+           "rating": 0
+          }
+         },
+         "saved": false,
+         "sharingInfo": {
+          "shareId": "bjgifpC9S2ysBN9kuqW7mQ",
+          "shareUrl": "https://open.spotify.com/show/2pC9RlB48sW1pwtz5PieJE?si=bjgifpC9S2ysBN9kuqW7mQ"
+         },
+         "showTypes": [],
+         "topics": {
+          "items": [
+           {
+            "__typename": "PodcastTopic",
+            "title": "Comedy",
+            "uri": "spotify:genre:0JQ5DAqbMKFNr6gDrHHVKL"
+           }
+          ]
+         },
+         "trailerV2": null,
+         "uri": "spotify:show:2pC9RlB48sW1pwtz5PieJE",
+         "visualIdentity": {
+          "sixteenByNineCoverImage": null,
+          "squareCoverImage": {
+           "__typename": "VisualIdentityImage",
+           "extractedColorSet": {
+            "encoreBaseSetTextColor": {
+             "alpha": 255,
+             "blue": 177,
+             "green": 159,
+             "red": 255
+            },
+            "highContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 60,
+              "green": 0,
+              "red": 156
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 29,
+              "green": 0,
+              "red": 96
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 199,
+              "green": 187,
+              "red": 255
+             }
+            },
+            "higherContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 31,
+              "green": 0,
+              "red": 101
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 67,
+              "green": 51,
+              "red": 146
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 96,
+              "green": 215,
+              "red": 30
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 199,
+              "green": 187,
+              "red": 255
+             }
+            },
+            "minContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 88,
+              "green": 48,
+              "red": 192
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 55,
+              "green": 0,
+              "red": 149
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             }
+            }
+           }
+          }
+         }
+        }
+       },
+       "accessInfo": null,
+       "audio": {
+        "items": [
+         {
+          "url": "https://p.scdn.co/mp3-preview/ff26b86baac9ee703d4d74de1eedfea70bd65241"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/df4b59ff1cfcb3b57777059c0e00fa885870ed03"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/53a011c32e5689d8541be14bbad0c81588153838"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/ea88c0bcec10a9e1e8e3cc72fba7f6e010210c5a"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/541d3b04ea1d79f91edd94a93e1909ede980bbca"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/291676027b64eb907d9d6f57db8b71d3c5c1f096"
+         }
+        ]
+       },
+       "contentInformation": null,
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contents": [],
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68da4bf78ce86cf951fcab34fba",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fa4bf78ce86cf951fcab34fba",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8aa4bf78ce86cf951fcab34fba",
+          "width": 640
+         }
+        ]
+       },
+       "creator": null,
+       "description": "1. The Mastermind: Once upon a time, a country girl became the biggest star on the planet. But after speaking to over 100 sources, May Jeong finds there\u2019s more than one version of this fairy tale. (Vanity Fair) (19:59) 2. Taylor Swift, a Brenda Lee Superfan, Presents the Star With 10x Platinum Plaque for \u2018Rockin\u2019 Around the Christmas Tree\u2019 (Variety) (33:22) 3. Truth behind Alix Earle\u2019s hook-up with hot young DJ at Vegas F1 weekend (Page Six) (35:55) 4. The Fate of Secret Lives of Mormon Wives: Orange County Revealed After Season One (E! Online) (50:17) 5. Super Bowl 2027 and Jay-Z Halftime Show to Screen in Imax Theaters (Variety) (1:00:04)  The Toast with Jackie (@JackieOshry) and Claudia Oshry (@girlwithnojob)  \u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060\u00a0 \u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060 \u2060\u2060\u2060\u2060The Camper & The Counselor\u2060\u2060\u2060\u2060 Learn more about your ad choices. Visit megaphone.fm/adchoices",
+       "duration": {
+        "totalMilliseconds": 3811029
+       },
+       "gatedEntityRelations": [],
+       "htmlDescription": "<p>1. The Mastermind: Once upon a time, a country girl became the biggest star on the planet. But after speaking to over 100 sources, May Jeong finds there\u2019s more than one version of this fairy tale. (Vanity Fair) (19:59)</p>\n<p>2. Taylor Swift, a Brenda Lee Superfan, Presents the Star With 10x Platinum Plaque for \u2018Rockin\u2019 Around the Christmas Tree\u2019 (Variety) (33:22)</p>\n<p>3. Truth behind Alix Earle\u2019s hook-up with hot young DJ at Vegas F1 weekend (Page Six) (35:55)</p>\n<p>4. The Fate of Secret Lives of Mormon Wives: Orange County Revealed After Season One (E! Online) (50:17)</p>\n<p>5. Super Bowl 2027 and Jay-Z Halftime Show to Screen in Imax Theaters (Variety) (1:00:04)</p>\n<p><br /></p>\n<p>The Toast with Jackie (&#64;JackieOshry) and Claudia Oshry (&#64;girlwithnojob)</p>\n<p><br /></p>\n<p><a href=\"https://www.patreon.com/thetoast\" rel=\"nofollow\">\u2060\u2060\u2060The Toast Patreon\u00a0\u2060\u2060\u2060\u2060</a>\u00a0</p>\n<p><a href=\"https://www.shoptoastmerch.com/\" rel=\"nofollow\">\u2060\u2060\u2060\u2060Toast Merch\u2060\u2060\u2060\u2060</a></p>\n<p><a href=\"https://www.girlwithnojob.com/book\" rel=\"nofollow\">\u2060\u2060\u2060\u2060Girl With No Job by Claudia Oshry\u2060\u2060\u2060\u2060</a></p>\n<p><a href=\"https://www.thecamperandthecounselor.com/\" rel=\"nofollow\">\u2060\u2060\u2060\u2060The Camper &amp; The Counselor\u2060\u2060\u2060\u2060</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\" rel=\"nofollow\">megaphone.fm/adchoices</a></p>",
+       "id": "4OcQ2RA8Qt4iASaScsgBTk",
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "The Year Of The Jensen: Tuesday, November 24th, 2026",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE",
+        "unplayabilityReasons": []
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "previewPlayback": {
+        "audioPreview": {
+         "cdnUrl": "https://p.scdn.co/mp3-preview/fdcdd60119decd04bdfffe10395ecdffecdd6867.mp3"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-11-24T16:29:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "segments": null,
+       "sharingInfo": {
+        "shareId": "jadcb0ajRIGlUCAY9hdv9w",
+        "shareUrl": "https://open.spotify.com/episode/4OcQ2RA8Qt4iASaScsgBTk?si=jadcb0ajRIGlUCAY9hdv9w"
+       },
+       "transcripts": {
+        "items": []
+       },
+       "type": "PODCAST_EPISODE",
+       "uri": "spotify:episode:4OcQ2RA8Qt4iASaScsgBTk",
+       "visualIdentity": {
+        "sixteenByNineCoverImage": {
+         "image": {
+          "data": {
+           "__typename": "ImageV2",
+           "sources": [
+            {
+             "maxHeight": 720,
+             "maxWidth": 1280,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000030aedaab5334ae7b8422dbefb388"
+            },
+            {
+             "maxHeight": 360,
+             "maxWidth": 640,
+             "url": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab0000e0e7daab5334ae7b8422dbefb388"
+            }
+           ]
+          }
+         }
+        },
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 175,
+           "green": 159,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 69,
+            "green": 48,
+            "red": 141
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 33,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 36,
+            "green": 3,
+            "red": 100
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 71,
+            "green": 52,
+            "red": 145
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 198,
+            "green": 188,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 138,
+            "green": 122,
+            "red": 223
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 114,
+            "green": 97,
+            "red": 195
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "EpisodeResponseWrapper",
+      "data": {
+       "__typename": "Episode",
+       "podcastV2": {
+        "__typename": "PodcastResponseWrapper",
+        "data": {
+         "__typename": "Podcast",
+         "accessInfo": null,
+         "consumptionOrderV2": "RECENT",
+         "contentRatingV2": {
+          "labels": [
+           "NOT_FOR_CHILDREN",
+           "EXPLICIT"
+          ]
+         },
+         "contentType": "CONTENT_TYPE_PODCAST",
+         "coverArt": {
+          "sources": [
+           {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab6765630000f68ddb31bb71cfa975a268c3c82c",
+            "width": 64
+           },
+           {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67656300005f1fdb31bb71cfa975a268c3c82c",
+            "width": 300
+           },
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6765630000ba8adb31bb71cfa975a268c3c82c",
+            "width": 640
+           }
+          ]
+         },
+         "description": "Grab onto this fast moving train and witness two comedians rise to victory and splendor. This is easily the funniest podcast out there. The rest are pretty meh.",
+         "episodesV2": {
+          "__typename": "ContextEpisodePage",
+          "items": [
+           {
+            "entity": {
+             "__typename": "EpisodeResponseWrapper",
+             "data": {
+              "__typename": "Episode",
+              "creator": null,
+              "uri": "spotify:episode:2G42K0R1gdXq3LjkVZeJkr"
+             }
+            }
+           }
+          ]
+         },
+         "gatedEntityRelations": [
+          {
+           "badges": [
+            {
+             "displayText": "Bonus episodes"
+            },
+            {
+             "displayText": "Fewer ads"
+            }
+           ],
+           "fallbackGatedEntity": null,
+           "relatedEntity": {
+            "__typename": "PodcastResponseWrapper",
+            "_uri": "spotify:show:6gjjfie5MbCAUB8bXmmF7g",
+            "data": {
+             "__typename": "Podcast",
+             "accessInfo": {
+              "accessExplanation": {
+               "__typename": "UpsellAccessExplanation",
+               "actionText": "Get access",
+               "body": "Some content is only available to subscribers.",
+               "title": "Love this show? Support the creator with a subscription",
+               "url": "https://content-access.spotify.com/link/5dATeyeXLvIZLY5y6D34U1?spotifyShowUri=spotify%3Ashow%3A6gjjfie5MbCAUB8bXmmF7g"
+              },
+              "isUserMemberOfAtLeastOneGroup": false,
+              "signifier": {
+               "text": ""
+              },
+              "unlockedBy": []
+             },
+             "coverArt": {
+              "sources": [
+               {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab6765630000f68d5559e5797e2b503f1b0b9f17",
+                "width": 64
+               },
+               {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67656300005f1f5559e5797e2b503f1b0b9f17",
+                "width": 300
+               },
+               {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab6765630000ba8a5559e5797e2b503f1b0b9f17",
+                "width": 640
+               }
+              ]
+             }
+            }
+           },
+           "summary": {
+            "forUserWithAccess": "You\u2019re subscribed to this show and have exclusive benefits",
+            "forUserWithoutAccess": "Exclusive benefits for subscribers"
+           }
+          }
+         ],
+         "htmlDescription": "<p>Grab onto this fast moving train and witness two comedians rise to victory and splendor. This is easily the funniest podcast out there. The rest are pretty meh.</p>",
+         "id": "32p08HngccrVVyugc45Ljp",
+         "mediaType": "MIXED",
+         "name": "Matt and Shane's Secret Podcast",
+         "playability": {
+          "playable": true,
+          "reason": "PLAYABLE",
+          "unplayabilityReasons": []
+         },
+         "publisher": {
+          "name": "Matt McCusker & Shane Gillis"
+         },
+         "rating": {
+          "averageRating": {
+           "average": 4.909191316746028,
+           "showAverage": true,
+           "totalRatings": 49797
+          },
+          "canRate": true,
+          "rating": {
+           "rating": 0
+          }
+         },
+         "saved": false,
+         "sharingInfo": {
+          "shareId": "8w2TGiAlSgW7MmBWwPM6IA",
+          "shareUrl": "https://open.spotify.com/show/32p08HngccrVVyugc45Ljp?si=8w2TGiAlSgW7MmBWwPM6IA"
+         },
+         "showTypes": [
+          "SHOW_TYPE_EXCLUSIVE"
+         ],
+         "topics": {
+          "items": [
+           {
+            "__typename": "PodcastTopic",
+            "title": "Comedy",
+            "uri": "spotify:genre:0JQ5DAqbMKFNr6gDrHHVKL"
+           }
+          ]
+         },
+         "trailerV2": null,
+         "uri": "spotify:show:32p08HngccrVVyugc45Ljp",
+         "visualIdentity": {
+          "sixteenByNineCoverImage": null,
+          "squareCoverImage": {
+           "__typename": "VisualIdentityImage",
+           "extractedColorSet": {
+            "encoreBaseSetTextColor": {
+             "alpha": 255,
+             "blue": 211,
+             "green": 192,
+             "red": 157
+            },
+            "highContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 88,
+              "green": 72,
+              "red": 40
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 39,
+              "green": 25,
+              "red": 0
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 230,
+              "green": 211,
+              "red": 175
+             }
+            },
+            "higherContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 72,
+              "green": 56,
+              "red": 24
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 107,
+              "green": 90,
+              "red": 58
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 96,
+              "green": 215,
+              "red": 30
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 230,
+              "green": 211,
+              "red": 175
+             }
+            },
+            "minContrast": {
+             "backgroundBase": {
+              "alpha": 255,
+              "blue": 88,
+              "green": 72,
+              "red": 40
+             },
+             "backgroundTintedBase": {
+              "alpha": 255,
+              "blue": 39,
+              "green": 25,
+              "red": 0
+             },
+             "textBase": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textBrightAccent": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             },
+             "textSubdued": {
+              "alpha": 255,
+              "blue": 255,
+              "green": 255,
+              "red": 255
+             }
+            }
+           }
+          }
+         }
+        }
+       },
+       "accessInfo": null,
+       "audio": {
+        "items": [
+         {
+          "url": "https://p.scdn.co/mp3-preview/52099cd289a15273208ccaa4fc3dad82cb617345"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/b0ba2b34a6e20d3fe64502da63b3c55871c9daea"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/e473d84781b1cf17be3f9acb064246f2ffa9cc53"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/57df8bf4b4f767d8d4d87b923df2443757d478b0"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/8e6c136c3c65d7493f110e1d20dca7f82cadfdc8"
+         },
+         {
+          "url": "https://p.scdn.co/mp3-preview/2e798f80b0ad54a2bcd75c9666c3a7b1a57480c9"
+         }
+        ]
+       },
+       "contentInformation": null,
+       "contentRating": {
+        "label": "NONE"
+       },
+       "contents": [],
+       "coverArt": {
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6765630000f68ddb31bb71cfa975a268c3c82c",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67656300005f1fdb31bb71cfa975a268c3c82c",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab6765630000ba8adb31bb71cfa975a268c3c82c",
+          "width": 640
+         }
+        ]
+       },
+       "creator": null,
+       "description": "Support the D.A.W.G.Z. @\u00a0patreon.com/MSsecretpod  Go See Matt Live ATL | Chattanooga | New Jersey @\u00a0mattmccusker.com/dates Go See Shane Live @\u00a0shanemgillis.com Go See Lemaire Lee Live @ https://lemairelee.fun/  good morning :) The D.A.W.G.Z. are back together in the big kahuna's crib. Hawt cast. Fambly affair. Nuff said. Please enjoy. God Bless.   Visit https://prizepicks.onelink.me/LME0/DRENCHED and use code DRENCHED and get $150 if you win your first $5 lineup!  Use code DRENCHED at https://BlueChew.com  to get 10% OFF + Free Overnight Shipping on your first order Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+       "duration": {
+        "totalMilliseconds": 4541226
+       },
+       "gatedEntityRelations": [],
+       "htmlDescription": "<p>Support the D.A.W.G.Z. &#64;\u00a0<a href=\"https://www.patreon.com/MSsecretpod\" rel=\"nofollow\">patreon.com/MSsecretpod</a></p>\n<p><br /></p>\n<p>Go See Matt Live ATL | Chattanooga | New Jersey &#64;\u00a0<a href=\"https://mattmccusker.com/\" rel=\"nofollow\">mattmccusker.com/dates</a></p>\n<p>Go See Shane Live &#64;\u00a0<a href=\"https://www.shanemgillis.com/\" rel=\"nofollow\">shanemgillis.com</a></p>\n<p>Go See Lemaire Lee Live &#64;<a href=\"https://cms.megaphone.fm/organizations/6bde6d08-4cfc-11e6-a67f-235034a323f5/podcasts/b38b7390-de88-11ef-906f-97532119452a/episodes/6e441d82-1a7e-11f0-b64e-f37654b9039a/%20https://lemairelee.fun/\" rel=\"nofollow\"> https://lemairelee.fun/</a></p>\n<p><br /></p>\n<p>good morning :) The D.A.W.G.Z. are back together in the big kahuna&#39;s crib. Hawt cast. Fambly affair. Nuff said. Please enjoy. God Bless. </p>\n<p><br /></p>\n<p>Visit <a href=\"https://prizepicks.onelink.me/LME0/DRENCHED\" rel=\"nofollow\">https://prizepicks.onelink.me/LME0/DRENCHED</a> and use code DRENCHED and get $150 if you win your first $5 lineup!</p>\n<p><br /></p>\n<p>Use code DRENCHED at <a href=\"https://bluechew.com/\" rel=\"nofollow\">https://BlueChew.com</a>  to get 10% OFF &#43; Free Overnight Shipping on your first order</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://podcastchoices.com/adchoices\" rel=\"nofollow\">podcastchoices.com/adchoices</a></p>",
+       "id": "53bd5Ox66g8qRuUyfiR36l",
+       "mediaTypes": [
+        "VIDEO",
+        "AUDIO"
+       ],
+       "name": "Ep 642 - Popstar Halftime (feat. SWIM)",
+       "playability": {
+        "playable": true,
+        "reason": "PLAYABLE",
+        "unplayabilityReasons": []
+       },
+       "playedState": {
+        "playPositionMilliseconds": 0,
+        "state": "NOT_STARTED"
+       },
+       "previewPlayback": {
+        "audioPreview": {
+         "cdnUrl": "https://p.scdn.co/mp3-preview/e47855d01a448f36bb8094a262ddd4c22a6e3970.mp3"
+        }
+       },
+       "releaseDate": {
+        "isoString": "2026-10-21T12:00:00Z",
+        "precision": "MINUTE"
+       },
+       "restrictions": {
+        "paywallContent": false
+       },
+       "segments": null,
+       "sharingInfo": {
+        "shareId": "H23Xs0joQ4KayQzq9pDLag",
+        "shareUrl": "https://open.spotify.com/episode/53bd5Ox66g8qRuUyfiR36l?si=H23Xs0joQ4KayQzq9pDLag"
+       },
+       "transcripts": {
+        "items": []
+       },
+       "type": "PODCAST_EPISODE",
+       "uri": "spotify:episode:53bd5Ox66g8qRuUyfiR36l",
+       "visualIdentity": {
+        "sixteenByNineCoverImage": {
+         "image": {
+          "data": {
+           "__typename": "ImageV2",
+           "sources": [
+            {
+             "maxHeight": 720,
+             "maxWidth": 1280,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000030ae86c348c7c3f704526c72c350"
+            },
+            {
+             "maxHeight": 360,
+             "maxWidth": 640,
+             "url": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab0000e0e786c348c7c3f704526c72c350"
+            }
+           ]
+          }
+         }
+        },
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 211,
+           "green": 192,
+           "red": 157
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 88,
+            "green": 72,
+            "red": 40
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 25,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 230,
+            "green": 211,
+            "red": 175
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 72,
+            "green": 56,
+            "red": 24
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 107,
+            "green": 90,
+            "red": 58
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 230,
+            "green": 211,
+            "red": 175
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 88,
+            "green": 72,
+            "red": 40
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 25,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 1000
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "f53ef540-6b22-fb5b-eab5-7cfe645219a9/PWjy"
+   }
+  }
+ }
+}

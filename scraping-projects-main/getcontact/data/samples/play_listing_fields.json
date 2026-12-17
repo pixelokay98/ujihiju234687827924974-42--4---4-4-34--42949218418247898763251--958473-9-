@@ -1,0 +1,10 @@
+{
+ "package": "app.source.getcontact",
+ "listingUrl": "https://play.google.com/store/apps/details?id=app.source.getcontact",
+ "httpStatus": 200,
+ "developerExtracted": "GETVERIFY, LDA (ZONA FRANCA DA MADEIRA)",
+ "updatedOnExtracted": "Oct 14, 2026",
+ "containsAds": true,
+ "inAppPurchases": true,
+ "notExtracted": "Skor agregat, jumlah unduhan, dan versi Android tidak terekstrak andal dari payload HTML listing di lingkungan ini (pola yang sama seperti proyek Alight Motion)."
+}

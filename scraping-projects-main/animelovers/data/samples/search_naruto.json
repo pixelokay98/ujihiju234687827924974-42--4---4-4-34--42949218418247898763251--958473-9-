@@ -1,0 +1,72 @@
+{
+ "data": [
+  {
+   "jumlah": 9,
+   "result": [
+    {
+     "id": 1,
+     "url": "naruto-movie-1-dai-katsugeki-yuki-hime-shinobu-houjou-dattebayo",
+     "judul": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo!",
+     "cover": "https://cdn.myanimelist.net/images/anime/1231/134484.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 2,
+     "url": "naruto-movie-2-dai-gekitotsu-maboroshi-no-chiteiiseki-dattebayo",
+     "judul": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+     "cover": "https://cdn.myanimelist.net/images/anime/1114/134485.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 3,
+     "url": "naruto-movie-3-dai-koufun-mikazuki-jima-no-animaru-panic-dattebayo",
+     "judul": "Naruto Movie 3: Dai Koufun! Mikazuki Jima no Animaru Panic Dattebayo!",
+     "cover": "https://cdn.myanimelist.net/images/anime/1918/134487.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 4,
+     "url": "the-last-naruto-the-movie",
+     "judul": "The Last: Naruto the Movie",
+     "cover": "https://cdn.myanimelist.net/images/anime/1491/134498.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 5,
+     "url": "naruto-alredy-fixed",
+     "judul": "Naruto Bocil",
+     "cover": "https://cdn.myanimelist.net/images/anime/1141/142503.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 6,
+     "url": "naruto-shippuuden-all-fixed",
+     "judul": "Naruto: Shippuuden",
+     "cover": "https://cdn.myanimelist.net/images/anime/1565/111305.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 7,
+     "url": "d4dj-first-mix",
+     "judul": "D4DJ First Mix",
+     "cover": "https://cdn.myanimelist.net/images/anime/1765/109713l.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 8,
+     "url": "boruto-naruto-next-generations-fixed",
+     "judul": "Boruto: Naruto Next Generations",
+     "cover": "https://cdn.myanimelist.net/images/anime/1091/99847l.jpg",
+     "lastch": ""
+    },
+    {
+     "id": 9,
+     "url": "naruto-sd-rock-lee-no-seishun-full-power-ninden",
+     "judul": "Naruto SD: Rock Lee no Seishun Full-Power Ninden",
+     "cover": "https://cdn.myanimelist.net/images/anime/13/36475l.jpg",
+     "lastch": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1795 @@
+{
+ "success": true,
+ "message": "OK",
+ "data": [
+  {
+   "id": 153308,
+   "url": "black-clover",
+   "judul": "Black Clover",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/88336l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/547a79cd0ef90fac.png",
+   "updated": 1775374262,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Asta dan Yuno ditinggalkan di gereja yang sama pada hari yang sama. Dibesarkan bersama sejak kecil, mereka mengenal \"Raja Penyihir\"—gelar yang diberikan kepada penyihir terkuat di kerajaan—dan berjanji untuk bersaing memperebutkan posisi Raja Penyihir berikutnya. Namun, seiring bertambahnya usia, perbedaan mencolok di antara mereka menjadi jelas. Sementara Yuno mampu menggunakan sihir dengan kekuatan dan kendali yang luar biasa, Asta sama sekali tidak dapat menggunakan sihir dan mati-matian mencoba membangkitkan kekuatannya dengan berlatih fisik.\r\n\r\nKetika mereka mencapai usia 15 tahun, Yuno dianugerahi Grimoire yang spektakuler dengan lambang daun semanggi berdaun empat, sementara Asta tidak menerima apa pun. Namun, tak lama kemudian, Yuno diserang oleh seseorang bernama Lebuty, yang tujuan utamanya adalah untuk mendapatkan Grimoire Yuno. Asta mencoba melawan Lebuty, tetapi ia kalah. Meskipun tanpa harapan dan di ambang kekalahan, ia menemukan kekuatan untuk melanjutkan ketika mendengar suara Yuno. Melepaskan emosi terdalamnya dalam amarah, Asta menerima Grimoire berdaun lima, sebuah \"Black Clover\" yang memberinya kekuatan yang cukup untuk mengalahkan Lebuty. Beberapa hari kemudian, kedua sahabat itu pergi ke dunia luar, sama-sama mengejar tujuan yang sama—untuk menjadi Raja Penyihir!",
+   "score": "8.14",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "03 Oktober 2017",
+   "genre": [
+    "Action",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 86123,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 110318,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 106223,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 87528,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 155017,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 131680,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 100088,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 195604,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 170,
+   "episodes": null,
+   "rank": 1,
+   "watchers": 65020,
+   "watchers_today": 7809,
+   "views": 77721,
+   "views_today": 9325
+  },
+  {
+   "id": 154254,
+   "url": "tokyo-revs-sanhen-sub-indo",
+   "judul": "Tokyo Revengers: Santen Sensou-hen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1321/159720.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/dfcea2788f3380bc.png",
+   "updated": 1796408824,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Sekuel Tokyo Revengers: Tenjiku-hen.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "03 Oktober 2026",
+   "genre": [
+    "Action",
+    "Drama"
+   ],
+   "titleSynonyms": [
+    "Tokyo Revengers Season 4",
+    "Tokyo Revengers S4",
+    "Tokrev Season 4",
+    "Tokyo Revengers Santen"
+   ],
+   "relations": [
+    {
+     "id": 163329,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 102988,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 178084,
+     "relationType": "SPIN_OFF"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 2,
+   "watchers": 44504,
+   "watchers_today": 2622,
+   "views": 55376,
+   "views_today": 3152
+  },
+  {
+   "id": 154261,
+   "url": "blk-clver-s2-sub-indo",
+   "judul": "Black Clover Season 2",
+   "cover": "https://i0.wp.com/i.pinimg.com/1200x/ec/d8/5e/ecd85e172eb192765051a777efd7f3a1.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/254d1991dea5f56b.png",
+   "updated": 1796489824,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Saat tirani mencengkeram Kerajaan Clover, Asta dan para Ksatria Sihir melancarkan serangan nekat ke Kerajaan Spade demi menyelamatkan kapten pasukan mereka dari cengkeraman Dark Triad. Namun, misi tersebut menyeret mereka ke dalam pertempuran brutal melawan kekuatan yang jauh melampaui apa pun yang pernah mereka hadapi. Kini, Asta harus bangkit dan melampaui segala kemustahilan demi melindungi teman-temannya serta menepati janji yang telah ia buat kepada Yuno.",
+   "score": "8.78",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "03 Oktober 2026",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 97940,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 86123,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 3,
+   "watchers": 40615,
+   "watchers_today": 3206,
+   "views": 48408,
+   "views_today": 3734
+  },
+  {
+   "id": 150441,
+   "url": "1piece-sub-indo",
+   "judul": "One Piece",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1244/138851.jpg",
+   "image_loading": "N/A",
+   "updated": 1790534743,
+   "batch": 0,
+   "studio": "Toei Animation",
+   "sinopsis": "Nyaris selamat di dalam tong setelah melewati pusaran air yang mengerikan di laut, Monkey D. Luffy yang riang berakhir di atas kapal yang diserang oleh bajak laut yang menakutkan. Meskipun tampak seperti remaja yang naif, ia tidak bisa diremehkan. Tak tertandingi dalam pertempuran, Luffy sendiri adalah bajak laut yang dengan tegas mengejar harta karun One Piece yang didambakan dan gelar Raja Bajak Laut yang menyertainya.\r\n\r\nMendiang Raja Bajak Laut, Gol D. Roger, menggemparkan dunia sebelum kematiannya dengan mengungkapkan keberadaan harta karunnya dan menantang semua orang untuk mendapatkannya. Sejak saat itu, banyak bajak laut kuat telah mengarungi lautan berbahaya untuk mendapatkan One Piece yang berharga hanya untuk tidak pernah kembali. Meskipun Luffy tidak memiliki kru dan kapal yang layak, ia diberkahi dengan kemampuan manusia super dan semangat yang tidak dapat dipatahkan yang membuatnya tidak hanya menjadi musuh yang tangguh tetapi juga menjadi inspirasi bagi banyak orang.\r\n\r\nSaat ia menghadapi berbagai tantangan dengan senyum lebar di wajahnya, Luffy mengumpulkan teman-teman yang unik untuk bergabung dengannya dalam usaha ambisiusnya, bersama-sama menghadapi bahaya dan keajaiban dalam petualangan sekali seumur hidup mereka.",
+   "score": "8.73",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "Oct 20, 1999",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 466,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 1094,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 1237,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 1238,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 2020,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 2386,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 2490,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 12001,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 16239,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 16468,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 15323,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 19123,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 20835,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 21230,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 21485,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 21831,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 99302,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 459,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 460,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 461,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 462,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 463,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 464,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 465,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 2107,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 3848,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 4155,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 9999,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 12859,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 21335,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 96427,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 30013,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 101918,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 8740,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 105143,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 102639,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 106492,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 106572,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 107110,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 107256,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 2385,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 101099,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 21880,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 5252,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 30793,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 113308,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 114761,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 10033,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 813,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 126649,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 134184,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 141902,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 143293,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 167404,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 171630,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 177475,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 182469,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 183423,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 187225,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 188668,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 197178,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 187380,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 204432,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 215855,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 215856,
+     "relationType": "SIDE_STORY"
+    }
+   ],
+   "color": "",
+   "total_episode": 1180,
+   "episodes": null,
+   "rank": 4,
+   "watchers": 35375,
+   "watchers_today": 4146,
+   "views": 41784,
+   "views_today": 4887
+  },
+  {
+   "id": 150512,
+   "url": "naruto-shippuuden-all-fixed",
+   "judul": "Naruto: Shippuuden",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1565/111305.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1a76896f5be71226.png",
+   "updated": 1753148423,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Sudah dua setengah tahun sejak Naruto Uzumaki meninggalkan Konohagakure, Desa Daun Tersembunyi, untuk latihan intensif menyusul berbagai peristiwa yang memicu hasratnya untuk menjadi lebih kuat. Kini, Akatsuki, organisasi misterius ninja pemberontak elit, semakin dekat dengan rencana besar mereka yang mungkin mengancam keselamatan seluruh dunia shinobi.\r\n\r\nMeskipun Naruto sudah dewasa dan berbagai peristiwa mengerikan membayangi, kepribadiannya tak banyak berubah—masih riuh dan kekanak-kanakan—meskipun kini ia jauh lebih percaya diri dan memiliki tekad yang lebih besar untuk melindungi teman-teman dan rumahnya. Apa pun yang terjadi, Naruto akan terus berjuang demi apa yang penting baginya, bahkan dengan mengorbankan tubuhnya sendiri, dalam kelanjutan kisah tentang seorang anak laki-laki yang ingin menjadi Hokage.",
+   "score": "8.28",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Feb 15, 2007",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 20,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 30011,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 2472,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4437,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 6325,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 8246,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 10075,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 10589,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 13667,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 16870,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4134,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 12979,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 19511,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 21579,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 87232,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97938,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 10686,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 115105,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 87230,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 70549,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 155348,
+     "relationType": "SUMMARY"
+    }
+   ],
+   "color": "",
+   "total_episode": 489,
+   "episodes": null,
+   "rank": 5,
+   "watchers": 24161,
+   "watchers_today": 2929,
+   "views": 28288,
+   "views_today": 3414
+  },
+  {
+   "id": 154286,
+   "url": "hotaru-yomeiri-sub-indo",
+   "judul": "Hotaru no Yomeiri",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/391e2a29deeb551c.jpg",
+   "updated": 1796411523,
+   "batch": 0,
+   "studio": "david production",
+   "sinopsis": "Sekilas, Satoko tampak memiliki segalanya—ia cantik, putri seorang bangsawan, dan berada di usia yang tepat untuk menikah. Sayangnya, ia juga menderita penyakit parah dan sisa hidupnya tak lama lagi. Sebelum sempat mewujudkan pernikahan yang dapat mengangkat derajatnya di mata keluarga, ia justru menjadi incaran Shinpei, seorang pembunuh misterius, sehingga rencananya terancam gagal. Demi menyelamatkan diri, ia mengajukan usulan nekat: sebuah lamaran pernikahan! Namun, soal cinta, Shinpei benar-benar memegang teguh janji \"hingga maut memisahkan\".",
+   "score": "6.2",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "09 Oktober 2026",
+   "genre": [
+    "Drama",
+    "Romance"
+   ],
+   "titleSynonyms": [
+    "Firefly Wedding",
+    "Pernikahan Kunang-Kunang",
+    "Pernikahan Kunang Kunang"
+   ],
+   "color": "",
+   "total_episode": 9,
+   "episodes": null,
+   "rank": 6,
+   "watchers": 15854,
+   "watchers_today": 1325,
+   "views": 19428,
+   "views_today": 1653
+  },
+  {
+   "id": 26740,
+   "url": "yosuga-no-sora:-in-solitude,-where-we-are-least-alone.",
+   "judul": "Yosuga no Sora",
+   "cover": "https://i0.wp.com/animekita.org/cover/76216.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a97fbbe4bc27bb66.png",
+   "updated": 1734073808,
+   "batch": 0,
+   "studio": "feel.",
+   "sinopsis": "Karena kecelakaan mendadak, si kembar Haruka dan Sora Kasugano kehilangan kedua orang tuanya. Memulai hidup baru, mereka kembali ke rumah masa kecil mereka hidup sekali lagi di pedesaan, kota kuno seperti yang mereka lakukan empat tahun lalu. Namun, mengunjungi kembali tempat nostalgia seperti itu juga berarti mengingat kembali semua kenangan yang mereka berdua buat bersama, baik itu yang memberi mereka kegembiraan yang membahagiakan atau yang membuat mereka menderita kesedihan yang menyakitkan. Bertemu dengan kenalan lama dan teman baru, kisah Haruka dan Sora semakin berbelit-belit karena hidup mereka perlahan-lahan dipengaruhi oleh berbagai tindakan cinta, persahabatan, iri hati  dan bahkan mungkin nafsu. YAHHH KALIAN PASTI TAU LAH ARAHNYA KEMANA",
+   "score": "6.07",
+   "type": "BD",
+   "status": "Completed",
+   "rilis": "Oct 4, 2010",
+   "genre": [
+    "Drama",
+    "Romance",
+    "Erotica"
+   ],
+   "relations": [
+    {
+     "id": 45821,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 12,
+   "episodes": null,
+   "rank": 7,
+   "watchers": 15236,
+   "watchers_today": 2082,
+   "views": 19050,
+   "views_today": 2618
+  },
+  {
+   "id": 148878,
+   "url": "bleach",
+   "judul": "Bleach",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/11/series-148878-anilist-269-190943-3e48efa3.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/97fd81a06b9bef64.png",
+   "updated": 1733948517,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Ichigo Kurosaki hanyalah siswa SMA biasa, kecuali satu hal: ia bisa melihat arwah. Kemampuan itu tak pernah benar-benar mengubah hidupnya, sampai ia bertemu Rukia Kuchiki, seorang Shinigami yang datang menyelamatkan Ichigo dan keluarganya dari Hollow, roh tercemar yang melahap jiwa manusia.\n\nSaat pertarungan membuat Rukia terluka, ia mengambil langkah nekat dengan memindahkan kekuatan Shinigami-nya kepada Ichigo demi mengalahkan sang monster. Sejak itu, Ichigo terpaksa menjadi Shinigami pengganti sementara, memburu Hollow yang mengancam kotanya sambil perlahan terseret ke dalam dunia yang jauh lebih berbahaya dari yang pernah ia bayangkan.",
+   "score": "7.9",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 5, 2004",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "titleAlt": {
+    "english": "Bleach",
+    "native": "BLEACH",
+    "romaji": "BLEACH"
+   },
+   "titleSynonyms": [
+    "ブリーチ",
+    "'בליץ",
+    "เทพมรณะ",
+    "بليتش",
+    "Блич"
+   ],
+   "relations": [
+    {
+     "id": 30012,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 834,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 1686,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 2889,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4835,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 8247,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 100719,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 116674,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 116673,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 154037,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 182561,
+     "relationType": "OTHER"
+    }
+   ],
+   "trailer": {
+    "id": "0c4IoCA5fY0",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/0c4IoCA5fY0/hqdefault.jpg"
+   },
+   "color": "#f1a150",
+   "total_episode": 365,
+   "episodes": null,
+   "rank": 8,
+   "watchers": 13772,
+   "watchers_today": 1532,
+   "views": 16456,
+   "views_today": 1839
+  },
+  {
+   "id": 154249,
+   "url": "tempal-chikara-sub-indo",
+   "judul": "Temppal: Item no Chikara",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/de00859e22f47891.png",
+   "updated": 1796575864,
+   "batch": 0,
+   "studio": "J.C.STAFF",
+   "sinopsis": "Sin Yeong-U (alias Grid)—seorang pria yang kurang beruntung dalam hidup sekaligus pemain level rendah di gim VR populer \"Satisfy\"—menemukan sebuah item sakti yang memberinya gelar kelas legendaris nan langka: \"Penerus Pagma.\" Kini, ia menjadi pandai besi ahli yang mampu menempa senjata unik dan mengenakan perlengkapan terkuat dalam gim tersebut. Grid bertekad memanfaatkan kemampuan barunya demi meraih ketenaran dan kekayaan, namun saat kehadirannya mulai memicu kekacauan di \"Satisfy,\" ia menyadari bahwa menjalani hidup sebagai sosok legendaris ternyata membawa konsekuensi yang jauh lebih besar daripada yang ia bayangkan....",
+   "score": "7.2",
+   "type": "ONA",
+   "status": "Ongoing",
+   "rilis": "27 September 2026",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 11,
+   "episodes": null,
+   "rank": 9,
+   "watchers": 10602,
+   "watchers_today": 1147,
+   "views": 12738,
+   "views_today": 1362
+  },
+  {
+   "id": 150506,
+   "url": "naruto-alredy-fixed",
+   "judul": "Naruto Bocil",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1141/142503.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/23291c01f8f24341.png",
+   "updated": 1752129988,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Beberapa saat sebelum Naruto Uzumaki lahir, sesosok iblis raksasa yang dikenal sebagai Rubah Ekor Sembilan menyerang Konohagakure, Desa Daun Tersembunyi, dan menimbulkan kekacauan. Untuk mengakhiri amukan iblis tersebut, pemimpin desa, Hokage Keempat, mengorbankan nyawanya dan menyegel monster mengerikan itu di dalam tubuh Naruto yang baru lahir.\r\n\r\nDi masa kini, Naruto adalah seorang ninja hiperaktif dan keras kepala yang tumbuh besar di Konohagakure. Dijauhi karena iblis di dalam dirinya, Naruto berjuang untuk menemukan tempatnya di desa. Satu-satunya hasratnya yang membara adalah menjadi Hokage dan diakui oleh penduduk desa yang membencinya. Namun, meskipun tujuannya membawanya pada ikatan yang tak terpisahkan dengan teman-teman seumur hidupnya, hal itu juga menempatkannya di antara banyak musuh bebuyutan.",
+   "score": "8.01",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 3, 2002",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 220,
+   "episodes": null,
+   "rank": 10,
+   "watchers": 10594,
+   "watchers_today": 1196,
+   "views": 12479,
+   "views_today": 1399
+  },
+  {
+   "id": 152136,
+   "url": "boruto-naruto-next-generations-fixed",
+   "judul": "Boruto: Naruto Next Generations",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1091/99847l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/031cc6c374d7dcae.png",
+   "updated": 1770941583,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Setelah berakhirnya Perang Dunia Shinobi Keempat dengan sukses, Konohagakure menikmati masa damai, kemakmuran, dan kemajuan teknologi yang luar biasa. Semua ini berkat upaya Pasukan Shinobi Sekutu dan Hokage Ketujuh desa, Naruto Uzumaki. Kini menyerupai kota metropolitan modern, Konohagakure telah berubah, terutama kehidupan para shinobi. Di bawah pengawasan Naruto dan rekan-rekan lamanya, generasi shinobi baru telah muncul untuk mempelajari cara-cara ninja.\r\n\r\nBoruto Uzumaki sering menjadi pusat perhatian sebagai putra Hokage Ketujuh. Meskipun mewarisi sifat Naruto yang berisik dan keras kepala, Boruto dianggap sebagai anak ajaib dan mampu mengeluarkan potensinya dengan bantuan teman dan keluarga yang mendukung. Sayangnya, hal ini hanya memperburuk kesombongannya dan keinginannya untuk melampaui Naruto yang, bersama dengan gaya hidup ayahnya yang sibuk, telah memper strained hubungan mereka. Namun, kekuatan jahat yang bergejolak di dalam desa dapat mengancam kehidupan Boruto yang riang.\r\n\r\nTeman-teman baru dan wajah-wajah familiar bergabung dengan Boruto saat kisah baru dimulai.",
+   "score": "5.98",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "2017-04-05",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 1735,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 87178,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21220,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 100721,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 86171,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 87175,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121093,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121116,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97219,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121171,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 142845,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 165523,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 142846,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 87402,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21579,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 293,
+   "episodes": null,
+   "rank": 11,
+   "watchers": 9813,
+   "watchers_today": 1125,
+   "views": 11512,
+   "views_today": 1325
+  },
+  {
+   "id": 154278,
+   "url": "chii-fuyo-sub-indo",
+   "judul": "Tsuihou Sareta Cheat Fuyo",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/4a265895488fcaa7.png",
+   "updated": 1796751905,
+   "batch": 0,
+   "studio": "P.A.WORKS",
+   "sinopsis": "Rein, seorang penyihir, tiba-tiba diusir dari gildanya suatu hari. Namun, alih-alih putus asa, ia berseru, “Sekarang aku bisa melakukan apa saja!” dan mulai mengambil kembali sejumlah besar poin peningkatan yang dulu ia curahkan ke perlengkapan rekan-rekan gildanya, lalu memulai perjalanan baru sebagai seorang petualang.\r\n\r\nBerkumpul di sekelilingnya adalah orang-orang yang membawa luka yang tak mudah sembuh: seorang petualang jenius yang menutup hatinya setelah rombongannya dibantai, seorang pejuang yang kehilangan keluarganya, dan seorang pembunuh bayaran yang dibesarkan sejak kecil untuk membunuh. Namun, Rein tak pernah menolak masa lalu atau luka mereka—ia menerima mereka semua dengan kehangatan yang cerah dan tulus.\r\n\r\nPanggungnya adalah dunia fantasi unik di mana senapan Uzi, ketapel, dan bahkan yakuza hidup berdampingan. Namun, di dunia ini, semakin orang bergantung pada teknologi yang praktis, semakin melemah sihir mereka, dan para petualang pun menjadi rapuh.\r\n\r\nMonster-monster yang cerdas dan kejam berkeliaran dengan bebas, sementara di dunia bawah tanah, para penjahat memamerkan keserakahan dan ambisi mereka saat intrik dan pengkhianatan saling bertautan. Di dunia di mana cita-cita dan keadilan mudah dihancurkan, para petualang terus berjuang hanya dengan sihir dan keyakinan mereka.\r\n\r\nInilah kisah mereka yang telah kehilangan tempatnya di dunia dan menemukan cara baru untuk hidup. Kehidupan kedua Rein dan teman-temannya yang liar dan bebas jiwa kini dimulai!",
+   "score": "7.22",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "07 Oktober 2026",
+   "genre": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 12,
+   "watchers": 10304,
+   "watchers_today": 2146,
+   "views": 12230,
+   "views_today": 2546
+  },
+  {
+   "id": 154257,
+   "url": "tougen-nikko-kegon-sub-indo",
+   "judul": "Tougen Anki: Nikko・Kegon no Taki-hen",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-nvK5CuG60WGY.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/470ccf8e61ff71ee.png",
+   "updated": 1796404864,
+   "batch": 0,
+   "studio": "Studio Hibari",
+   "sinopsis": "Setelah bertarung di Kyoto dan Nerima, para siswa Akademi Rasetsu telah menjadi lebih kuat. Namun, Yaoroshi meninggalkan akademi untuk bergabung dengan Brigade Oni demi misi \"pemusnahan total kaum Momotaro.\"\r\n\r\nSaat menyadari bahwa mereka juga mengincar pihak non-kombatan, Shiki bergegas mengejar Yaoroshi untuk membawanya kembali. Sementara itu, di Nikko, terdapat sebuah fasilitas penelitian tempat dilakukannya eksperimen mengerikan di puncak Air Terjun Kegon yang lama...",
+   "score": "7.18",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "02 Oktober 2026",
+   "genre": [
+    "Action",
+    "Mystery",
+    "Supernatural"
+   ],
+   "relations": [
+    {
+     "id": 177474,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 119968,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 13,
+   "watchers": 9124,
+   "watchers_today": 792,
+   "views": 11020,
+   "views_today": 955
+  },
+  {
+   "id": 374,
+   "url": "fairy-sub-indo/",
+   "judul": "Fairy Tail",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/16/series-374-anilist-6702-074921-b12dee5b.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/dc0f1b72be859541.png",
+   "updated": 1734051143,
+   "batch": 3,
+   "studio": "Satelight, A-1 Pictures",
+   "sinopsis": "Di Kerajaan Fiore, para penyihir mencari nafkah dengan bergabung ke guild dan menerima beragam permintaan sihir. Namun di antara semuanya, ada satu nama yang terkenal paling liar, paling berisik, dan paling berbahaya: Fairy Tail.\n\nSaat empat anggota muda Fairy Tail mulai menjalani misi bersama, ikatan mereka ditempa oleh kekuatan yang tak bisa diukur dari otot maupun sihir, dan terus menguat setiap kali mereka bertarung, tertawa, dan membuat kekacauan. Jangan coba-coba mengusik mereka, karena Natsu dengan tinju apinya, Gray dengan esnya, Lucy bersama roh-roh celestial, dan Erza dengan pedang dahsyatnya siap memberi pelajaran. Entah menghadang ancaman yang bisa menghancurkan dunia atau sekadar ribut di aula guild, tim ini selalu berhasil membuat musuh kewalahan dan lingkungan sekitar ikut jadi korban.",
+   "score": "7.1",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 12, 2009",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "titleAlt": {
+    "english": "Fairy Tail",
+    "native": "FAIRY TAIL",
+    "romaji": "FAIRY TAIL"
+   },
+   "titleSynonyms": [
+    "פיירי טייל",
+    "妖精的尾巴",
+    "フェアリーテイル",
+    "แฟรี่เทล ศึกจอมเวทอภินิหาร"
+   ],
+   "relations": [
+    {
+     "id": 30598,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 9982,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 12049,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 20626,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 100948,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 12121,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 119683,
+     "relationType": "CHARACTER"
+    },
+    {
+     "id": 11511,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 18393,
+     "relationType": "CHARACTER"
+    }
+   ],
+   "trailer": {
+    "id": "mAAKPx-ndAg",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/mAAKPx-ndAg/hqdefault.jpg"
+   },
+   "color": "#e45d50",
+   "total_episode": 175,
+   "episodes": null,
+   "rank": 14,
+   "watchers": 9081,
+   "watchers_today": 1099,
+   "views": 10792,
+   "views_today": 1317
+  },
+  {
+   "id": 154289,
+   "url": "seitokai-ana-aru-sub-indo",
+   "judul": "Seitokai ni mo Ana wa Aru!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1877/160134.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/1db252c5ec0891fa.jpg",
+   "updated": 1796542273,
+   "batch": 0,
+   "studio": "Passione",
+   "sinopsis": "Ini adalah Akademi Fujinasu, sebuah SMA swasta yang dihuni siswa-siswa berprestasi dan terletak di pinggiran kota.\n\nUme Mizunoe, siswa kelas 1 SMA, memiliki nilai yang sangat baik dalam pelajaran bahasa Jepang dan telah memenangkan berbagai penghargaan sastra.\nNamun, nilai mata pelajaran sains yang sangat buruk mengancam kelulusannya ke tingkat berikutnya. Demi menghindari tinggal kelas, ia bergabung dengan OSIS untuk memperbaiki catatan akademisnya.\n\nDi OSIS, ia bertemu dengan ketua OSIS yang karismatik namun berwajah masam, Kotobuki Hisako, serta bendahara yang tampak menakutkan namun sebenarnya baik hati dan santun, Arisu Terui. Anggota lainnya meliputi Tan Otori, siswa laki-laki yang imut dan usil, serta Komaro Michinoku, staf administrasi yang tampak seperti kucing kecil terlantar. Inilah awal kisah komedi romantis yang jenaka sekaligus mengharukan tentang kesibukan OSIS yang dipenuhi siswa-siswa imut, unik, dan memiliki kepribadian yang sangat beragam!",
+   "score": "7.3",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "04 Oktober 2026",
+   "genre": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "color": "",
+   "total_episode": 9,
+   "episodes": null,
+   "rank": 15,
+   "watchers": 8193,
+   "watchers_today": 964,
+   "views": 10014,
+   "views_today": 1178
+  },
+  {
+   "id": 150509,
+   "url": "tougen-anki-sub-indo",
+   "judul": "Tougen Anki",
+   "cover": "https://i0.wp.com/otakudesu.blog/wp-content/uploads/2025/07/Tougen-Anki-Subtitle-Indonesia.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e9074d6f19e1eab8.png",
+   "updated": 1766771593,
+   "batch": 0,
+   "studio": "Studio Hibari",
+   "sinopsis": "N/A",
+   "score": "N/A",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "Jul 11, 2025",
+   "genre": [
+    "Action",
+    "Fantasy",
+    "Mythology",
+    "Shounen"
+   ],
+   "relations": [
+    {
+     "id": 119968,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 194835,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 204650,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 24,
+   "episodes": null,
+   "rank": 16,
+   "watchers": 7976,
+   "watchers_today": 968,
+   "views": 9648,
+   "views_today": 1183
+  },
+  {
+   "id": 154137,
+   "url": "tsuihou-game-chishiki-suru-sub-indo",
+   "judul": "Tsuihou sareta Tensei",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1322/158711l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/313d335a9d4b5fc9.png",
+   "updated": 1796324623,
+   "batch": 0,
+   "studio": "GoHands",
+   "sinopsis": "\"Dasar anak tak berguna! Seharusnya kau mendapatkan kelas ahli pedang, tapi aku tak menyangka hasilnya akan semenyedihkan ini!\"\r\n\r\nSaat menginjak usia lima belas tahun, seseorang akan menjalani Ritual Berkat Ilahi. Sebagai keturunan dari garis keturunan ahli pedang hebat, Elymas seharusnya meneruskan posisi ayahnya. Namun, ia justru mendapatkan kelas yang dianggap cacat—Heavy Knight—sehingga ia tak hanya kehilangan status sebagai calon kepala keluarga, tetapi juga diasingkan. Dengan statistik yang tidak seimbang dan kemampuan yang tampak tak berguna, Heavy Knight sering dicap sebagai kelas bagi para pengecut dan pemalas. Akan tetapi, Elymas mengetahui kenyataan yang sebenarnya. Dunia tempat tinggalnya ini sama persis dengan dunia dalam gim yang pernah ia mainkan... Dan ternyata, Heavy Knight adalah kelas yang paling kuat di antara semuanya. Berbekal ingatan dari kehidupan sebelumnya, Elymas pun memulai langkah untuk menaklukkan seluruh dunia ini.",
+   "score": "7.11",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "03 Juli 2026",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 23,
+   "episodes": null,
+   "rank": 17,
+   "watchers": 7912,
+   "watchers_today": 590,
+   "views": 9607,
+   "views_today": 738
+  },
+  {
+   "id": 154256,
+   "url": "kusuriya-hitorigoto-s3-sub-indo",
+   "judul": "Kusuriya no Hitorigoto Season 3",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1028/160277.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/56e372d7ca4fa858.png",
+   "updated": 1796405585,
+   "batch": 0,
+   "studio": "OLM",
+   "sinopsis": "Setelah pemberontakan Klan Shi mereda, keadaan akhirnya kembali tenang, dan Maomao pun kembali menjalani kehidupan lamanya sebagai ahli obat di kawasan hiburan. Suatu hari, dipicu oleh hidangan sarapan di Rumah Verdigris, Maomao merasakan adanya kejanggalan dan mulai menyelidiki duduk perkara yang sebenarnya. Sementara itu, Jinshi—yang telah mengungkap jati dirinya sebagai adik Kaisar dan mulai memikul tanggung jawab besar—diliputi kegelisahan akibat pesan terakhir dari Loulan: sebuah peringatan tentang \"bencana yang akan melanda negeri\" dalam waktu dekat. Situasi kian memburuk dengan merebaknya rumor mengenai seorang gadis kuil misterius yang memperdaya rakyat, sehingga kembali menebarkan bayang-bayang kelam atas negeri Li. Mulai dari pelosok istana dalam hingga jalanan kota, bahkan melintasi perbatasan negara asing—cakrawala dunia kian meluas, dan taruhan pun menjadi semakin besar bagi Maomao maupun Jinshi.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Upcoming",
+   "rilis": "01 Oktober 2026",
+   "genre": [
+    "Drama",
+    "Mystery"
+   ],
+   "relations": [
+    {
+     "id": 99026,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 176301,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 200927,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 200929,
+     "relationType": "OTHER"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 18,
+   "watchers": 7110,
+   "watchers_today": 572,
+   "views": 8643,
+   "views_today": 668
+  },
+  {
+   "id": 232,
+   "url": "tokyo-revs-sub-indo/",
+   "judul": "Tokyo Revengers",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/12/series-232-anilist-120120-150749-60a04f4a.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/502dcda8d919cc3d.png",
+   "updated": 1734044604,
+   "batch": 1,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Takemichi Hanagaki, seorang pekerja lepas yang hidupnya sudah jatuh ke titik paling menyedihkan, dikejutkan oleh kabar tragis: Hinata Tachibana, satu-satunya mantan pacar yang pernah ia miliki sejak masa SMP, tewas akibat ulah geng kejam Tokyo Manji.\n\nKeesokan harinya, sebuah insiden di peron stasiun membuat Takemichi nyaris kehilangan nyawa, namun saat membuka mata, ia justru terlempar kembali 12 tahun ke masa lalu. Mendapat kesempatan kedua di hari-hari terbaiknya, ia bertekad mengubah takdir, menyelamatkan Hinata, dan menghadapi diri sendiri yang selama ini hanya lari dari kenyataan.",
+   "score": "7.6",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Apr 11, 2021",
+   "genre": [
+    "Action",
+    "Drama",
+    "School",
+    "Shounen"
+   ],
+   "titleAlt": {
+    "english": "Tokyo Revengers",
+    "native": "東京リベンジャーズ",
+    "romaji": "Tokyo Revengers"
+   },
+   "titleSynonyms": [
+    "重生之道",
+    "โตเกียวรีเวนเจอร์ส",
+    "โตเกียว卍รีเวนเจอร์ส",
+    "东京复仇者",
+    "נוקמי טוקיו",
+    "Токийские мстители",
+    "Tokrev",
+    "Tokyo Revengers Season 1",
+    "Tokyo Revengers S1"
+   ],
+   "relations": [
+    {
+     "id": 102988,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 132467,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 142853,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "nYQUVwwD-H4",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/nYQUVwwD-H4/hqdefault.jpg"
+   },
+   "color": "#e45d28",
+   "total_episode": 24,
+   "episodes": null,
+   "rank": 19,
+   "watchers": 7118,
+   "watchers_today": 842,
+   "views": 8695,
+   "views_today": 1023
+  },
+  {
+   "id": 154291,
+   "url": "shinja-zero-megami-hajimeru-isekai-kouryaku-sub-indo",
+   "judul": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/8533182dc351b25e.png",
+   "updated": 1796582524,
+   "batch": 0,
+   "studio": "HORNETS",
+   "sinopsis": "Makoto Takatsuki, seorang pemain RPG, terlempar ke dunia lain dengan statistik dan kemampuan yang sangat buruk. Namun, ia segera bertemu dengan seorang dewi bernama Noah, yang memintanya menjadi pengikut pertamanya sebagai imbalan atas pemberian berkah.",
+   "score": "6.38",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "11 Oktober 2026",
+   "genre": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 9,
+   "episodes": null,
+   "rank": 20,
+   "watchers": 6982,
+   "watchers_today": 636,
+   "views": 8306,
+   "views_today": 752
+  },
+  {
+   "id": 152,
+   "url": "tokyo-revs-s2-sub-indo/",
+   "judul": "Tokyo Revengers Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/10/series-152-anilist-142853-122126-4384331c.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/8d6337dc7820e2c3.png",
+   "updated": 1734038148,
+   "batch": 1,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Meski sudah berkali-kali melompat waktu, Takemichi Hanagaki tetap gagal menyelamatkan Hinata Tachibana, cinta pertamanya, dari kematian di masa kini. Dihantui duka dan rasa bersalah, ia juga harus menghadapi konsekuensi dari Tokyo Manji yang berubah menjadi kerajaan kriminal akibat campur tangannya sendiri. Geng yang dulu dipimpin Mikey dengan cita-cita mulia kini jatuh ke tangan Tetta Kisaki, membuat tujuan awal mereka perlahan terkikis.\n\nSaat harapan nyaris habis, Takemichi kembali ke masa lalu untuk menyelidiki Black Dragon, geng motor rival yang jejaknya terkait dengan nasib Hinata. Di sana ia bertemu Hakkai Shiba, anggota Toman yang hidup di bawah bayang-bayang kakaknya, Taiju, sosok kejam yang menguasai Black Dragon dengan tangan besi. Dengan Chifuyu di sisinya, Takemichi berusaha mengurai takdir para anggota Black Dragon demi membuka jalan menuju masa depan yang lebih baik bagi orang-orang yang ia sayangi.",
+   "score": "7.5",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 08, 2023",
+   "genre": [
+    "Action",
+    "Drama",
+    "Shounen",
+    "Supernatural",
+    "Time Travel"
+   ],
+   "titleAlt": {
+    "english": "Tokyo Revengers Season 2",
+    "native": "東京リベンジャーズ 聖夜決戦編",
+    "romaji": "Tokyo Revengers: Seiya Kessen-hen"
+   },
+   "titleSynonyms": [
+    "Tokyo Revengers: Christmas Showdown",
+    "Os Vingadores de Tóquio",
+    "Tokrev Season 2",
+    "Tokyo Revengers S2"
+   ],
+   "relations": [
+    {
+     "id": 102988,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 120120,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 162529,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 163329,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "wXvnmUg8I0M",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/wXvnmUg8I0M/hqdefault.jpg"
+   },
+   "color": "#d6431a",
+   "total_episode": 13,
+   "episodes": null,
+   "rank": 21,
+   "watchers": 6740,
+   "watchers_today": 784,
+   "views": 8205,
+   "views_today": 993
+  },
+  {
+   "id": 154253,
+   "url": "koori-jouheki-s2-sub-indo",
+   "judul": "Koori no Jouheki Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1859/158835l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/7064d023dc7337b0.png",
+   "updated": 1796323144,
+   "batch": 0,
+   "studio": "Studio KAI",
+   "sinopsis": "Kondisi balik musim f dinding kastil es.",
+   "score": "8.3",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "01 Oktober 2026",
+   "genre": [
+    "Drama",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 186497,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 166742,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 22,
+   "watchers": 6930,
+   "watchers_today": 471,
+   "views": 8782,
+   "views_today": 571
+  },
+  {
+   "id": 148932,
+   "url": "idaman-polsek-season-3-(tokyo-revengers-season-3)",
+   "judul": "Idaman Polsek Season 3 (Tokyo Revengers Season 3)",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/04/series-148932-anilist-163329-212750-90cb7abd.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/7c3de849d5271c2f.png",
+   "updated": 1734014886,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Takemichi kembali ke masa lalu setelah melihat masa depan di mana Toman hancur akibat jalan pikir Mikey yang kian menyimpang. Bertekad tak mengulang tragedi yang sama, ia memilih untuk menjadi lebih kuat demi menghentikan rencana Kisaki sebelum semuanya terlambat.\n\nDi saat yang sama, sebuah geng misterius dari Yokohama bernama Tenjiku mulai menggulingkan divisi-divisi Toman satu per satu, dengan ambisi menghancurkan seluruh geng di Jepang dan menjadi yang terkuat. Meski Kisaki telah dilarang, ia ternyata masih bergerak dalam bayang-bayang, menyiapkan sesuatu yang mengancam Toman dari dalam dan luar.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 4, 2023",
+   "genre": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "titleAlt": {
+    "english": "Tokyo Revengers Season 2 Part 2",
+    "native": "東京リベンジャーズ 天竺編",
+    "romaji": "Tokyo Revengers: Tenjiku-hen"
+   },
+   "titleSynonyms": [
+    "Tokyo Revengers: Tenjiku Arc",
+    "Tokyo Revengers Season 3",
+    "Tokrev Season 3",
+    "Tokyo Revengers S3"
+   ],
+   "relations": [
+    {
+     "id": 102988,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 142853,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 178083,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "OTlNyYfkM1s",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/OTlNyYfkM1s/hqdefault.jpg"
+   },
+   "color": "#d65d1a",
+   "total_episode": 13,
+   "episodes": null,
+   "rank": 23,
+   "watchers": 6621,
+   "watchers_today": 739,
+   "views": 7797,
+   "views_today": 864
+  },
+  {
+   "id": 154263,
+   "url": "kashita-evo-barai-choushuu-sub-indo",
+   "judul": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-duq4XpZP8TU3.jpg",
+   "image_loading": "N/A",
+   "updated": 1796498645,
+   "batch": 0,
+   "studio": "SynergySP",
+   "sinopsis": "Dalam dunia pedang dan sihir ala RPG, satu hal yang tak pernah cukup jumlahnya adalah *magic point* (MP)! Baik untuk melancarkan mantra, teknik, maupun memamerkan kemampuan luar biasa, kamu harus menggunakan poin-poin tersebut untuk menghasilkan serangan yang mematikan. Namun, bagaimana jika persediaanmu habis?\r\n\r\nLent adalah anggota kelompok petualang yang sedang naik daun bernama \"Skypiercers\". Berkat *Gift* (bakat unik) miliknya, ia mampu meminjamkan sihir dalam jumlah besar kepada orang lain. Kehabisan MP? Bukan masalah selama ada Lent! Sayangnya, kini setelah rekan-rekannya tumbuh menjadi pahlawan hebat (berkat kemampuannya), kegunaannya justru mulai dipertanyakan. Lent pun murka setelah didepak dari kelompok itu... sampai akhirnya ia menemukan kekuatan tersembunyi dalam *Gift* miliknya. Kini, ditemani oleh rekan peri yang imut namun licik, ia bertekad merebut kembali setiap tetes sihir yang pernah ia berikan kepada mantan kelompoknya—lengkap dengan bunganya!",
+   "score": "6.11",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "04 Oktober 2026",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 202228,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 24,
+   "watchers": 6074,
+   "watchers_today": 431,
+   "views": 7238,
+   "views_today": 508
+  },
+  {
+   "id": 150340,
+   "url": "ore-dake-level-up-na-ken-season-2-arise-from-the-shadow",
+   "judul": "Solo Leveling Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1448/147351.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/382270e6ea82c8e7.png",
+   "updated": 1743985281,
+   "batch": 0,
+   "studio": "A-1 Pictures",
+   "sinopsis": "Sung Jin-Woo, yang dijuluki sebagai pemburu terlemah di seluruh umat manusia, semakin kuat dari hari ke hari dengan kekuatan supernatural yang dimilikinya. Namun, menyembunyikan kemampuannya menjadi lebih sulit karena insiden terkait ruang bawah tanah menumpuk di sekitarnya.\r\n\r\nKetika Jin-Woo dan beberapa pemburu peringkat rendah lainnya menjadi satu-satunya yang selamat dari ruang bawah tanah yang ternyata menjadi tantangan yang lebih besar dari yang diperkirakan sebelumnya, ia menarik perhatian sekali lagi, dan serikat pemburu semakin tertarik padanya. Sementara itu, seorang pemburu aneh yang telah hilang selama sepuluh tahun kembali dengan peringatan mengerikan tentang peristiwa bencana yang akan datang. Saat malapetaka semakin dekat, Jin-Woo harus terus naik level untuk memastikan tidak ada yang menghentikannya mencapai tujuan utamanya menyelamatkan nyawa ibunya.",
+   "score": "8.85",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Jan 5, 2025",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 13,
+   "episodes": null,
+   "rank": 25,
+   "watchers": 6280,
+   "watchers_today": 891,
+   "views": 7605,
+   "views_today": 1067
+  },
+  {
+   "id": 193,
+   "url": "hunter-x-subtitle-indonesia/",
+   "judul": "Hunter x Hunter",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/12/series-193-anilist-136-142318-53d2a6ff.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/95cd088e6c06548f.png",
+   "updated": 1734042820,
+   "batch": 2,
+   "studio": "Madhouse",
+   "sinopsis": "Seorang Hunter adalah petualang elit yang menjelajahi dunia untuk menjalankan misi-misi berbahaya, mulai dari memburu penjahat hingga menelusuri wilayah tak terpetakan demi harta yang hilang. Gon, bocah ceria yang telah lama ditinggal ayahnya, percaya bahwa sang ayah menghilang karena memilih jalan sebagai Hunter. Bertekad menemukan jawabannya, Gon pun memutuskan mengikuti jejak yang sama, berharap suatu hari bisa bertemu kembali.\n\nSaat usianya menginjak 12 tahun, Gon meninggalkan kampung halaman untuk mengikuti Ujian Hunter, seleksi legendaris dengan tingkat kelulusan rendah dan risiko nyawa yang tinggi. Di tengah rangkaian ujian yang kejam, ia bertemu Kurapika yang dibakar dendam, Leorio yang bercita-cita menjadi dokter, dan Killua, mantan pembunuh bayaran yang sulit ditebak. Dari sinilah perjalanan mereka dimulai, ditempa oleh tantangan demi tantangan dalam dunia Hunter yang penuh ancaman.",
+   "score": "8.2",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 2, 2011",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen",
+    "Super Power"
+   ],
+   "titleAlt": {
+    "english": "Hunter x Hunter",
+    "native": "HUNTER×HUNTER",
+    "romaji": "HUNTER×HUNTER"
+   },
+   "titleSynonyms": [
+    "ハンターxハンター",
+    "HxH",
+    "全职猎人",
+    "القناص"
+   ],
+   "relations": [
+    {
+     "id": 137,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 30026,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 10189,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 11061,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "#e4ae5d",
+   "total_episode": 148,
+   "episodes": null,
+   "rank": 26,
+   "watchers": 6158,
+   "watchers_today": 745,
+   "views": 7341,
+   "views_today": 910
+  },
+  {
+   "id": 363,
+   "url": "shingekyo-subtitle-indonesia/",
+   "judul": "Shingeki no Kyojin",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/08/series-363-anilist-16498-165556-543718c8.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/840548a894905ace.png",
+   "updated": 1734048504,
+   "batch": 1,
+   "studio": "Wit Studio",
+   "sinopsis": "Berabad-abad lalu, umat manusia nyaris punah akibat para Titan, makhluk raksasa yang tampak tanpa akal, namun memburu dan melahap manusia seolah demi kesenangan semata. Sisa manusia yang bertahan hidup pun mengurung diri di balik tembok-tembok menjulang, lebih tinggi dari Titan mana pun, menciptakan kota yang terasa aman dari ancaman di luar sana.\n\nNamun setelah lebih dari 100 tahun tanpa serangan, ketenangan itu runtuh seketika ketika sebuah Titan kolosal muncul tiba-tiba dan menghancurkan pertahanan kota. Eren dan saudari angkatnya, Mikasa, menyaksikan mimpi buruk saat Titan-Titan lain membanjiri jalanan. Di tengah kekacauan yang tak terbayangkan, Eren menyalakan sumpah: membasmi semua Titan dan menuntut balas demi seluruh umat manusia.",
+   "score": "8.5",
+   "type": "BD",
+   "status": "Completed",
+   "rilis": "Apr 7, 2013",
+   "genre": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Military",
+    "Shounen",
+    "Super Power"
+   ],
+   "titleAlt": {
+    "english": "Attack on Titan",
+    "native": "進撃の巨人",
+    "romaji": "Shingeki no Kyojin"
+   },
+   "titleSynonyms": [
+    "SnK",
+    "AoT",
+    "Ataque a los Titanes",
+    "Ataque dos Titãs",
+    "L'Attacco dei Giganti",
+    "מתקפת הטיטאנים",
+    "进击的巨人",
+    "L’Attaque des Titans",
+    "الهجوم على العمالقة",
+    "ผ่าพิภพไททัน",
+    "حمله به تایتان",
+    "Ataque de Titãs",
+    "Atak Tytanów",
+    "Атака титанов"
+   ],
+   "relations": [
+    {
+     "id": 53390,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 20691,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 20692,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 20958,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 21281,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 18397,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 119113,
+     "relationType": "SUMMARY"
+    },
+    {
+     "id": 20811,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 99634,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 19391,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 143391,
+     "relationType": "CHARACTER"
+    }
+   ],
+   "trailer": {
+    "id": "LHtdKWJdif4\t",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/LHtdKWJdif4\t/hqdefault.jpg"
+   },
+   "color": "#f1a143",
+   "total_episode": 25,
+   "episodes": null,
+   "rank": 27,
+   "watchers": 5922,
+   "watchers_today": 666,
+   "views": 7210,
+   "views_today": 818
+  },
+  {
+   "id": 148961,
+   "url": "shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su",
+   "judul": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/05/06/series-148961-anilist-151970-094449-297643d5.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/26dcf287b6c9e273.jpg",
+   "updated": 1741082502,
+   "batch": 0,
+   "studio": "C2C",
+   "sinopsis": "“Sudah lama nggak main game yang nggak ampas?” Di masa depan dekat, game berbasis layar dianggap retro, sementara yang tak mampu mengejar teknologi VR terkini langsung dicap “game ampas”. Di tengah banjir game seperti itu, muncul para “pemburu game ampas” yang mengabdikan diri untuk menamatkannya, dan Rakuro Hizutome adalah salah satu yang terkuat.\n\nKali ini, Rakuro memilih tantangan yang berbanding terbalik dengan spesialisasinya: Shangri-La Frontier, game kelas dewa dengan tiga puluh juta pemain. Di dunia online yang luas, ia bertemu kawan sepermainan, menghadapi rival, dan menapaki petualangan yang perlahan mengubah nasibnya, juga para pemain lain. Kisah petualangan game terbaik dari sang jagoan “game ampas” pun dimulai.",
+   "score": "8.0",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 1, 2023",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "titleAlt": {
+    "english": "Shangri-La Frontier",
+    "native": "シャングリラ・フロンティア",
+    "romaji": "Shangri-La Frontier"
+   },
+   "titleSynonyms": [
+    "ShanFro",
+    "シャンフロ",
+    "シャングリラ・フロンティア〜クソゲーハンター, 神ゲーに挑まんとす〜",
+    "Shangri-La Frontier: Kusoge Hunter, Kami ge ni Idoman to su",
+    "SHANGRI-LA FRONTIER ～เมื่อนักล่าเกมขยะท้าสู้ในเกมเทพ～",
+    "Рубеж Шангри-Ла",
+    "Thợ săn Game rác thách thức Game cấp Thánh"
+   ],
+   "relations": [
+    {
+     "id": 122063,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 169750,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 176508,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "trailer": {
+    "id": "ZMpfkJiQrGg",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/ZMpfkJiQrGg/hqdefault.jpg"
+   },
+   "color": "#5da1e4",
+   "total_episode": 25,
+   "episodes": null,
+   "rank": 28,
+   "watchers": 5924,
+   "watchers_today": 579,
+   "views": 7167,
+   "views_today": 692
+  },
+  {
+   "id": 154267,
+   "url": "aoashi-s2-sub-indo",
+   "judul": "Aoashi Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1295/158726.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/4ebcfd2fe219ebf0.png",
+   "updated": 1796554084,
+   "batch": 0,
+   "studio": "TMS Entertainment",
+   "sinopsis": "Berkat performa permainannya, Aoi Ashito kini berhasil masuk ke Tim A, namun ia segera kewalahan menghadapi kenyataan baru yang keras. Di tengah para pemain elite seperti Kuribayashi dan Akutsu, sesi latihan pun berlangsung tanpa ampun, sama beratnya dengan pertandingan sesungguhnya. Di ajang U-18 Premier League yang dipenuhi talenta hebat ini, Ashito harus berkembang atau hancur lebur jika ia ingin mendapatkan pengakuan.",
+   "score": "7.41",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "04 Oktober 2026",
+   "genre": [
+    "Sports"
+   ],
+   "relations": [
+    {
+     "id": 107279,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 134732,
+     "relationType": "PREQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 29,
+   "watchers": 5200,
+   "watchers_today": 462,
+   "views": 6283,
+   "views_today": 575
+  },
+  {
+   "id": 444,
+   "url": "nanatsu-no-taizai-subtitle-indonesia/",
+   "judul": "Nanatsu no Taizai",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/03/17/series-444-anilist-20789-120310-a2437401.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/dc8d903710e2658d.png",
+   "updated": 1742020566,
+   "batch": 1,
+   "studio": "A-1 Pictures",
+   "sinopsis": "Setelah dituduh berusaha menggulingkan kerajaan, kelompok prajurit paling ditakuti, Seven Deadly Sins, diusir dan lenyap dari peredaran. Namun Putri Elizabeth menemukan kebenaran yang terlambat: mereka dijebak oleh penjaga kerajaan, Holy Knights, yang kemudian merebut kekuasaan dan membuat negeri jatuh ke dalam cengkeraman mereka.\n\nDalam pelarian, Elizabeth bertekad mencari Seven Deadly Sins demi merebut kembali kerajaannya. Tapi Sins pertama yang ia temui justru Meliodas, pemilik kedai kecil yang ditemani babi bisa bicara, tanpa pedang sungguhan dan jauh dari sosok legenda. Benarkah kekuatan Seven Deadly Sins selama ini hanya dibesar-besarkan, atau ada sesuatu yang lebih dari yang terlihat?",
+   "score": "7.3",
+   "type": "BD",
+   "status": "Completed",
+   "rilis": "Oct 5, 2014",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "titleAlt": {
+    "english": "The Seven Deadly Sins",
+    "native": "七つの大罪",
+    "romaji": "Nanatsu no Taizai"
+   },
+   "titleSynonyms": [
+    "七大罪",
+    "ศึกตำนาน 7 อัศวิน",
+    "7DS",
+    "Семь смертных грехов"
+   ],
+   "relations": [
+    {
+     "id": 74485,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21104,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 21385,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 141352,
+     "relationType": "SPIN_OFF"
+    }
+   ],
+   "trailer": {
+    "id": "wxcvbL6o55M",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/wxcvbL6o55M/hqdefault.jpg"
+   },
+   "color": "#e4861a",
+   "total_episode": 26,
+   "episodes": null,
+   "rank": 30,
+   "watchers": 5109,
+   "watchers_today": 570,
+   "views": 6185,
+   "views_today": 704
+  }
+ ],
+ "timestamp": 1796830551,
+ "_note": "diambil ulang utuh 2026-12-09 (aturan sampel baru): 30 item (limit=100), tanpa potongan dan tanpa penyamaran"
+}

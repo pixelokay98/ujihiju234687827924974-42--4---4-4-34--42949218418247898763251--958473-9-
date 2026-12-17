@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_manage_widgets",
+ "message": "Maaf, Anda tidak diizinkan mengelola widget pada situs berikut.",
+ "data": {
+  "status": 401
+ }
+}

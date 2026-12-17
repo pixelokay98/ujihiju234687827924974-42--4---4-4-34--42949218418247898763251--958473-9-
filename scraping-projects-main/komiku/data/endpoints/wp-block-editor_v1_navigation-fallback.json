@@ -1,0 +1,7 @@
+{
+ "code": "rest_cannot_create",
+ "message": "Maaf, Anda tidak diizinkan membuat Menu Navigasi sebagai pengguna ini.",
+ "data": {
+  "status": 401
+ }
+}

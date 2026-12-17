@@ -1,0 +1,1690 @@
+{
+  "created": "2026-12-09T02:44:55.686Z",
+  "count": 358609,
+  "offset": 0,
+  "labels": [
+    {
+      "id": "157afde4-4bf5-4039-8ad2-5a15acc85176",
+      "type": "Production",
+      "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+      "score": 100,
+      "name": "[no label]",
+      "sort-name": "[no label]",
+      "disambiguation": "Special purpose label – white labels, self-published releases and other “no label” releases",
+      "country": "XW",
+      "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "SOFY",
+          "name": "SOFY",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2023",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2023",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "All The Rage Records",
+          "name": "All The Rage Records",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "3596945 Recordings DK",
+          "name": "3596945 Recordings DK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "No Label",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "No Label",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Self Released",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Self Released",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Doctrus Music",
+          "name": "Doctrus Music",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "монеточка",
+          "name": "монеточка",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "milxnake",
+          "name": "milxnake",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "3208737 Records DK",
+          "name": "3208737 Records DK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Various Artists",
+          "name": "Various Artists",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Not On Label",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Not On Label",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[nėra leidyklos]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[nėra leidyklos]",
+          "locale": "lt",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "self-issued",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "self-issued",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Eigenverlag",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Eigenverlag",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Records DK",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Records DK",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2021",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2021",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "INDIPENDANT",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "INDIPENDANT",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Independente",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Independente",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Self-release",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Self-release",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2024",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2024",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "None",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "None",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2022",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2022",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Independent",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Independent",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2019",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2019",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Indie",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Indie",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "blank",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "blank",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[none]",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "[none]",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "auto-release",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "auto-release",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "5511289 Records DK",
+          "name": "5511289 Records DK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "1381607 Records DK",
+          "name": "1381607 Records DK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Autoedición",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Autoedición",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Not On A Lebel",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Not On A Lebel",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "DistroKid",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "DistroKid",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Independant release",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Independant release",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Eigenvertrieb",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Eigenvertrieb",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Self-released",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Self-released",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "self issued",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "self issued",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Demo",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Demo",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Auto production",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Auto production",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Self Digital",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Self Digital",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Independiente",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Independiente",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "No One Label",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "No One Label",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Unsigned",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Unsigned",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "white label",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "white label",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Self Release",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Self Release",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Autoeditado",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Autoeditado",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "D.I.Y.",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "D.I.Y.",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Not On Label (Self-released)",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Not On Label (Self-released)",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Auto-Edición",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Auto-Edición",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2026",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2026",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[nolabel]",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "[nolabel]",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[nėra leidybinės kompanijos]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[nėra leidybinės kompanijos]",
+          "locale": "lt",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Indepandant",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Indepandant",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[ilma plaadifirmata]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[ilma plaadifirmata]",
+          "locale": "et",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "self",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "self",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "autoprod.",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "autoprod.",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "N/A",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "N/A",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "independent release",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "independent release",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Autoproduit",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Autoproduit",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2025",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2025",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "но лабел",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "но лабел",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RecordsDK",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "RecordsDK",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "samizdat",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[самиздат]",
+          "locale": "ru",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Auto-Product",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Auto-Product",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "P2020",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "P2020",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[nėra įrašų kompanijos]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[nėra įrašų kompanijos]",
+          "locale": "lt",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ei levymerkkiä",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[ei levymerkkiä]",
+          "locale": "fi",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[nada]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[nada]",
+          "locale": "es",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[レーベルなし]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[レーベルなし]",
+          "locale": "ja",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[geen platenmaatschappij]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[geen platenmaatschappij]",
+          "locale": "nl",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[no label]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[no label]",
+          "locale": "en",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "[puudub]",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "[puudub]",
+          "locale": "et",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 0,
+          "name": "rock"
+        },
+        {
+          "count": 0,
+          "name": "classical"
+        },
+        {
+          "count": 0,
+          "name": "noise"
+        },
+        {
+          "count": 0,
+          "name": "hardcore"
+        },
+        {
+          "count": -1,
+          "name": "fixme"
+        },
+        {
+          "count": 0,
+          "name": "house"
+        },
+        {
+          "count": 0,
+          "name": "punk"
+        },
+        {
+          "count": 0,
+          "name": "metal"
+        },
+        {
+          "count": -1,
+          "name": "indie"
+        },
+        {
+          "count": 0,
+          "name": "compilation"
+        },
+        {
+          "count": 0,
+          "name": "experimental rock"
+        },
+        {
+          "count": 0,
+          "name": "gabber"
+        },
+        {
+          "count": 0,
+          "name": "atlanta"
+        },
+        {
+          "count": 0,
+          "name": "georgia"
+        },
+        {
+          "count": 0,
+          "name": "travis"
+        },
+        {
+          "count": 0,
+          "name": "sonic youth"
+        },
+        {
+          "count": 0,
+          "name": "ultraviolet"
+        },
+        {
+          "count": 23,
+          "name": "special purpose label"
+        },
+        {
+          "count": 0,
+          "name": "rock 'n' roll"
+        },
+        {
+          "count": 0,
+          "name": "house music"
+        },
+        {
+          "count": 0,
+          "name": "hero rhymes with zero"
+        },
+        {
+          "count": 0,
+          "name": "trap"
+        },
+        {
+          "count": 0,
+          "name": "cloud rap"
+        },
+        {
+          "count": 0,
+          "name": "afrobeats"
+        },
+        {
+          "count": 0,
+          "name": "d-extreme"
+        },
+        {
+          "count": 0,
+          "name": "xtreme"
+        },
+        {
+          "count": -1,
+          "name": "_edit"
+        },
+        {
+          "count": 0,
+          "name": "afro fusion"
+        },
+        {
+          "count": 0,
+          "name": "feu follet productions"
+        },
+        {
+          "count": 0,
+          "name": "turboplug"
+        },
+        {
+          "count": 15,
+          "name": "special purpose"
+        },
+        {
+          "count": 0,
+          "name": "lefa22"
+        },
+        {
+          "count": 0,
+          "name": "djkarkiro"
+        },
+        {
+          "count": 0,
+          "name": "travis errol howard"
+        },
+        {
+          "count": 0,
+          "name": "travis.app"
+        },
+        {
+          "count": 0,
+          "name": "@travis1travis1"
+        },
+        {
+          "count": 0,
+          "name": "travis1travis1"
+        },
+        {
+          "count": 0,
+          "name": "extravert"
+        },
+        {
+          "count": 0,
+          "name": "traverse"
+        },
+        {
+          "count": 0,
+          "name": "extravagant"
+        },
+        {
+          "count": 0,
+          "name": "trav ave"
+        },
+        {
+          "count": 0,
+          "name": "travenue avenue"
+        },
+        {
+          "count": 0,
+          "name": "travatar"
+        },
+        {
+          "count": 0,
+          "name": "travrizz"
+        },
+        {
+          "count": 0,
+          "name": "attravtive"
+        },
+        {
+          "count": 0,
+          "name": "travis howard"
+        },
+        {
+          "count": 0,
+          "name": "travis is the highest power ever"
+        },
+        {
+          "count": 0,
+          "name": "travigate"
+        },
+        {
+          "count": 0,
+          "name": "autocracy"
+        },
+        {
+          "count": 0,
+          "name": "travi$"
+        },
+        {
+          "count": 0,
+          "name": "ultraviolent"
+        },
+        {
+          "count": 0,
+          "name": "travis record label"
+        },
+        {
+          "count": 0,
+          "name": "trav how"
+        },
+        {
+          "count": 0,
+          "name": "traversal"
+        },
+        {
+          "count": 0,
+          "name": "630 travis st nw"
+        },
+        {
+          "count": 0,
+          "name": "trap music museum"
+        },
+        {
+          "count": 0,
+          "name": "_fix"
+        },
+        {
+          "count": 0,
+          "name": "also record"
+        },
+        {
+          "count": 0,
+          "name": "dirty rock records kevin joseph keene dirty rock productions dirty rock publishing the woods milk carton girl - deluxe edition debut single from the 16 song album.\"indiscernible creatures\""
+        },
+        {
+          "count": 0,
+          "name": "арктида"
+        }
+      ]
+    },
+    {
+      "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "score": 82,
+      "name": "Columbia",
+      "sort-name": "Columbia",
+      "label-code": 162,
+      "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+      "country": "US",
+      "area": {
+        "id": "489ce91b-6658-3307-9877-795b68554c98",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United States",
+        "sort-name": "United States",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1887",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Columbia/Sony Music Entertainment (Germany) GmbH & Co. KG",
+          "name": "Columbia/Sony Music Entertainment (Germany) GmbH & Co. KG",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Columbia Records",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "Columbia Records",
+          "locale": "en",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Columbia US",
+          "name": "Columbia US",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 2,
+          "name": "rock"
+        },
+        {
+          "count": 2,
+          "name": "alternative rock"
+        },
+        {
+          "count": 1,
+          "name": "american"
+        },
+        {
+          "count": 1,
+          "name": "hip hop"
+        },
+        {
+          "count": 2,
+          "name": "usa"
+        },
+        {
+          "count": 2,
+          "name": "indie rock"
+        },
+        {
+          "count": 1,
+          "name": "folk rock"
+        },
+        {
+          "count": 2,
+          "name": "psychedelic rock"
+        },
+        {
+          "count": 1,
+          "name": "américain"
+        },
+        {
+          "count": 1,
+          "name": "heartland rock"
+        },
+        {
+          "count": 1,
+          "name": "live"
+        },
+        {
+          "count": 2,
+          "name": "sony"
+        },
+        {
+          "count": 2,
+          "name": "smec"
+        },
+        {
+          "count": 1,
+          "name": "clean up"
+        },
+        {
+          "count": 2,
+          "name": "discogs dump"
+        }
+      ]
+    },
+    {
+      "id": "ce24ab18-1bd6-4293-a486-546d13d6a5e2",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "score": 79,
+      "name": "Polydor",
+      "sort-name": "Polydor",
+      "label-code": 309,
+      "isnis": [
+        "0000000106750994"
+      ],
+      "disambiguation": "British label, see annotation",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1913-04-02",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Universal Music Division Polydor",
+          "name": "Universal Music Division Polydor",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor France",
+          "name": "Polydor France",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor International GmbH",
+          "name": "Polydor International GmbH",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Universal Music Domestic Division",
+          "name": "Universal Music Domestic Division",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Ltd",
+          "name": "Polydor Ltd",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Ltd. UK",
+          "name": "Polydor Ltd. UK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Germany",
+          "name": "Polydor Germany",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Canada",
+          "name": "Polydor Canada",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Universal Music Division Polydor France",
+          "name": "Universal Music Division Polydor France",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Records",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "Polydor Records",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor Ireland",
+          "name": "Polydor Ireland",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor US",
+          "name": "Polydor US",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Polydor UK",
+          "name": "Polydor UK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 4,
+          "name": "pop"
+        },
+        {
+          "count": 2,
+          "name": "alternative rock"
+        },
+        {
+          "count": 1,
+          "name": "dance"
+        },
+        {
+          "count": 0,
+          "name": "new wave"
+        },
+        {
+          "count": 1,
+          "name": "francophone"
+        },
+        {
+          "count": 0,
+          "name": "chanson française"
+        },
+        {
+          "count": 1,
+          "name": "hip hop"
+        },
+        {
+          "count": 1,
+          "name": "remix"
+        },
+        {
+          "count": 1,
+          "name": "schlager"
+        },
+        {
+          "count": 0,
+          "name": "psychedelic"
+        },
+        {
+          "count": 1,
+          "name": "tech house"
+        },
+        {
+          "count": 1,
+          "name": "pop rock"
+        },
+        {
+          "count": 1,
+          "name": "chanson"
+        },
+        {
+          "count": 1,
+          "name": "live"
+        },
+        {
+          "count": 2,
+          "name": "new rave"
+        },
+        {
+          "count": 1,
+          "name": "r&b"
+        }
+      ]
+    },
+    {
+      "id": "c029628b-6633-439e-bcee-ed02e8a338f7",
+      "type": "Original Production",
+      "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+      "score": 78,
+      "name": "EMI",
+      "sort-name": "EMI",
+      "label-code": 542,
+      "isnis": [
+        "000000010093264X"
+      ],
+      "disambiguation": "EMI Records, or EMI Music only if there is no other imprint",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1972",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "EMI Records",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "EMI Records",
+          "locale": "en",
+          "type": "Label name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "EMI 100",
+          "name": "EMI 100",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "EMI",
+          "name": "EMI",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "EMI Records (UK)",
+          "name": "EMI Records (UK)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "EMI UK",
+          "name": "EMI UK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "EMI Recorded Music Australia Pty Ltd",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "EMI Recorded Music Australia Pty Ltd",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 2,
+          "name": "post-rock"
+        },
+        {
+          "count": 2,
+          "name": "pop"
+        },
+        {
+          "count": 0,
+          "name": "british"
+        },
+        {
+          "count": 2,
+          "name": "uk"
+        },
+        {
+          "count": 0,
+          "name": "britannique"
+        },
+        {
+          "count": 0,
+          "name": "la musique comme vous ne l avez jamais écoutée"
+        },
+        {
+          "count": 0,
+          "name": "english"
+        },
+        {
+          "count": 0,
+          "name": "emi 7253"
+        },
+        {
+          "count": 0,
+          "name": "clean up"
+        },
+        {
+          "count": 0,
+          "name": "discogs dump"
+        },
+        {
+          "count": 1,
+          "name": "christy"
+        }
+      ]
+    },
+    {
+      "id": "1ca5ed29-e00b-4ea5-b817-0bcca0e04946",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "score": 78,
+      "name": "RCA",
+      "sort-name": "RCA",
+      "label-code": 316,
+      "disambiguation": "RCA Records: simple ‘RCA’ or ‘RCA’ with lightning bolt in circle",
+      "country": "US",
+      "area": {
+        "id": "489ce91b-6658-3307-9877-795b68554c98",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United States",
+        "sort-name": "United States",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1901-10-03",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "RCA France",
+          "name": "RCA France",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Recordings",
+          "name": "RCA Recordings",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Schallplatten GmbH",
+          "name": "RCA Schallplatten GmbH",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA",
+          "name": "RCA",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Records Label Group",
+          "name": "RCA Records Label Group",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Ltd. Australia and New Zealand",
+          "name": "RCA Ltd. Australia and New Zealand",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "The RCA Record Label",
+          "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+          "name": "The RCA Record Label",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA (UK)",
+          "name": "RCA (UK)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Records",
+          "name": "RCA Records",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA BV Holland",
+          "name": "RCA BV Holland",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Label Group",
+          "name": "RCA Label Group",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Records Label",
+          "name": "RCA Records Label",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA UK",
+          "name": "RCA UK",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "RCA Schallplatten",
+          "name": "RCA Schallplatten",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "The RCA Records Label",
+          "name": "The RCA Records Label",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "アールシーエー",
+          "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675",
+          "name": "RCA",
+          "locale": "ja",
+          "type": "Label name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 3,
+          "name": "rock"
+        },
+        {
+          "count": 2,
+          "name": "alternative rock"
+        },
+        {
+          "count": 2,
+          "name": "american"
+        },
+        {
+          "count": 2,
+          "name": "hip hop"
+        },
+        {
+          "count": 2,
+          "name": "usa"
+        },
+        {
+          "count": 2,
+          "name": "indie rock"
+        },
+        {
+          "count": 2,
+          "name": "celtic"
+        },
+        {
+          "count": 2,
+          "name": "alternative"
+        },
+        {
+          "count": 2,
+          "name": "soul"
+        },
+        {
+          "count": 2,
+          "name": "southern rock"
+        },
+        {
+          "count": 2,
+          "name": "américain"
+        },
+        {
+          "count": 2,
+          "name": "garage rock"
+        },
+        {
+          "count": 2,
+          "name": "celtic rock"
+        },
+        {
+          "count": 2,
+          "name": "celtique"
+        },
+        {
+          "count": 2,
+          "name": "eros"
+        }
+      ]
+    }
+  ]
+}

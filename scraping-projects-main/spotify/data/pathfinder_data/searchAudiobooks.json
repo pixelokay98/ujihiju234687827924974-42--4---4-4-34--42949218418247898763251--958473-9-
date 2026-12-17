@@ -1,0 +1,882 @@
+{
+ "data": {
+  "searchV2": {
+   "audiobooks": {
+    "items": [
+     {
+      "__typename": "AudiobookResponseWrapper",
+      "data": {
+       "__typename": "Audiobook",
+       "accessInfo": {
+        "accessExplanation": {
+         "__typename": "EngagementAccessExplanation"
+        },
+        "isUserMemberOfAtLeastOneGroup": false,
+        "signifier": {
+         "icon": null,
+         "text": ""
+        }
+       },
+       "authorsV2": [
+        {
+         "name": "Josie Macantire",
+         "uri": "spotify:author:7KmESwOOTakj0hYBUdNpZQ"
+        }
+       ],
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#966F48",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6766630000703bdbb451633d8e44c2a24f2b7b",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6766630000db5bdbb451633d8e44c2a24f2b7b",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab676663000022a8dbb451633d8e44c2a24f2b7b",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Author(s): Josie Macantire\nNarrator(s): Harper Reid\n\nAre you ready for it?  Look, if you're a Swiftie, you already know what it feels like to have her lyrics soundtrack your entire life. You've stayed up until midnight for album drops. You've analyzed music videos frame by frame. You've screamed the \"Cruel Summer\" bridge with thousands of strangers who instantly felt like family.  This audiobook is for you.  We're going deep into Taylor Swift's world with 101 facts that go way beyond the basics. We're talking about the red scarf, the cardigan, the significance of the number thirteen. From her earliest days writing songs to becoming the Mastermind behind the biggest tour in history, you'll hear stories that paint the full picture of the artist we love, all too well.  Then comes the real challenge: 101 trivia questions designed to test even the most dedicated superfan. Think you know everything about the teen popstar who became a global icon? We'll see about that. These questions cover her music, her acting, her friendships, and all those Easter eggs she loves hiding everywhere.  Perfect for road trips, Swiftie hangouts, or just proving you're the ultimate fan. Whether you've been here since the teardrops on her guitar or you joined during the Midnights era, this is your ultimate Taylor Swift quiz and trivia guide.  Turn the lights down low. Get comfortable. This is our place, we make the rules.  Let the games begin.",
+       "audiobookDuration": {
+        "totalMilliseconds": 8125671
+       },
+       "isPreRelease": false,
+       "mediaType": "AUDIO",
+       "name": "101 Facts About Taylor Swift: The Swiftie 101 Kid and Teen Friendly Facts and Trivia to Test Your Knowledge of Taylor Swift",
+       "publishDate": {
+        "isoString": "2026-02-23T00:00:00Z",
+        "precision": "MINUTE"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:092aV9AjtJIwz6tC6J1P9e",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 120,
+           "green": 184,
+           "red": 248
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 68,
+            "red": 124
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 36,
+            "red": 84
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 136,
+            "green": 194,
+            "red": 253
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 38,
+            "red": 87
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 39,
+            "green": 72,
+            "red": 125
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 136,
+            "green": 194,
+            "red": 253
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 76,
+            "green": 140,
+            "red": 201
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 50,
+            "green": 115,
+            "red": 174
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "AudiobookResponseWrapper",
+      "data": {
+       "__typename": "Audiobook",
+       "accessInfo": {
+        "accessExplanation": {
+         "__typename": "EngagementAccessExplanation"
+        },
+        "isUserMemberOfAtLeastOneGroup": false,
+        "signifier": {
+         "icon": null,
+         "text": ""
+        }
+       },
+       "authorsV2": [
+        {
+         "name": "Emily Yahr",
+         "uri": "spotify:author:1uP9YX3yPwyNQZshRE89sB"
+        }
+       ],
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#1B857B",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6766630000703bd6b9cb40f99114f061209ee5",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6766630000db5bd6b9cb40f99114f061209ee5",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab676663000022a8d6b9cb40f99114f061209ee5",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Author(s): Emily Yahr\nNarrator(s): Kate Coventry\n\n\u201cIt was so obvious she had something. You know, she was 13, and she had that sparkle. So much sparkle dust around her.\u201d \u2014Renee Bell, head of A&R at RCA RecordsMeet Taylor, 2003. She's a teen who came to Nashville with blisters on her fingers from learning to play a 12-string guitar. In every room she enters, she\u2019s the youngest person (by decades) and often the only woman. And if anyone asked if she could see herself becoming the biggest superstar on the planet, her answer probably would have been yes.Writing alongside industry veterans after school, Taylor Swift\u2019s songwriting ability set her apart. But her origins are more complex than a teen tapping into a new generation of country music fans. It\u2019s a story of taking risks, like walking away from powerhouse label RCA to strike out with an unknown, unfunded new label, and of trusting her instincts when no one else did.Washington Post reporter Emily Yahr pulls back the curtain on the country music industry\u2014from executives who said yes to Taylor (and those who regret saying no), to collaborators like Scott Borchetta, Nathan Chapman, and Liz Rose, to Nashville itself. Intimate and immersive, Yahr takes us to iconic locations like Music Row and The Bluebird Cafe, as well as to Hendersonville High and the Swifts\u2019 own lakefront house.Taylor Swift: The Debut Years tells the definitive origin story of today\u2019s biggest star, with never-before-published interviews. Taylor\u2019s decade in Nashville shaped her as a musician, and ultimately changed country music itself long after she left the genre.A Macmillan Audio production from St. Martin\u2019s Press",
+       "audiobookDuration": {
+        "totalMilliseconds": 39770409
+       },
+       "isPreRelease": false,
+       "mediaType": "AUDIO",
+       "name": "Taylor Swift: The Debut Years",
+       "publishDate": {
+        "isoString": "2026-10-06T00:00:00Z",
+        "precision": "MINUTE"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:25VIzgEOCUA1SLSaQ6rSfo",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 216,
+           "green": 232,
+           "red": 48
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 83,
+            "green": 93,
+            "red": 0
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 49,
+            "green": 57,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 209,
+            "green": 223,
+            "red": 118
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 52,
+            "green": 59,
+            "red": 0
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 85,
+            "green": 94,
+            "red": 43
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 209,
+            "green": 223,
+            "red": 118
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 156,
+            "green": 170,
+            "red": 0
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 130,
+            "green": 143,
+            "red": 0
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "AudiobookResponseWrapper",
+      "data": {
+       "__typename": "Audiobook",
+       "accessInfo": {
+        "accessExplanation": {
+         "__typename": "EngagementAccessExplanation"
+        },
+        "isUserMemberOfAtLeastOneGroup": false,
+        "signifier": {
+         "icon": null,
+         "text": ""
+        }
+       },
+       "authorsV2": [
+        {
+         "name": "Kirsten Anderson",
+         "uri": "spotify:author:7f8SBXpYD7XUw4f5rYbdPz"
+        },
+        {
+         "name": "Who HQ",
+         "uri": "spotify:author:2Y163dTucMueXDLaGHJHiU"
+        }
+       ],
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#D9336D",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6766630000703b4710c9cb022bee593c14045f",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6766630000db5b4710c9cb022bee593c14045f",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab676663000022a84710c9cb022bee593c14045f",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Author(s): Kirsten Anderson, Who HQ\nNarrator(s): Brittany Pressley\n\nLearn how a young girl who lived on a Christmas tree farm grew up to become one of the most celebrated musical artists of the twenty-first century\u00a0in this addition to the\u00a0#1 New York Times bestselling series.Taylor Swift always knew she wanted to be a country music artist, so at age thirteen, she convinced her parents to move their family out of Pennsylvania to Nashville.As a singer, songwriter, and guitarist, Taylor wrote songs about teenage heartbreak and fitting in with her peers, and she performed these and other tunes at open mic nights and karaoke events. Breaking into the music industry took longer than she expected because record executives thought there was no place in country music for her songs. But Taylor was fearless and proved them wrong.Since the release of her self-titled debut album in 2006, Taylor Swift has dominated the music charts, reinvented her sound, won numerous awards, shaken off public criticism, and spoken up for herself and others.\u00a0Whether you're a lifelong Swiftie or someone who just loves learning about musicians, this\u00a0enchanting book will teach you all about the experiences that helped Taylor Swift become the successful superstar many kids and adults looks up to.",
+       "audiobookDuration": {
+        "totalMilliseconds": 3438939
+       },
+       "isPreRelease": false,
+       "mediaType": "AUDIO",
+       "name": "Who Is Taylor Swift?",
+       "publishDate": {
+        "isoString": "2024-04-02T00:00:00Z",
+        "precision": "MINUTE"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:6H3opZHdk3pptYTHZ6PfeZ",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 183,
+           "green": 158,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 65,
+            "green": 0,
+            "red": 156
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 33,
+            "green": 0,
+            "red": 96
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 204,
+            "green": 187,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 35,
+            "green": 0,
+            "red": 100
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 70,
+            "green": 51,
+            "red": 146
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 204,
+            "green": 187,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 120,
+            "green": 56,
+            "red": 240
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 91,
+            "green": 0,
+            "red": 203
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "AudiobookResponseWrapper",
+      "data": {
+       "__typename": "Audiobook",
+       "accessInfo": {
+        "accessExplanation": {
+         "__typename": "EngagementAccessExplanation"
+        },
+        "isUserMemberOfAtLeastOneGroup": false,
+        "signifier": {
+         "icon": null,
+         "text": ""
+        }
+       },
+       "authorsV2": [
+        {
+         "name": "Olivia Levin",
+         "uri": "spotify:author:29ecp6wyoe8sHn3Ozo9tpq"
+        }
+       ],
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#587C83",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6766630000703b4c18c13a9ad43b86f03251b7",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6766630000db5b4c18c13a9ad43b86f03251b7",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab676663000022a84c18c13a9ad43b86f03251b7",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Author(s): Olivia Levin\nNarrator(s): Olivia Levin\n\nNEW YORK TIMES AND USA TODAY BESTSELLER  We've had the time of our lives as Swifties, and now that story\u2014full of boundless joy, unexpected friendships, cherished memories, and wild theories\u2014lives in this celebration of our fandom and the reason were all here: Taylor Swift.We all know how it started: A teenage girl from Pennsylvania moved to Nashville and rose to the top of the country music charts. In 2006, Taylor Swift\u2019s story began\u2014and with it, so did ours as Swifties. The Story of Us is a heartfelt journey through Swiftie history, capturing the evolution of a fandom that has stood the test of time. Told through the lens of personal experiences, this book chronicles the rise of a fandom that has remained fiercely loyal through every era. From calling radio stations to request \u201cTim McGraw,\u201d to those unforgettable moments on Tumblr when Taylor and fans felt like friends, to surviving the Ticketmaster war\u2014we\u2019ve been there. We\u2019ve learned life lessons, traded friendship bracelets, mastered time zone math to tune in to livestreams, and created a language only another Swiftie\u2014or Taylor herself\u2014could understand. But beyond all of these shared moments, what truly binds us is how Taylor\u2019s lyrics feel like they were written just for us\u2014like reflections of our own stories. This passionate and unique fandom has won awards and been intensely studied, but for the first time, fans can reminisce and celebrate what it means to be part of this life-changing community. A love letter written by a Swiftie for Swifties, The Story of Us ensures that our story will never be forgotten.",
+       "audiobookDuration": {
+        "totalMilliseconds": 20127418
+       },
+       "isPreRelease": false,
+       "mediaType": "AUDIO",
+       "name": "The Story of Us: How the Taylor Swift Fandom Changed Our Lives",
+       "publishDate": {
+        "isoString": "2026-04-14T00:00:00Z",
+        "precision": "MINUTE"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:03Ihai9GogOqGpkBkyQG80",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 202,
+           "green": 194,
+           "red": 152
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 89,
+            "red": 50
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 62,
+            "green": 55,
+            "red": 14
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 221,
+            "green": 213,
+            "red": 170
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 65,
+            "green": 58,
+            "red": 17
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 99,
+            "green": 92,
+            "red": 53
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 221,
+            "green": 213,
+            "red": 170
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 144,
+            "green": 136,
+            "red": 96
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 117,
+            "green": 109,
+            "red": 70
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "__typename": "AudiobookResponseWrapper",
+      "data": {
+       "__typename": "Audiobook",
+       "accessInfo": {
+        "accessExplanation": {
+         "__typename": "EngagementAccessExplanation"
+        },
+        "isUserMemberOfAtLeastOneGroup": false,
+        "signifier": {
+         "icon": null,
+         "text": ""
+        }
+       },
+       "authorsV2": [
+        {
+         "name": "Molly Black",
+         "uri": "spotify:author:0ZNcSCqCWT5BRQMFJFuViB"
+        }
+       ],
+       "coverArt": {
+        "extractedColors": {
+         "colorDark": {
+          "hex": "#E5282F",
+          "isFallback": false
+         }
+        },
+        "sources": [
+         {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab6766630000703bf43e171df48908ece121f734",
+          "width": 64
+         },
+         {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab6766630000db5bf43e171df48908ece121f734",
+          "width": 300
+         },
+         {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab676663000022a8f43e171df48908ece121f734",
+          "width": 640
+         }
+        ]
+       },
+       "description": "Author(s): Molly Black\nNarrator(s): Susan Marlowe\n\nBodies of young men are turning up, dressed unusually in gowns and posed like dolls. When a tarot reader offers FBI Special Agent Taylor Sage a clue to finding the diabolical serial killer, Taylor has no choice but to open her mind and follow the trail. What she encounters, though, is far more harrowing than anything she expected\u2014and may just change everything she thought she knew.  DON\u2019T LOOK is the debut novel in a new series by critically acclaimed and #1 bestselling mystery and suspense author Molly Black.  FBI Special Agent Taylor Sage has crossed the country and transferred to her dream job with the BAU at Quantico. With a new job, a new house, and her husband by her side, Taylor is ready to put the darkness of her past behind her: a sister who vanished when she was a teenager.  Taylor is ready for a fresh start. But when a tarot reader on the boardwalk offers an uncannily specific prediction about her next case, Taylor, ready to brush it off, is haunted by it\u2014and can\u2019t help noticing that it was accurate.  The BAU is stumped by this new serial killer, by the posed bodies, and it seems only Taylor can decode the riddle. But time is running out, and Taylor will have to use every tool at her disposal to save the next victim, whether she believes in it or not.   Might the tarot reader hold the key?  Or is she leading Taylor down a fatal dead end?  A complex psychological crime thriller full of twists and turns and packed with heart-pounding suspense, the TAYLOR SAGE mystery series will make you fall in love with a brilliant new female protagonist and keep you turning pages late into the night.  Books #2 and #3 in the series\u2014DON\u2019T BREATHE and DON\u2019T RUN\u2014are now also available.",
+       "audiobookDuration": {
+        "totalMilliseconds": 26632249
+       },
+       "isPreRelease": false,
+       "mediaType": "AUDIO",
+       "name": "Don\u2019t Look (A Taylor Sage FBI Suspense Thriller\u2014Book 1)",
+       "publishDate": {
+        "isoString": "2022-03-15T00:00:00Z",
+        "precision": "MINUTE"
+       },
+       "topics": {
+        "items": []
+       },
+       "uri": "spotify:show:5IyyWdhrUjDFP1atd6yfEw",
+       "visualIdentity": {
+        "squareCoverImage": {
+         "__typename": "VisualIdentityImage",
+         "extractedColorSet": {
+          "encoreBaseSetTextColor": {
+           "alpha": 255,
+           "blue": 152,
+           "green": 162,
+           "red": 255
+          },
+          "highContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 4,
+            "green": 0,
+            "red": 159
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 97
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 181,
+            "green": 189,
+            "red": 255
+           }
+          },
+          "higherContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 0,
+            "green": 0,
+            "red": 101
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 41,
+            "green": 52,
+            "red": 147
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 96,
+            "green": 215,
+            "red": 30
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 181,
+            "green": 189,
+            "red": 255
+           }
+          },
+          "minContrast": {
+           "backgroundBase": {
+            "alpha": 255,
+            "blue": 48,
+            "green": 40,
+            "red": 232
+           },
+           "backgroundTintedBase": {
+            "alpha": 255,
+            "blue": 8,
+            "green": 0,
+            "red": 187
+           },
+           "textBase": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textBrightAccent": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           },
+           "textSubdued": {
+            "alpha": 255,
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "pagingInfo": {
+     "limit": 5,
+     "nextOffset": 5
+    },
+    "totalCount": 414
+   },
+   "query": "Taylor Swift"
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "bbbedb29-83fa-fc2b-ecd4-144e08df1b9b/OTIW"
+   }
+  }
+ }
+}

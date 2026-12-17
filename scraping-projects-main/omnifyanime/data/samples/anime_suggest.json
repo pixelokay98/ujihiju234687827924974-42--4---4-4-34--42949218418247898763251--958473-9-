@@ -1,0 +1,64 @@
+{
+ "request": "GET /anime/suggest?q=naruto",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "68",
+  "x-ratelimit-reset": "1796823868"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "id": "naruto-sub-indo",
+    "title": "NARUTO",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/n9u1cG6FWaaLyt64h_R-5j_8dp0MfgvhgmL1w4QbOgHgJLfP4wQBCN0oEmSqkLfiTI2oL6RgoN3I0Iaufo58DNr1DBD-8jhIvxgqURSbW9QVRtqMZ57nLOCrMMNhnPlxR5oi4AXl-W2VEYBLfpkL9t9ROTRqZPZUcy2a2n42wNaGqNeg49c1dYCEy-KWSkwAYQvDa70Jtt88cwyR1_js0yrRp-MWeufHip4TCs14S1-c6g.png",
+    "type": "TV",
+    "rating": "8.0",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-shippuuden-sunny-side-battle-sub-indo",
+    "title": "NARUTO: Shippuuden - Sunny Side Battle!!!",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ZWYL-xCJBVhZF_yuIqlzjXn8B_vQtkjL-2UA9fFM8ThFZlwGFt0SVW-nVN-fvgJ1KJBWNTUYIEs2g8_yBMSsWNv0TPBSJY0WEQR9xOo5jd8TSe-L9LfRT6wVdXnF5-hW7pAAkk9oc0uTZYlfhhTsk2gzBU7xpEurDZY3A6i9-3PmSgBjXqSkqIO_RwGuINf0_Ta4ZyVE2aEQGngjpznC6a5w6zzWQtfxAbBAgfIOhs1DgD_0dg.png",
+    "type": "Special",
+    "rating": "7.6",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-sd-rock-lee-no-seishun-full-power-ninden-indo",
+    "title": "NARUTO SD Rock Lee no Seishun Full-Power Ninden",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/6UsBk4aI-mJZy_RNgdswkRCijPorOFzhZDUXkfJzNZ3qpUoh3uJx_7uA0Y7UVBHgxhgG3zQE0rbhRPhytuH-TO2jqwRiHOc_vKng4pwp_4pKlJrbWlLRT_8U9b06XjIE0yx_wPE-Y67yxVAflLF-5pkY2EMLRpJzDPc-7TsUJSxOtOO-HqZljs4G-ptIaVQkmHdnpXURUjm1AXe-a6f1dEXuZ9fozD3pRzq4EzwdC909DO3nZg.png",
+    "type": "TV",
+    "rating": "7.2",
+    "status": "Completed"
+   },
+   {
+    "id": "km-4777-naruto-honoo-no-chuunin-shiken-naruto-vs-konohamaru",
+    "title": "NARUTO: Honoo no Chuunin Shiken! Naruto vs Konohamaru!!",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/NhYwzbJLz0sMxTBHJorXfZlxVq9zUOrN1odeWFXRhwz1XvMrIvefppQiFxcf5urt57FuI4cF6DToN24gMgC7twuN2LTtfcRJTnqreKfnawyt-Rtk6d4HycFA5JQWqFEqqwTMIbQpL6KIQPV89_qmkV-IeZVrFm4krRIo6UAvJ5wOwqKGT9yMGrPCYOMMfulRRgqehKz-11L4AFvYMAEzlTDGOPOhovSY2eE54haiKH-DEsDAYQ.png",
+    "type": "Special",
+    "rating": "7.2"
+   },
+   {
+    "id": "km-4782-naruto-shippuuden-shippuu-konoha-gakuen-den",
+    "title": "Naruto: Shippuuden - Shippuu! \"Konoha Gakuen\" Den",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/mW9C2W1TObtFmNeAmuCvROiaxxAnBA5Ug398trgmjRRx5Bv9g6NKh3p6XUJGgZPtRhY4v8qsCjadENihFjQDZQPcvywkHAsT3kqXwu9na6s_VI8AHmtwIAp7iY2mvfok4F-16bc98pzQejwIoplvyLpA4K8wADU8zZL1PK_9D85Wic77gm7aZBuavClDjNaq5CO_6Y5go6VG8FISFXAuT3Emhfs2rJOieDpjtjm9X0LQ4I9MIyG1dcLu.png",
+    "type": "Special",
+    "rating": "7.1"
+   },
+   {
+    "id": "km-4783-naruto-x-ut",
+    "title": "NARUTO×UT",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/od4cszhreSVNpOGeXdMGWSGAs02K3fcVa1bYnl4iKmtZ3n7AhQvNYduEYzkfxLTiLXEcCFUjar-93-EDG7B6Ushd5ccC8DqZ_LFosnCFoZw1aKmoyYDBKH3y3RH_vnkutVqp2xY3m_G0pMYWvre0Wl66JU_hVePEcuudM4J60Hr_aX7ZKJYkzXjop4vkIgh0jnALUX4fHH1QN7O_fNHHu9a7_NUudZA.png",
+    "type": "OVA",
+    "rating": "7.3"
+   }
+  ]
+ }
+}

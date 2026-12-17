@@ -1,0 +1,427 @@
+{
+ "responseContext": {
+  "visitorData": "CgtmRGhPMHhzUEhhMCjIlMbYBjIKCgJVUxIEGgAgLA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "UCPC0L1d253x-KuMNwa05TpA"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "context",
+      "value": "channel_creator"
+     },
+     "... (5 items total)"
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "maxAgeSeconds": 300,
+  "responseId": "IhMIw5Kaosa3mAMVYtLnAx0dcCpM"
+ },
+ "contents": {
+  "singleColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "clickTrackingParams": "CA0Q8JMBGAEiEwjDkpqixreYAxVi0ucDHR1wKkzKAQSgho_u",
+       "browseEndpoint": {
+        "browseId": "UCPC0L1d253x-KuMNwa05TpA",
+        "params": "EghmZWF0dXJlZA%3D%3D"
+       }
+      },
+      "title": "Music",
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         "...",
+         "...",
+         "...",
+         "... (9 items total)"
+        ],
+        "trackingParams": "CA4Qui8iEwjDkpqixreYAxVi0ucDHR1wKkw="
+       }
+      },
+      "trackingParams": "CA0Q8JMBGAEiEwjDkpqixreYAxVi0ucDHR1wKkw="
+     }
+    }
+   ]
+  }
+ },
+ "header": {
+  "musicImmersiveHeaderRenderer": {
+   "title": {
+    "runs": [
+     {
+      "text": "Taylor Swift"
+     }
+    ]
+   },
+   "subscriptionButton": {
+    "subscribeButtonRenderer": {
+     "subscriberCountText": {
+      "runs": [
+       {
+        "text": "63.5M"
+       }
+      ]
+     },
+     "subscribed": false,
+     "enabled": true,
+     "type": "FREE",
+     "channelId": "UCqECaJ8Gagnn7YCbPEzWH6g",
+     "showPreferences": false,
+     "subscriberCountWithSubscribeText": {
+      "runs": [
+       {
+        "text": "63.5M"
+       }
+      ]
+     },
+     "subscribedButtonText": {
+      "runs": [
+       {
+        "text": "Subscribed"
+       }
+      ]
+     },
+     "unsubscribedButtonText": {
+      "runs": [
+       {
+        "text": "Subscribe"
+       }
+      ]
+     },
+     "trackingParams": "CAgQmysiEwjDkpqixreYAxVi0ucDHR1wKkw=",
+     "unsubscribeButtonText": {
+      "runs": [
+       {
+        "text": "Unsubscribe"
+       }
+      ]
+     },
+     "serviceEndpoints": [
+      {
+       "clickTrackingParams": "CAgQmysiEwjDkpqixreYAxVi0ucDHR1wKkwyD3l0bV9hcnRpc3RfcGFnZcoBBKCGj-4=",
+       "subscribeEndpoint": {
+        "channelIds": [
+         "..."
+        ],
+        "params": "EgIIGxgA"
+       }
+      },
+      {
+       "clickTrackingParams": "CAgQmysiEwjDkpqixreYAxVi0ucDHR1wKkzKAQSgho_u",
+       "signalServiceEndpoint": {
+        "signal": "CLIENT_SIGNAL",
+        "actions": [
+         "..."
+        ]
+       }
+      }
+     ],
+     "longSubscriberCountText": {
+      "runs": [
+       {
+        "text": "63.5M subscribers"
+       }
+      ],
+      "accessibility": {
+       "accessibilityData": {
+        "label": "63.5 million subscribers"
+       }
+      }
+     },
+     "shortSubscriberCountText": {
+      "runs": [
+       {
+        "text": "63.5M"
+       }
+      ]
+     },
+     "subscribeAccessibility": {
+      "accessibilityData": {
+       "label": "Subscribe to this channel. 63.5 million"
+      }
+     },
+     "unsubscribeAccessibility": {
+      "accessibilityData": {
+       "label": "Unsubscribe from this channel. 63.5 million"
+      }
+     },
+     "signInEndpoint": {
+      "clickTrackingParams": "CAgQmysiEwjDkpqixreYAxVi0ucDHR1wKkzKAQSgho_u",
+      "modalEndpoint": {
+       "modal": {
+        "modalWithTitleAndButtonRenderer": {
+         "title": "...",
+         "content": "...",
+         "button": "..."
+        }
+       }
+      }
+     }
+    }
+   },
+   "description": {
+    "runs": [
+     {
+      "text": "And, baby, that’s show business for you. New album The Life of a Showgirl. Out October 3  ❤️‍🔥\n"
+     },
+     {
+      "text": "https://Taylor.lnk.to/TSTheLifeofaSho...",
+      "navigationEndpoint": {
+       "clickTrackingParams": "CAEQ-NwCIhMIw5Kaosa3mAMVYtLnAx0dcCpMygEEoIaP7g==",
+       "urlEndpoint": {
+        "url": "https://Taylor.lnk.to/TSTheLifeofaShowgirl",
+        "target": "TARGET_NEW_WINDOW"
+       }
+      }
+     }
+    ]
+   },
+   "moreButton": {
+    "toggleButtonRenderer": {
+     "isToggled": false,
+     "isDisabled": false,
+     "defaultIcon": {
+      "iconType": "EXPAND"
+     },
+     "defaultText": {
+      "runs": [
+       {
+        "text": "More"
+       }
+      ]
+     },
+     "toggledIcon": {
+      "iconType": "COLLAPSE"
+     },
+     "toggledText": {
+      "runs": [
+       {
+        "text": "Less"
+       }
+      ]
+     },
+     "trackingParams": "CAcQmE0iEwjDkpqixreYAxVi0ucDHR1wKkw="
+    }
+   },
+   "menu": {
+    "menuRenderer": {
+     "items": [
+      {
+       "menuNavigationItemRenderer": {
+        "text": {
+         "runs": "..."
+        },
+        "icon": {
+         "iconType": "..."
+        },
+        "navigationEndpoint": {
+         "clickTrackingParams": "...",
+         "shareEntityEndpoint": "..."
+        },
+        "trackingParams": "CAYQkfsFGAAiEwjDkpqixreYAxVi0ucDHR1wKkw="
+       }
+      }
+     ],
+     "trackingParams": "CAUQpzsiEwjDkpqixreYAxVi0ucDHR1wKkw=",
+     "accessibility": {
+      "accessibilityData": {
+       "label": "Action menu"
+      }
+     }
+    }
+   },
+   "thumbnail": {
+    "musicThumbnailRenderer": {
+     "thumbnail": {
+      "thumbnails": [
+       {
+        "url": "https://yt3.googleusercontent.com/RCpTA6EXJQyjVFDosWOKa2SMmqkua_lA9mHPDWWciLwgqpZLz-k8rXWRF_367trrQ7up9BUwCbk6kRk=w540-h225-p-l90-rj",
+        "width": 540,
+        "height": 225
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/RCpTA6EXJQyjVFDosWOKa2SMmqkua_lA9mHPDWWciLwgqpZLz-k8rXWRF_367trrQ7up9BUwCbk6kRk=w816-h340-p-l90-rj",
+        "width": 816,
+        "height": 340
+       },
+       {
+        "url": "https://yt3.googleusercontent.com/RCpTA6EXJQyjVFDosWOKa2SMmqkua_lA9mHPDWWciLwgqpZLz-k8rXWRF_367trrQ7up9BUwCbk6kRk=w1440-h600-p-l90-rj",
+        "width": 1440,
+        "height": 600
+       },
+       "... (5 items total)"
+      ]
+     },
+     "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+     "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL",
+     "trackingParams": "CAQQhL8CIhMIw5Kaosa3mAMVYtLnAx0dcCpM"
+    }
+   },
+   "trackingParams": "CAEQ-NwCIhMIw5Kaosa3mAMVYtLnAx0dcCpM",
+   "playButton": {
+    "buttonRenderer": {
+     "style": "STYLE_DARK_ON_WHITE",
+     "size": "SIZE_DEFAULT",
+     "text": {
+      "runs": [
+       {
+        "text": "Shuffle"
+       }
+      ]
+     },
+     "icon": {
+      "iconType": "MUSIC_SHUFFLE"
+     },
+     "navigationEndpoint": {
+      "clickTrackingParams": "CAMQ6YQEIhMIw5Kaosa3mAMVYtLnAx0dcCpMygEEoIaP7g==",
+      "watchEndpoint": {
+       "videoId": "1nFxMuPYeKA",
+       "playlistId": "RDAOb1vAi4rwXXeDlr7NZ68C_w",
+       "params": "wAEB8gECGAE%3D",
+       "loggingContext": {
+        "vssLoggingContext": {
+         "serializedContextData": "..."
+        }
+       }
+      }
+     },
+     "accessibility": {
+      "label": "Shuffle"
+     },
+     "trackingParams": "CAMQ6YQEIhMIw5Kaosa3mAMVYtLnAx0dcCpM",
+     "accessibilityData": {
+      "accessibilityData": {
+       "label": "Shuffle"
+      }
+     }
+    }
+   },
+   "startRadioButton": {
+    "buttonRenderer": {
+     "text": {
+      "runs": [
+       {
+        "text": "Mix"
+       }
+      ]
+     },
+     "icon": {
+      "iconType": "MIX"
+     },
+     "navigationEndpoint": {
+      "clickTrackingParams": "CAIQ84QEIhMIw5Kaosa3mAMVYtLnAx0dcCpMygEEoIaP7g==",
+      "watchEndpoint": {
+       "videoId": "CQ8L-PaDfyc",
+       "playlistId": "RDEMb1vAi4rwXXeDlr7NZ68C_w",
+       "params": "wAEB",
+       "loggingContext": {
+        "vssLoggingContext": {
+         "serializedContextData": "..."
+        }
+       }
+      }
+     },
+     "accessibility": {
+      "label": "Mix"
+     },
+     "trackingParams": "CAIQ84QEIhMIw5Kaosa3mAMVYtLnAx0dcCpM",
+     "accessibilityData": {
+      "accessibilityData": {
+       "label": "Mix"
+      }
+     }
+    }
+   },
+   "shareEndpoint": {
+    "clickTrackingParams": "CAEQ-NwCIhMIw5Kaosa3mAMVYtLnAx0dcCpMygEEoIaP7g==",
+    "shareEntityEndpoint": {
+     "serializedShareEntity": "GhhVQ1BDMEwxZDI1M3gtS3VNTndhMDVUcEE%3D",
+     "sharePanelType": "SHARE_PANEL_TYPE_UNIFIED_SHARE_PANEL"
+    }
+   },
+   "monthlyListenerCount": {
+    "runs": [
+     {
+      "text": "428M monthly audience"
+     }
+    ],
+    "accessibility": {
+     "accessibilityData": {
+      "label": "428 million monthly audience"
+     }
+    }
+   }
+  }
+ },
+ "trackingParams": "CAAQhGciEwjDkpqixreYAxVi0ucDHR1wKkzKAQSgho_u",
+ "microformat": {
+  "microformatDataRenderer": {
+   "urlCanonical": "https://music.youtube.com/@TaylorSwift",
+   "title": "Taylor Swift",
+   "description": "Artist • 428M monthly audience",
+   "thumbnail": {
+    "thumbnails": [
+     {
+      "url": "https://yt3.googleusercontent.com/RCpTA6EXJQyjVFDosWOKa2SMmqkua_lA9mHPDWWciLwgqpZLz-k8rXWRF_367trrQ7up9BUwCbk6kRk=w544-h544-p-l90-rj",
+      "width": 544,
+      "height": 544
+     }
+    ]
+   },
+   "siteName": "YouTube Music",
+   "appName": "YouTube Music",
+   "androidPackage": "com.google.android.apps.youtube.music",
+   "iosAppStoreId": "1017492454",
+   "ogType": "profile",
+   "urlApplinksWeb": "https://music.youtube.com/@TaylorSwift?feature=applinks",
+   "urlApplinksIos": "vnd.youtube.music://music.youtube.com/@TaylorSwift?feature=applinks",
+   "urlApplinksAndroid": "vnd.youtube.music://music.youtube.com/@TaylorSwift?feature=applinks",
+   "urlTwitterIos": "vnd.youtube.music://music.youtube.com/@TaylorSwift?feature=twitter-deep-link",
+   "urlTwitterAndroid": "vnd.youtube.music://music.youtube.com/@TaylorSwift?feature=twitter-deep-link",
+   "twitterCardType": "summary",
+   "twitterSiteHandle": "@youtubemusic"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "_request": "GET /api/v2/tags/category?page=1&per_page=5",
+ "_status": 200,
+ "_content_type": "application/json",
+ "body": {
+  "result": [
+   {
+    "id": 33172,
+    "type": "category",
+    "name": "doujinshi",
+    "slug": "doujinshi",
+    "url": "/category/doujinshi/",
+    "count": 526018,
+    "description": "Self published works by an individual or group of creators."
+   },
+   {
+    "id": 33173,
+    "type": "category",
+    "name": "manga",
+    "slug": "manga",
+    "url": "/category/manga/",
+    "count": 140314
+   },
+   {
+    "id": 153091,
+    "type": "category",
+    "name": "misc",
+    "slug": "misc",
+    "url": "/category/misc/",
+    "count": 3
+   }
+  ],
+  "num_pages": 1,
+  "per_page": 120,
+  "total": 3
+ }
+}

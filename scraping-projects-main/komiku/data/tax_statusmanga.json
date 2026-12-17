@@ -1,0 +1,44 @@
+[
+ {
+  "id": 6633,
+  "count": 0,
+  "link": "https://secure.komikid.org/statusmanga/berjalan/",
+  "name": "Berjalan",
+  "slug": "berjalan"
+ },
+ {
+  "id": 6196,
+  "count": 53,
+  "link": "https://secure.komikid.org/statusmanga/completed/",
+  "name": "Completed",
+  "slug": "completed"
+ },
+ {
+  "id": 31,
+  "count": 583,
+  "link": "https://secure.komikid.org/statusmanga/end/",
+  "name": "End",
+  "slug": "end"
+ },
+ {
+  "id": 5996,
+  "count": 6,
+  "link": "https://secure.komikid.org/statusmanga/hiatus/",
+  "name": "Hiatus",
+  "slug": "hiatus"
+ },
+ {
+  "id": 8799,
+  "count": 2,
+  "link": "https://secure.komikid.org/statusmanga/on-going/",
+  "name": "On Going",
+  "slug": "on-going"
+ },
+ {
+  "id": 32,
+  "count": 7011,
+  "link": "https://secure.komikid.org/statusmanga/ongoing/",
+  "name": "Ongoing",
+  "slug": "ongoing"
+ }
+]

@@ -1,0 +1,209 @@
+{
+ "request": "GET /anime/filter?genre=action&status=completed&type=anime&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "73",
+  "x-ratelimit-reset": "1796823800"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "snk-s1-sub-indo",
+    "title": "Shingeki no Kyojin",
+    "alt_titles": [
+     "Attack on Titan",
+     "進撃の巨人",
+     "SnK",
+     "AoT",
+     "Ataque a los Titanes",
+     "Ataque dos Titãs",
+     "L'Attacco dei Giganti",
+     "מתקפת הטיטאנים",
+     "进击的巨人",
+     "L’Attaque des Titans",
+     "الهجوم على العمالقة",
+     "ผ่าพิภพไททัน",
+     "حمله به تایتان",
+     "Ataque de Titãs",
+     "Atak Tytanów",
+     "Атака титанов",
+     "Đại Chiến Titan"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/78x2DCxG5qeIZyw3X4kpPEBlAwDODYWujvYD3AmyKVIazBE9r_GIO8ZRWqRTiqcHhdiD0TA1JirLq1aDBiwJT74V54JoDVsfUg10oo2OxytpYXnMzFOhm7RKqgxwDaydRS1_LfYJDa4nDDkX3tO7lJb5fjHGd2zbBP7g7XFyOIsXvGFek_U27VdSVlwXx2QWnMvR3f5CnHWfC5jD46fifnfko6vXsDSZlM0HXpGKlDNdXswt9g.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/A13m3RI6sJW7uuZjPYkRjLbeHqBc-UXbgGpI3RilfILI3CJrt-PbxUikhDo6ubaV33_o6xEo2ShVYgHAuFqXWZ7527UGew4lZhRCz0a_aDdPKFWmNZMv6lD8CciQbaQriZvXJ2DAe-a3w3ZRqHETPoL1SdhXsQsc_cmbTM5Qv8fVezpdihvqgKOEeLXxwqGfC2nxaumQ8kZ_2sC7jA.png",
+    "rating": "9.9",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "views": 1084738,
+    "favorites": 81171,
+    "current_episode": 25,
+    "available_qualities": []
+   },
+   {
+    "id": "kimetsu-no-yaiba-sub-indo-1",
+    "title": "Kimetsu no Yaiba",
+    "alt_titles": [
+     "Demon Slayer: Kimetsu no Yaiba",
+     "鬼滅の刃",
+     "KnY",
+     "Kimetsu no Yaiba: Kyoudai no Kizuna",
+     "Demon Slayer: Kimetsu no Yaiba: Bonds of Siblings",
+     "鬼滅の刃-兄妹の絆-",
+     "鬼灭之刃",
+     "הלהב קוטל השדים",
+     "قاتل الشياطين",
+     "ดาบพิฆาตอสูร",
+     "Miecz zabójcy demonów – Kimetsu no Yaiba",
+     "Guardians de la nit: Kimetsu no Yaiba",
+     "İblis Keser",
+     "ΚΥΝΗΓΟΣ ΔΑΙΜΟΝΩΝ: KIMETSU NO YAIBA",
+     "Zabiják démonů",
+     "شیطان کش",
+     "귀멸의 칼날",
+     "Истребитель демонов",
+     "Клинок, рассекающий демонов"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/JyN5rk0eOQd9pfX1dnmPPm7wlfjzbAHWvaClky020ZCU_cdXrHXYxQI9qsbrDdyw_7-d-jTlsQz14ErPr91QkaGc9WuESB3DIlp--gdGxkAplscgFk8sTDEZB3L5_Qh5UMBVK1dCDDRXPQBjy2Nff5Aj7eAwrzruMXqQV-GIC9xAdeZUwdWOEX5-OuAGZC2LZKPQpssvGTix6P0BEVp7dpOyy3rrpj4v_ZErf9TEdOEZsr0QmZA.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/EemF-7vd1xSvHS3ztqMZNCBzQjpZo1tQ0qbCrY8m8VaW4q2Hj6vOUXCDjotmhQB6aKKsndKmEo9yqsQlW6BoTWWD62KDMcfsAhv3CfeQ5ONTVbnaR-M4KxPRjvPu234-QISuzoZiLBd0F4sojGlZeT01r5FrcCA-8uvTvi4_ZtGpyqeHLcMU5bfxZyQby-MHmcp1EiGxMq_rxl3iRtkp4u_SUK_hQnTR7KW96tjXd3k2gPboyg.png",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 1019818,
+    "favorites": 55179,
+    "current_episode": 26,
+    "available_qualities": []
+   },
+   {
+    "id": "opm-sub-indo",
+    "title": "One Punch Man",
+    "alt_titles": [
+     "One-Punch Man",
+     "ワンパンマン",
+     "OPM",
+     "Wanpanman",
+     "איש האגרוף הבודד",
+     "一拳超人",
+     "วันพันช์แมน",
+     "Jagoan Sekali Pukul S1",
+     "رجل اللكمة الواحدة",
+     "ون بنش مان",
+     "Ванпанчмен",
+     "Nhất Quyền Nhân"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/mWxCaQ7hx4PTqwWAC80y32aVZss8Y6l2_80aHMb1__xi3CL4jOvuuO9NjtkHbC3jO4A8VwjE_qonhDkm9y5evahUTSrcz4Xq9Lg69EIptCZN_QDV3ER3nIGry7LesFMmjC7bmzp0DFSHOAzjVS11Flxs3Hnu_8aDU9C2ORbkC3G_satJJENxlWPBEGD6_rbRwLStzHi0t6YZgWrRRomD--cdue3oHS_1ApS0nzGw2dyGlZnUMw.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/naqTAHMHEF0nO4muzVqnIXnyWkmMaFE74a8UB26J6LFLE2VynPpu0IHqPtuGwKnQHiHHDYXkSbsWDzyAPMaH1-JO7T5LQ8aTGN9revNXkj7EEFAVKp9-0t9J_IOw0clJhl4uNu6mO5gCChf2xPxrYGBecaZpQQiiYSxb0Td0ZMUy6NBVXtUw5ekFIuOEypcNHgfjdNJ3RFzMpSo0EAA.png",
+    "rating": "9.4",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi",
+     "Supernatural"
+    ],
+    "views": 783840,
+    "favorites": 31005,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "shingeki-no-kyojin-season-2-sub-indo",
+    "title": "Shingeki no Kyojin Season 2",
+    "alt_titles": [
+     "Attack on Titan Season 2",
+     "進撃の巨人 Season２",
+     "SnK 2",
+     "AoT 2",
+     "+מתקפת הטיטאנים עונה 2",
+     "L'Attacco dei Giganti 2",
+     "L'Attacco dei Giganti - Seconda Stagione",
+     "ผ่าพิภพไททัน ภาค 2",
+     "حمله به تایتان فصل 2",
+     "Атака титанов 2"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/gSkBJkkTnKtGi_EU7q608cIe8e0DdDL9Q9TN5PgYPu-v0LxFTcDUbYONmmQ5cEtpLdYuBJSN6Ue_60Y4D5oNNjg0j5Ujmlsk_6xsvj308L59wUZMbJLFR7FgS5uEnJekAWOMSpkQTzc2Sy7XneZqfRiumTEjomg6zCb-ypKTD0oGeuB7y97bBdIYYF5FgIr2W0LudpNhwQfa8inOgLepcGyYajwrMhSsYX9p5yr471a9yZApFQ.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/MobotgM2ucMIAaAsBecq11WuzuKUDZZ8IOlu5BxKhIVzm_826WyjNcYAY9Vxm2qTZIjrWtNLEOU41_ks7CfM8zNVe-lyWS6f4-YiN9bFDCckNgDf9Y5989C1qYzA4Od6QUJvwT02Ajsbfyu6XODUF4RK0_6QQkMsrpAY0Fjk3CN_tL9kj6O8JcEiMoWRgWP0RRvTIcLBjq-Dy08Sjw.png",
+    "rating": "8.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "views": 752845,
+    "favorites": 20367,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "sword-art-online-sub-indo",
+    "title": "Sword Art Online",
+    "alt_titles": [
+     "ソードアート・オンライン",
+     "S.A.O",
+     "SAO",
+     "אומנות החרב אונליין",
+     "刀剑神域",
+     "ซอร์ดอาร์ตออนไลน์",
+     "Мастера меча онлайн"
+    ],
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/scjCgmvTVKjIO5jEhN4w_QwT6D1BdyG5R7mitv_bAoa9ZWiiLa-leVt06jq_aNRTXr9ObVX4gayCdVVtAEmBR4q_2rTPwjDkonpnOgRTu1BzbeIW6Ej7-BQnQMxlkW45rUGQzwwxF8HeqBXOtFfOrJayTf8sThnpznyUrxLJ8o9cBvmK98bzJXpadsTfBcDxY-uzP0pKGlRd1JoygZ2ac09o-OY05YK7MafLEYkzACSevvMzXw.png",
+    "banner": "https://anime.omnifylabs.sbs/proxy/image/YOTqP-1aRise1cB0trWzDYbwbCVM6XzPxLAskPxQKHF0NOnNne8jls52eVMr4lowhwf1U3GEJzawxI1AvlvllbQKPSWBWll2Mal2e3tdX2LwasTOiU01eDr5XYPZHu7PIH2NT_32DWnJd3v7xDX1tLDzCEPQ_h4OFR0Wm5Tof223XNFQJpkA5w4UrlN7fCVdeoWZH_47DFu-Q8GYIw.png",
+    "rating": "10.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 737354,
+    "favorites": 24717,
+    "current_episode": 25,
+    "available_qualities": []
+   }
+  ]
+ }
+}

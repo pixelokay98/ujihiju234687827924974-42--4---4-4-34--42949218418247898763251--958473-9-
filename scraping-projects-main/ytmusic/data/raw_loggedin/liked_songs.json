@@ -1,0 +1,316 @@
+{
+ "responseContext": {
+  "visitorData": "CgtPSWtNbUNMMDdXRSidl8bYBjIKCgJVUxIEGgAgVA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "VLLM"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "has_unlimited_entitlement",
+      "value": "False"
+     },
+     {
+      "key": "logged_in",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "1"
+     },
+     {
+      "key": "GetBrowsePlaylistDetailPage_rid",
+      "value": "0x437084031e072d50"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMI8urfxMe3mAMVvnteAx0xiQ3M"
+ },
+ "contents": {
+  "twoColumnBrowseResultsRenderer": {
+   "secondaryContents": {
+    "sectionListRenderer": {
+     "contents": [
+      {
+       "musicPlaylistShelfRenderer": {
+        "playlistId": "LM",
+        "header": {
+         "musicSideAlignedItemRenderer": {
+          "trackingParams": "CAsQxv4DIhMI8urfxMe3mAMVvnteAx0xiQ3M"
+         }
+        },
+        "collapsedItemCount": 0,
+        "trackingParams": "CAkQ9-MCGAAiEwjy6t_Ex7eYAxW-e14DHTGJDcw=",
+        "emptyState": {
+         "messageRenderer": {
+          "trackingParams": "CAoQljsiEwjy6t_Ex7eYAxW-e14DHTGJDcw=",
+          "subtext": {
+           "messageSubtextRenderer": {
+            "text": {
+             "runs": [
+              {
+               "text": "Nothing saved yet"
+              }
+             ]
+            }
+           }
+          },
+          "style": {
+           "value": "RENDER_STYLE_EMPTY_STATE"
+          }
+         }
+        },
+        "contentsMultiSelectable": true,
+        "targetId": "LM"
+       }
+      }
+     ],
+     "trackingParams": "CAgQui8iEwjy6t_Ex7eYAxW-e14DHTGJDcw=",
+     "targetId": "VLLM"
+    }
+   },
+   "tabs": [
+    {
+     "tabRenderer": {
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "musicResponsiveHeaderRenderer": {
+           "thumbnail": {
+            "musicThumbnailRenderer": {
+             "thumbnail": {
+              "thumbnails": [
+               {
+                "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-192.png",
+                "width": 192,
+                "height": 192
+               },
+               {
+                "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-576.png",
+                "width": 576,
+                "height": 576
+               },
+               {
+                "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-1200.png",
+                "width": 1200,
+                "height": 1200
+               }
+              ]
+             },
+             "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+             "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_UNSPECIFIED",
+             "trackingParams": "CAcQhL8CIhMI8urfxMe3mAMVvnteAx0xiQ3M"
+            }
+           },
+           "title": {
+            "runs": [
+             {
+              "text": "Liked Music"
+             }
+            ]
+           },
+           "subtitle": {
+            "runs": [
+             {
+              "text": "Auto playlist"
+             }
+            ]
+           },
+           "trackingParams": "CAQQneEIGAAiEwjy6t_Ex7eYAxW-e14DHTGJDcw=",
+           "description": {
+            "musicDescriptionShelfRenderer": {
+             "description": {
+              "runs": [
+               {
+                "text": "Only the music you like in YouTube Music will show here. If you want liked music from YouTube to show, you can change this in Settings."
+               }
+              ]
+             },
+             "moreButton": {
+              "toggleButtonRenderer": {
+               "isToggled": false,
+               "isDisabled": false,
+               "defaultIcon": {
+                "iconType": "EXPAND"
+               },
+               "defaultText": {
+                "runs": [
+                 {
+                  "text": "More"
+                 }
+                ]
+               },
+               "toggledIcon": {
+                "iconType": "COLLAPSE"
+               },
+               "toggledText": {
+                "runs": [
+                 {
+                  "text": "Less"
+                 }
+                ]
+               },
+               "trackingParams": "CAYQmE0iEwjy6t_Ex7eYAxW-e14DHTGJDcw="
+              }
+             },
+             "trackingParams": "CAUQiPgDIhMI8urfxMe3mAMVvnteAx0xiQ3M",
+             "shelfStyle": "MUSIC_SHELF_STYLE_OPEN_DIALOG_ON_CLICK"
+            }
+           },
+           "secondSubtitle": {
+            "runs": [
+             {
+              "text": "0 songs"
+             }
+            ]
+           },
+           "facepile": {
+            "avatarStackViewModel": {
+             "avatars": [
+              {
+               "avatarViewModel": {
+                "image": {
+                 "sources": [
+                  {
+                   "url": "https://yt3.ggpht.com/r3ib14WamDQQhBmwTe8WDarpLBpBUr16KDKPC9lVu3Y9rlbQBhk-9NHzNk0vo1wAUkPHFLkLfA=s48-c-k-c0x00000000-no-cc-rj-rp"
+                  }
+                 ],
+                 "processor": {
+                  "borderImageProcessor": {
+                   "circular": true
+                  }
+                 }
+                },
+                "avatarImageSize": "AVATAR_SIZE_XS"
+               }
+              }
+             ],
+             "text": {
+              "content": "Reupload Content "
+             },
+             "rendererContext": {
+              "accessibilityContext": {
+               "label": "Reupload Content "
+              },
+              "commandContext": {
+               "onTap": {
+                "innertubeCommand": {
+                 "clickTrackingParams": "CAQQneEIGAAiEwjy6t_Ex7eYAxW-e14DHTGJDczKAQRG2PUp",
+                 "browseEndpoint": {
+                  "browseId": "UCXfQ68hEBEHfGi-ZJpT0xbw",
+                  "browseEndpointContextSupportedConfigs": {
+                   "browseEndpointContextMusicConfig": {
+                    "pageType": "MUSIC_PAGE_TYPE_USER_CHANNEL"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        ],
+        "trackingParams": "CAMQui8iEwjy6t_Ex7eYAxW-e14DHTGJDcw=",
+        "targetId": "VLLM_header"
+       }
+      },
+      "trackingParams": "CAIQ8JMBGAEiEwjy6t_Ex7eYAxW-e14DHTGJDcw="
+     }
+    }
+   ]
+  }
+ },
+ "trackingParams": "CAAQhGciEwjy6t_Ex7eYAxW-e14DHTGJDczKAQRG2PUp",
+ "microformat": {
+  "microformatDataRenderer": {
+   "urlCanonical": "https://music.youtube.com/playlist?list=LM",
+   "title": "Listen to your favorite songs and albums | YouTube Music",
+   "description": "Check out your liked music to enjoy all your favorite songs, artists, and albums on the YouTube Music app.",
+   "thumbnail": {
+    "thumbnails": [
+     {
+      "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-1200.png",
+      "width": 1200,
+      "height": 1200
+     }
+    ]
+   },
+   "siteName": "YouTube Music",
+   "appName": "YouTube Music",
+   "androidPackage": "com.google.android.apps.youtube.music",
+   "iosAppStoreId": "1017492454",
+   "ogType": "music.playlist",
+   "urlApplinksWeb": "https://music.youtube.com/playlist?list=LM&feature=applinks",
+   "urlApplinksIos": "vnd.youtube.music://music.youtube.com/playlist?list=LM&feature=applinks",
+   "urlApplinksAndroid": "vnd.youtube.music://music.youtube.com/playlist?list=LM&feature=applinks",
+   "urlTwitterIos": "vnd.youtube.music://music.youtube.com/playlist?list=LM&feature=twitter-deep-link",
+   "urlTwitterAndroid": "vnd.youtube.music://music.youtube.com/playlist?list=LM&feature=twitter-deep-link",
+   "twitterCardType": "summary",
+   "twitterSiteHandle": "@youtubemusic"
+  }
+ },
+ "background": {
+  "musicThumbnailRenderer": {
+   "thumbnail": {
+    "thumbnails": [
+     {
+      "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-192.png",
+      "width": 192,
+      "height": 192
+     },
+     {
+      "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-576.png",
+      "width": 576,
+      "height": 576
+     },
+     {
+      "url": "https://www.gstatic.com/youtube/media/ytm/images/pbg/liked-songs-delhi-1200.png",
+      "width": 1200,
+      "height": 1200
+     }
+    ]
+   },
+   "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+   "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_UNSPECIFIED",
+   "trackingParams": "CAEQhL8CIhMI8urfxMe3mAMVvnteAx0xiQ3M"
+  }
+ }
+}

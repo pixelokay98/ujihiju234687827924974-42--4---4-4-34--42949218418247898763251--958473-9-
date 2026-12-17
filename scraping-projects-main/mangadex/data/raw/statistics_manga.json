@@ -1,0 +1,29 @@
+{
+ "result": "ok",
+ "statistics": {
+  "dc07afaa-643a-4bf4-a9d0-b21ecc101736": {
+   "comments": {
+    "threadId": 1512809,
+    "repliesCount": 0
+   },
+   "follows": 2189,
+   "rating": {
+    "average": 8.2072,
+    "bayesian": 8.156493118015483,
+    "distribution": {
+     "1": 6,
+     "2": 1,
+     "3": 0,
+     "4": 2,
+     "5": 5,
+     "6": 5,
+     "7": 10,
+     "8": 14,
+     "9": 22,
+     "10": 46
+    }
+   },
+   "unavailableChaptersCount": 1
+  }
+ }
+}

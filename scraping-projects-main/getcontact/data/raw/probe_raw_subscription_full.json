@@ -1,0 +1,189 @@
+{
+  "endpoint": "/v2.8/subscription",
+  "httpStatus": 200,
+  "meta": {
+    "httpStatusCode": 200,
+    "errorCode": null,
+    "errorMessage": null
+  },
+  "resultKeys": [
+    "subscriptionInfo"
+  ],
+  "response": {
+    "meta": {
+      "requestId": "475g-REQ-6b136b2327ad5",
+      "httpStatusCode": 200
+    },
+    "result": {
+      "subscriptionInfo": {
+        "isPro": false,
+        "proStats": false,
+        "proAds": false,
+        "proWho": false,
+        "proTelco": false,
+        "proTelcoAi": false,
+        "proAIAssistantCalendar": false,
+        "telco": null,
+        "sNumber": null,
+        "proChatgpt": true,
+        "aibots": [],
+        "proBusPro": false,
+        "proSecNum": false,
+        "proPriMod": false,
+        "hasTariff": false,
+        "isTrialUsed": true,
+        "storeProductId": null,
+        "usage": {
+          "secondNumberOutboundCall": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "dailySecondNumberInboundCall": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "secondNumberOutboundSms": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "dailySecondNumberInboundSms": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "search": {
+            "limit": 200,
+            "remainingCount": 200,
+            "showOffer": false,
+            "isColorRed": false,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "numberDetail": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "trustScore": {
+            "limit": 0,
+            "remainingCount": 0,
+            "showOffer": true,
+            "isColorRed": true,
+            "showPackages": true,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          },
+          "biography": {
+            "limit": 5,
+            "remainingCount": 5,
+            "showOffer": false,
+            "isColorRed": false,
+            "showPackages": false,
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": null
+            }
+          }
+        },
+        "usageWithPackage": {
+          "free": {
+            "renewDate": "2026-12-31 23:59:59",
+            "list": [
+              {
+                "limit": 200,
+                "remainingCount": 200,
+                "showOffer": false,
+                "isColorRed": false,
+                "showPackages": false,
+                "color": "#F3BD33",
+                "darkColor": "#F3BD33",
+                "type": "search"
+              },
+              {
+                "limit": 5,
+                "remainingCount": 5,
+                "showOffer": false,
+                "isColorRed": false,
+                "showPackages": false,
+                "color": "#36BDC6",
+                "darkColor": "#36BDC6",
+                "type": "biography"
+              }
+            ],
+            "tabName": "Free",
+            "typeName": "Free",
+            "localizations": {
+              "title": "Increase limits",
+              "description": "Get Getcontact Premium now to increase your search limits even more.",
+              "btnTitle": "Try Premium"
+            }
+          }
+        },
+        "premiumType": "free",
+        "premiumTypeName": "Free",
+        "showTrustScoreUsage": false,
+        "showTagUsage": true,
+        "showSubscriptionInfo": true,
+        "isMainSubscriptionMenuActive": true,
+        "showSubscriptionPackages": false,
+        "showStatics": false,
+        "showWhoLookedMyProfile": true,
+        "renewDate": "2026-12-31 23:59:59",
+        "receiptStartDate": "2026-12-01 00:00:00",
+        "receiptEndDate": "2026-12-31 00:00:00",
+        "lastPackageText": "There is no higher subscription offer available in your country.",
+        "subsInfoButtonText": null,
+        "subsInfoButtonIntroText": "Get Getcontact Premium now to increase your search limits even more.",
+        "isShowOwnTagShouldPremium": false,
+        "isDisableOwnTagCount": false,
+        "gracePeriod": false
+      }
+    }
+  }
+}

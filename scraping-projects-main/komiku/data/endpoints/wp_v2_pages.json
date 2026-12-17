@@ -1,0 +1,911 @@
+[
+ {
+  "id": 497561,
+  "date": "2026-05-12T15:31:19",
+  "date_gmt": "2026-05-12T08:31:19",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=497561"
+  },
+  "modified": "2026-06-07T15:42:19",
+  "modified_gmt": "2026-06-07T08:42:19",
+  "slug": "mangaku-contact-us",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/mangaku-contact-us/",
+  "title": {
+   "rendered": "Mangaku &#8211; Contact Us"
+  },
+  "content": {
+   "rendered": "<p>contact us: admin@mangaku.guru</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>contact us: admin@mangaku.guru</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-497561",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497561",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=497561"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497561/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 513379,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497561/revisions/513379"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=497561"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 497559,
+  "date": "2026-05-12T15:31:05",
+  "date_gmt": "2026-05-12T08:31:05",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=497559"
+  },
+  "modified": "2026-06-07T15:42:53",
+  "modified_gmt": "2026-06-07T08:42:53",
+  "slug": "mangaku-privacy-policy",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/mangaku-privacy-policy/",
+  "title": {
+   "rendered": "Mangaku &#8211; Privacy Policy"
+  },
+  "content": {
+   "rendered": "<h2 class=\"text-text-100 mt-3 -mb-1 text-[1.375rem] font-bold\">Privacy Policy &#8211; Mangaku.top</h2>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">Who we are</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Alamat website kami adalah: https://mangaku.guru</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">What personal data we collect and why we collect it</h3>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Comments</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Ketika pengunjung meninggalkan komentar di situs ini, kami mengumpulkan data yang ditampilkan dalam formulir komentar, serta alamat IP pengunjung dan string user agent browser untuk membantu mendeteksi spam.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">String anonim yang dibuat dari alamat email Anda (juga disebut hash) dapat diberikan kepada layanan Gravatar untuk memeriksa apakah Anda menggunakannya. Kebijakan privasi layanan Gravatar tersedia di sini: <a class=\"underline underline underline-offset-2 decoration-1 decoration-current/40 hover:decoration-current focus:decoration-current\" href=\"https://automattic.com/privacy/\">https://automattic.com/privacy/</a>. Setelah komentar Anda disetujui, gambar profil Anda akan terlihat oleh publik dalam konteks komentar Anda.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Media</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda mengunggah gambar ke situs ini, Anda sebaiknya menghindari mengunggah gambar dengan data lokasi tertanam (EXIF GPS) di dalamnya. Pengunjung situs ini dapat mengunduh dan mengekstrak data lokasi apa pun dari gambar di situs ini.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Contact forms</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda menghubungi kami melalui formulir kontak atau email, kami menyimpan informasi yang Anda kirimkan sejauh diperlukan untuk membalas pertanyaan Anda dan menyediakan layanan yang Anda minta.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Cookies</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda meninggalkan komentar di situs kami, Anda dapat memilih untuk menyimpan nama, alamat email, dan situs web Anda dalam cookie. Ini untuk kenyamanan Anda sehingga Anda tidak perlu mengisi detail lagi saat meninggalkan komentar lain. Cookie ini akan bertahan selama satu tahun.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda mengunjungi halaman login kami, kami akan mengatur cookie sementara untuk menentukan apakah browser Anda menerima cookie. Cookie ini tidak berisi data pribadi dan dibuang saat Anda menutup browser.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Saat Anda masuk, kami juga akan menyiapkan beberapa cookie untuk menyimpan informasi login Anda dan pilihan tampilan layar Anda. Cookie login bertahan selama dua hari, dan cookie opsi layar bertahan selama satu tahun. Jika Anda memilih &#8220;Remember Me&#8221;, login Anda akan bertahan selama dua minggu. Jika Anda keluar dari akun Anda, cookie login akan dihapus.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda mengedit atau menerbitkan artikel, cookie tambahan akan disimpan di browser Anda. Cookie ini tidak berisi data pribadi dan hanya menunjukkan ID posting artikel yang baru saja Anda edit. Cookie ini berakhir setelah 1 hari.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Embedded content from other websites</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Artikel di situs ini mungkin menyertakan konten yang disematkan (mis. video, gambar, artikel, dll.). Konten yang disematkan dari situs web lain berperilaku dengan cara yang sama persis seolah-olah pengunjung telah mengunjungi situs web lain tersebut.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Situs web ini dapat mengumpulkan data tentang Anda, menggunakan cookie, menyematkan pelacakan pihak ketiga tambahan, dan memantau interaksi Anda dengan konten yang disematkan tersebut, termasuk melacak interaksi Anda dengan konten yang disematkan jika Anda memiliki akun dan masuk ke situs web tersebut.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Analytics</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Kami dapat menggunakan layanan analitik pihak ketiga untuk membantu memahami penggunaan situs. Layanan ini dapat mengumpulkan informasi yang dikirim oleh browser Anda sebagai bagian dari halaman web, seperti cookie atau permintaan IP Anda.</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">Who we share your data with</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda meminta pengaturan ulang kata sandi, alamat IP Anda akan disertakan dalam email pengaturan ulang.</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">How long we retain your data</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda meninggalkan komentar, komentar dan metadatanya disimpan tanpa batas waktu. Hal ini agar kami dapat mengenali dan menyetujui komentar tindak lanjut secara otomatis alih-alih menahannya dalam antrean moderasi.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Untuk pengguna yang mendaftar di situs web kami (jika ada), kami juga menyimpan informasi pribadi yang mereka berikan di profil pengguna mereka. Semua pengguna dapat melihat, mengedit, atau menghapus informasi pribadi mereka kapan saja (kecuali mereka tidak dapat mengubah nama pengguna mereka). Administrator situs web juga dapat melihat dan mengedit informasi tersebut.</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">What rights you have over your data</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda memiliki akun di situs ini, atau telah meninggalkan komentar, Anda dapat meminta untuk menerima file yang diekspor dari data pribadi yang kami miliki tentang Anda, termasuk data apa pun yang telah Anda berikan kepada kami. Anda juga dapat meminta agar kami menghapus data pribadi apa pun yang kami miliki tentang Anda. Ini tidak termasuk data apa pun yang wajib kami simpan untuk tujuan administratif, hukum, atau keamanan.</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">Where we send your data</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Komentar pengunjung dapat diperiksa melalui layanan deteksi spam otomatis.</p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">Your contact information</h3>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika Anda memiliki pertanyaan terkait kebijakan privasi ini, silakan hubungi administrator kami melalui email: <strong>admin@mangaku.guru</strong></p>\n<h3 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">Additional information</h3>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">How we protect your data</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Kami menerapkan langkah-langkah keamanan yang wajar untuk melindungi data Anda dari akses, penggunaan, atau pengungkapan yang tidak sah. Namun, perlu diingat bahwa tidak ada metode transmisi melalui internet yang 100% aman.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">What data breach procedures we have in place</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Jika terjadi pelanggaran data yang dapat mempengaruhi data pribadi Anda, kami akan memberi tahu pihak berwenang yang relevan dan pengguna yang terdampak sesuai dengan kewajiban hukum yang berlaku.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">What third parties we receive data from</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Kami dapat menerima data dari layanan pihak ketiga seperti penyedia analitik, layanan deteksi spam, dan layanan Gravatar untuk gambar profil.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">What automated decision making and/or profiling we do with user data</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Kami tidak melakukan pengambilan keputusan otomatis atau profiling pengguna berdasarkan data pribadi yang dikumpulkan.</p>\n<h4 class=\"text-text-100 mt-2 -mb-1 text-base font-bold\">Industry regulatory disclosure requirements</h4>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Saat ini tidak ada persyaratan pengungkapan regulasi industri spesifik yang berlaku untuk situs kami.</p>\n<hr class=\"border-border-200 border-t-0.5 my-3 mx-1.5\" />\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\"><strong>Kontak:</strong> admin@mangaku.guru</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Privacy Policy &#8211; Mangaku.top Who we are Alamat website kami adalah: https://mangaku.guru What personal data we collect and why we collect it Comments Ketika pengunjung meninggalkan komentar di situs ini, kami mengumpulkan data yang ditampilkan dalam formulir komentar, serta alamat IP pengunjung dan string user agent browser untuk membantu mendeteksi spam. String anonim yang dibuat [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-497559",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497559",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=497559"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497559/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 513380,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497559/revisions/513380"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=497559"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 497557,
+  "date": "2026-05-12T15:30:46",
+  "date_gmt": "2026-05-12T08:30:46",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=497557"
+  },
+  "modified": "2026-05-12T15:30:46",
+  "modified_gmt": "2026-05-12T08:30:46",
+  "slug": "mangaku-dmca",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/mangaku-dmca/",
+  "title": {
+   "rendered": "Mangaku &#8211; DMCA"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-497557",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497557",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=497557"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497557/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 497558,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/497557/revisions/497558"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=497557"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 364135,
+  "date": "2025-05-29T20:25:01",
+  "date_gmt": "2025-05-29T13:25:01",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=364135"
+  },
+  "modified": "2025-06-30T13:33:05",
+  "modified_gmt": "2025-06-30T06:33:05",
+  "slug": "dmca",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/dmca/",
+  "title": {
+   "rendered": "DMCA"
+  },
+  "content": {
+   "rendered": "<div class=\" sixteen wide tablet wide computer column\">\n<h2 data-start=\"185\" data-end=\"227\">DMCA (Digital Millennium Copyright Act)</h2>\n<p data-start=\"229\" data-end=\"266\"><strong data-start=\"229\" data-end=\"266\">Terakhir diperbarui: 30 Juni 2025</strong></p>\n<p data-start=\"268\" data-end=\"383\">Komiku.org menghormati hak kekayaan intelektual dan mematuhi ketentuan <strong data-start=\"339\" data-end=\"382\">Digital Millennium Copyright Act (DMCA)</strong>.</p>\n<hr data-start=\"385\" data-end=\"388\" />\n<h3 data-start=\"390\" data-end=\"411\">Konten dan Sumber</h3>\n<p data-start=\"413\" data-end=\"517\">Semua konten yang ditampilkan di Komiku.org <strong data-start=\"457\" data-end=\"516\">tidak diunggah atau dihosting secara langsung oleh kami</strong>.</p>\n<p data-start=\"519\" data-end=\"550\">Sumber konten kami antara lain:</p>\n<ul data-start=\"551\" data-end=\"773\">\n<li data-start=\"551\" data-end=\"657\">\n<p data-start=\"553\" data-end=\"657\"><strong data-start=\"553\" data-end=\"600\">Pihak ketiga (User-Generated Content / UGC)</strong> yang mengunggah atau menyematkan konten secara otomatis.</p>\n</li>\n<li data-start=\"658\" data-end=\"711\">\n<p data-start=\"660\" data-end=\"711\"><strong data-start=\"660\" data-end=\"684\">Mesin pencari publik</strong> seperti <strong data-start=\"693\" data-end=\"710\">Google Images</strong>.</p>\n</li>\n<li data-start=\"712\" data-end=\"773\">\n<p data-start=\"714\" data-end=\"773\">Tautan yang bersumber dari <strong data-start=\"741\" data-end=\"772\">situs eksternal di internet</strong>.</p>\n</li>\n</ul>\n<p data-start=\"775\" data-end=\"974\">Komiku.org <strong data-start=\"786\" data-end=\"830\">berfungsi sebagai agregator dan penampil</strong> konten yang tersedia secara publik di internet. Kami <strong data-start=\"884\" data-end=\"973\">tidak menyimpan file gambar, komik, atau media lainnya secara langsung di server kami</strong>.</p>\n<hr data-start=\"976\" data-end=\"979\" />\n<h3 data-start=\"981\" data-end=\"1014\">Penghapusan Konten (Takedown)</h3>\n<p data-start=\"1016\" data-end=\"1182\">Jika Anda adalah pemilik hak cipta sah dan percaya bahwa karya Anda telah ditampilkan di Komiku.org tanpa izin, Anda berhak untuk meminta penghapusan konten tersebut.</p>\n<p data-start=\"1184\" data-end=\"1251\">Silakan kirim permintaan penghapusan DMCA dengan informasi berikut:</p>\n<ol data-start=\"1253\" data-end=\"1757\">\n<li data-start=\"1253\" data-end=\"1317\">\n<p data-start=\"1256\" data-end=\"1317\">Identifikasi karya berhak cipta yang diklaim telah dilanggar.</p>\n</li>\n<li data-start=\"1318\" data-end=\"1380\">\n<p data-start=\"1321\" data-end=\"1380\">URL spesifik halaman Komiku.org tempat pelanggaran terjadi.</p>\n</li>\n<li data-start=\"1381\" data-end=\"1444\">\n<p data-start=\"1384\" data-end=\"1444\">Informasi kontak Anda (nama, email, dan/atau nomor telepon).</p>\n</li>\n<li data-start=\"1445\" data-end=\"1578\">\n<p data-start=\"1448\" data-end=\"1578\">Pernyataan bahwa Anda yakin dengan itikad baik bahwa penggunaan tersebut tidak diizinkan oleh pemilik hak cipta, agen, atau hukum.</p>\n</li>\n<li data-start=\"1579\" data-end=\"1718\">\n<p data-start=\"1582\" data-end=\"1718\">Pernyataan bahwa informasi dalam pemberitahuan ini akurat, dan Anda adalah pemilik hak cipta atau berwenang bertindak atas nama pemilik.</p>\n</li>\n<li data-start=\"1719\" data-end=\"1757\">\n<p data-start=\"1722\" data-end=\"1757\">Tanda tangan elektronik atau fisik.</p>\n</li>\n</ol>\n<hr data-start=\"1759\" data-end=\"1762\" />\n<h3 data-start=\"1764\" data-end=\"1788\">Kirim Permintaan ke:</h3>\n<p data-start=\"1790\" data-end=\"1853\"><strong data-start=\"1790\" data-end=\"1800\">Email:</strong> <a class=\"cursor-pointer\" rel=\"noopener\" data-start=\"1801\" data-end=\"1817\">komiku.org@gmail.com</a><br data-start=\"1817\" data-end=\"1820\" /><strong data-start=\"1820\" data-end=\"1831\">Subjek:</strong> DMCA Takedown Request</p>\n<p data-start=\"1855\" data-end=\"1959\">Kami akan meninjau permintaan Anda dan, jika valid, menghapus konten yang bersangkutan sesegera mungkin.</p>\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>DMCA (Digital Millennium Copyright Act) Terakhir diperbarui: 30 Juni 2025 Komiku.org menghormati hak kekayaan intelektual dan mematuhi ketentuan Digital Millennium Copyright Act (DMCA). Konten dan Sumber Semua konten yang ditampilkan di Komiku.org tidak diunggah atau dihosting secara langsung oleh kami. Sumber konten kami antara lain: Pihak ketiga (User-Generated Content / UGC) yang mengunggah atau menyematkan [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-364135",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/364135",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=364135"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/364135/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 391787,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/364135/revisions/391787"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=364135"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 358992,
+  "date": "2025-05-23T15:04:59",
+  "date_gmt": "2025-05-23T08:04:59",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=358992"
+  },
+  "modified": "2025-05-23T15:48:01",
+  "modified_gmt": "2025-05-23T08:48:01",
+  "slug": "daftar-komik",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/daftar-komik/",
+  "title": {
+   "rendered": "Daftar Komik"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "page/daftar-isi.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-358992",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358992",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=358992"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358992/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 358997,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358992/revisions/358997"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=358992"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 358926,
+  "date": "2025-05-23T14:49:02",
+  "date_gmt": "2025-05-23T07:49:02",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=358926"
+  },
+  "modified": "2026-05-03T19:46:48",
+  "modified_gmt": "2026-05-03T12:46:48",
+  "slug": "contact-us",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/contact-us/",
+  "title": {
+   "rendered": "Contact Us"
+  },
+  "content": {
+   "rendered": "<p>Contact us:<br />\nEmail: contact@komiku.id</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Contact us: Email: contact@komiku.id</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-358926",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358926",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=358926"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358926/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 494090,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358926/revisions/494090"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=358926"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 358922,
+  "date": "2025-05-23T14:48:51",
+  "date_gmt": "2025-05-23T07:48:51",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=358922"
+  },
+  "modified": "2025-06-30T13:34:13",
+  "modified_gmt": "2025-06-30T06:34:13",
+  "slug": "tos",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/tos/",
+  "title": {
+   "rendered": "Terms of Usage"
+  },
+  "content": {
+   "rendered": "<div class=\" sixteen wide tablet wide computer column\">\n<h2 data-start=\"191\" data-end=\"233\">Syarat dan Ketentuan (Terms of Service)</h2>\n<p data-start=\"235\" data-end=\"272\"><strong data-start=\"235\" data-end=\"272\">Terakhir diperbarui: 30 Juni 2025</strong></p>\n<p data-start=\"274\" data-end=\"437\">Dengan mengakses dan menggunakan situs <strong data-start=\"313\" data-end=\"327\">Komiku.org</strong>, Anda dianggap telah membaca, memahami, dan menyetujui untuk terikat dengan syarat dan ketentuan berikut ini.</p>\n<hr data-start=\"439\" data-end=\"442\" />\n<h3 data-start=\"444\" data-end=\"469\">1. Penggunaan Layanan</h3>\n<p data-start=\"471\" data-end=\"671\">Komiku.org adalah platform yang menyediakan <strong data-start=\"515\" data-end=\"558\">tautan, gambar, dan konten pihak ketiga</strong>, terutama seputar komik digital. Semua konten ditampilkan sebagaimana adanya untuk tujuan informasi dan hiburan.</p>\n<p data-start=\"673\" data-end=\"691\">Anda setuju untuk:</p>\n<ul data-start=\"692\" data-end=\"975\">\n<li data-start=\"692\" data-end=\"742\">\n<p data-start=\"694\" data-end=\"742\">Menggunakan situs ini secara <strong data-start=\"723\" data-end=\"741\">legal dan etis</strong>.</p>\n</li>\n<li data-start=\"743\" data-end=\"849\">\n<p data-start=\"745\" data-end=\"849\">Tidak melakukan <strong data-start=\"761\" data-end=\"816\">penggandaan, distribusi, atau penyalahgunaan konten</strong> tanpa izin dari pemilik aslinya.</p>\n</li>\n<li data-start=\"850\" data-end=\"975\">\n<p data-start=\"852\" data-end=\"975\">Tidak melakukan <strong data-start=\"868\" data-end=\"891\">aktivitas merugikan</strong>, termasuk hacking, spam, scraping otomatis yang berlebihan, atau eksploitasi situs.</p>\n</li>\n</ul>\n<hr data-start=\"977\" data-end=\"980\" />\n<h3 data-start=\"982\" data-end=\"1009\">2. Hak Cipta dan Konten</h3>\n<p data-start=\"1011\" data-end=\"1051\">Semua konten di Komiku.org berasal dari:</p>\n<ul data-start=\"1052\" data-end=\"1147\">\n<li data-start=\"1052\" data-end=\"1087\">\n<p data-start=\"1054\" data-end=\"1087\">Pengguna (User-Generated Content)</p>\n</li>\n<li data-start=\"1088\" data-end=\"1147\">\n<p data-start=\"1090\" data-end=\"1147\">Sumber publik seperti Google Image dan situs pihak ketiga</p>\n</li>\n</ul>\n<p data-start=\"1149\" data-end=\"1397\">Komiku.org <strong data-start=\"1160\" data-end=\"1195\">tidak mengklaim hak kepemilikan</strong> atas gambar, komik, atau materi lainnya yang tidak dibuat sendiri. Jika Anda pemilik hak cipta dan menemukan pelanggaran, silakan kunjungi halaman <strong data-start=\"1343\" data-end=\"1351\">DMCA</strong> kami untuk mengajukan permintaan penghapusan.</p>\n<hr data-start=\"1399\" data-end=\"1402\" />\n<h3 data-start=\"1404\" data-end=\"1433\">3. Batasan Tanggung Jawab</h3>\n<p data-start=\"1435\" data-end=\"1566\">Komiku.org <strong data-start=\"1446\" data-end=\"1514\">tidak bertanggung jawab atas akurasi, kelengkapan, atau keaslian</strong> konten dari pihak ketiga yang ditampilkan di situs.</p>\n<p data-start=\"1568\" data-end=\"1673\">Kami juga <strong data-start=\"1578\" data-end=\"1596\">tidak menjamin</strong> bahwa layanan ini bebas dari gangguan teknis, virus, atau kesalahan lainnya.</p>\n<p data-start=\"1675\" data-end=\"1743\">Penggunaan situs ini sepenuhnya menjadi <strong data-start=\"1715\" data-end=\"1742\">tanggung jawab pengguna</strong>.</p>\n<hr data-start=\"1745\" data-end=\"1748\" />\n<h3 data-start=\"1750\" data-end=\"1773\">4. Tautan Eksternal</h3>\n<p data-start=\"1775\" data-end=\"1979\">Situs ini dapat berisi tautan ke situs lain yang tidak dimiliki atau dikendalikan oleh Komiku.org. Kami <strong data-start=\"1879\" data-end=\"1906\">tidak bertanggung jawab</strong> atas isi, kebijakan privasi, atau praktik dari situs eksternal tersebut.</p>\n<hr data-start=\"1981\" data-end=\"1984\" />\n<h3 data-start=\"1986\" data-end=\"2012\">5. Perubahan Ketentuan</h3>\n<p data-start=\"2014\" data-end=\"2132\">Komiku.org dapat memperbarui atau mengubah Syarat dan Ketentuan ini sewaktu-waktu tanpa pemberitahuan terlebih dahulu.</p>\n<p data-start=\"2134\" data-end=\"2250\">Penggunaan situs yang berkelanjutan setelah perubahan dianggap sebagai bentuk penerimaan terhadap ketentuan terbaru.</p>\n<hr data-start=\"2252\" data-end=\"2255\" />\n<h3 data-start=\"2257\" data-end=\"2281\">6. Penghentian Akses</h3>\n<p data-start=\"2283\" data-end=\"2455\">Kami berhak untuk menangguhkan atau menghentikan akses Anda ke situs ini kapan saja, tanpa pemberitahuan, jika dianggap melanggar aturan penggunaan atau hukum yang berlaku.</p>\n<hr data-start=\"2457\" data-end=\"2460\" />\n<h3 data-start=\"2462\" data-end=\"2487\">7. Hukum yang Berlaku</h3>\n<p data-start=\"2489\" data-end=\"2581\">Syarat dan Ketentuan ini diatur oleh hukum yang berlaku di wilayah hukum Republik Indonesia.</p>\n<hr data-start=\"2583\" data-end=\"2586\" />\n<h3 data-start=\"2588\" data-end=\"2604\">Hubungi Kami</h3>\n<p data-start=\"2606\" data-end=\"2705\">Jika Anda memiliki pertanyaan terkait Syarat dan Ketentuan ini, silakan hubungi kami melalui email:</p>\n<p data-start=\"2707\" data-end=\"2734\"><strong data-start=\"2707\" data-end=\"2717\">Email:</strong> <a class=\"cursor-pointer\" rel=\"noopener\" data-start=\"2718\" data-end=\"2734\">komiku.org@gmail.com</a></p>\n</div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Syarat dan Ketentuan (Terms of Service) Terakhir diperbarui: 30 Juni 2025 Dengan mengakses dan menggunakan situs Komiku.org, Anda dianggap telah membaca, memahami, dan menyetujui untuk terikat dengan syarat dan ketentuan berikut ini. 1. Penggunaan Layanan Komiku.org adalah platform yang menyediakan tautan, gambar, dan konten pihak ketiga, terutama seputar komik digital. Semua konten ditampilkan sebagaimana adanya [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-358922",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358922",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=358922"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358922/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 391788,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358922/revisions/391788"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=358922"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 358914,
+  "date": "2025-05-23T14:48:16",
+  "date_gmt": "2025-05-23T07:48:16",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=358914"
+  },
+  "modified": "2025-06-30T13:31:21",
+  "modified_gmt": "2025-06-30T06:31:21",
+  "slug": "privacy-policy",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/privacy-policy/",
+  "title": {
+   "rendered": "Privacy Policy"
+  },
+  "content": {
+   "rendered": "<h2 data-start=\"165\" data-end=\"185\">Kebijakan Privasi</h2>\n<p data-start=\"187\" data-end=\"224\"><strong data-start=\"187\" data-end=\"224\">Terakhir diperbarui: 30 Juni 2025</strong></p>\n<p data-start=\"226\" data-end=\"259\">Selamat datang di <strong data-start=\"244\" data-end=\"258\">Komiku.org</strong>.</p>\n<p data-start=\"261\" data-end=\"432\">Privasi pengunjung sangat penting bagi kami. Halaman ini menjelaskan bagaimana kami menangani data dan informasi yang mungkin dikumpulkan saat Anda mengunjungi situs kami.</p>\n<hr data-start=\"434\" data-end=\"437\" />\n<h3 data-start=\"439\" data-end=\"472\">Informasi yang Kami Kumpulkan</h3>\n<p data-start=\"474\" data-end=\"583\">Komiku.org <strong data-start=\"485\" data-end=\"525\">tidak mengumpulkan informasi pribadi</strong> seperti nama, alamat email, atau data identitas pengguna.</p>\n<p data-start=\"585\" data-end=\"696\">Namun, kami secara otomatis mengumpulkan <strong data-start=\"626\" data-end=\"646\">data non-pribadi</strong> untuk keperluan statistik dan analisis, termasuk:</p>\n<ul data-start=\"697\" data-end=\"793\">\n<li data-start=\"697\" data-end=\"708\">\n<p data-start=\"699\" data-end=\"708\">Alamat IP</p>\n</li>\n<li data-start=\"709\" data-end=\"738\">\n<p data-start=\"711\" data-end=\"738\">Jenis browser dan perangkat</p>\n</li>\n<li data-start=\"739\" data-end=\"764\">\n<p data-start=\"741\" data-end=\"764\">Halaman yang dikunjungi</p>\n</li>\n<li data-start=\"765\" data-end=\"793\">\n<p data-start=\"767\" data-end=\"793\">Waktu dan durasi kunjungan</p>\n</li>\n</ul>\n<p data-start=\"795\" data-end=\"902\">Informasi ini digunakan semata-mata untuk <strong data-start=\"837\" data-end=\"864\">memahami performa situs</strong> dan meningkatkan pengalaman pengguna.</p>\n<hr data-start=\"904\" data-end=\"907\" />\n<h3 data-start=\"909\" data-end=\"919\">Cookie</h3>\n<p data-start=\"921\" data-end=\"1025\">Situs kami menggunakan <strong data-start=\"944\" data-end=\"954\">cookie</strong> untuk menyimpan preferensi pengguna dan mengoptimalkan performa situs.</p>\n<p data-start=\"1027\" data-end=\"1173\">Anda dapat menonaktifkan cookie melalui pengaturan di browser Anda, namun beberapa fungsi situs mungkin tidak bekerja dengan optimal tanpa cookie.</p>\n<hr data-start=\"1175\" data-end=\"1178\" />\n<h3 data-start=\"1180\" data-end=\"1204\">Layanan Pihak Ketiga</h3>\n<p data-start=\"1206\" data-end=\"1285\">Komiku.org <strong data-start=\"1217\" data-end=\"1284\">tidak membagikan atau menjual data pengguna kepada pihak ketiga</strong>.</p>\n<p data-start=\"1287\" data-end=\"1511\">Kami dapat menggunakan layanan analitik seperti Google Analytics atau Cloudflare untuk mengukur performa dan keamanan situs. Layanan tersebut dapat menggunakan cookie dan data teknis, namun tidak mengakses data pribadi Anda.</p>\n<hr data-start=\"1513\" data-end=\"1516\" />\n<h3 data-start=\"1518\" data-end=\"1527\">Iklan</h3>\n<p data-start=\"1529\" data-end=\"1772\">Jika Komiku.org menampilkan iklan dari penyedia pihak ketiga (misalnya Google AdSense), penyedia tersebut mungkin menggunakan cookie untuk menayangkan iklan yang lebih relevan berdasarkan kunjungan Anda sebelumnya ke situs ini atau situs lain.</p>\n<p data-start=\"1774\" data-end=\"1852\">Anda dapat menonaktifkan iklan berbasis minat melalui pengaturan iklan Google.</p>\n<hr data-start=\"1854\" data-end=\"1857\" />\n<h3 data-start=\"1859\" data-end=\"1871\">Keamanan</h3>\n<p data-start=\"1873\" data-end=\"2018\">Meskipun kami tidak menyimpan data sensitif, kami tetap berkomitmen untuk menjaga keamanan sistem dan mencegah akses tidak sah ke data statistik.</p>\n<hr data-start=\"2020\" data-end=\"2023\" />\n<h3 data-start=\"2025\" data-end=\"2040\">Persetujuan</h3>\n<p data-start=\"2042\" data-end=\"2141\">Dengan mengakses dan menggunakan Komiku.org, Anda menyetujui ketentuan dalam kebijakan privasi ini.</p>\n<hr data-start=\"2143\" data-end=\"2146\" />\n<h3 data-start=\"2148\" data-end=\"2171\">Perubahan Kebijakan</h3>\n<p data-start=\"2173\" data-end=\"2270\">Kami dapat memperbarui kebijakan ini sewaktu-waktu. Perubahan akan diumumkan melalui halaman ini.</p>\n<hr data-start=\"2272\" data-end=\"2275\" />\n<h3 data-start=\"2277\" data-end=\"2293\">Hubungi Kami</h3>\n<p data-start=\"2295\" data-end=\"2416\">Jika Anda memiliki pertanyaan terkait privasi, silakan hubungi kami melalui email resmi atau halaman kontak di situs ini.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Kebijakan Privasi Terakhir diperbarui: 30 Juni 2025 Selamat datang di Komiku.org. Privasi pengunjung sangat penting bagi kami. Halaman ini menjelaskan bagaimana kami menangani data dan informasi yang mungkin dikumpulkan saat Anda mengunjungi situs kami. Informasi yang Kami Kumpulkan Komiku.org tidak mengumpulkan informasi pribadi seperti nama, alamat email, atau data identitas pengguna. Namun, kami secara otomatis [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-358914",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358914",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=358914"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 3,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358914/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 391786,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358914/revisions/391786"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=358914"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 358907,
+  "date": "2025-05-23T14:47:56",
+  "date_gmt": "2025-05-23T07:47:56",
+  "guid": {
+   "rendered": "https://secure.komikid.org/?page_id=358907"
+  },
+  "modified": "2025-05-23T16:01:51",
+  "modified_gmt": "2025-05-23T09:01:51",
+  "slug": "bookmark",
+  "status": "publish",
+  "type": "page",
+  "link": "https://secure.komikid.org/bookmark/",
+  "title": {
+   "rendered": "bookmark"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "page/bookmark.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-358907",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358907",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/comments?post=358907"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358907/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 358909,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/pages/358907/revisions/358909"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=358907"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

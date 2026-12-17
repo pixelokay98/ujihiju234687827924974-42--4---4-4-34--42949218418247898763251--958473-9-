@@ -1,0 +1,8 @@
+{
+ "_request": "GET /api/v2/user",
+ "_status": 401,
+ "_content_type": "application/json",
+ "body": {
+  "error": "Authentication required"
+ }
+}

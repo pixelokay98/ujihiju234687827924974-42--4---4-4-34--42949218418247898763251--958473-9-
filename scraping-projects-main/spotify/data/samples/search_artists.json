@@ -1,0 +1,100 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:6HaGTQPmzraVmaVxvz6EUc",
+     "spotify_url": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc?si=n9YMeTkvSGW2y4fDgq9Kog",
+     "subtitle": "14,981,617 monthly listeners",
+     "title": "Jung Kook",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:33tFkBLsl6f8TjKkV0uF0C",
+     "spotify_url": "https://open.spotify.com/artist/33tFkBLsl6f8TjKkV0uF0C?si=O7yn4nqOSbqk4yihvny3hA",
+     "subtitle": "569,766 monthly listeners",
+     "title": "Lovejoy",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:2qNrJcE9LjzPdiXbrjkqFa",
+     "spotify_url": "https://open.spotify.com/artist/2qNrJcE9LjzPdiXbrjkqFa?si=vbj0i2IrT8eeiSyjALOCew",
+     "subtitle": "2,079,118 monthly listeners",
+     "title": "Music Travel Love",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:4WnO2VmlwdTX77ANsThWLQ",
+     "spotify_url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ?si=VofXIR0WQx6njGbzvU-KZg",
+     "subtitle": "2,940,450 monthly listeners",
+     "title": "CODE KUNST",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:3Q6OOkfssqoMSTtl11J5Uk",
+     "spotify_url": "https://open.spotify.com/artist/3Q6OOkfssqoMSTtl11J5Uk?si=wyMfhY-pSNOMzt1tL5SDAg",
+     "subtitle": "730,849 monthly listeners",
+     "title": "Love",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:5iiqhuffUTPEOjAUDj19IW",
+     "spotify_url": "https://open.spotify.com/artist/5iiqhuffUTPEOjAUDj19IW?si=T9T8eLtiTkmP95pBemGb9Q",
+     "subtitle": "2,006,466 monthly listeners",
+     "title": "Love Spells",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:7mcE0EmrnPmyAGU3UBJrFg",
+     "spotify_url": "https://open.spotify.com/artist/7mcE0EmrnPmyAGU3UBJrFg?si=fzOW_TpARbuD2hJpXUvDfg",
+     "subtitle": "1,955,456 monthly listeners",
+     "title": "LOVELI LORI",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:64EpdwLEepqN9ouRfBM3kf",
+     "spotify_url": "https://open.spotify.com/artist/64EpdwLEepqN9ouRfBM3kf?si=IjCdDukMQM-qQpPyVsVYlg",
+     "subtitle": "4,623 monthly listeners",
+     "title": "Love",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:0mgcqud8tl3uLklTnjY3A3",
+     "spotify_url": "https://open.spotify.com/artist/0mgcqud8tl3uLklTnjY3A3?si=NIyrvpErRa6ENdUcjDPBGA",
+     "subtitle": "3,937 monthly listeners",
+     "title": "Love",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:391oLRVmoTkumiN79HkTWu",
+     "spotify_url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu?si=PK-QMw5IQbKerLa9IAkLGg",
+     "subtitle": "24,240,310 monthly listeners",
+     "title": "Darlene Love",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Artists",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

@@ -1,0 +1,25 @@
+{
+ "code": "OK",
+ "message": "Akun berhasil ditemukan",
+ "data": {
+  "account": {
+   "code": "15954370767963",
+   "username": "15954370767963",
+   "display_name": "Akwila Dimas",
+   "profile_role": "reader",
+   "profile_image": "https://lh3.googleusercontent.com/a/ACg8ocLzkHRyicDKCrE-ELp-OJbLKEVx6fsqIA1v8RKuWfsYDAfAuwhi=s96-c",
+   "profile_bio": null,
+   "gender": null,
+   "date_of_birth": null,
+   "email": "akwiladimas01@gmail.com"
+  },
+  "goods": {
+   "followers_total": null,
+   "following_total": null,
+   "subscribe_ended_at": null,
+   "subscribe_on_hold_days": null,
+   "rename_card_amount": 1
+  },
+  "info": "Bergabung sejak 15 September 2025"
+ }
+}

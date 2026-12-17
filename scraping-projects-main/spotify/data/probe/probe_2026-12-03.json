@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-03",
+  "status": "connected",
+  "library_filters_tested": ["PLAYLISTS","ALBUMS","ARTISTS","EPISODES","PODCASTS","SHOWS","PODCASTS_AND_SHOWS","AUDIOBOOKS","UNFILTERED"],
+  "library_result": "all returned empty items sections (status 200)",
+  "devices": "200, empty body (no active device)",
+  "now_playing": "200, playback_status NONE"
+}

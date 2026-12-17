@@ -1,0 +1,91 @@
+{
+ "responseContext": {
+  "visitorData": "CgtIR1Qta3lVa1RSQSizlMbYBjIKCgJVUxIEGgAgEg%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "FEmusic_explore"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMIt52OmMa3mAMVrt3nAx1RiCzt"
+ },
+ "contents": {
+  "singleColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "clickTrackingParams": "CAEQ8JMBGAAiEwi3nY6YxreYAxWu3ecDHVGILO3KAQSGMzNs",
+       "browseEndpoint": {
+        "browseId": "FEmusic_explore"
+       }
+      },
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         "...",
+         "...",
+         "...",
+         "... (6 items total)"
+        ],
+        "trackingParams": "CAIQui8iEwi3nY6YxreYAxWu3ecDHVGILO0="
+       }
+      },
+      "icon": {
+       "iconType": "TAB_EXPLORE"
+      },
+      "tabIdentifier": "FEmusic_explore",
+      "trackingParams": "CAEQ8JMBGAAiEwi3nY6YxreYAxWu3ecDHVGILO0="
+     }
+    }
+   ]
+  }
+ },
+ "trackingParams": "CAAQhGciEwi3nY6YxreYAxWu3ecDHVGILO3KAQSGMzNs",
+ "maxAgeStoreSeconds": 300
+}

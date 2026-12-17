@@ -1,0 +1,20 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/hotcurvyjasmine/profile",
+  "status": 200,
+  "seconds": 0.74,
+  "note": "diambil ulang 9 Desember 2026: respons disimpan apa adanya (utuh, tanpa disamarkan, tanpa potongan) sesuai aturan sampel baru 2026-12-09",
+  "sample": {
+    "id": "hotcurvyjasmine",
+    "name": "hotcurvyjasmine",
+    "service": "onlyfans",
+    "indexed": "2023-08-16T15:43:47.967646",
+    "updated": "2025-10-17T17:21:29.900066",
+    "public_id": "111545608",
+    "relation_id": null,
+    "post_count": 8201,
+    "dm_count": 0,
+    "share_count": 0,
+    "chat_count": 0
+  }
+}

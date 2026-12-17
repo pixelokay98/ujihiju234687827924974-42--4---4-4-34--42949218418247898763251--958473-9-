@@ -1,0 +1,94 @@
+{
+ "request": "GET /anime/similar?id=gintama-movie-3-yoshiwara-daienjou-sub-indo&limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "69",
+  "x-ratelimit-reset": "1796823868"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "data": [
+   {
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "7.7",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/JVDN48cOnmILJVwsKQQcPk4_BV1zHabiPdpS4awCiB6Wp81qbIcoazjttFXUYE8VJMDmtKHjyPx8_AVQCtH1hUlSl89x6KzqRSaO8wL0pg7OtidsUGLn9t-yu2Bu93dq3tf8UG0OKpRBa8vEY9nysZMpewdKuhJB5ITjmngel1Dzco-GgCcCwHs8PipNDcVzqkHcbNCd8H2DYyUD45a0bq6udUbwx3x2mrZAedUKO5q9BfAKFFs.png",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Romance"
+    ]
+   },
+   {
+    "id": "kimetsu-no-yaiba-yuukaku-hen",
+    "title": "Kimetsu no Yaiba: Yuukaku-hen",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.5",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/65fT7riWpuoIvnEOE1d5HwvBTYjnyhd1WAk_6vmv1uigcNzMT8a9cFUa337tBpN2x1QlB3gGSgzY4ehJUbZ7lTtszsRhevhnE6isoHdlwkK5W2s0PxGYmssD6GbhPvFDvhI9kSlXy8WC0-X_B729AdJfGTcN5McYTbUQ9mMWxEeC8sos0A6qGft4AX7YshTfceBZ4luwhNFE_FRJ7fnR4thLt9yyb2FH9Dq7EGZe3_Xzh_DY6m3h.png",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Supernatural"
+    ]
+   },
+   {
+    "id": "gintama-movie-1-shinyaku-benizakura-hen",
+    "title": "Gintama: Shinyaku Benizakura-hen",
+    "type": "Movie",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.3",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/zyQ1YzD0uz1j1itGo0i9I7cUg9LTIozTG0-9BNkhR5Xq2smeJdfiiFhjkpv4nH70BUejtqFrE-MZx1WmYAWZv8d_1iOE2rWYxcemlhxj2oK6Xw0VMRruKAi390MVpriLF_CJUWbWNFrIcD_X1c6wi9GKb_EdOlepzer_lW4If-xBkLPDbv4mi24wbAS0wN_utBViNu_12q_h8l8ZXGdN_niAh46HDgDjW3OiAkPLG2Js1FVesg.png",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi"
+    ]
+   },
+   {
+    "id": "dragon-ball",
+    "title": "Dragon Ball Z",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.1",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ydc_58nofI79b6bz4X9mwN6n8PvDzUP8ru608or1MdGZscmMPgTDrXq4Qq6U_p4UQBeRWj9wkAj__44wMikheTC9r-QyrFmIFgn1IwoYrcfUQhEN3_rWTigPHmqzkIFfpacHPuM_8J9genQ3ILqv7rbKsn1IzsY5EXlCjXzElNXtMM7Fs1Qj7wMM9jSUW517597h2qtUZRBbowjzz5BeZ_YedEnSE1reIaRhEujRqVoRYMwl.png",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Supernatural"
+    ]
+   },
+   {
+    "id": "one-piece",
+    "title": "ONE PIECE",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "rating": "8.7",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/5CjVkhT0noCdQ5-oAmum-toWL6ucvueZJS452ZttORultQ3oesrYmu-guYDcGnD5s0KUWbkVxfhd0TBIBIfG74PckpWmayr95tyxCOHgUC_RywIpjTZr59kUVdkVkAjmAcrcSoUi5kTcXKxDUNQ0HKgn44OoUJrDgOlJhNHAp2FLYxttiVFppvgS9i4chhST3apmH_5YHoL2XCxRDHJarr65rhHNxCib6HnuqHu8J-nimzs.png",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1748 @@
+{
+ "result": "ok",
+ "response": "entity",
+ "data": {
+  "id": "714cd71e-85ad-497b-94f9-3c5c375f2bd4",
+  "type": "author",
+  "attributes": {
+   "name": "Moon Sihyun (문시현)",
+   "imageUrl": null,
+   "biography": {},
+   "twitter": "https://twitter.com/applebean07",
+   "pixiv": null,
+   "melonBook": null,
+   "fanBox": null,
+   "booth": null,
+   "namicomi": null,
+   "nicoVideo": null,
+   "skeb": null,
+   "fantia": null,
+   "tumblr": null,
+   "youtube": null,
+   "weibo": null,
+   "naver": "https://blog.naver.com/applebean07",
+   "website": null,
+   "createdAt": "2021-04-19T21:59:45+00:00",
+   "updatedAt": "2024-07-06T07:33:12+00:00",
+   "version": 3
+  },
+  "relationships": [
+   {
+    "id": "fd5920bb-15cc-4525-b545-867d404b5e36",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "The Cellhouse Kingmaker's Playbook"
+     },
+     "altTitles": [
+      {
+       "ko": "피폐물 감방의 고인물이 되었다"
+      },
+      {
+       "en": "I Became a Leader in a Wretched Prison"
+      }
+     ],
+     "description": {
+      "en": "I Woke Up as the Leader of Prison?!\nI got transmigrated into a book, but—excuse me, what?!\nWhat am I supposed to do when I transmigrate ten years before the original story even starts?\n\nThe setting: prison.\nThe problem: it's worse than the jungle. A lawless war zone.\n\nAfter rolling through hell for ten years, I became…\n\nThe leader of the prison.\n\n\"Hey, Mint. You might wanna chill.\"\n\"I’m afraid I don’t know what you’re talking about, sir.\"\n\nI ended up a swaggering prison gang leader.\nBut hey, I’m fine with this.\nThis is what we call the privilege of a long-time survivor.\n\n\"On paper, you’ll be considered dead. In return, you’ll do a job for me.\"\n\"I’m afraid I still don’t understand, sir.\"\n\nThen a chance came—like a lie made real.\n\n\"Help me, and I’ll get you released.\"\n\"What do you need, Master?\"\n\"...\"\n\nThe prison chief gave an order to me—now known as the prison’s #1 certified nutcase:\n\n\"Turn the new guy into the boss of this prison.\"\n\nThey call it prison, but this place is a total free-for-all.\nAnd if I manage to crown one man as the next boss, I finally get out.\n\n\"But the place you're going to… is the men’s prison.\"\n\"...Huh? I don’t exactly have the thing for that?\"\n\"Disguise. Got it? Disguise!\"\n\n…Except—oops?\nTurns out that new recruit? He’s the original male lead.\n\n#ReincarnatedTenYearsTooSoon\n#AndNowI’mInPrison?! SurviveOrDie!\n#CrapIDon’tKnowAnything!\n#TenYearsLaterSurpriseI’mTheBoss\n#ButTheNewGuyIsTheML?!\n#PossessiveYoungerML × #UnbotheredFL & Their Savage Banter"
+     },
+     "isLocked": false,
+     "links": {
+      "raw": "https://page.kakao.com/content/66841890",
+      "engtl": "https://tapas.io/series/the-cellhouse-kingmakers-playbook/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": null,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "4d32cc48-9f00-4cca-9b5a-a839f0764984",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Comedy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "9ab53f92-3eed-4e9b-903a-917c86035ee3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Crossdressing"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2025-06-29T01:30:42+00:00",
+     "updatedAt": "2025-12-29T13:00:37+00:00",
+     "version": 5,
+     "availableTranslatedLanguages": [
+      "en"
+     ],
+     "latestUploadedChapter": "f2f517c8-3648-4a25-8576-9f3acd03350b"
+    }
+   },
+   {
+    "id": "54b30085-f3d8-4ea5-9b06-10a8d0f23123",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "My Older Sister Is the Main Character"
+     },
+     "altTitles": [
+      {
+       "ko": "언니가 주인공인데요"
+      },
+      {
+       "ko-ro": "Eonniga Juingongindeyo"
+      },
+      {
+       "en": "My Elder Sister Is the Protagonist"
+      },
+      {
+       "en": "My Big Sister Is the Main Character"
+      },
+      {
+       "en": "My Sister Is the Main Character"
+      },
+      {
+       "en": "My Sister Is the Protagonist Though"
+      },
+      {
+       "en": "My Older Sister Is the Protagonist"
+      },
+      {
+       "pt-br": "A minha irmã é a protagonista"
+      },
+      {
+       "pl": "Moja starsza siostra jest główną bohaterką"
+      },
+      {
+       "ru": "Моя сестра - главная героиня"
+      },
+      {
+       "id": "Pemeran Utamanya adalah Kakakku!"
+      },
+      {
+       "ja": "主人公はお姉様だったのに！"
+      },
+      {
+       "vi": "Chị gái tôi là nhân vật chính"
+      }
+     ],
+     "description": {
+      "en": "Reincarnated into a novel, she tries to protect her sister from being imprisoned by taking her place. However, the obsessive duke fixates on her instead, flirting and even threatening to confine her. Strangely, she finds herself drawn to him despite her protests.\n___\nWhen Helena was reborn into a novel, she was forced to grow up knowing that her sister was the main character and that a terrible life awaited her… unless Helena could stop it from happening. By learning how to take care of family matters, Helena took her sister, Callisto’s, place as the head of the house, allowing her to live her dream of being a knight. But she now finds herself hurtling towards both the terrible fate once meant for Callisto and the man who makes it come to pass.",
+      "id": "Ketika Helena terlahir kembali kedalam novel, ia terpaksa tumbuh dengan mengetahui kakaknya adalah tokoh utama dan kehidupan yang mengerikan telah menunggunya… kecuali jika Helena bisa menghentikannya sebelum terjadi. Setelah belajar cara mengurus rumah tangga, ia pun menggantikan kakaknya yang bermimpi menjadi kesatria sebagai kepala keluarga. Tetapi Helena malah terjebak dengan takdir yang seharusnya milik kakaknya dan dengan laki-laki yang mewujudkan takdir itu!",
+      "ko": "“갑작스럽게 이런 말 놀랄 수 있단 거 압니다만.”\n\n……무슨 말을 하려고.\n\n“그대의 영혼에 반했습니다.”\n\n……예?\n분명 내 앞에 있어야 하는 건\n피폐 감금물 또라이 남주인데.\n조신하게 무릎 꿇은 채, 수줍게 미소 짓는\n이 남자는 누구란 말인가\n\n*\n\n환생해보니 언니가 감금 당하는 주인공이었다.\n가엾은 내 언니……!\n\n“할 수 없지! 이렇게 된 이상 내가 언니를 대신한다.”\n\n나는 자신만만하게 원작을 바꾸려고 했는데...?\n\n“이 손가락에 잘 어울리는 반지를 알고 있는데, 선물해도 됩니까?”\n“싫습니다.”\n\n웬 플러팅 집착남이 여우처럼 꼬리를 살랑살랑 흔든다.\n심지어는,\n\n“공작, 감금 좋아합니까?”\n\n당당하게(?) 나를 가두겠다고 하는데.\n\n잠깐만요. 언니의 감금까지 대신하겠다는 말은 아니었는데요?!\n댁이랑 엮이기 싫다고. 정말 싫어!\n\n“차라리…….”\n“…….”\n\n그런데……\n\n“나를 사랑하는 게 나을 텐데요, 공작.”\n\n이상하게도 싫지 않은 건…… 왜지?!",
+      "pl": "Kiedy Helena odrodziła się w świecie powieści, była zmuszona dorastać, wiedząc, że to jej siostra jest główną bohaterką i że czeka ją straszliwe życie… chyba że Helena zdoła temu zapobiec. Ucząc się, jak zajmować się sprawami rodzinnymi, Helena przejęła miejsce swojej siostry, Callisto, jako głowa rodu, pozwalając jej spełnić marzenie o zostaniu rycerzem. Teraz jednak Helena sama pędzi ku tragicznemu losowi, który pierwotnie miał spotkać Callisto – oraz ku mężczyźnie, który ma go przypieczętować.",
+      "ru": "Переродившись в мире романа, она готова пойти на всё, чтобы спасти свою сестру от тюрьмы, даже занять её место. Однако вместо этого она привлекает внимание одержимого принца, который не только заигрывает с ней, но и угрожает заточением. И хотя она упорно сопротивляется, её всё сильнее тянет к нему, вопреки здравому смыслу.",
+      "pt-br": "“Eu sei que você pode ficar surpreso ao ouvir algo assim tão de repente.” …O que você está tentando dizer? “Eu me apaixonei pela sua alma.” …sim? Claramente, quem deveria estar na minha frente é o protagonista masculino da cela dilapidada da prisão. Quem é esse homem, ajoelhado cautelosamente e sorrindo timidamente? * Quando reencarnei, eu era o personagem principal cuja irmã estava presa. Minha pobre irmã…! “Eu não consigo fazer isso! “Agora que chegamos a esse ponto, vou tomar o lugar da minha irmã.” Tentei mudar o original com confiança...? “Eu conheço um anel que ficaria bem neste dedo. Posso dar a você?” “Eu não gosto disso.” Que tipo de obsessão por conspiração é essa desse cara abanando o rabo como uma raposa? Até mesmo, “Duke, você gosta de ficar preso?” Ele diz que vai me trancar orgulhosamente(?). Um momento. Você não disse que cuidaria do confinamento da sua irmã?! Não quero me envolver com você. Eu realmente odeio isso! \"em vez de…” “…” no entanto… “É melhor você me amar, duque.” Estranhamente, eu não odeio isso… Por que?!"
+     },
+     "isLocked": false,
+     "links": {
+      "al": "187953",
+      "ap": "my-sister-is-the-main-character",
+      "mu": "2x6nrqc",
+      "nu": "my-sister-is-the-main-character",
+      "mal": "179934",
+      "raw": "https://page.kakao.com/content/65718299",
+      "engtl": "https://tapas.io/series/my-older-sister-is-the-main-character/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": 2025,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "4d32cc48-9f00-4cca-9b5a-a839f0764984",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Comedy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "d14322ac-4d6f-4e9b-afd9-629d5f4d8a41",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Villainess"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2025-01-04T13:47:35+00:00",
+     "updatedAt": "2025-11-21T23:17:03+00:00",
+     "version": 10,
+     "availableTranslatedLanguages": [
+      "pt-br"
+     ],
+     "latestUploadedChapter": "39f194e9-b170-45c2-9731-f5ebf463d539"
+    }
+   },
+   {
+    "id": "8e0bab9b-162d-437b-866f-3d2bdc70710c",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "The Time-Limited Baby Doctor Doesn't Hide Her Smarts (Promo)"
+     },
+     "altTitles": [
+      {
+       "ko": "시한부 아기 의원이 천재인 걸 안 숨김"
+      },
+      {
+       "ko-ro": "Sihanbu Agi Uiwon-i Cheonjaein Geol An Sumgim"
+      },
+      {
+       "en": "The Terminally-Ill Baby Doctor Doesn't Hide the Fact That She's a Genius"
+      },
+      {
+       "en": "Terminally-Ill Baby Doctor Won't Hide Her Genius"
+      }
+     ],
+     "description": {
+      "en": "I woke up in my friend's favorite novel! I had limited time, but I was in a powerful body!\n\nJust when I thought I was going back home,\nI ended up stuck in this world again!\n\nSo, I made up my mind.\nI don’t want to live a life of struggle!\n\nIn order to do that:\n\"Dad, I'll help you reclaim your memories. So help me!\"\n\nIn order to survive as the greatest doctor, I need the greatest person to protect me! My dad!\nWake up, dad!\n\n===\n\nI signed a contract with my dad in exchange for helping him find his memories.\n\nOn the way, I helped out a girl, as well as my younger uncle.\n\nWhile also saving my big uncle, and cousin.\n\n\"I'm going home!\"\n\"No, don't go, Big sis!\"\n\"My daughter's crying, so I forbid you from leaving.\"\n\"I'm going!\"\n\nOh my goodness!\nEveryone’s trying to make me stay.\n\nBut I’m dead set on throwing everything away and leaving!\n\nCan I really stay away for long?"
+     },
+     "isLocked": false,
+     "links": {
+      "mu": "e41jas9",
+      "raw": "https://page.kakao.com/content/64967507?tab_type=about"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "completed",
+     "year": 2024,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0234a31e-a729-4e28-9d6a-3f87c4966b9e",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Oneshot"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "33771934-028e-4cb3-8744-691e866a923e",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Historical"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "c8cbe35b-1b2b-4a3f-9c37-db84c4514856",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Medical"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2024-09-13T04:55:57+00:00",
+     "updatedAt": "2025-03-17T20:45:58+00:00",
+     "version": 9,
+     "availableTranslatedLanguages": [
+      "fr",
+      "en"
+     ],
+     "latestUploadedChapter": "3c2bc608-b58c-49ba-b168-6f4ae30ae4cc"
+    }
+   },
+   {
+    "id": "4570967c-710d-4186-9f00-6facff97401a",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "Be RF Savvy or Die"
+     },
+     "altTitles": [
+      {
+       "ko": "로판을 모르면 죽습니다"
+      },
+      {
+       "en": "If You Don’t Know The Novel, You Will Die"
+      },
+      {
+       "en": "If You Don’t Know Romance, You’ll Die"
+      }
+     ],
+     "description": {
+      "en": "What could make a romance fantasy superfan happier than getting pulled into a fantasy world? But Daline Este’s dreams of being the protagonist in her story come crashing down when reality sinks in. She hasn’t been pulled into one of her favorite novels like she dreamed--instead, she's landed in a world on the cusp of crisis as several novels tangle together and threaten to tear it apart. Now, Daline must use her expertise to set the stories straight before her happy ending goes up in flames."
+     },
+     "isLocked": false,
+     "links": {
+      "mu": "3q80ijx",
+      "mal": "173545",
+      "raw": "https://page.kakao.com/content/64642040",
+      "engtl": "https://tapas.io/series/be-rf-savvy-or-die/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": 2024,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "a1f53773-c69a-4ce5-8cab-fffcd90b1565",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Magic"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "e197df38-d0e7-43b5-9b09-2842d0c326dd",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Web Comic"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2024-08-10T03:31:36+00:00",
+     "updatedAt": "2025-06-22T06:57:09+00:00",
+     "version": 4,
+     "availableTranslatedLanguages": [],
+     "latestUploadedChapter": null
+    }
+   },
+   {
+    "id": "67444c14-2773-4b79-b20a-003d9960564d",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "'Cause Calypso Can"
+     },
+     "altTitles": [
+      {
+       "ko": "흑막 범고래 아기님"
+      },
+      {
+       "ko-ro": "Heungmak Beomgorae Aginim"
+      },
+      {
+       "en": "Orca Baby, the Mastermind"
+      },
+      {
+       "en": "A Villainous Baby Killer Whale"
+      },
+      {
+       "en": "Black Killer Whale Baby"
+      },
+      {
+       "en": "The Mastermind Orca Baby"
+      },
+      {
+       "en": "The Éminence Grise Orca Baby"
+      },
+      {
+       "pt": "Bebê orca negra"
+      },
+      {
+       "es-la": "La bebé orca negra"
+      },
+      {
+       "ja": "シャチ族の赤ちゃん公女様、人生逆転します！"
+      }
+     ],
+     "description": {
+      "en": "Calypso has experienced repeated reincarnation, and this is her 4th reincarnation. \n\nIn her previous lives, she always died before she reached the age of 22 and returned to where everything started. During her 3rd life, she discovered that when a dragon goes on a rampage, it distorts dimensions. \n\nDetermined to use this knowledge, she plans to exploit the dragon’s power to return to her original world. Currently, Calypso finds herself in a childcare story, where she encounters a man who she believes to be her father but the latter doesn’t recognize her. \n\nSeeking his help, Calypso involves her \"father\" and family in her quest, turning them into unwitting allies in her journey.\n\n---\nAt age 3, Calypso Aquasiadel is the most outstanding genius her family's ever seen, and no wonder... She's actually a modern girl who's been reborn into the same novel thrice! This time around, Calypso's determined to harness the powers of the mysterious dragon duke and send herself back home. The only problem is, she'll first need to earn the respect of her hardened family to survive until then! Can Calypso win their approval and even their hearts? Or is this life doomed for another do-over?",
+      "es-la": "Un día, un niño pequeño apareció ante mí. “¿Sabes dónde está la academia? ¡Tengo que ir ahí! “ “Has estado yendo en la dirección equivocada todo este tiempo. “ ” !!! “ “¿Qué está mirando, señor?” Supongo que esta es mi hija. \"¿Quieres uno?\" Pero no creo que ella sepa que soy su padre... Probablemente estés pensando eso, ¿verdad? ¡Si crees eso, estás equivocado, papá! Mi nombre es Calypso, un regresor cuatro veces. Mi vida se arruinó cuando poseí un personaje de novela. ¡Incluso tuve un hijo! ¡El tercer episodio de mi vida fue un final de masacre! '¡Ustedes XX chicos que están locos por esta protagonista femenina!' Sin embargo, por alguna razón, no importa lo que haga, no puedo pasar de mi cumpleaños número 22 y regresar a mi mundo. \nSin embargo, accidentalmente encontré una manera en la tercera partida cuando el dragón se salió de control y murió. Cuando el dragón corre desenfrenado, ¡la dimensión se distorsiona! ¿Puedo volver a la casa en la que viví durante eso? La cuarta vez, cuando regresé nuevamente, decidí usar este dragón. ¿Abby? ¿Hermanos mayores? ¡Todo es solo un trampolín para encontrarte con el dragón! \"¡Espera, dragón!\" [Quiero morir ahora, pero me estoy volviendo loco con todos estos retornos repetidos.] [Mi familia está ligada a la familia real] [¿Alguien ha oído hablar alguna vez de los débiles?/ Sólo los más fuertes son felices]"
+     },
+     "isLocked": false,
+     "links": {
+      "al": "182030",
+      "ap": "black-killer-whale-baby",
+      "kt": "black-killer-whale-baby",
+      "mu": "nrlpqgu",
+      "nu": "black-killer-whale-baby",
+      "mal": "172015",
+      "raw": "https://page.kakao.com/content/64409505?tab_type=overview",
+      "engtl": "https://tapas.io/series/cause-calypso-can/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": 2024,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3de8c75d-8ee3-48ff-98ee-e20a65c86451",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Animals"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "4d32cc48-9f00-4cca-9b5a-a839f0764984",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Comedy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2024-06-30T18:27:34+00:00",
+     "updatedAt": "2024-12-30T21:37:05+00:00",
+     "version": 17,
+     "availableTranslatedLanguages": [
+      "pt-br",
+      "uk",
+      "es-la",
+      "en",
+      "fr"
+     ],
+     "latestUploadedChapter": "44f38043-561c-4ae4-b245-7d0684be2923"
+    }
+   },
+   {
+    "id": "dc07afaa-643a-4bf4-a9d0-b21ecc101736",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "I Met the Male Lead in Prison"
+     },
+     "altTitles": [
+      {
+       "ko": "감방에서 남자주인공을 만났습니다 (2023)"
+      },
+      {
+       "ko-ro": "Gambangeseo Namjajuingongeul Mannassseubnida (2023)"
+      },
+      {
+       "ko-ro": "Gambang'eseo Namjajuingong'eul Mannassseubnida (2023)"
+      },
+      {
+       "en": "I Met the Male Lead in Prison (2023)"
+      },
+      {
+       "es": "Conocí al protagonista masculino en una celda (2023)"
+      },
+      {
+       "ru": "Я встретилась с главным героем в тюрьме (2023)"
+      },
+      {
+       "th": "ฉันเจอพระเอกนิยายในห้องขัง"
+      },
+      {
+       "mn": "Би шоронд эрэгтэй гол дүртэй уулзсан (2023)"
+      },
+      {
+       "ja": "監獄で主人公に出会いました"
+      },
+      {
+       "zh": "在监狱捡到忠犬男主 (2023)"
+      },
+      {
+       "zh": "在监狱里驯服了忠犬系男主人公 (2023)"
+      },
+      {
+       "zh-hk": "獄見忠犬男主角"
+      }
+     ],
+     "description": {
+      "en": "I met the male lead in the prison. I know he's supposed to be a 19+ tragedy novel male lead, but... Why is he like that?\n\n\"Woof! Woof! Woof! Grrr.\"\n\nIt was said that he was cursed to turn into a beast... So, what is it like to awaken from the curse?\n\n\"T-t-take responsibility, or d-don't touch me!\"\n\nI just felt relieved, thinking there wouldn't be any romantic feelings or involvement between me and the male lead.\n\n\"One year later. P-please meet me... on the day I get out of here!\"\n\nMeeting him didn't seem too difficult, so I agreed. So I was released first, but...\n\n**\n\n”Come on in. My lovely little sister who's as charming as the flower.\"\n\nOn the day I was released, the man who approached me turned out to be my brother.\nI was the villain's sister.\n\n\"You went through a lot on my behalf, didn't you? I've been waiting for you.\"\n\n…Fuck. On top of it all, I’m the precious little sister of the villain who is the male lead’s nemesis?\n\n**\n\nThree years later, when we met again, the male lead smiled with a completely different face.\n\n\"Hello, Iyana. I'm going to kidnap you from now on.\""
+     },
+     "isLocked": false,
+     "links": {
+      "al": "172112",
+      "ap": "i-met-the-male-lead-in-prison-hyeseong",
+      "mu": "16u9fqe",
+      "nu": "i-met-the-male-lead-in-prison",
+      "mal": "164385",
+      "raw": "https://page.kakao.com/content/62917908?tab_type=about",
+      "engtl": "https://tapas.io/series/i-met-the-male-lead-in-prison-comic/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "ongoing",
+     "year": 2023,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "65761a2a-415e-47f3-bef2-a9dababba7a6",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reverse Harem"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2023-10-31T16:22:45+00:00",
+     "updatedAt": "2025-02-16T14:35:54+00:00",
+     "version": 14,
+     "availableTranslatedLanguages": [
+      "es-la",
+      "fr",
+      "en",
+      "pl"
+     ],
+     "latestUploadedChapter": "62f90ede-eef7-46e3-b5cb-6a13e518901a"
+    }
+   },
+   {
+    "id": "8edaf41b-fa7d-4042-ae09-aeffb9c38fa1",
+    "type": "manga"
+   },
+   {
+    "id": "6f14cd82-defc-4d69-a0ea-ad5b4c7768d4",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "I Became a Leader in a Wretched Prison"
+     },
+     "altTitles": [
+      {
+       "ko": "피폐물 감방의 고인물이 되었다"
+      },
+      {
+       "ko-ro": "Pipyemul Gambang-ui Goinmul-i Doeeossda"
+      },
+      {
+       "en": "I Became a Dead Character in a Prison for Waste (Promo)"
+      },
+      {
+       "en": "I Became a Pro in a Tragedy Novel's Prison (Promo)"
+      },
+      {
+       "en": "Became a Deceased Person in a Prison for Waste"
+      },
+      {
+       "pt-br": "Me tornei uma pessoa falecida em uma cela de prisão"
+      },
+      {
+       "pt-br": "Me tornei a líder de uma prisão em uma novel de tragédia"
+      }
+     ],
+     "description": {
+      "en": "I reincarnated into a novel… but, hey… What am I supposed to do if I reincarnate in 10 years before the novel begins?\n\nThe location: prison. The problem is that even a jungle is better than this place!\n\nAfter ten years finally passed, I became the top dog in this prison. \n\n*\n“Hey Mint. Cut it out. Don’t go overboard.”\n\n“I have no idea what you’re talking about.”\n\nI became a good-for-nothing leader, but I’m fine with that. That’s a privilege a pro gets. \n\n“I’ll make you dead on paper, so do me one last favour.”\n“I have no idea what you’re on about.”\n\nA golden opportunity was bestowed upon me. \n\n“If you help me, I’ll release you from prison.”\n“What do you want me to do, Master?”\n“...”\n\nThe chief of the prison asked me, the psycho of the prison, for a favor.\n\n“Make the new guy coming into the leader of this prison.”\n\nIt may be called a prison, but in reality, it’s a lawless place. If I can make one man into the leader, I can finally be released.\n\n“But to do that, you need to enter a male prison.”\n“...Huh? How can I attach something that’s not there and get in?”\n\nBut oh god? The new guy is the male lead of the original novel.",
+      "ko": "책에 빙의했는데…… 아니, 저기요.\n원작보다 10년 일찍 빙의해 버리면 어쩌란 말입니까?\n\n장소는 감옥.\n문제는 여기, 정글보다 더한 곳이다!\n\n그렇게 구르고 굴러 10년 뒤.\n나는,\n\n감방의 짱이 되었다.\n\n*\n\n“야, 민트. 작작해라. 작작.”\n“뭘 말씀하시는지 모르겠지 말입니다.”\n\n껄렁껄렁한 우두머리가 되어 버렸다.\n하지만 나는 이래도 괜찮다. 고인물의 특권이다.\n\n“서류상 죽은 걸로 해 주마. 대신 일을 하나 해 줘야겠다.”\n“무슨 말인지 모르겠지 말입니다.”\n\n그러다 거짓말처럼 찾아온 기회.\n\n“도와주면 출소시켜 주지.”\n“뭘 할까요, 주인님?”\n“…….”\n\n감방의 책임자가 감방의 또라이가 되어버린 내게 주문했다.\n\n“앞으로 들어오는 새로운 신입, 그놈을 이 감방의 우두머리로 만들어.”\n\n말이 감방이지. 여긴 무법지대.\n이곳에서 한 남자를 우두머리로 만들면 드디어 나는 출소한다. \n\n“그런데 네가 들어가야 할 곳은 남자 교도소다.”\n“……엥? 없는 걸 어떻게 달고 가요?”\n“변장이지, 변장!”\n\n그런데 아뿔싸? \n새로운 신삥이 원작 남주였을 줄이야.\n\n#원작보다 10년 일찍 빙의해 버렸다\n#게다가 눈떠 보니 감방?! 살아남아라!\n#젠장, 아는 게 없어!\n#10년 뒤, 짠! 감방의 짱이 되었습니다 #그런데 신삥이 남주네?\n#집착 연하남과 무심 여주의 팽팽한 티키타카",
+      "pt-br": "*Mesma autora da Novel de <I met the male lead in prison>; <Only treat villainess>;\n\nEu fui engolida por um livro… Não, como assim? E ele me engoliu 10 anos antes da história original? O lugar é uma prisão. O problema é esse, um lugar pior que a selva! Passando o tempo, 10 anos depois. Eu me tornei o chefe da prisão. \n\n“Ei, Mint. pare com isso, trabalhe.” \n\n“Eu não sei do que está falando.”\n\nEle se tornou um chefe desajeitado, mas estou bem com isso. É o privilégio dos falecidos. \n\n“Fingirei que estou morta no papel. Eu tenho que fazer algo por você”\n\n“Não sei o que quer dizer.”\n\nEntão a oportunidade veio como uma mentira. \n\n“Se você me ajudar, te tirarei daqui.”\n\n“O que devemos fazer, mestre?”\n\n“….”\n\nA pessoa responsável pela cela ordenou que eu me tornasse um idiota na prisão. \n\n“Um novo recruta está vindo, faça-o chefe da prisão.”\n\nPalavras são uma cela de prisão. Esta é uma área sem lei. Se eu fizer um homem o chefe, eu finalmente serei libertada. \n\n“Mas o lugar que você deve entrar é uma prisão masculina.”\n\n“…. o quê?”\n\n“Como você usa algo que não tem?”\n\n“É um disfarce! Disfarce!”\n\nMas que vergonha? Eu teria pensado que o novo recruta teria sido o protagonista original. \n\n \n\nEu entrei em um livro 10 anos antes que o original. Quando acordei, eu estava numa cela de prisão?! Sobreviva! Droga, eu não sei! 10 anos depois, voila! Me tornei o melhor na cela. A propósito, o cara novo é homem? Tiki-taka acirrado de um jovem obsessivo e uma protagonista indiferente."
+     },
+     "isLocked": false,
+     "links": {
+      "mu": "55m13c6",
+      "nu": "i-became-a-leader-in-a-wretched-prison",
+      "raw": "https://page.kakao.com/content/61787519"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "completed",
+     "year": 2023,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0234a31e-a729-4e28-9d6a-3f87c4966b9e",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Oneshot"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "4d32cc48-9f00-4cca-9b5a-a839f0764984",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Comedy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "5ca48985-9a9d-4bd8-be29-80dc0303db72",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Crime"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "d14322ac-4d6f-4e9b-afd9-629d5f4d8a41",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Villainess"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2023-05-22T17:29:21+00:00",
+     "updatedAt": "2025-02-16T14:02:01+00:00",
+     "version": 14,
+     "availableTranslatedLanguages": [
+      "en",
+      "pl",
+      "pt-br",
+      "fr"
+     ],
+     "latestUploadedChapter": "8eacb55a-9510-48c7-8d6a-8ec8c5b8471d"
+    }
+   },
+   {
+    "id": "4c657d2b-42f7-44ac-b4f0-8211c63194f4",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "Syrinx, the Villain Healer"
+     },
+     "altTitles": [
+      {
+       "ko": "악당만 취급합니다"
+      },
+      {
+       "ko-ro": "Akdangman Chwigeupamnida"
+      },
+      {
+       "en": "I Only Treat Villains"
+      },
+      {
+       "fr": "Au service du mal"
+      },
+      {
+       "es-la": "Solo los villanos son tratados"
+      },
+      {
+       "th": "ฉันรักษาให้แค่ตัวร้ายเท่านั้นค่ะ"
+      },
+      {
+       "ja": "悪党ばかりが寄ってきます"
+      },
+      {
+       "zh": "专门对付恶棍"
+      }
+     ],
+     "description": {
+      "en": "Syrinx Aden has long been eluding the pursuers who murdered her family. All she wants now is to lay low while working as a jeweler, but she keeps attracting unwanted patients due to her ability to heal people with gems. Unfortunately, her newest patient turns out to be Heimdal, a notorious villain with a split personality. Despite her efforts to stay away, she somehow runs into him at every turn. Will Syrinx be able to escape Heimdal before danger catches up with her, or is it already too late? \n\n---\n‘I’m not a healer!’\n\n2 years ago.\nAfter treating a patient who collapsed in front of my house, patients piled up one after another.\nSyrinx, an illegal jewelry craftsman, finds a patient sprawled out in front of her door again…Is this man…the greatest villain in the novel?\nSyrinx, who was reincarnated into a novel she had read in her previous life, and Heimdal Wespergo, the villain and final boss in the novel, who came to her house as a patient.\n\nSyrinx never wanted to get involved with the original characters, but she keeps getting involved with Heimdal…"
+     },
+     "isLocked": false,
+     "links": {
+      "al": "161884",
+      "ap": "i-only-treat-villains",
+      "mu": "teh33xm",
+      "nu": "i-only-treat-villains",
+      "mal": "155489",
+      "raw": "https://page.kakao.com/content/61046589",
+      "engtl": "https://tapas.io/series/syrinx-the-villain-healer/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "",
+     "lastChapter": "",
+     "publicationDemographic": null,
+     "status": "hiatus",
+     "year": 2023,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "65761a2a-415e-47f3-bef2-a9dababba7a6",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reverse Harem"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "87cc87cd-a395-47af-b27a-93258283bbc6",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adventure"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "ace04997-f6bd-436e-b261-779182193d3d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Isekai"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "b9af3a63-f058-46de-a9a0-e0c13906197a",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Drama"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "d14322ac-4d6f-4e9b-afd9-629d5f4d8a41",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Villainess"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2023-01-14T10:59:20+00:00",
+     "updatedAt": "2026-04-03T07:06:52+00:00",
+     "version": 6,
+     "availableTranslatedLanguages": [
+      "es-la",
+      "fr"
+     ],
+     "latestUploadedChapter": "a3340a11-7622-4c97-9110-794d4872d441"
+    }
+   },
+   {
+    "id": "dc85456e-e53d-492f-8c22-1ac1b0920af5",
+    "type": "manga",
+    "attributes": {
+     "title": {
+      "en": "Trust Me, Little Duke!"
+     },
+     "altTitles": [
+      {
+       "ko": "이봐요, 아기 공작님 누나만 믿어!"
+      },
+      {
+       "ko-ro": "Ibwayo, Agi Gongjaknim Nunaman Mideo!"
+      },
+      {
+       "en": "Hey, Little Duke, Just Trust This Sister!"
+      },
+      {
+       "en": "Hey, Just Trust This Big Sister, Little Duke"
+      },
+      {
+       "en": "Hey, Little Duke Only Trust Your Sister!"
+      },
+      {
+       "ru": "Маленький герцог, доверяй только мне"
+      },
+      {
+       "ru": "Эй, малыш герцог, доверяй только своей сестре!"
+      },
+      {
+       "vi": "Ê Bé Công Tước, Cứ Tin Ở Chị Đi!"
+      },
+      {
+       "zh-hk": "喂，你就相信小公爵的姐姐吧"
+      },
+      {
+       "zh-hk": "喂，小公爵你只需要相信姐姐"
+      },
+      {
+       "en": "Hey, Little Duke Have Faith in Your Sister!"
+      },
+      {
+       "ko-ro": "Ibwayo, Agi Gongjangnim Nunaman Mideo!"
+      }
+     ],
+     "description": {
+      "en": "Trusting only her talent in swordsmanship, Espin tried to become the best knight but failed. It was because of Duke Xenoc Blacknight, the no. 1 knight in the Empire. She hated him so much; he was nothing but an enemy.\n\n\"I won.\"\n\nShe was finally able to beat him, but her last memory was leaving the chivalric order then jumping in front of a carriage to save a rabbit. She thought she was going to die just like that… but she got resurrected? She opened her eyes back in the Empire 18 years earlier, in a completely different body!\n\n\"So if I gather sacred beasts like you, you’ll bring me back to my original time?\"\n\n-Exactly!\n\nSo if she helps the sacred beasts, she can go back to her original time and live a new life! Instead of being resurrected, she wanted to live and enjoy the things she wasn't able to before.\n\n\"No, I-I'm scared…!\"\n\nThe Xenoc from 18 years ago is crying while hugging her?!\n\n\"You… said you would marry me. Why are you running away?\"\n\nWill Espin, who suddenly became a time-traveler, be able to fulfil her mission and go back?\n\n---\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%9D%B4%EB%B4%90%EC%9A%94-%EC%95%84%EA%B8%B0-%EA%B3%B5%EC%9E%91%EB%8B%98-%EB%88%84%EB%82%98%EB%A7%8C-%EB%AF%BF%EC%96%B4/2878), [KakaoPage](https://page.kakao.com/home?seriesId=59457640)",
+      "pt": "Confiando apenas em seu talento com a espada, Espin tentou se tornar a melhor cavaleira, mas falhou. Foi por causa do Duque Senok Blacknight. O cavaleiro n° 1 do Império. Ela o odiava tanto. Ele não passava de um inimigo.\n\n“Eu venci.”\n\nFinalmente consegui vencê-lo, mas minha última lembrança foi sair da ordem dos cavaleiros e pular na frente de uma carruagem para salvar um coelho. Pensei que ia morrer assim… mas eu ressuscitei? Abri meus olhos no Império 18 anos atrás, em um corpo completamente diferente!\n\n—\n\n“Então, se eu reunir bestas sagradas como você, você vai me trazer de volta ao meu tempo original?”\n\n“Exatamente!”\n\nEntão, se eu ajudar as bestas sagradas, posso voltar ao meu tempo original e viver uma nova vida! Em vez de ressuscitar, eu queria viver e aproveitar as coisas que antes não podia desfrutar.\n\n“Não, e-eu estou com medo…!”\n\nO Senok de 18 anos atrás está chorando enquanto me abraça?!\n\n“Você… disse que se casaria comigo. Por que você está fugindo?”\n\nSerá que Espin, que de repente se tornou uma viajante do tempo, conseguirá cumprir sua missão e voltar?\n\n---\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%9D%B4%EB%B4%90%EC%9A%94-%EC%95%84%EA%B8%B0-%EA%B3%B5%EC%9E%91%EB%8B%98-%EB%88%84%EB%82%98%EB%A7%8C-%EB%AF%BF%EC%96%B4/2878), [KakaoPage](https://page.kakao.com/home?seriesId=59457640)",
+      "vi": "Espin chỉ tin vào tài năng kiếm thuật thiên tài, cô muốn trở thành kỵ sĩ đỉnh nhất nhưng đã thất bại. Tất cả là do công tước Cenok Blacknight, kỵ sĩ số 1 ở đế quốc. Espin vô cùng ghét anh ta. Đối với cô, anh ta không khác gì kẻ thù. “Mình đã thắng anh ta.” Cuối cùng cũng thắng được, nhưng đó là ký ức cuối cùng của cô trước khi rời khỏi đoàn kỵ sĩ và cứu một con thỏ suýt bị xe ngựa đâm.\n\nCứ tưởng thế này là toi đời thật rồi…nhưng cô lại sống lại ư?\nLại còn mở mắt trong một cơ thể hoàn toàn khác tại đế quốc vào 18 năm trước nữa!\nNgười đã cứu sống cô ấy chính là thần tú của thế giới khác!\n‘Vậy tức là, nếu tập hợp được thần tú khác như ngươi thì ngươi sẽ đưa ta về đúng mốc thời gian cũ sao?”\n\n---\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%9D%B4%EB%B4%90%EC%9A%94-%EC%95%84%EA%B8%B0-%EA%B3%B5%EC%9E%91%EB%8B%98-%EB%88%84%EB%82%98%EB%A7%8C-%EB%AF%BF%EC%96%B4/2878), [KakaoPage](https://page.kakao.com/home?seriesId=59457640)",
+      "zh-hk": "我的名字叫埃斯賓，是擁有過人劍術才能的天才，努力想要成為最強騎士卻以失敗告終，只因打不過位於帝國第一的騎士塞諾公爵，超級討厭他，我和他簡直是冤家。\n\n終於有一回我贏了，沒想到為了營救馬車車輪下的兔子卻成為我最後的記憶，以為自己死翹翹怎麼又活了？\n\n還不是我現在的身體，睜眼卻是18年前的帝國！救我的還是另一個世界的神獸！\n\n“也就是說，我收集和你一樣的神獸你就能幫助我回到以前嗎？”“是的，只要幫助神獸你就能回到以前重新生活！”\n\n既然又重新活過來我要享受以前沒享受過的東西，好好活著。 “嗚嗚，我、我好怕...！”塞諾18年前是個愛哭鬼，還往我懷裡鑽？\n\n“你...你說過要和我結婚，為什麼要逃跑？”變成時間旅行者的埃斯賓能否順利完成任務回到以前呢？ ？\n\n---\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%9D%B4%EB%B4%90%EC%9A%94-%EC%95%84%EA%B8%B0-%EA%B3%B5%EC%9E%91%EB%8B%98-%EB%88%84%EB%82%98%EB%A7%8C-%EB%AF%BF%EC%96%B4/2878), [KakaoPage](https://page.kakao.com/home?seriesId=59457640)"
+     },
+     "isLocked": false,
+     "links": {
+      "al": "154428",
+      "ap": "trust-me-little-duke",
+      "kt": "ibwayo-agi-gongjaknim-nunaman-mideo",
+      "mu": "pfs50ib",
+      "mal": "151279",
+      "raw": "https://page.kakao.com/home?seriesId=59457640",
+      "engtl": "https://tapas.io/series/trust-me-little-duke/info"
+     },
+     "officialLinks": null,
+     "originalLanguage": "ko",
+     "lastVolume": "2",
+     "lastChapter": "90",
+     "publicationDemographic": "shoujo",
+     "status": "completed",
+     "year": 2022,
+     "contentRating": "safe",
+     "tags": [
+      {
+       "id": "0bc90acb-ccc1-44ca-a34a-b9f3a73259d0",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Reincarnation"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "292e862b-2d17-4062-90a2-0356caa4ae27",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Time Travel"
+        },
+        "description": {},
+        "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "3e2b8dae-350e-4ab8-a8ce-016e844b9f0d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Long Strip"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Romance"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "cdc58593-87dd-415e-bbc0-2ec27bf404cc",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Fantasy"
+        },
+        "description": {},
+        "group": "genre",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "e197df38-d0e7-43b5-9b09-2842d0c326dd",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Web Comic"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      }
+     ],
+     "state": "published",
+     "chapterNumbersResetOnNewVolume": false,
+     "createdAt": "2022-06-03T18:30:34+00:00",
+     "updatedAt": "2024-12-26T19:35:26+00:00",
+     "version": 12,
+     "availableTranslatedLanguages": [
+      "pl",
+      "pt-br",
+      "en"
+     ],
+     "latestUploadedChapter": "a3e0e655-ab89-41a9-b586-27a14985589f"
+    }
+   }
+  ]
+ }
+}

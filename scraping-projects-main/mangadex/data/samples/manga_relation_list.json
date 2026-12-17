@@ -1,0 +1,37 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "e9dd7289-b83c-4285-95e9-714da310248c",
+   "type": "manga_relation",
+   "attributes": {
+    "version": 1,
+    "relation": "preserialization"
+   },
+   "relationships": [
+    {
+     "id": "98dedab4-ab4e-4979-8662-5ca5820d2d4e",
+     "type": "manga"
+    }
+   ]
+  },
+  {
+   "id": "f1e5e7db-3d5f-401b-94db-3887d63d7e40",
+   "type": "manga_relation",
+   "attributes": {
+    "version": 1,
+    "relation": "alternate_version"
+   },
+   "relationships": [
+    {
+     "id": "99019635-263a-4ef2-8b40-d2c314388f97",
+     "type": "manga"
+    }
+   ]
+  }
+ ],
+ "limit": 2,
+ "offset": 0,
+ "total": 2
+}

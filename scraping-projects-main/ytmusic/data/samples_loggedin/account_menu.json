@@ -1,0 +1,105 @@
+{
+ "responseContext": {
+  "visitorData": "CgttZG9HYW1MOHJ2OCicl8bYBjIKCgJVUxIEGgAgXA%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "1"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "logged_in",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "responseId": "IhMI6aaXxMe3mAMVG601AR15UzUv"
+ },
+ "actions": [
+  {
+   "clickTrackingParams": "CAAQpbsIIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ==",
+   "openPopupAction": {
+    "popup": {
+     "multiPageMenuRenderer": {
+      "header": {
+       "activeAccountHeaderRenderer": {
+        "accountName": {
+         "runs": "..."
+        },
+        "accountPhoto": {
+         "thumbnails": "..."
+        },
+        "settingsEndpoint": {
+         "clickTrackingParams": "...",
+         "applicationSettingsEndpoint": "..."
+        },
+        "manageAccountTitle": {
+         "runs": "..."
+        },
+        "trackingParams": "CBAQydkGIhMI6aaXxMe3mAMVG601AR15UzUv",
+        "channelHandle": {
+         "runs": "..."
+        }
+       }
+      },
+      "sections": [
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": "...",
+         "trackingParams": "..."
+        }
+       },
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": "...",
+         "trackingParams": "..."
+        }
+       },
+       {
+        "multiPageMenuSectionRenderer": {
+         "items": "...",
+         "trackingParams": "..."
+        }
+       }
+      ],
+      "trackingParams": "CAEQ_6sBIhMI6aaXxMe3mAMVG601AR15UzUv",
+      "style": "MULTI_PAGE_MENU_STYLE_TYPE_ACCOUNT"
+     }
+    },
+    "popupType": "DROPDOWN",
+    "reusePopup": true
+   }
+  }
+ ],
+ "trackingParams": "CAAQpbsIIhMI6aaXxMe3mAMVG601AR15UzUvygEERtj1KQ=="
+}

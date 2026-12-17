@@ -1,0 +1,65 @@
+[
+ {
+  "id": 4,
+  "date": "2025-04-01T10:26:07",
+  "date_gmt": "2025-04-01T10:26:07",
+  "guid": {
+   "rendered": "https://secure.komikid.org/index.php/2025/04/01/navigation/"
+  },
+  "modified": "2025-04-01T10:26:07",
+  "modified_gmt": "2025-04-01T10:26:07",
+  "slug": "navigation",
+  "status": "publish",
+  "type": "wp_navigation",
+  "link": "https://secure.komikid.org/navigation/",
+  "title": {
+   "rendered": "Navigasi"
+  },
+  "content": {
+   "rendered": "<ul class=\"wp-block-page-list\"><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/bookmark/\">bookmark</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/contact-us/\">Contact Us</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/daftar-komik/\">Daftar Komik</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/dmca/\">DMCA</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/mangaku-contact-us/\">Mangaku &#8211; Contact Us</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/mangaku-dmca/\">Mangaku &#8211; DMCA</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/mangaku-privacy-policy/\">Mangaku &#8211; Privacy Policy</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/privacy-policy/\">Privacy Policy</a></li><li class=\"wp-block-pages-list__item\"><a class=\"wp-block-pages-list__item__link\" href=\"https://secure.komikid.org/tos/\">Terms of Usage</a></li></ul>",
+   "protected": false
+  },
+  "template": "",
+  "acf": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/navigation/4",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/navigation"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/types/wp_navigation"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://secure.komikid.org/wp-json/wp/v2/navigation/4/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://secure.komikid.org/wp-json/wp/v2/media?parent=4"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

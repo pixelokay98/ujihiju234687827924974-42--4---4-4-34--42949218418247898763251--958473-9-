@@ -1,0 +1,9 @@
+{
+  "endpoint": "/v2.8/statistics",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "meta": null,
+  "resultKeys": [],
+  "verdict": "BUKAN endpoint API: host membalas halaman HTML situs GetContact (fallback web), bukan envelope JSON. Dicek ulang mentah via check_statistics.mjs.",
+  "bodyHead": "<!doctype html> <html> <head> <title>Getcontact</title> ..."
+}

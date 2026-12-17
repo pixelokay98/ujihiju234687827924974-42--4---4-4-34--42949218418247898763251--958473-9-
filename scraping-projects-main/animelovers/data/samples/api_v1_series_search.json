@@ -1,0 +1,366 @@
+{
+ "success": true,
+ "message": "Series retrieved successfully",
+ "data": [
+  {
+   "id": 150506,
+   "url": "naruto-alredy-fixed",
+   "judul": "Naruto Bocil",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1141/142503.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/23291c01f8f24341.png",
+   "updated": 1752129988,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Beberapa saat sebelum Naruto Uzumaki lahir, sesosok iblis raksasa yang dikenal sebagai Rubah Ekor Sembilan menyerang Konohagakure, Desa Daun Tersembunyi, dan menimbulkan kekacauan. Untuk mengakhiri amukan iblis tersebut, pemimpin desa, Hokage Keempat, mengorbankan nyawanya dan menyegel monster mengerikan itu di dalam tubuh Naruto yang baru lahir.\r\n\r\nDi masa kini, Naruto adalah seorang ninja hiperaktif dan keras kepala yang tumbuh besar di Konohagakure. Dijauhi karena iblis di dalam dirinya, Naruto berjuang untuk menemukan tempatnya di desa. Satu-satunya hasratnya yang membara adalah menjadi Hokage dan diakui oleh penduduk desa yang membencinya. Namun, meskipun tujuannya membawanya pada ikatan yang tak terpisahkan dengan teman-teman seumur hidupnya, hal itu juga menempatkannya di antara banyak musuh bebuyutan.",
+   "score": "8.01",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 3, 2002",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 220,
+   "episodes": null
+  },
+  {
+   "id": 150512,
+   "url": "naruto-shippuuden-all-fixed",
+   "judul": "Naruto: Shippuuden",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1565/111305.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1a76896f5be71226.png",
+   "updated": 1753148423,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Sudah dua setengah tahun sejak Naruto Uzumaki meninggalkan Konohagakure, Desa Daun Tersembunyi, untuk latihan intensif menyusul berbagai peristiwa yang memicu hasratnya untuk menjadi lebih kuat. Kini, Akatsuki, organisasi misterius ninja pemberontak elit, semakin dekat dengan rencana besar mereka yang mungkin mengancam keselamatan seluruh dunia shinobi.\r\n\r\nMeskipun Naruto sudah dewasa dan berbagai peristiwa mengerikan membayangi, kepribadiannya tak banyak berubah—masih riuh dan kekanak-kanakan—meskipun kini ia jauh lebih percaya diri dan memiliki tekad yang lebih besar untuk melindungi teman-teman dan rumahnya. Apa pun yang terjadi, Naruto akan terus berjuang demi apa yang penting baginya, bahkan dengan mengorbankan tubuhnya sendiri, dalam kelanjutan kisah tentang seorang anak laki-laki yang ingin menjadi Hokage.",
+   "score": "8.28",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Feb 15, 2007",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 20,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 30011,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 2472,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4437,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 6325,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 8246,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 10075,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 10589,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 13667,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 16870,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4134,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 12979,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 19511,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 21579,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 87232,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97938,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 10686,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 115105,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 87230,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 70549,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 155348,
+     "relationType": "SUMMARY"
+    }
+   ],
+   "color": "",
+   "total_episode": 489,
+   "episodes": null
+  },
+  {
+   "id": 152614,
+   "url": "naruto-sd-rock-lee-no-seishun-full-power-ninden",
+   "judul": "Naruto SD: Rock Lee no Seishun Full-Power Ninden",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/13/36475l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/be0f38a42bcdff92.png",
+   "updated": 1771867771,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Dunia shinobi yang kompetitif terbukti menantang bagi Rock Lee, yang kekurangan kemampuan yang biasanya dibutuhkan. Untuk mengimbangi kekurangan ini, ninja muda itu dengan gigih menjalani latihan keras untuk mengasah keterampilan bertarung jarak dekatnya. Jika perlu, ia juga menggunakan teknik bertarung yang kreatif. Dengan dukungan konstan dari rekan satu timnya, Neji Hyuuga dan Tenten, Lee dengan senang hati menerima petualangan berani sebagai kesempatan untuk maju di jalannya menuju keunggulan.",
+   "score": "7.17",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "03 April 2012",
+   "genre": [
+    "Action",
+    "Comedy"
+   ],
+   "relations": [
+    {
+     "id": 53208,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 1735,
+     "relationType": "PARENT"
+    }
+   ],
+   "color": "",
+   "total_episode": 51,
+   "episodes": null
+  },
+  {
+   "id": 150141,
+   "url": "naruto-movie-2-dai-gekitotsu-maboroshi-no-chiteiiseki-dattebayo",
+   "judul": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1114/134485.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/a000d84e549833da.png",
+   "updated": 1734490966,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Dalam upaya yang penuh gejolak, para ninja Sunagakure berusaha untuk mengusir invasi tak terduga dari para prajurit berbaju besi misterius di Negeri Angin. Tak lama kemudian, pasukan berbaju besi yang sama yang dipimpin oleh Temujin—seorang ksatria terampil dengan kekuatan yang mengesankan—menyergap Naruto Uzumaki, Sakura Haruno, dan Shikamaru Nara, yang sedang dalam misi untuk menyelamatkan seekor musang yang hilang. Naruto dan Temujin terlibat dalam pertarungan sengit yang berakhir dengan keduanya jatuh dari tebing.\r\n\r\nTerkejut oleh kemalangan tiba-tiba teman mereka, Sakura dan Shikamaru menyaksikan perkembangan mengkhawatirkan lainnya: sebuah bangunan besar yang bergerak muncul entah dari mana, menghancurkan pohon dan batu apa pun yang dilaluinya. Sementara Sakura berangkat untuk mencari Naruto, Shikamaru menyusup ke benteng yang megah itu dengan harapan untuk mempelajari lebih lanjut tentang situasi kritis tersebut.\r\n\r\nTerlibat dalam konflik yang tak henti-hentinya, para ninja Konohagakure bergabung dengan rekan-rekan mereka dari Sunagakure untuk mengalahkan musuh bersama. Namun, di tengah kekacauan itu, bentrokan antara dua visi yang berbeda tentang dunia yang ideal muncul.",
+   "score": "6.88",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Aug 6, 2005",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150139,
+   "url": "naruto-movie-1-dai-katsugeki-yuki-hime-shinobu-houjou-dattebayo",
+   "judul": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1231/134484.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/73ec28e0f783aa08.png",
+   "updated": 1734489675,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Naruto Uzumaki dan rekan satu timnya, Sasuke Uchiha dan Sakura Haruno, dikirim dalam misi untuk mengawal kru film dalam perjalanan menuju lokasi syuting di Negeri Salju. Mereka segera mengetahui bahwa mereka sedang menemani seorang aktris terkenal, Yukie Fujikaze, yang terus-menerus menolak untuk pergi ke sana, membuat perjalanan tersebut jauh lebih sulit dari yang direncanakan semula. Setelah pertemuan yang mengejutkan dengan para ninja dari Negeri Salju, Naruto menemukan bahwa ada sesuatu yang lebih dari sekadar yang terlihat pada diri Yukie.\r\n\r\nDai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo! mengikuti kelompok tersebut saat mereka mencoba mengatasi rintangan di Negeri Salju dan mengungkap tujuan sebenarnya Yukie di sana.",
+   "score": "7.12",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Aug 21, 2004",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150142,
+   "url": "naruto-movie-3-dai-koufun-mikazuki-jima-no-animaru-panic-dattebayo",
+   "judul": "Naruto Movie 3: Dai Koufun! Mikazuki Jima no Animaru Panic Dattebayo!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1918/134487.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/979974426b46db50.png",
+   "updated": 1734491592,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Dipimpin oleh Kakashi Hatake, Naruto Uzumaki, Sakura Haruno, dan Rock Lee ditugaskan untuk mengawal Pangeran Michiru Tsuki yang boros dan putranya yang manja, Hikaru, ke Negeri Bulan yang makmur saat keduanya kembali dari perjalanan panjang keliling dunia. Seolah menjaga dua orang berpangkat tinggi yang aneh tidaklah cukup menantang, keputusan sembrono sang pangeran untuk memperoleh seluruh sirkus selama perjalanan mereka—terutama untuk memenuhi keinginan Hikaru untuk memiliki harimau bertaring pedang yang ditampilkan dalam pertunjukan—semakin mendorong misi tersebut menjadi kacau.\r\n\r\nTepat saat keadaan akhirnya tenang, kedatangan konvoi Michiru di Negeri Bulan disambut dengan krisis yang tak terduga—Kepala Menteri Shabadaba yang tamak telah mengambil alih negara dengan bantuan ninja misterius yang kuat. Sementara tim Kakashi tanpa henti melawan musuh dengan segala cara yang diperlukan, kedua pangeran tersebut dipaksa untuk menghadapi pandangan hidup baru melalui kesulitan.",
+   "score": "6.92",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Aug 5, 2006",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 150268,
+   "url": "the-last-naruto-the-movie",
+   "judul": "The Last: Naruto the Movie",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1491/134498.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d66bb45fd563ebab.png",
+   "updated": 1735022467,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Dua tahun telah berlalu sejak berakhirnya Perang Ninja Besar Keempat. Konohagakure tetap dalam keadaan damai dan harmonis—sampai Hokage Keenam Kakashi Hatake menyadari bulan mendekati Bumi dengan berbahaya, yang menimbulkan ancaman kehancuran planet.\r\n\r\nDi tengah cobaan berat itu, Konoha diserbu oleh kejahatan baru, Toneri Oosutuski, yang tiba-tiba menculik adik perempuan Hinata Hyuuga, Hanabi. Kakashi mengirim tim ninja terampil yang terdiri dari Naruto Uzumaki, Sakura Haruno, Shikamaru Nara, Sai, dan Hinata dalam upaya menyelamatkan Hanabi dari cengkeraman jahat Toneri. Namun, selama misi mereka, tim menghadapi beberapa rintangan yang menantang mereka, menggagalkan upaya mereka.\r\n\r\nDengan penculikannya, hubungan yang dimiliki tim satu sama lain diuji, dan dengan dunia yang mencapai ambang kehancuran, mereka harus berpacu dengan waktu untuk memastikan keselamatan planet mereka. Sementara itu, saat pertempuran terjadi, Naruto terdorong untuk memperjuangkan sesuatu yang lebih besar dari yang pernah dibayangkannya—cinta.",
+   "score": "7.79",
+   "type": "Movie",
+   "status": "Completed",
+   "rilis": "Dec 6, 2014",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "relations": [
+    {
+     "id": 1735,
+     "relationType": "PARENT"
+    },
+    {
+     "id": 93373,
+     "relationType": "ADAPTATION"
+    }
+   ],
+   "color": "",
+   "total_episode": 1,
+   "episodes": null
+  },
+  {
+   "id": 152136,
+   "url": "boruto-naruto-next-generations-fixed",
+   "judul": "Boruto: Naruto Next Generations",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1091/99847l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/031cc6c374d7dcae.png",
+   "updated": 1770941583,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Setelah berakhirnya Perang Dunia Shinobi Keempat dengan sukses, Konohagakure menikmati masa damai, kemakmuran, dan kemajuan teknologi yang luar biasa. Semua ini berkat upaya Pasukan Shinobi Sekutu dan Hokage Ketujuh desa, Naruto Uzumaki. Kini menyerupai kota metropolitan modern, Konohagakure telah berubah, terutama kehidupan para shinobi. Di bawah pengawasan Naruto dan rekan-rekan lamanya, generasi shinobi baru telah muncul untuk mempelajari cara-cara ninja.\r\n\r\nBoruto Uzumaki sering menjadi pusat perhatian sebagai putra Hokage Ketujuh. Meskipun mewarisi sifat Naruto yang berisik dan keras kepala, Boruto dianggap sebagai anak ajaib dan mampu mengeluarkan potensinya dengan bantuan teman dan keluarga yang mendukung. Sayangnya, hal ini hanya memperburuk kesombongannya dan keinginannya untuk melampaui Naruto yang, bersama dengan gaya hidup ayahnya yang sibuk, telah memper strained hubungan mereka. Namun, kekuatan jahat yang bergejolak di dalam desa dapat mengancam kehidupan Boruto yang riang.\r\n\r\nTeman-teman baru dan wajah-wajah familiar bergabung dengan Boruto saat kisah baru dimulai.",
+   "score": "5.98",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "2017-04-05",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 1735,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 87178,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21220,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 100721,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 86171,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 87175,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121093,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121116,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97219,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 121171,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 142845,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 165523,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 142846,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 87402,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 21579,
+     "relationType": "ALTERNATIVE"
+    }
+   ],
+   "color": "",
+   "total_episode": 293,
+   "episodes": null
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 100,
+  "total_pages": 1,
+  "total_items": 8
+ },
+ "timestamp": 1796830560,
+ "_note": "diambil ulang utuh 2026-12-09 (aturan sampel baru): 8 item, seluruh hasil pencarian 'naruto', tanpa potongan dan tanpa penyamaran"
+}

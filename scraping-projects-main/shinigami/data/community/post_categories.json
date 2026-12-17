@@ -1,0 +1,58 @@
+{
+ "categories": {
+  "fan-art": {
+   "count": 0,
+   "latest_post_at": null
+  },
+  "general": {
+   "count": 8653,
+   "latest_post_at": "2026-12-03T04:40:51.531227Z"
+  },
+  "news": {
+   "count": 0,
+   "latest_post_at": null
+  },
+  "off-topic": {
+   "count": 443,
+   "latest_post_at": "2026-12-03T04:35:03.43574Z"
+  },
+  "polling": {
+   "count": 179,
+   "latest_post_at": "2026-12-02T16:00:07.917785Z"
+  },
+  "rekomendasi": {
+   "count": 2223,
+   "latest_post_at": "2026-12-03T00:38:23.647728Z"
+  },
+  "tanya": {
+   "count": 473,
+   "latest_post_at": "2026-12-02T18:56:38.219277Z"
+  },
+  "teori": {
+   "count": 465,
+   "latest_post_at": "2026-12-03T00:20:54.061929Z"
+  }
+ },
+ "kinds": {
+  "announcement": {
+   "count": 4,
+   "latest_post_at": "2026-11-29T13:42:24.396209Z"
+  },
+  "comic_info": {
+   "count": 3,
+   "latest_post_at": "2026-11-21T20:46:03.681701Z"
+  },
+  "discussion": {
+   "count": 3604,
+   "latest_post_at": "2026-12-03T04:35:03.43574Z"
+  },
+  "poll": {
+   "count": 179,
+   "latest_post_at": "2026-12-02T16:00:07.917785Z"
+  },
+  "review": {
+   "count": 8646,
+   "latest_post_at": "2026-12-03T04:40:51.531227Z"
+  }
+ }
+}

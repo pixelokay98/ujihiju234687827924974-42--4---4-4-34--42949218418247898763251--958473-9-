@@ -1,0 +1,114 @@
+{
+ "responseContext": {
+  "visitorData": "CgthbkFULVdGNElhbyiylMbYBjIKCgJVUxIEGgAgGg%3D%3D",
+  "serviceTrackingParams": [
+   {
+    "service": "GFEEDBACK",
+    "params": [
+     {
+      "key": "browse_id",
+      "value": "FEmusic_home"
+     },
+     {
+      "key": "browse_id_prefix",
+      "value": ""
+     },
+     {
+      "key": "logged_in",
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "service": "CSI",
+    "params": [
+     {
+      "key": "c",
+      "value": "WEB_REMIX"
+     },
+     {
+      "key": "cver",
+      "value": "1.20261130.07.00"
+     },
+     {
+      "key": "yt_li",
+      "value": "0"
+     },
+     "... (4 items total)"
+    ]
+   },
+   {
+    "service": "ECATCHER",
+    "params": [
+     {
+      "key": "client.version",
+      "value": "1.20000101"
+     },
+     {
+      "key": "client.name",
+      "value": "WEB_REMIX"
+     }
+    ]
+   }
+  ],
+  "maxAgeSeconds": 300,
+  "responseId": "IhMI7sfZl8a3mAMVMQaGAB24_Qou"
+ },
+ "contents": {
+  "singleColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "clickTrackingParams": "CAIQ8JMBGAAiEwjux9mXxreYAxUxBoYAHbj9Ci7KAQQG7pcN",
+       "browseEndpoint": {
+        "browseId": "FEmusic_home"
+       }
+      },
+      "title": "Home",
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         "...",
+         "...",
+         "..."
+        ],
+        "continuations": [
+         "..."
+        ],
+        "trackingParams": "CAMQui8iEwjux9mXxreYAxUxBoYAHbj9Ci4=",
+        "header": {
+         "chipCloudRenderer": "..."
+        }
+       }
+      },
+      "icon": {
+       "iconType": "TAB_HOME"
+      },
+      "tabIdentifier": "FEmusic_home",
+      "trackingParams": "CAIQ8JMBGAAiEwjux9mXxreYAxUxBoYAHbj9Ci4="
+     }
+    }
+   ]
+  }
+ },
+ "trackingParams": "CAAQhGciEwjux9mXxreYAxUxBoYAHbj9Ci7KAQQG7pcN",
+ "maxAgeStoreSeconds": 0,
+ "background": {
+  "musicThumbnailRenderer": {
+   "thumbnail": {
+    "thumbnails": [
+     {
+      "url": "https://lh3.googleusercontent.com/7WRca0tfLKDnCriR38QVbLWF-dWyT2buMpBMV45KHJr0TlP83GvLT8SRWOjoLip3zUQqbj55dAxGJzwD=w1500-h844-l90-rj",
+      "width": 1500,
+      "height": 844
+     }
+    ]
+   },
+   "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+   "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_UNSPECIFIED",
+   "trackingParams": "CAEQhL8CIhMI7sfZl8a3mAMVMQaGAB24_Qou"
+  }
+ }
+}

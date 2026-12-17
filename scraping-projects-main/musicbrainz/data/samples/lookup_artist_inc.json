@@ -1,0 +1,628 @@
+{
+  "name": "Dewa 19",
+  "end-area": null,
+  "life-span": {
+    "end": null,
+    "ended": false,
+    "begin": "1986-08-26"
+  },
+  "tags": [
+    {
+      "count": 1,
+      "name": "alternative rock"
+    },
+    {
+      "count": 1,
+      "name": "hard rock"
+    },
+    {
+      "count": 1,
+      "name": "pop rock"
+    },
+    {
+      "name": "rock",
+      "count": 1
+    }
+  ],
+  "begin-area": {
+    "id": "e1e73e34-e6b3-4fce-aac0-9a3d1d1d8e69",
+    "disambiguation": "",
+    "sort-name": "Surabaya",
+    "type": null,
+    "type-id": null,
+    "name": "Surabaya"
+  },
+  "rating": {
+    "value": 5,
+    "votes-count": 1
+  },
+  "ipis": [],
+  "isnis": [],
+  "id": "a36d5b2b-ccd3-47ec-83fb-73bd69f5687c",
+  "sort-name": "Dewa 19",
+  "gender": null,
+  "aliases": [
+    {
+      "name": "Dewa",
+      "end": "2006-01-01",
+      "primary": false,
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "begin": "2000-04-30",
+      "ended": true,
+      "type": "Artist name",
+      "sort-name": "Dewa",
+      "locale": "id"
+    }
+  ],
+  "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+  "country": "ID",
+  "gender-id": null,
+  "genres": [
+    {
+      "count": 1,
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+      "disambiguation": "",
+      "name": "alternative rock"
+    },
+    {
+      "name": "hard rock",
+      "disambiguation": "",
+      "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+      "count": 1
+    },
+    {
+      "count": 1,
+      "disambiguation": "",
+      "name": "pop rock",
+      "id": "797e2e85-5ffd-495c-a757-8b4079052f0e"
+    },
+    {
+      "disambiguation": "",
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "count": 1
+    }
+  ],
+  "disambiguation": "",
+  "release-groups": [
+    {
+      "genres": [
+        {
+          "count": 1,
+          "disambiguation": "",
+          "name": "pop",
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791"
+        },
+        {
+          "name": "rock",
+          "disambiguation": "",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "count": 1
+        }
+      ],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-types": [],
+      "tags": [
+        {
+          "name": "pop",
+          "count": 1
+        },
+        {
+          "name": "rock",
+          "count": 1
+        }
+      ],
+      "first-release-date": "1992",
+      "aliases": [],
+      "title": "Dewa 19",
+      "primary-type": "Album",
+      "id": "2078bfc3-c1db-4945-9062-81074ae4edc9",
+      "secondary-type-ids": [],
+      "disambiguation": ""
+    },
+    {
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-types": [],
+      "genres": [
+        {
+          "count": 1,
+          "disambiguation": "",
+          "name": "indorock",
+          "id": "fde4b353-2d97-4b57-af38-e7c53efa84f3"
+        }
+      ],
+      "aliases": [],
+      "tags": [
+        {
+          "name": "indorock",
+          "count": 1
+        }
+      ],
+      "first-release-date": "1994",
+      "title": "Format Masa Depan",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "primary-type": "Album",
+      "id": "15ce8260-31a5-3de3-9ae2-f92584eb8d9f"
+    },
+    {
+      "title": "Terbaik Terbaik",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "id": "1df27f1c-970c-3304-9922-927e7161ac07",
+      "primary-type": "Album",
+      "secondary-types": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "genres": [
+        {
+          "id": "fde4b353-2d97-4b57-af38-e7c53efa84f3",
+          "disambiguation": "",
+          "name": "indorock",
+          "count": 1
+        },
+        {
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+          "disambiguation": "",
+          "name": "pop",
+          "count": 1
+        }
+      ],
+      "aliases": [],
+      "first-release-date": "1995-08-02",
+      "tags": [
+        {
+          "name": "indorock",
+          "count": 1
+        },
+        {
+          "name": "pop",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-types": [],
+      "genres": [
+        {
+          "count": 1,
+          "name": "indorock",
+          "disambiguation": "",
+          "id": "fde4b353-2d97-4b57-af38-e7c53efa84f3"
+        }
+      ],
+      "aliases": [],
+      "tags": [
+        {
+          "name": "indorock",
+          "count": 1
+        }
+      ],
+      "first-release-date": "1997-01-25",
+      "title": "Pandawa Lima",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "primary-type": "Album",
+      "id": "916dbc47-1459-3240-9f7a-9a451bd60e1c"
+    },
+    {
+      "genres": [
+        {
+          "count": 1,
+          "disambiguation": "",
+          "name": "indorock",
+          "id": "fde4b353-2d97-4b57-af38-e7c53efa84f3"
+        },
+        {
+          "count": 1,
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+          "name": "pop",
+          "disambiguation": ""
+        },
+        {
+          "name": "rock",
+          "disambiguation": "",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "count": 1
+        }
+      ],
+      "secondary-types": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "first-release-date": "2000-05-15",
+      "tags": [
+        {
+          "count": 1,
+          "name": "indorock"
+        },
+        {
+          "name": "pop",
+          "count": 1
+        },
+        {
+          "name": "rock",
+          "count": 1
+        }
+      ],
+      "aliases": [],
+      "title": "Bintang Lima",
+      "id": "e262aab6-c8c8-451c-9979-42b5074352af",
+      "primary-type": "Album",
+      "disambiguation": "",
+      "secondary-type-ids": []
+    },
+    {
+      "secondary-types": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "genres": [
+        {
+          "count": 1,
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "disambiguation": "",
+          "name": "rock"
+        }
+      ],
+      "aliases": [],
+      "first-release-date": "2002-04-05",
+      "tags": [
+        {
+          "count": 1,
+          "name": "rock"
+        }
+      ],
+      "title": "Cintailah Cinta",
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "id": "3e44b196-dca5-4712-81f9-0710abc21c62",
+      "primary-type": "Album"
+    },
+    {
+      "title": "Laskar Cinta",
+      "id": "a76e79c9-a4d2-468d-a8dd-da042848822a",
+      "primary-type": "Album",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "genres": [
+        {
+          "count": 1,
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+          "disambiguation": "",
+          "name": "pop"
+        },
+        {
+          "count": 1,
+          "name": "rock",
+          "disambiguation": "",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+        }
+      ],
+      "secondary-types": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "first-release-date": "2004-11-24",
+      "tags": [
+        {
+          "name": "pop",
+          "count": 1
+        },
+        {
+          "count": 1,
+          "name": "rock"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "first-release-date": "2006-01-01",
+      "tags": [
+        {
+          "count": 1,
+          "name": "rock"
+        }
+      ],
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "sort-name": "Kerajaan Cinta",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Kerajaan Cinta"
+        }
+      ],
+      "genres": [
+        {
+          "count": 1,
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "disambiguation": "",
+          "name": "rock"
+        }
+      ],
+      "secondary-types": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "id": "6c6a4224-2c09-3a5d-9abe-06448ddd83c8",
+      "primary-type": "Album",
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "title": "Republik Cinta"
+    },
+    {
+      "aliases": [],
+      "first-release-date": "1999-10-26",
+      "tags": [
+        {
+          "count": 1,
+          "name": "rock"
+        }
+      ],
+      "secondary-types": [
+        "Compilation"
+      ],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "genres": [
+        {
+          "count": 1,
+          "name": "rock",
+          "disambiguation": "",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+        }
+      ],
+      "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ],
+      "disambiguation": "",
+      "id": "97dbc991-0dfb-31ea-b487-cb7008d050b0",
+      "primary-type": "Album",
+      "title": "The Best of Dewa 19"
+    },
+    {
+      "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ],
+      "disambiguation": "",
+      "id": "d0ce4685-97f8-4136-bf35-dc6468eca3f3",
+      "primary-type": "Album",
+      "title": "The Greatest Hits",
+      "aliases": [],
+      "first-release-date": "2013-12-09",
+      "tags": [
+        {
+          "count": 1,
+          "name": "pop"
+        }
+      ],
+      "secondary-types": [
+        "Compilation"
+      ],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "genres": [
+        {
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+          "name": "pop",
+          "disambiguation": "",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "title": "The 2000's Greatest",
+      "primary-type": "Album",
+      "id": "3aff5054-1132-4739-b9e1-f7adb338ee61",
+      "disambiguation": "",
+      "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ],
+      "genres": [],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-types": [
+        "Compilation"
+      ],
+      "tags": [],
+      "first-release-date": "2021-11-10",
+      "aliases": []
+    },
+    {
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-types": [
+        "Live"
+      ],
+      "genres": [],
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2004-01-12",
+      "title": "Atas Nama Cinta I",
+      "disambiguation": "",
+      "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ],
+      "primary-type": "Album",
+      "id": "8e476042-3294-36af-b4f2-48be0e81c4bc"
+    },
+    {
+      "first-release-date": "2004-01-12",
+      "tags": [],
+      "aliases": [],
+      "genres": [],
+      "secondary-types": [
+        "Live"
+      ],
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "id": "c24a5a2e-de39-3957-b9b2-d20f33126679",
+      "primary-type": "Album",
+      "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ],
+      "disambiguation": "",
+      "title": "Atas Nama Cinta II"
+    },
+    {
+      "title": "Bayang-Bayang",
+      "id": "5ed5190b-6510-4be3-af41-2bfb102746ca",
+      "primary-type": "Single",
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "genres": [],
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "first-release-date": "2021-04-15",
+      "tags": [],
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "primary-type": "Single",
+      "id": "401caabc-b8b4-4fdf-94f5-faffc39513fb",
+      "title": "Selatan Jakarta",
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2021-04-27",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "genres": []
+    },
+    {
+      "title": "Mahameru",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "primary-type": "Single",
+      "id": "3764e6ee-790e-4c64-96fe-4fa2457fed8f",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "genres": [],
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2021-05-06"
+    },
+    {
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "id": "f076cd01-3634-4e88-9379-4d3032e32870",
+      "primary-type": "Single",
+      "title": "Dewi",
+      "aliases": [],
+      "first-release-date": "2021-06-13",
+      "tags": [],
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "genres": []
+    },
+    {
+      "genres": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "tags": [],
+      "first-release-date": "2021-06-13",
+      "aliases": [],
+      "title": "Emotional Love Song",
+      "primary-type": "Single",
+      "id": "ad73c254-4f62-44bb-9244-1e5bc2e17dd6",
+      "disambiguation": "",
+      "secondary-type-ids": []
+    },
+    {
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "genres": [],
+      "aliases": [],
+      "first-release-date": "2021-06-13",
+      "tags": [],
+      "title": "Larut",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "id": "3af18415-a913-432a-aae8-a5102baf2237",
+      "primary-type": "Single"
+    },
+    {
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "primary-type": "Single",
+      "id": "e711026a-0a71-43b0-8069-cf386756c095",
+      "title": "Selimut Hati",
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2021-06-13",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "genres": []
+    },
+    {
+      "title": "Bukan Cinta Manusia Biasa",
+      "id": "6a6c4ce9-10b2-4fd1-8653-3faf2849b0ff",
+      "primary-type": "Single",
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "genres": [],
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "first-release-date": "2021-06-17",
+      "tags": [],
+      "aliases": []
+    },
+    {
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "genres": [],
+      "aliases": [],
+      "first-release-date": "2021-06-27",
+      "tags": [],
+      "title": "Cinta Kan Membawamu Kembali",
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "id": "5bed081c-31c7-4c66-b15f-527b020f36a0",
+      "primary-type": "Single"
+    },
+    {
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2021-06-27",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "genres": [],
+      "disambiguation": "",
+      "secondary-type-ids": [],
+      "primary-type": "Single",
+      "id": "ec8ef2f2-6ca1-43a0-917b-f85828fc3f9d",
+      "title": "To the Bone"
+    },
+    {
+      "genres": [],
+      "secondary-types": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "first-release-date": "2021-07-09",
+      "tags": [],
+      "aliases": [],
+      "title": "Kenangan Manis",
+      "id": "99356461-8831-475b-862d-d2953abe30b9",
+      "primary-type": "Single",
+      "secondary-type-ids": [],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "tags": [],
+      "first-release-date": "2021-08-05",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-types": [],
+      "genres": [],
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "primary-type": "Single",
+      "id": "dcfa1a8a-f253-4cca-a4c7-89804930889f",
+      "title": "Kirana"
+    }
+  ],
+  "type": "Group",
+  "area": {
+    "disambiguation": "",
+    "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089",
+    "sort-name": "Indonesia",
+    "type": null,
+    "name": "Indonesia",
+    "type-id": null,
+    "iso-3166-1-codes": [
+      "ID"
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+ "data": {
+  "seoRecommendedPodcast": {
+   "items": [
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d6e9c91032cd30256295aef52",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f6e9c91032cd30256295aef52",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a6e9c91032cd30256295aef52",
+         "width": 640
+        }
+       ]
+      },
+      "id": "1iFVObXlb26OUpe1Z3abT2",
+      "mediaType": "AUDIO",
+      "name": "Podcast Tawon",
+      "publisher": {
+       "name": "Hornetsquad Indonesia "
+      },
+      "uri": "spotify:show:1iFVObXlb26OUpe1Z3abT2"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d6eeeead477750dc8140cfe8e",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f6eeeead477750dc8140cfe8e",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a6eeeead477750dc8140cfe8e",
+         "width": 640
+        }
+       ]
+      },
+      "id": "1HzWt0icfKItqJiPxYLCfR",
+      "mediaType": "AUDIO",
+      "name": "Podcast BelajarJadiDewasa",
+      "publisher": {
+       "name": "Yehezkiel Penalosa"
+      },
+      "uri": "spotify:show:1HzWt0icfKItqJiPxYLCfR"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d3fd5965f206b601005cab1cd",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f3fd5965f206b601005cab1cd",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a3fd5965f206b601005cab1cd",
+         "width": 640
+        }
+       ]
+      },
+      "id": "0LEhkZ0KQ788vzt6UzNv4k",
+      "mediaType": "AUDIO",
+      "name": "Rianto Astono Podcast",
+      "publisher": {
+       "name": "Rianto Astono"
+      },
+      "uri": "spotify:show:0LEhkZ0KQ788vzt6UzNv4k"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d3701ba9ec32c103065a4277d",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f3701ba9ec32c103065a4277d",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a3701ba9ec32c103065a4277d",
+         "width": 640
+        }
+       ]
+      },
+      "id": "0pIMkdwhOs9qd5JQa4wYsP",
+      "mediaType": "MIXED",
+      "name": "Oase Hikmah",
+      "publisher": {
+       "name": "Oase Hikmah"
+      },
+      "uri": "spotify:show:0pIMkdwhOs9qd5JQa4wYsP"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68dc7d41d5210e06a7b33546aae",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1fc7d41d5210e06a7b33546aae",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8ac7d41d5210e06a7b33546aae",
+         "width": 640
+        }
+       ]
+      },
+      "id": "7AlTJivUTxeqLGMpygtXX7",
+      "mediaType": "AUDIO",
+      "name": "DOA HARIAN KRISTEN",
+      "publisher": {
+       "name": "Ps. Marsen M. Posumah"
+      },
+      "uri": "spotify:show:7AlTJivUTxeqLGMpygtXX7"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d136a4082c1d04ea20004d159",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f136a4082c1d04ea20004d159",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a136a4082c1d04ea20004d159",
+         "width": 640
+        }
+       ]
+      },
+      "id": "0B1SdJk0Yd2ao4H0Wvz4tn",
+      "mediaType": "MIXED",
+      "name": "Senja Bersuara",
+      "publisher": {
+       "name": "Senja Rindiani"
+      },
+      "uri": "spotify:show:0B1SdJk0Yd2ao4H0Wvz4tn"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d1c6b176be2a4174f00c76af2",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f1c6b176be2a4174f00c76af2",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a1c6b176be2a4174f00c76af2",
+         "width": 640
+        }
+       ]
+      },
+      "id": "204sJhPQO3rJdH7CNRCtAB",
+      "mediaType": "MIXED",
+      "name": "Gadis Gelas Podcast ",
+      "publisher": {
+       "name": "Sabrina, Trisha "
+      },
+      "uri": "spotify:show:204sJhPQO3rJdH7CNRCtAB"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68d111e1b69512ef7d35b318fe2",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1f111e1b69512ef7d35b318fe2",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8a111e1b69512ef7d35b318fe2",
+         "width": 640
+        }
+       ]
+      },
+      "id": "5LO29ok6036BmyzgjxAeR9",
+      "mediaType": "AUDIO",
+      "name": "dinihari",
+      "publisher": {
+       "name": "Dandy Arifin "
+      },
+      "uri": "spotify:show:5LO29ok6036BmyzgjxAeR9"
+     }
+    },
+    {
+     "data": {
+      "__typename": "Podcast",
+      "coverArt": {
+       "sources": [
+        {
+         "height": 64,
+         "url": "https://i.scdn.co/image/ab6765630000f68db2b23d557ee4cf66a2ea6081",
+         "width": 64
+        },
+        {
+         "height": 300,
+         "url": "https://i.scdn.co/image/ab67656300005f1fb2b23d557ee4cf66a2ea6081",
+         "width": 300
+        },
+        {
+         "height": 640,
+         "url": "https://i.scdn.co/image/ab6765630000ba8ab2b23d557ee4cf66a2ea6081",
+         "width": 640
+        }
+       ]
+      },
+      "id": "1QkFP5ovj9RpFgkuloLqtg",
+      "mediaType": "AUDIO",
+      "name": "Obrolan NZ ",
+      "publisher": {
+       "name": "Rizkhi Azizah"
+      },
+      "uri": "spotify:show:1QkFP5ovj9RpFgkuloLqtg"
+     }
+    }
+   ],
+   "totalCount": 89
+  }
+ }
+}

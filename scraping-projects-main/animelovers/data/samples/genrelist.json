@@ -1,0 +1,231 @@
+{
+ "data": [
+  {
+   "jumlah": 37,
+   "genre": [
+    {
+     "genre_name": "Proses Upload Anime",
+     "id": "actioasdasdn/",
+     "link": "awsdjbjahwvbdjkawsvd",
+     "image_link": "https://cdn.myanimelist.net/images/anime/1223/96541.webp"
+    },
+    {
+     "genre_name": "Action",
+     "id": "action/",
+     "link": "https://otakudesu.lol//genres/action/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/1223/96541.webp"
+    },
+    {
+     "genre_name": "Adventure",
+     "id": "adventure/",
+     "link": "https://otakudesu.lol//genres/adventure/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/13/17405.webp"
+    },
+    {
+     "genre_name": "Comedy",
+     "id": "comedy/",
+     "link": "https://otakudesu.lol//genres/comedy/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/8/77831.webp"
+    },
+    {
+     "genre_name": "Demons",
+     "id": "demons/",
+     "link": "https://otakudesu.lol//genres/demons/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/3/50177.webp"
+    },
+    {
+     "genre_name": "Drama",
+     "id": "drama/",
+     "link": "https://otakudesu.lol//genres/drama/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/1122/96435.webp"
+    },
+    {
+     "genre_name": "Ecchi",
+     "id": "ecchi/",
+     "link": "https://otakudesu.lol//genres/ecchi/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/65187.webp"
+    },
+    {
+     "genre_name": "Fantasy",
+     "id": "fantasy/",
+     "link": "https://otakudesu.lol//genres/fantasy/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/79410.webp"
+    },
+    {
+     "genre_name": "Game",
+     "id": "game/",
+     "link": "https://otakudesu.lol//genres/game/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/39717.webp"
+    },
+    {
+     "genre_name": "Harem",
+     "id": "harem/",
+     "link": "https://otakudesu.lol//genres/harem/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/13/75587.webp"
+    },
+    {
+     "genre_name": "Historical",
+     "id": "historical/",
+     "link": "https://otakudesu.lol//genres/historical/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/1286/99889.webp"
+    },
+    {
+     "genre_name": "Horror",
+     "id": "horror/",
+     "link": "https://otakudesu.lol//genres/horror/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/4/75509.webp"
+    },
+    {
+     "genre_name": "Josei",
+     "id": "josei/",
+     "link": "https://otakudesu.lol//genres/josei/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/9/11986.webp"
+    },
+    {
+     "genre_name": "Magic",
+     "id": "magic/",
+     "link": "https://otakudesu.lol//genres/magic/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/2/73249.webp"
+    },
+    {
+     "genre_name": "Martial Arts",
+     "id": "martial-arts/",
+     "link": "https://otakudesu.lol//genres/martial-arts/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/6/20936.webp"
+    },
+    {
+     "genre_name": "Mecha",
+     "id": "mecha/",
+     "link": "https://otakudesu.lol//genres/mecha/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/50331.webp"
+    },
+    {
+     "genre_name": "Military",
+     "id": "military/",
+     "link": "https://otakudesu.lol//genres/military/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/4/84177.webp"
+    },
+    {
+     "genre_name": "Music",
+     "id": "music/",
+     "link": "https://otakudesu.lol//genres/music/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/3/67177.webp"
+    },
+    {
+     "genre_name": "Mystery",
+     "id": "mystery/",
+     "link": "https://otakudesu.lol//genres/mystery/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/9/9453.webp"
+    },
+    {
+     "genre_name": "Psychological",
+     "id": "psychological/",
+     "link": "https://otakudesu.lol//genres/psychological/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/13/33465.webp"
+    },
+    {
+     "genre_name": "Parody",
+     "id": "parody/",
+     "link": "https://otakudesu.lol//genres/parody/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/12/76049.webp"
+    },
+    {
+     "genre_name": "Police",
+     "id": "police/",
+     "link": "https://otakudesu.lol//genres/police/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/43399.webp"
+    },
+    {
+     "genre_name": "Romance",
+     "id": "romance/",
+     "link": "https://otakudesu.lol//genres/romance/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/87048.webp"
+    },
+    {
+     "genre_name": "Samurai",
+     "id": "samurai/",
+     "link": "https://otakudesu.lol//genres/samurai/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/10/73274.webp"
+    },
+    {
+     "genre_name": "School",
+     "id": "school/",
+     "link": "https://otakudesu.lol//genres/school/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/75639.webp"
+    },
+    {
+     "genre_name": "Sci-Fi",
+     "id": "sci-fi/",
+     "link": "https://otakudesu.lol//genres/sci-fi/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/73199.webp"
+    },
+    {
+     "genre_name": "Seinen",
+     "id": "seinen/",
+     "link": "https://otakudesu.lol//genres/seinen/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/10/77957.webp"
+    },
+    {
+     "genre_name": "Shoujo",
+     "id": "shoujo/",
+     "link": "https://otakudesu.lol//genres/shoujo/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/4/39779.webp"
+    },
+    {
+     "genre_name": "Shoujo Ai",
+     "id": "shoujo-ai/",
+     "link": "https://otakudesu.lol//genres/shoujo-ai/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/89985.webp"
+    },
+    {
+     "genre_name": "Shounen",
+     "id": "shounen/",
+     "link": "https://otakudesu.lol//genres/shounen/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/9/77809.webp"
+    },
+    {
+     "genre_name": "Slice of Life",
+     "id": "slice-of-life/",
+     "link": "https://otakudesu.lol//genres/slice-of-life/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/49459.webp"
+    },
+    {
+     "genre_name": "Sports",
+     "id": "sports/",
+     "link": "https://otakudesu.lol//genres/sports/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/7/76014.webp"
+    },
+    {
+     "genre_name": "Space",
+     "id": "space/",
+     "link": "https://otakudesu.lol//genres/space/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/10/71297.webp"
+    },
+    {
+     "genre_name": "Super Power",
+     "id": "super-power/",
+     "link": "https://otakudesu.lol//genres/super-power/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/33657.webp"
+    },
+    {
+     "genre_name": "Supernatural",
+     "id": "supernatural/",
+     "link": "https://otakudesu.lol//genres/supernatural/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/11/75274.webp"
+    },
+    {
+     "genre_name": "Thriller",
+     "id": "thriller/",
+     "link": "https://otakudesu.lol//genres/thriller/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/5/71553.webp"
+    },
+    {
+     "genre_name": "Vampire",
+     "id": "vampire/",
+     "link": "https://otakudesu.lol//genres/vampire/",
+     "image_link": "https://cdn.myanimelist.net/images/anime/12/73559.webp"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,914 @@
+{
+ "success": true,
+ "message": "Updated series retrieved successfully",
+ "data": [
+  {
+   "id": 154280,
+   "url": "tante-mou-shindeiru-s2-sub-indo",
+   "judul": "Tantei wa mou, Shindeiru. Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1414/160406.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/903da446ea634797.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154281,
+   "url": "sasaki-pii-chan-s2-sub-indo",
+   "judul": "Sasaki to Pii-chan Season 2",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/e401ae18a07761d7.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154279,
+   "url": "sekai-hajimemashita-sub-indo",
+   "judul": "Sekai Saikyou no Majo, Hajimemashita",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/e18a306d18ba5b8f.jpg",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154207,
+   "url": "sora-akai-kawa-hotori-sub-indo",
+   "judul": "Sora wa Akai Kawa no Hotori",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1158/158138l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/db44adade4a7dcd4.png",
+   "last_ch": "Ep 23",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154288,
+   "url": "shiotaiou-satou-amai-sub-indo",
+   "judul": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/ff722b49b054ca9a.jpg",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154292,
+   "url": "chitose-ramune-bin-naka-p2-sub-indo",
+   "judul": "Chitose-kun wa Ramune Bin no Naka Season 2",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/c57266f2f756a3c9.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154278,
+   "url": "chii-fuyo-sub-indo",
+   "judul": "Tsuihou Sareta Cheat Fuyo",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/4a265895488fcaa7.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154264,
+   "url": "genso-suikoden-sub-indo",
+   "judul": "Gensou Suikoden",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/f82f18539306810c.webp",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154276,
+   "url": "kyouran-reijou-nia-liston",
+   "judul": "Kyouran Reijou Nia Liston",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1000/159223.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/9b46b207b15a628a.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154275,
+   "url": "psyren-sub-indo",
+   "judul": "PSYЯEN",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/f8253439441f3bfb.png",
+   "last_ch": "Ep 7",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154273,
+   "url": "doumo-suki-majo-sub-indo",
+   "judul": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207191-MV0uJNxN7LNY.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/36dab5403f471c9a.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154274,
+   "url": "tensei-goblin-shitsumon-sub-indo",
+   "judul": "Tensei Goblin Dakedo Shitsumon Aru?",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/4abbc0634830bf14.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154248,
+   "url": "tensei-skill-nariagaru-s3-sub-ind",
+   "judul": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1533/159859.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/c9007cf40cf89382.png",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154271,
+   "url": "kanata-kara-sub-indo",
+   "judul": "Kanata Kara",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/27d9894b3c9701c6.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154291,
+   "url": "shinja-zero-megami-hajimeru-isekai-kouryaku-sub-indo",
+   "judul": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/8533182dc351b25e.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154300,
+   "url": "cinta-vivy",
+   "judul": "Cinta Vivy",
+   "cover": "https://i0.wp.com/voice.animeverse.id/media/cinta-vivy/cover_2.jpg",
+   "image_loading": null,
+   "last_ch": "Ep 4",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154269,
+   "url": "yowaki-max-sub-indo",
+   "judul": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1732/159886.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/370e8676e12b404a.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154270,
+   "url": "tank-chair-sub-indo",
+   "judul": "TANK CHAIR: Sensha Isu",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/dac41fa41c162c71.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154249,
+   "url": "tempal-chikara-sub-indo",
+   "judul": "Temppal: Item no Chikara",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/de00859e22f47891.png",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154268,
+   "url": "saikyosoubi-sub-indo",
+   "judul": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1889/160053.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/a29f120d132ba917.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154290,
+   "url": "yozakura-daisakusen-s2p2-sub-indo",
+   "judul": "Yozakura-san Chi no Daisakusen Season 2, Part 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1807/160135.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/99a4767f45066728.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154267,
+   "url": "aoashi-s2-sub-indo",
+   "judul": "Aoashi Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1295/158726.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/4ebcfd2fe219ebf0.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154266,
+   "url": "ao-hako-s2-sub-indo",
+   "judul": "Ao no Hako Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1990/160267.jpg",
+   "image_loading": "https://artworks.thetvdb.com/banners/v4/series/429934/clearlogo/679a01c81b7a9.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154289,
+   "url": "seitokai-ana-aru-sub-indo",
+   "judul": "Seitokai ni mo Ana wa Aru!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1877/160134.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/1db252c5ec0891fa.jpg",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154265,
+   "url": "vrtex-force-sub-indo",
+   "judul": "Vertex Force",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1026/160012.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/8899adec26e6f489.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154263,
+   "url": "kashita-evo-barai-choushuu-sub-indo",
+   "judul": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-duq4XpZP8TU3.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154262,
+   "url": "zombie-saga-sub-indo",
+   "judul": "Zombie Sagashitemasu",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-qxUDe3KA6AGI.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/07cec4faea5d9004.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154247,
+   "url": "magic-explor-sub-indo",
+   "judul": "Magical Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1666/160106.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154261,
+   "url": "blk-clver-s2-sub-indo",
+   "judul": "Black Clover Season 2",
+   "cover": "https://i0.wp.com/i.pinimg.com/1200x/ec/d8/5e/ecd85e172eb192765051a777efd7f3a1.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/254d1991dea5f56b.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154260,
+   "url": "tensei-shita-daiseijo-sub-indo",
+   "judul": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1454/156338.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/ecc95112af878fc7.png",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154246,
+   "url": "yasei-last-bos-s2-sub-indo",
+   "judul": "Yasei no Last Boss ga Arawareta! Season 2",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/52aa3abc21c3e352.jpg",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154258,
+   "url": "romelia-senki-sub-indo",
+   "judul": "Romeria Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
+   "image_loading": "N/A",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154293,
+   "url": "shuiro-no-kamen",
+   "judul": "Shuiro no Kamen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1299/159977.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/521b607ecbc13164.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154135,
+   "url": "uchi-otouto-sumimasen-sub-indo",
+   "judul": "Uchi no Otouto-domo ga Sumimasen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1474/160261.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/6c6a1a3aa4564358.png",
+   "last_ch": "Ep 22",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154286,
+   "url": "hotaru-yomeiri-sub-indo",
+   "judul": "Hotaru no Yomeiri",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/391e2a29deeb551c.jpg",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154254,
+   "url": "tokyo-revs-sanhen-sub-indo",
+   "judul": "Tokyo Revengers: Santen Sensou-hen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1321/159720.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/dfcea2788f3380bc.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154257,
+   "url": "tougen-nikko-kegon-sub-indo",
+   "judul": "Tougen Anki: Nikko・Kegon no Taki-hen",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-nvK5CuG60WGY.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/470ccf8e61ff71ee.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154285,
+   "url": "tetsuryou-meet-tetsudou-sub-indo",
+   "judul": "Tetsuryou! meet with Tetsudou Musume",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1618/160107.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/108478c3ce9ba5b1.jpg",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153908,
+   "url": "jojo-steel-ball-run-sub-indo",
+   "judul": "Steel Ball Run: JoJo no Kimyou na Bouken",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1065/158884.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/9a1e76836f16279b.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154137,
+   "url": "tsuihou-game-chishiki-suru-sub-indo",
+   "judul": "Tsuihou sareta Tensei",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1322/158711l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/313d335a9d4b5fc9.png",
+   "last_ch": "Ep 23",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154284,
+   "url": "hyouken-suberu-s2-sub-indo",
+   "judul": "Hyouken no Majutsushi ga Sekai wo Suberu Season 2",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/63b26a8514c5fa77.jpg",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154253,
+   "url": "koori-jouheki-s2-sub-indo",
+   "judul": "Koori no Jouheki Season 2",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1859/158835l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/7064d023dc7337b0.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154252,
+   "url": "fx-senshi-kurumi-sub-indo",
+   "judul": "FX Senshi Kurumi-chan",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
+   "image_loading": "N/A",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154251,
+   "url": "shin-u-17-world-cup-sub-indo",
+   "judul": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/d6dcbade85eccf40.png",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154282,
+   "url": "kikansha-mahou-tokubetsu-s2-sub-indo",
+   "judul": "Kikansha no Mahou wa Tokubetsu desu Season 2",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/74e3abb7325ce678.png",
+   "last_ch": "Ep 9",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153184,
+   "url": "shunkashuutou-daikousha-sub-indo",
+   "judul": "Shunkashuutou Daikousha: Haru no Mai",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153184-anilist-190143-225138-52833ecd.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b56683d31d60c536.png",
+   "last_ch": "Ep 14",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 150402,
+   "url": "enen-shouboutai-season-3-sub-indo",
+   "judul": "Enen no Shouboutai Season 3",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1527/146836.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6e0e9a32186fbe7d.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154287,
+   "url": "toaru-anbu-item-sub-indo",
+   "judul": "Toaru Anbu no ITEM",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/2024147f1e9f9b6c.jpg",
+   "last_ch": "Ep 7",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153873,
+   "url": "ichijouma-mankitsugurashi-sub-indo",
+   "judul": "Ichijouma Mankitsugurashi!",
+   "cover": "https://i0.wp.com/otakudesu.blog/wp-content/uploads/2026/04/Ichijouma-Mankitsugurashi-Sub.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/319ca124a3c04dc1.png",
+   "last_ch": "Ep 11",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154259,
+   "url": "keroro-gunsou-sub-indo",
+   "judul": "Keroro Gunsou☆",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-9CXz04CEmXOi.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/029ce981024c7e21.png",
+   "last_ch": "Ep 5",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154222,
+   "url": "bleach-kashin-tan-sub-indo",
+   "judul": "Bleach: Sennen Kessen-hen - Kashin-tan",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1275/158595l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/d187b9fd871b0b4e.jpg",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154223,
+   "url": "seihantai-kimi-boku-s2-sub-indo",
+   "judul": "Seihantai na Kimi to Boku 2nd Season",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1143/158409l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/f8b3f17dad7c1d0b.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154209,
+   "url": "clevatess-s2-sub-indo",
+   "judul": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1741/157105l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/4f6c0bc129b40078.jpg",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154017,
+   "url": "kimi-shinu-shitai-sub-indo",
+   "judul": "Kimi ga Shinu made Koi wo Shitai",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1850/158429l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/1d97c19cb1605f27.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153610,
+   "url": "liar-game-sub-indo",
+   "judul": "Liar Game",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153610-anilist-197754-230448-0638a611.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/7dae89ae21e483af.png",
+   "last_ch": "Ep 26",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 150441,
+   "url": "1piece-sub-indo",
+   "judul": "One Piece",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1244/138851.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Ep 1180",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154195,
+   "url": "nijusseiki-denki-mokuroku-sub-indo",
+   "judul": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1068/158475l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/59cf0c0315be0482.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154132,
+   "url": "mushoku-ni-tensei-s3-sub-indo",
+   "judul": "Mushoku Tensei Season 3",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1527/158340l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/6c5c5294d8b9b3ac.png",
+   "last_ch": "Ep 14",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 150544,
+   "url": "digimon-bb-sub-indo",
+   "judul": "Digimon Beatbreak",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-150544-anilist-188388-225558-38ed1e6f.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/bb82411bc258ed4a.jpg",
+   "last_ch": "Ep 48",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154225,
+   "url": "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+   "judul": "Hanaori-san wa Tensei shitemo Kenka ga Shitai",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1944/156331l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/613368635368dfc6.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154216,
+   "url": "super-yani-suu-futari-sub-indo",
+   "judul": "Super no Ura de Yani Suu Futari",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1768/156339l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/166219a43c985e56.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154210,
+   "url": "youjo-senki-s2-sub-indo",
+   "judul": "Youjo Senki II",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1917/158371l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/d70f88c7c708c316.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154211,
+   "url": "katainaka-ossan-kensei-naru-s2-sub-indo",
+   "judul": "Katainaka no Ossan, Kensei ni Naru II",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1100/157173l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/3dd919103bae7094.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154206,
+   "url": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+   "judul": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1343/156268l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/8793732358783c10.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154200,
+   "url": "tenkouno-seiso-karen-bishoujo-sub-indo",
+   "judul": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1352/158564l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/964eb7d6280d8b5e.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154202,
+   "url": "buchigire-reijou-chikaimashita-sub-indo",
+   "judul": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1551/157170l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/98c8091b97d304c4.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154112,
+   "url": "world-is-dancing",
+   "judul": "World Is Dancing",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1165/158709l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/52655d9eccdf4f78.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154203,
+   "url": "toumei-yoru-kakeru-kimi-sub-indo",
+   "judul": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1145/158339l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/fba4a4f632754aab.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154190,
+   "url": "sekai-saikyou-kouei-sub-indo",
+   "judul": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1380/157378l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/a74a52f03865d50f.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153900,
+   "url": "kuroneko-to-majo-no-kyoushitsu-sub-indo",
+   "judul": "Kuroneko to Majo no Kyoushitsu",
+   "cover": "https://i0.wp.com/otakudesu.blog/wp-content/uploads/2026/04/Kuroneko-to-Majo-no-Kyoushitsu.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d6dd91557ff07d00.png",
+   "last_ch": "Ep 24",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154205,
+   "url": "hyakkano-s3-sub-ind",
+   "judul": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1106/157174l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/06b0b3a3d500fe6a.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154204,
+   "url": "sayonara-lara-sub-indo",
+   "judul": "Sayonara Lara",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1411/156343l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/a33edf2ce5128058.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154199,
+   "url": "oni-hanayome-sub-indo",
+   "judul": "Oni no Hanayome",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1082/158708l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/e9a307a517b7400a.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154139,
+   "url": "mahou-shoujo-exceeds-sub-indo",
+   "judul": "Mahou Shoujo Lyrical Nanoha EXCEEDS",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1685/158611l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/606d8704b828ddbb.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154138,
+   "url": "saijo-osewa-sub-indo",
+   "judul": "Saijo no Osewa",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1116/157083l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/a54730fe1ec8e33c.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154140,
+   "url": "iwamoto-suisen-sub-indo",
+   "judul": "Iwamoto-senpai no Suisen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1112/158450l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/769cf150ef08772f.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154131,
+   "url": "ryoumin-0-nin-start-no-henkyou-ryoushu-sama",
+   "judul": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1891/158566l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/5e46ae3e63c41dad.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154130,
+   "url": "kokoore-sub-indo",
+   "judul": "Koko wa Ore ni Makasete Saki",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1371/154308l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/377bf93cbfe3620f.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154126,
+   "url": "kaijuu-carameliser-sub-indo",
+   "judul": "Otome Kaijuu Caraméliser",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1981/156340l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/4dba4ce1ae6ad5ba.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154120,
+   "url": "hanazakari-kimitachi-s2-sub-indo",
+   "judul": "Hanazakari no Kimitachi e Season 2",
+   "cover": "https://i0.wp.com/i1.wp.com/kuronime.sbs/wp-content/uploads/2026/07/158523l.jpg?resize=157,223",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/7f157988ba14f6c4.jpg",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154114,
+   "url": "mujikaku-seijo-nagasu-sub-indo",
+   "judul": "Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1612/158373l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/89a01f64c0a740b3.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154208,
+   "url": "neko-ryuu-sub-indo",
+   "judul": "Neko to Ryuu",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1878/157796l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/b1f570794ff43bf9.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154046,
+   "url": "rakudai-kenja-gakuin-musou-sub-indo",
+   "judul": "Rakudai Kenja no Gakuin Musou",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1319/158376l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/33bfe21db9de4e13.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154215,
+   "url": "bang-dream-yume%e2%88%9emita-sub-indo",
+   "judul": "BanG Dream! Yume∞Mita",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1467/158693l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/d468995da6ed252b.jpg",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154045,
+   "url": "heroine-seijo-iie-sub-indo",
+   "judul": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1498/158290l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/f5fb9b0ac0e499c1.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154228,
+   "url": "ibitte-konai-gibo-to-gishi",
+   "judul": "Ibitte Konai Gibo to Gishi",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1912/157082l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/2bd75fde1bb3131a.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153305,
+   "url": "kami-niwatsuki-kusunoki-sub-indo",
+   "judul": "Kami no Niwatsuki Kusunoki-tei",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153305-anilist-196029-225109-6fad50a8.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/effc20604c99f2b8.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153619,
+   "url": "my-ribdiculous-reincarnation-sub-indo",
+   "judul": "Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\"",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1228/156696l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/6d061588aca431eb.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153263,
+   "url": "koori-jouheki-sub-indo",
+   "judul": "Koori no Jouheki",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153263-anilist-186497-231552-e1836a91.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/0fd512346888b641.png",
+   "last_ch": "Ep 14",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153616,
+   "url": "hidarikiki-eren-sub-indo",
+   "judul": "Hidarikiki no Eren",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153616-anilist-158036-230222-f1480367.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/8e181df9675c9154.jpg",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153871,
+   "url": "yowayowa-sensei-sub-indo",
+   "judul": "Yowayowa Sensei",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1364/155774l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/fd35c1a591b610ba.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 150717,
+   "url": "yuusha-kuzu-sub-indo",
+   "judul": "Yuusha no Kuzu",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-150717-anilist-187989-232712-8a686f8d.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/d1c5b67597094cbc.png",
+   "last_ch": "Ep 24",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153299,
+   "url": "snowball-earth-sub-indo",
+   "judul": "Snowball Earth",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153299-anilist-196144-232315-c9fb5f08.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/ebcc547009dd5bfb.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153264,
+   "url": "reincarnation-kaben-sub-indo",
+   "judul": "Reincarnation no Kaben",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153264-anilist-179950-232043-7a45bcba.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/2fdae36586f7c33f.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153847,
+   "url": "himekishi-barbaroi-yome-sub-indo",
+   "judul": "Himekishi wa Barbaroi no Yome",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153847-anilist-182483-231519-7b9eb367.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/fb7ac036182541ef.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153251,
+   "url": "dr-stone-science-future-part-3",
+   "judul": "Dr. Stone: Science Future Part 3",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1773/155779l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/4c023fbdc43b92f9.png",
+   "last_ch": "Ep 13",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153228,
+   "url": "saikyou-no-ousama-nidome-no-jinsei-wa-nani-wo-suru-season-2",
+   "judul": "The Beginning After the End Season 2",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153228-anilist-194317-231745-ffadb247.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/bba4080c37a0e56d.jpg",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153931,
+   "url": "aishiteru-game-owarasetai-sub-indo",
+   "judul": "Aishiteru Game wo Owarasetai",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/1879/155958l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/b7eac8424cd1fb1f.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153670,
+   "url": "otaku-yasashii-gal-inai-sub-indo",
+   "judul": "Otaku ni Yasashii Gal wa Inai!?",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153670-anilist-199588-231043-0fe542cd.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/e478344d1e4b4d46.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 153651,
+   "url": "kanojo-no-okarishimasu-s5-sub-indo",
+   "judul": "Kanojo, Okarishimasu Season 5",
+   "cover": "https://i0.wp.com/assets.animekita.org/cover/2026/04/10/series-153651-anilist-199029-231005-3cb0105f.png",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/bb38d0a8430112ff.png",
+   "last_ch": "Ep 12",
+   "last_up": "Baru di Upload"
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 100,
+  "total_pages": 3,
+  "total_items": 286
+ },
+ "timestamp": 1796830553,
+ "_note": "diambil ulang utuh 2026-12-09 (aturan sampel baru): 100 item halaman 1 dari total 286 (limit=100), tanpa potongan dan tanpa penyamaran"
+}

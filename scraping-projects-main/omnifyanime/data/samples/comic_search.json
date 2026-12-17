@@ -1,0 +1,208 @@
+{
+ "request": "GET /comic/search?q=solo&types=manhwa&genre=action&status=ongoing&lang=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "64",
+  "x-ratelimit-reset": "1796823902"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.6.1",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 14,
+   "total_pages": 3,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
+    "title": "Solo Max-Level Newbie",
+    "alt_titles": [
+     "I Am the Top Ranker Newbie",
+     "I'm the Only Max-Leveled Newbie",
+     "I'm the Max-Leveled Newbie",
+     "나 혼자 만렙 뉴비",
+     "Na Honja Manlep Newbie",
+     "I'm the Max-Level Newbie",
+     "俺だけレベルMAXなビギナー",
+     "我独自满级新手",
+     "滿級新手",
+     "Novato solo a nivel máximo",
+     "O novato de nível máximo",
+     "나혼자만렙뉴비",
+     "Na Honja Mallep Newbie",
+     "Người Chơi Mới Cấp Tối Đa",
+     "满级新手"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.8,
+    "follows_total": 118802,
+    "rank": 12,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/AlJ5E3c_V6phXRn6fa5_TqZWXus9VqecArlL9n4l521xgw7UyhATQMcq-2Ua2MDiTPujFgtu3PL7txlY73mec6zoM1UOiPOPzzUsswjUJGux3-DIo2rG8xSjCpWT7tKeb9owu2MthDgxMnmivrgPjOkqSwJqqXA6C0nuJLBIZyvx.png",
+    "synopsis": "Jinhyuk, satu-satunya pemain game \\[MENARA UJIAN] yang menyelesaikan sampai akhir meski popularitas game telah menurun. Hingga suatu hari \\[MENARA UJIAN] menjadi kenyataan, Jinhyuk harus menyelesaikannya dengan segala elemen yang ia ketahui tentang game ini!!",
+    "latest_chapter": 288,
+    "chapter_updated_at": "5d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-5c612573-fe38-42df-8618-dc3de1c9d04a",
+    "title": "Solo Leveling",
+    "alt_titles": [
+     "Na Honjaman Level-Up",
+     "Only I Level Up",
+     "Ore Dake Level Up na Ken",
+     "Тільки я візьму новий рівень",
+     "تکرو",
+     "俺だけレベルアップな件",
+     "我独自升级",
+     "나 혼자만 레벨업",
+     "Na Honjaman Lebel-eob",
+     "I level up alone",
+     "I am the only the one who levels up",
+     "我獨自升級",
+     "Solo Adtritio",
+     "Yalnız Seviye Atlama",
+     "Sadece Ben Seviye Atlayabiliyorum",
+     "I Alone Level-Up",
+     "Jogador solo",
+     "Upando sozinho",
+     "Singur îmi ridic nivelul",
+     "Aku Level Up Sendiri",
+     "Grinding Sendiri",
+     "Ben yanlız gelişirim",
+     "Tek başına seviye atlama",
+     "俺だけレベルアップな件〜外伝〜",
+     "Egyéni szintlépés",
+     "Tôi Thăng Cấp Một Mình",
+     "만화 나 혼자만 레벨업",
+     "Solo Levelling",
+     "나혼렙"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.9,
+    "follows_total": 27649,
+    "rank": 129,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/XZp65Jf9VWoyDliVZ1DXiDKAhDNFwo-UgHZ99bbCL0wjWqgHCsO49BgPq5T0bXh6Lz0bPCwpKoAdwOqUW3wfNqoWC1U5rGt51I-rO8voj43kg1jcSTPxt-aliiey7jwOwmFy3uQtf_qVZepeOuXzktKLnA.png",
+    "synopsis": "Manhwa Solo Leveling yang dibuat oleh komikus bernama Chugong ini bercerita tentang 10 tahun yang lalu setelah Gerbang yang menghubungkan dunia nyata dengan dunia monster terbuka beberapa orang biasa setiap hari menerima kekuatan untuk berburu monster di dalam Gerbang Mereka dikenal sebagai Pemburu Namun tidak semua Pemburu kuat Nama saya Sung JinWoo seorang Pemburu peringkatE Saya seseorang yang harus mempertaruhkan nyawanya di ruang bawah tanah paling rendah Terlemah di Dunia Tidak memiliki keterampilan apa pun untuk ditampilkan saya hampir tidak mendapatkan uang yang dibutuhkan dengan bertarung di ruang bawah tanah berlevel rendah Setidaknya sampai saya menemukan ruang bawah tanah tersembunyi dengan kesulitan tersulit dalam ruang bawah tanah peringkatD Pada akhirnya saat aku menerima kematian tibatiba aku menerima kekuatan aneh log pencarian yang hanya bisa kulihat rahasia untuk naik level yang hanya aku yang tahu Jika saya berlatih sesuai dengan pencarian saya dan monster yang diburu level saya akan naik Berubah dari Hunter terlemah menjadi Hunter Srank terkuat",
+    "latest_chapter": 179,
+    "chapter_updated_at": "743d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+    "title": "Solo Leveling : Ragnarok",
+    "alt_titles": [
+     "나 혼자만 레벨업 : 라그나로크",
+     "Solo Leveling: Ragnarok",
+     "Upando Sozinho: Ragnarok",
+     "Tôi Thăng Cấp Một Mình: Tận Thế Ragnarok",
+     "I Alone Level Up: Ragnarok",
+     "Na Honjaman Level Up: Ragnarok",
+     "Na Honjaman Rebereop: Ragnarok",
+     "Only I Level Up: Ragnarok",
+     "Ore dake Level Up na Ken: Ragnarok",
+     "俺だけレベルアップな件〜ラグナロク〜",
+     "我独自升级 :诸神黄昏",
+     "SAMOTNE LEVELOWANIE: KRES BOGÓW"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.5,
+    "follows_total": 74039,
+    "rank": 45,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/owVadQrTc_PbO8hKLOI7V-zkUkOQQ5Z_RuYsozUEwAPYcO0BkV4QcBtFdo_x3Wqb9ta85OI-er0h5-pBqjfTK30o1PZl6O4u0u3z_neMMY1I0qF1lKQYE-JmDMzJfHFUc40Bl6kMcjZ08h2dNFB3VPCFnqGV1rB4ItBXZ9QovDeguJwh6KGFxf35.png",
+    "synopsis": "Keberadaan Bumi sekali lagi mendapatkan ancaman ketika Itarim gods dari universe lain ingin mengisi kekosongan yang ditinggalkan oleh Absolute Being. ﻿ Sung Jinwoo tidak memiliki pilihan selain mengirimkan Beru sang Shadow Ant King untuk membangkitkan kekuatan anaknya dan membawanya menuju jalan yang dulu pernah dia tempuh. ﻿ Suho harus menaklukkan Shadow Dungeon dan mendapatkan posisinya di dunia Hunter selagi dia menjalani dunia yang baru melawan kejahatan baru yang berusaha melahap seisi dunia.",
+    "latest_chapter": 75,
+    "chapter_updated_at": "6d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-977f5c96-a759-454f-9859-ebf63067a100",
+    "title": "Solo Farming In The Tower",
+    "alt_titles": [
+     "Only I Farm in the Dungeon",
+     "Dungeon Farming on My Own",
+     "The Top Dungeon Farmer",
+     "Coltivo nella Torre",
+     "Farming in the Tower Alone",
+     "I'm the Only One Farming in the Dungeon",
+     "나혼자 탑에서 농사",
+     "Nahonja Tabeseo Nongsa",
+     "Cultivando en la torre en solitario",
+     "Cultivando a solas en la torre",
+     "O Único Fazendeiro da Torre",
+     "Sole Dungeon Farming",
+     "俺だけ塔で農家はじめました",
+     "我独自在高塔种田",
+     "我獨自在高塔種田"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 28363,
+    "rank": 131,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/MP7K5q3cbs3-ugC7HQQqknZJWDv4cYMpDE6OgKHDDUv920Sk-koym7K_iCQ_pJ7lnADSRhmwCI61V85NhbYZ8uXczs9hwhw9HmzTw_VJNY04I7tns8yVm2kacOqmgeBLgYJ3_88rgRC6tDK5gJ-Iu4Wtkw.png",
+    "synopsis": "Suatu hari sebuah menara misterius tibatiba muncul di kota Orangorang memutuskan untuk menyebutnya penjara bawah tanah dan meskipun penuh dengan medan terjal dan monster berbahaya itu juga merupakan tanah peluang tempat harta karun yang tak terhitung jumlahnya menunggu Ketika Sejun seorang pemuda yang menjalani kehidupan biasa diundang ke ruang bawah tanah secara kebetulan dia sangat senang dengan kemungkinan menjadi kaya tetapi dia terdampar di area tersembunyi di menara misterius Yang dia miliki hanyalah beberapa biji dan tubuhnya Sekarang Sejun harus bertani mengumpulkan sumber daya dan memikirkan strategi bertahan hidupnya sendiri",
+    "latest_chapter": 156,
+    "chapter_updated_at": "5d ago",
+    "languages": [
+     "id"
+    ],
+    "rating": 7
+   },
+   {
+    "id": "c2-17c63b94-fbdc-499a-a779-156bba18b39e",
+    "title": "Solo Necromancy",
+    "alt_titles": [
+     "The Only Necromancer",
+     "Alone Necromancer",
+     "The Lone Necromancer",
+     "나 혼자 네크로맨서",
+     "Jedyny Nekromanta",
+     "死灵法师:亡灵支配者",
+     "末日獨尊:死靈法師",
+     "Nigromante en Solitario",
+     "Na Honja Nekeuromaenso",
+     "O Único Necromante",
+     "Only I Am a Necromancer",
+     "ソロ降霊術"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 11395,
+    "rank": 497,
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/_tWJGhWw9gvToppJxhTeKTyyHJdJvqd_lkM2ZUByi4QjRzlWwRxq1XfN3RWEpAk2Z01aDT0HmA4EmXAMJUu2cd4K21qFvakSLRS-6m3arTC_gOXn8_3ljI16DsFgc9kjj1I08dIfuNwTVdnXbvH3DYtP4g.png",
+    "synopsis": "Dunia ini berakhir Monster dari legenda muncul di manamana Mereka memakan manusia mengambil alih dunia dan mulai membuat dungeon di gedunggedung dan kereta bawah tanah Kalau dapat memilih satu job di dunia yang akan berakhir ini apa yang akan kau pilih pilih Untuk kepunahan necromancer adalah tempat bermainku dan kematian adalah uangku",
+    "latest_chapter": 214,
+    "chapter_updated_at": "288d ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

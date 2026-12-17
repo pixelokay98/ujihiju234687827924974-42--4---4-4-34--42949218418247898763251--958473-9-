@@ -1,0 +1,227 @@
+{
+ "data": {
+  "searchV2": {
+   "albumsV2": {
+    "totalCount": 7
+   },
+   "artists": {
+    "totalCount": 9
+   },
+   "chipOrder": {
+    "items": [
+     {
+      "typeName": "ARTISTS"
+     },
+     {
+      "typeName": "PLAYLISTS"
+     },
+     {
+      "typeName": "TRACKS"
+     },
+     {
+      "typeName": "ALBUMS"
+     },
+     {
+      "typeName": "USERS"
+     },
+     {
+      "typeName": "PODCASTS"
+     },
+     {
+      "typeName": "EPISODES"
+     },
+     {
+      "typeName": "GENRES"
+     }
+    ]
+   },
+   "episodes": {
+    "totalCount": 10
+   },
+   "genres": {
+    "totalCount": 5
+   },
+   "playlists": {
+    "totalCount": 7
+   },
+   "podcasts": {
+    "totalCount": 10
+   },
+   "topResultsV2": {
+    "itemsV2": [
+     {
+      "item": {
+       "__typename": "ArtistResponseWrapper",
+       "data": {
+        "__typename": "Artist",
+        "onPlatformReputationTrait": {
+         "verification": {
+          "aiPersona": null,
+          "isVerified": true
+         }
+        },
+        "profile": {
+         "name": "Taylor Swift"
+        },
+        "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+        "visualIdentity": {
+         "squareCoverImage": {
+          "__typename": "VisualIdentityImage",
+          "extractedColorSet": {
+           "encoreBaseSetTextColor": {
+            "alpha": 255,
+            "blue": 184,
+            "green": 184,
+            "red": 195
+           },
+           "highContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 48,
+             "green": 48,
+             "red": 56
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 82,
+             "green": 82,
+             "red": 90
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 203,
+             "green": 203,
+             "red": 213
+            }
+           },
+           "higherContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 48,
+             "green": 48,
+             "red": 56
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 82,
+             "green": 82,
+             "red": 90
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 96,
+             "green": 215,
+             "red": 30
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 203,
+             "green": 203,
+             "red": 213
+            }
+           },
+           "minContrast": {
+            "backgroundBase": {
+             "alpha": 255,
+             "blue": 48,
+             "green": 48,
+             "red": 56
+            },
+            "backgroundTintedBase": {
+             "alpha": 255,
+             "blue": 82,
+             "green": 82,
+             "red": 90
+            },
+            "textBase": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textBrightAccent": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            },
+            "textSubdued": {
+             "alpha": 255,
+             "blue": 255,
+             "green": 255,
+             "red": 255
+            }
+           }
+          }
+         }
+        },
+        "visuals": {
+         "avatarImage": {
+          "extractedColors": {
+           "colorDark": {
+            "hex": "#383030",
+            "isFallback": false
+           }
+          },
+          "sources": [
+           {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+            "width": 640
+           },
+           {
+            "height": 160,
+            "url": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
+            "width": 160
+           },
+           {
+            "height": 320,
+            "url": "https://i.scdn.co/image/ab6761610000517412184bdd29403de54cb9d9c7",
+            "width": 320
+           }
+          ]
+         }
+        }
+       }
+      },
+      "matchedFields": []
+     }
+    ]
+   },
+   "tracksV2": {
+    "totalCount": 8
+   },
+   "users": {
+    "totalCount": 1
+   }
+  }
+ },
+ "extensions": {
+  "requestIds": {
+   "/searchV2": {
+    "search-api": "d4f10efd-f6c6-0d6a-ea89-0221dbfe4390/vu8q"
+   },
+   "/searchV2/topResultsV2": {
+    "search-api": "d4f10efd-f6c6-0d6a-ea89-0221dbfe4390/fGFi"
+   }
+  }
+ }
+}

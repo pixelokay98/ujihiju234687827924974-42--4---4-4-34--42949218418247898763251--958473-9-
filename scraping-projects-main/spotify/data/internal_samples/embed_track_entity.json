@@ -1,0 +1,81 @@
+{
+ "type": "track",
+ "name": "Love Story (Taylor’s Version)",
+ "uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+ "id": "3CeCwYWvdfXbZLXFhBrbnf",
+ "title": "Love Story (Taylor’s Version)",
+ "artists": [
+  {
+   "name": "Taylor Swift",
+   "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02"
+  }
+ ],
+ "releaseDate": {
+  "isoString": "2021-02-12T00:00:00Z"
+ },
+ "duration": 235766,
+ "isPlayable": true,
+ "playabilityReason": "PLAYABLE",
+ "isExplicit": false,
+ "isNineteenPlus": false,
+ "contentRatings": {
+  "labels": []
+ },
+ "audioPreview": {
+  "url": "https://p.scdn.co/mp3-preview/b2c1ed4794591a6266401294b48e2034768d5f73"
+ },
+ "isMusicVideo": false,
+ "hasVideo": false,
+ "videoPreview": null,
+ "videoThumbnailImage": null,
+ "relatedEntityUri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+ "visualIdentity": {
+  "backgroundBase": {
+   "alpha": 255,
+   "blue": 20,
+   "green": 78,
+   "red": 106
+  },
+  "backgroundTintedBase": {
+   "alpha": 255,
+   "blue": 0,
+   "green": 45,
+   "red": 71
+  },
+  "textBase": {
+   "alpha": 255,
+   "blue": 255,
+   "green": 255,
+   "red": 255
+  },
+  "textBrightAccent": {
+   "alpha": 255,
+   "blue": 255,
+   "green": 255,
+   "red": 255
+  },
+  "textSubdued": {
+   "alpha": 255,
+   "blue": 144,
+   "green": 201,
+   "red": 233
+  },
+  "image": [
+   {
+    "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02877ea8fa223c26f19aaef92d",
+    "maxHeight": 300,
+    "maxWidth": 300
+   },
+   {
+    "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00004851877ea8fa223c26f19aaef92d",
+    "maxHeight": 64,
+    "maxWidth": 64
+   },
+   {
+    "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273877ea8fa223c26f19aaef92d",
+    "maxHeight": 640,
+    "maxWidth": 640
+   }
+  ]
+ }
+}

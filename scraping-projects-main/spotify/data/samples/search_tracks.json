@@ -1,0 +1,130 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 235766,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+     "spotify_url": "https://open.spotify.com/track/3CeCwYWvdfXbZLXFhBrbnf?si=qv4wrllzQJmhWIrs_8SG_g",
+     "subtitle": "Taylor Swift",
+     "title": "Love Story (Taylor’s Version)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 213466,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1UNEuG9DYOWiikf00ayr52",
+     "spotify_url": "https://open.spotify.com/track/1UNEuG9DYOWiikf00ayr52?si=AX8eioaUQ5C-xur7O3BCcA",
+     "subtitle": "Ravyn Lenae",
+     "title": "Love Me Not",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 255333,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0W4NhJhcqKCqEP2GIpDCDq",
+     "spotify_url": "https://open.spotify.com/track/0W4NhJhcqKCqEP2GIpDCDq?si=FPTpSt9ASYqSGryEHJaQ9g",
+     "subtitle": "Keyshia Cole",
+     "title": "Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 236266,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1D4PL9B8gOg78jiHg3FvBb",
+     "spotify_url": "https://open.spotify.com/track/1D4PL9B8gOg78jiHg3FvBb?si=MNu4050fRvCP2vnatPiMsw",
+     "subtitle": "Taylor Swift",
+     "title": "Love Story",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 233720,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1f8zcJPvJKvxAOjEqM0pyc",
+     "spotify_url": "https://open.spotify.com/track/1f8zcJPvJKvxAOjEqM0pyc?si=H7KpLLy7RzamS3hcOp5gWQ",
+     "subtitle": "Justin Bieber",
+     "title": "Love Yourself",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 188198,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3ld1FzyNgpZwGn4h9cOXrq",
+     "spotify_url": "https://open.spotify.com/track/3ld1FzyNgpZwGn4h9cOXrq?si=QSurZWP_Rb65sZhZw824eA",
+     "subtitle": "Ravyn Lenae, Rex Orange County",
+     "title": "Love Me Not (feat. Rex Orange County)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 253520,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0Cy7wt6IlRfBPHXXjmZbcP",
+     "spotify_url": "https://open.spotify.com/track/0Cy7wt6IlRfBPHXXjmZbcP?si=fuBDcOezROmMToffA0WcEw",
+     "subtitle": "Various Artists",
+     "title": "Love Me Like You Do",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 213466,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:4WFgvKVfEhb3IUAFGrutTR",
+     "spotify_url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR?si=iE4ihmz9QWibaxxdwy9QpQ",
+     "subtitle": "Ravyn Lenae",
+     "title": "Love Me Not",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 285935,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0DuWDLjriRPjDRoPgaCslY",
+     "spotify_url": "https://open.spotify.com/track/0DuWDLjriRPjDRoPgaCslY?si=4_AmfJXqQk6IjS6VTRDBbQ",
+     "subtitle": "Adele",
+     "title": "Love In The Dark",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 236133,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5J4ZkQpzMUFojo1CtAZYpn",
+     "spotify_url": "https://open.spotify.com/track/5J4ZkQpzMUFojo1CtAZYpn?si=WR4eaJ5JSZ2oWKxBL2oIVw",
+     "subtitle": "Ariana Grande",
+     "title": "Love Me Harder",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Tracks",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}
